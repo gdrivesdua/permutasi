@@ -814,6 +814,89 @@
                                     </button>
                                 </div>
 
+                                <!-- .COM AVAILABILITY STRATEGIES -->
+                                <div id="comAvailStrategiesSection" class="pt-4 mt-1 border-t border-[#D7E4E4] flex flex-col gap-3">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <div class="flex flex-wrap items-center gap-2 min-w-0">
+                                            <span id="uiComPresetsLabel" class="text-[12px] uppercase tracking-wider text-[#0F5132] font-bold leading-[1.4]">.COM AVAILABILITY STRATEGIES</span>
+                                            <span id="uiComPresetsBadge" class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-100 border border-emerald-300 text-[10.5px] font-bold uppercase tracking-wide text-emerald-900 whitespace-nowrap">.COM Finder</span>
+                                        </div>
+                                        <p id="uiComPresetsHelper" class="text-[12.5px] text-slate-600 leading-[1.4]">Strategies for finding available .com domains — click any card to generate and jump to results</p>
+                                    </div>
+
+                                    <div id="comAvailCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
+                                        <!-- 1: Action Prefix -->
+                                        <button type="button" id="presetCardActionPrefix" data-preset-id="action-prefix" onclick="applyPatternPreset('action-prefix')" title="Prepend short action/greeting verbs before your keyword (e.g. trycoffeeshop.com, getcoffee.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-teal-50 hover:bg-teal-100/90 border-2 border-teal-200 hover:border-teal-400 text-teal-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetActionPrefixTitle" class="text-[15px] sm:text-[15.5px] font-bold text-teal-950 leading-[1.25]">Action Prefix</span>
+                                                <span class="font-mono text-[11px] lowercase text-teal-800/90 leading-snug break-words">[get|try|use|go|my|hey] + [any]</span>
+                                                <span id="uiPresetActionPrefixDesc" class="text-[11.5px] text-teal-900/85 leading-[1.35]">Short verb or greeting before your keyword</span>
+                                            </div>
+                                            <span id="uiPresetActionPrefixLive" class="font-mono text-[10.5px] font-semibold text-teal-900 bg-white/80 border border-teal-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. trycoffeeshop.com, getcoffee.com</span>
+                                        </button>
+
+                                        <!-- 2: Niche Suffix -->
+                                        <button type="button" id="presetCardNicheSuffix" data-preset-id="niche-suffix" onclick="applyPatternPreset('niche-suffix')" title="Append a business or community suffix after your keyword (e.g. coffeelab.com, coffeeshopco.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-orange-50 hover:bg-orange-100/90 border-2 border-orange-200 hover:border-orange-400 text-orange-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetNicheSuffixTitle" class="text-[15px] sm:text-[15.5px] font-bold text-orange-950 leading-[1.25]">Niche Suffix</span>
+                                                <span class="font-mono text-[11px] lowercase text-orange-800/90 leading-snug break-words">[any] + [hq|lab|spot|co|club|studio|craft|box]</span>
+                                                <span id="uiPresetNicheSuffixDesc" class="text-[11.5px] text-orange-900/85 leading-[1.35]">Business or studio suffix after your keyword</span>
+                                            </div>
+                                            <span id="uiPresetNicheSuffixLive" class="font-mono text-[10.5px] font-semibold text-orange-900 bg-white/80 border border-orange-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeelab.com, coffeeshopco.com</span>
+                                        </button>
+
+                                        <!-- 3: Double-Letter Twist -->
+                                        <button type="button" id="presetCardDoubleTwist" data-preset-id="double-twist" onclick="applyPatternPreset('double-twist')" title="Double a vowel or soft consonant for a memorable brandable twist (e.g. coffeer.com, shoppy.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-fuchsia-50 hover:bg-fuchsia-100/90 border-2 border-fuchsia-200 hover:border-fuchsia-400 text-fuchsia-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetDoubleTwistTitle" class="text-[15px] sm:text-[15.5px] font-bold text-fuchsia-950 leading-[1.25]">Double-Letter Twist</span>
+                                                <span class="font-mono text-[11px] lowercase text-fuchsia-800/90 leading-snug break-words">[double-vowel / double-cons]</span>
+                                                <span id="uiPresetDoubleTwistDesc" class="text-[11.5px] text-fuchsia-900/85 leading-[1.35]">Double a vowel or consonant for brandable flair</span>
+                                            </div>
+                                            <span id="uiPresetDoubleTwistLive" class="font-mono text-[10.5px] font-semibold text-fuchsia-900 bg-white/80 border border-fuchsia-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeer.com, shoppy.com</span>
+                                        </button>
+
+                                        <!-- 4: Portmanteau / Blend -->
+                                        <button type="button" id="presetCardPortmanteau" data-preset-id="portmanteau-blend" onclick="applyPatternPreset('portmanteau-blend')" title="Blend the start of Primary Keyword with the end of Secondary Keyword and vice versa (e.g. cofshop.com, shoffee.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-lime-50 hover:bg-lime-100/90 border-2 border-lime-200 hover:border-lime-400 text-lime-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetPortmanteauTitle" class="text-[15px] sm:text-[15.5px] font-bold text-lime-950 leading-[1.25]">Portmanteau / Blend</span>
+                                                <span class="font-mono text-[11px] lowercase text-lime-800/90 leading-snug break-words">[prefix-kw1] + [suffix-kw2]</span>
+                                                <span id="uiPresetPortmanteauDesc" class="text-[11.5px] text-lime-900/85 leading-[1.35]">Smooth 3–4 letter merge of two keywords</span>
+                                            </div>
+                                            <span id="uiPresetPortmanteauLive" class="font-mono text-[10.5px] font-semibold text-lime-900 bg-white/80 border border-lime-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. cofshop.com, shoffee.com</span>
+                                        </button>
+
+                                        <!-- 5: Modifier Pair -->
+                                        <button type="button" id="presetCardModifierPair" data-preset-id="modifier-pair" onclick="applyPatternPreset('modifier-pair')" title="Pair crisp lifestyle adjectives before your keyword (e.g. dailycoffee.com, urbanshop.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-blue-50 hover:bg-blue-100/90 border-2 border-blue-200 hover:border-blue-400 text-blue-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetModifierPairTitle" class="text-[15px] sm:text-[15.5px] font-bold text-blue-950 leading-[1.25]">Modifier Pair</span>
+                                                <span class="font-mono text-[11px] lowercase text-blue-800/90 leading-snug break-words">[fresh|daily|pure|true|raw|urban] + [any]</span>
+                                                <span id="uiPresetModifierPairDesc" class="text-[11.5px] text-blue-900/85 leading-[1.35]">Crisp adjective paired before your keyword</span>
+                                            </div>
+                                            <span id="uiPresetModifierPairLive" class="font-mono text-[10.5px] font-semibold text-blue-900 bg-white/80 border border-blue-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. dailycoffee.com, urbanshop.com</span>
+                                        </button>
+
+                                        <!-- 6: Plural / Singular Flip -->
+                                        <button type="button" id="presetCardPluralSingular" data-preset-id="plural-singular" onclick="applyPatternPreset('plural-singular')" title="Generate singular and English plural flips (-s / -es / -ies) of your keywords" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-purple-50 hover:bg-purple-100/90 border-2 border-purple-200 hover:border-purple-400 text-purple-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetPluralSingularTitle" class="text-[15px] sm:text-[15.5px] font-bold text-purple-950 leading-[1.25]">Plural / Singular Flip</span>
+                                                <span class="font-mono text-[11px] lowercase text-purple-800/90 leading-snug break-words">[singular &lt;-&gt; plural]</span>
+                                                <span id="uiPresetPluralSingularDesc" class="text-[11.5px] text-purple-900/85 leading-[1.35]">Auto flip between singular &amp; plural forms</span>
+                                            </div>
+                                            <span id="uiPresetPluralSingularLive" class="font-mono text-[10.5px] font-semibold text-purple-900 bg-white/80 border border-purple-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffees.com, shops.com</span>
+                                        </button>
+
+                                        <!-- 7: Vowel Drop (Modern Short) -->
+                                        <button type="button" id="presetCardVowelDrop" data-preset-id="vowel-drop" onclick="applyPatternPreset('vowel-drop')" title="Drop inner vowels while keeping an opening syllable vowel for modern short names (e.g. coffeeshp.com, cffeeshop.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200/80 border-2 border-slate-300 hover:border-slate-500 text-slate-900 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetVowelDropTitle" class="text-[15px] sm:text-[15.5px] font-bold text-slate-900 leading-[1.25]">Vowel Drop (Modern Short)</span>
+                                                <span class="font-mono text-[11px] lowercase text-slate-700 leading-snug break-words">[drop-inner-vowels]</span>
+                                                <span id="uiPresetVowelDropDesc" class="text-[11.5px] text-slate-700 leading-[1.35]">Trim inner vowels for sleek modern names</span>
+                                            </div>
+                                            <span id="uiPresetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-slate-900 bg-white/90 border border-slate-300 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeeshp.com, cffeeshop.com</span>
+                                        </button>
+                                    </div>
+                                </div>
+
                                 <!-- Style Controls Row (Soft Letters Toggle) -->
                                 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-end gap-2.5 pt-0.5">
                                     <label for="softConsonantsCheckbox" id="uiSoftConsTooltip" title="Exclude heavy letters (k, q, x, z) for smoother startup-style domain names" class="inline-flex items-center gap-2 min-h-[38px] px-3 py-1.5 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-[12px] font-medium text-slate-800 cursor-pointer select-none shadow-sm transition-colors w-full sm:w-auto justify-start">
@@ -1306,6 +1389,52 @@
                 <button type="button" data-preset-id="swap-cons" onclick="applyPatternPreset('swap-cons', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-indigo-50 hover:bg-indigo-100 border-2 border-indigo-200 text-indigo-950 transition-all flex flex-col justify-between gap-1">
                     <span id="uiSheetSwapConsTitle" class="text-[15.5px] font-bold text-indigo-950 leading-tight">Change Last Consonant</span>
                     <span class="font-mono text-[11px] lowercase text-indigo-700/90">[swap-last-cons]</span>
+                </button>
+
+                <div class="pt-2 mt-1 border-t border-[#D7E4E4] flex items-center justify-between gap-2">
+                    <span id="uiSheetComPresetsLabel" class="text-[11.5px] font-bold uppercase tracking-wider text-[#0F5132]">.COM AVAILABILITY STRATEGIES</span>
+                </div>
+
+                <button type="button" data-preset-id="action-prefix" onclick="applyPatternPreset('action-prefix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-teal-50 hover:bg-teal-100 border-2 border-teal-200 text-teal-950 transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetActionPrefixTitle" class="text-[15px] font-bold text-teal-950 leading-tight">Action Prefix</span>
+                    <span class="font-mono text-[11px] lowercase text-teal-800/90">[get|try|use|go|my|hey] + [any]</span>
+                    <span id="uiSheetActionPrefixLive" class="font-mono text-[10.5px] font-semibold text-teal-900 truncate">e.g. trycoffeeshop.com, getcoffee.com</span>
+                </button>
+
+                <button type="button" data-preset-id="niche-suffix" onclick="applyPatternPreset('niche-suffix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-orange-50 hover:bg-orange-100 border-2 border-orange-200 text-orange-950 transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetNicheSuffixTitle" class="text-[15px] font-bold text-orange-950 leading-tight">Niche Suffix</span>
+                    <span class="font-mono text-[11px] lowercase text-orange-800/90">[any] + [hq|lab|spot|co|club|studio|craft|box]</span>
+                    <span id="uiSheetNicheSuffixLive" class="font-mono text-[10.5px] font-semibold text-orange-900 truncate">e.g. coffeelab.com, coffeeshopco.com</span>
+                </button>
+
+                <button type="button" data-preset-id="double-twist" onclick="applyPatternPreset('double-twist', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-fuchsia-50 hover:bg-fuchsia-100 border-2 border-fuchsia-200 text-fuchsia-950 transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetDoubleTwistTitle" class="text-[15px] font-bold text-fuchsia-950 leading-tight">Double-Letter Twist</span>
+                    <span class="font-mono text-[11px] lowercase text-fuchsia-800/90">[double-vowel / double-cons]</span>
+                    <span id="uiSheetDoubleTwistLive" class="font-mono text-[10.5px] font-semibold text-fuchsia-900 truncate">e.g. coffeer.com, shoppy.com</span>
+                </button>
+
+                <button type="button" data-preset-id="portmanteau-blend" onclick="applyPatternPreset('portmanteau-blend', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-lime-50 hover:bg-lime-100 border-2 border-lime-200 text-lime-950 transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetPortmanteauTitle" class="text-[15px] font-bold text-lime-950 leading-tight">Portmanteau / Blend</span>
+                    <span class="font-mono text-[11px] lowercase text-lime-800/90">[prefix-kw1] + [suffix-kw2]</span>
+                    <span id="uiSheetPortmanteauLive" class="font-mono text-[10.5px] font-semibold text-lime-900 truncate">e.g. cofshop.com, shoffee.com</span>
+                </button>
+
+                <button type="button" data-preset-id="modifier-pair" onclick="applyPatternPreset('modifier-pair', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-blue-50 hover:bg-blue-100 border-2 border-blue-200 text-blue-950 transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetModifierPairTitle" class="text-[15px] font-bold text-blue-950 leading-tight">Modifier Pair</span>
+                    <span class="font-mono text-[11px] lowercase text-blue-800/90">[fresh|daily|pure|true|raw|urban] + [any]</span>
+                    <span id="uiSheetModifierPairLive" class="font-mono text-[10.5px] font-semibold text-blue-900 truncate">e.g. dailycoffee.com, urbanshop.com</span>
+                </button>
+
+                <button type="button" data-preset-id="plural-singular" onclick="applyPatternPreset('plural-singular', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-purple-50 hover:bg-purple-100 border-2 border-purple-200 text-purple-950 transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetPluralSingularTitle" class="text-[15px] font-bold text-purple-950 leading-tight">Plural / Singular Flip</span>
+                    <span class="font-mono text-[11px] lowercase text-purple-800/90">[singular &lt;-&gt; plural]</span>
+                    <span id="uiSheetPluralSingularLive" class="font-mono text-[10.5px] font-semibold text-purple-900 truncate">e.g. coffees.com, shops.com</span>
+                </button>
+
+                <button type="button" data-preset-id="vowel-drop" onclick="applyPatternPreset('vowel-drop', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 border-2 border-slate-300 text-slate-900 transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetVowelDropTitle" class="text-[15px] font-bold text-slate-900 leading-tight">Vowel Drop (Modern Short)</span>
+                    <span class="font-mono text-[11px] lowercase text-slate-700">[drop-inner-vowels]</span>
+                    <span id="uiSheetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-slate-900 truncate">e.g. coffeeshp.com, cffeeshop.com</span>
                 </button>
             </div>
         </div>
@@ -3466,7 +3595,7 @@
                 softConsTitle: 'Exclude heavy letters (k, q, x, z) for smoother startup-style domain names',
                 moreStylesLabel: 'More styles',
                 lessStylesLabel: 'Fewer styles',
-                viewAllStylesLabel: 'View all styles (8)',
+                viewAllStylesLabel: 'View all styles (15)',
                 sheetStylesTitle: 'Choose a Name Style',
                 sheetStylesSub: 'Tap a style to apply it and view generated domains',
                 presetAnyCvTitle: 'Smooth Ending',
@@ -3477,6 +3606,24 @@
                 presetNatural3Title: '2 Words + Vowel',
                 presetSwapVowelTitle: 'Change Last Vowel',
                 presetSwapConsTitle: 'Change Last Consonant',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: '.COM Finder',
+                comPresetsHelper: 'Strategies for finding available .com domains — click any card to generate and jump to results',
+                presetLivePrefix: 'e.g.',
+                presetActionPrefixTitle: 'Action Prefix',
+                presetActionPrefixDesc: 'Short verb or greeting before your keyword',
+                presetNicheSuffixTitle: 'Niche Suffix',
+                presetNicheSuffixDesc: 'Business or studio suffix after your keyword',
+                presetDoubleTwistTitle: 'Double-Letter Twist',
+                presetDoubleTwistDesc: 'Double a vowel or consonant for brandable flair',
+                presetPortmanteauTitle: 'Portmanteau / Blend',
+                presetPortmanteauDesc: 'Smooth 3–4 letter merge of two keywords',
+                presetModifierPairTitle: 'Modifier Pair',
+                presetModifierPairDesc: 'Crisp adjective paired before your keyword',
+                presetPluralSingularTitle: 'Plural / Singular Flip',
+                presetPluralSingularDesc: 'Auto flip between singular & plural forms',
+                presetVowelDropTitle: 'Vowel Drop (Modern Short)',
+                presetVowelDropDesc: 'Trim inner vowels for sleek modern names',
                 pronounceTipsTitle: 'Pronunciation Micro-Tips',
                 tipRuleTitle: 'Basic Rule',
                 tipRuleDesc: 'Alternating [consonant] and [vowel] creates open syllables that are easy to read and remember.',
@@ -3502,7 +3649,7 @@
                 softConsTitle: 'Kecualikan huruf berat (q, x, z) agar hasil tetap natural dan mendukung akhiran huruf k',
                 moreStylesLabel: 'Gaya lainnya',
                 lessStylesLabel: 'Tampilkan lebih sedikit',
-                viewAllStylesLabel: 'Lihat semua gaya (8)',
+                viewAllStylesLabel: 'Lihat semua gaya (15)',
                 sheetStylesTitle: 'Pilih Gaya Nama',
                 sheetStylesSub: 'Ketuk gaya untuk langsung melihat hasil domain di bawah',
                 presetAnyCvTitle: 'Akhiran Halus',
@@ -3513,6 +3660,24 @@
                 presetNatural3Title: '2 Kata + Vokal',
                 presetSwapVowelTitle: 'Ubah Vokal Terakhir',
                 presetSwapConsTitle: 'Ubah Konsonan Terakhir',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: 'Strategi .com',
+                comPresetsHelper: 'Strategi menemukan domain .com yang masih tersedia — klik kartu untuk langsung generate dan lihat hasil',
+                presetLivePrefix: 'misal:',
+                presetActionPrefixTitle: 'Action Prefix',
+                presetActionPrefixDesc: 'Kata kerja atau sapaan pendek sebelum kata kunci',
+                presetNicheSuffixTitle: 'Niche Suffix',
+                presetNicheSuffixDesc: 'Akhiran konteks bisnis/komunitas setelah kata kunci',
+                presetDoubleTwistTitle: 'Double-Letter Twist',
+                presetDoubleTwistDesc: 'Gandakan vokal atau konsonan untuk variasi brandable',
+                presetPortmanteauTitle: 'Portmanteau / Blend',
+                presetPortmanteauDesc: 'Gabungan halus 3–4 huruf awal & akhir dua kata kunci',
+                presetModifierPairTitle: 'Modifier Pair',
+                presetModifierPairDesc: 'Kata sifat singkat & kuat sebelum kata kunci',
+                presetPluralSingularTitle: 'Plural / Singular Flip',
+                presetPluralSingularDesc: 'Otomatis balik bentuk tunggal & jamak bahasa Inggris',
+                presetVowelDropTitle: 'Vowel Drop (Modern Short)',
+                presetVowelDropDesc: 'Pangkas vokal tengah/akhir agar lebih ringkas & modern',
                 pronounceTipsTitle: 'Panduan Singkat Pelafalan',
                 tipRuleTitle: 'Aturan Dasar',
                 tipRuleDesc: 'Selang-seling [consonant] dan [vowel] menciptakan suku kata terbuka yang mudah dibaca dan diingat.',
@@ -3538,7 +3703,7 @@
                 softConsTitle: 'Excluye letras pesadas (k, q, x, z) para lograr nombres más fluidos',
                 moreStylesLabel: 'Más estilos',
                 lessStylesLabel: 'Menos estilos',
-                viewAllStylesLabel: 'Ver todos los estilos (8)',
+                viewAllStylesLabel: 'Ver todos los estilos (15)',
                 sheetStylesTitle: 'Elige un Estilo de Nombre',
                 sheetStylesSub: 'Toca un estilo para aplicarlo y ver los dominios',
                 presetAnyCvTitle: 'Cierre Suave',
@@ -3549,6 +3714,24 @@
                 presetNatural3Title: '2 Palabras + Vocal',
                 presetSwapVowelTitle: 'Cambiar Última Vocal',
                 presetSwapConsTitle: 'Cambiar Última Consonante',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: 'Estrategias .com',
+                comPresetsHelper: 'Estrategias para encontrar dominios .com disponibles — haz clic para generar y ver resultados',
+                presetLivePrefix: 'ej:',
+                presetActionPrefixTitle: 'Prefijo de Acción',
+                presetActionPrefixDesc: 'Verbo corto o saludo antes de tu palabra clave',
+                presetNicheSuffixTitle: 'Sufijo de Nicho',
+                presetNicheSuffixDesc: 'Sufijo comercial o de estudio tras tu palabra clave',
+                presetDoubleTwistTitle: 'Giro de Doble Letra',
+                presetDoubleTwistDesc: 'Duplica una vocal o consonante para dar estilo de marca',
+                presetPortmanteauTitle: 'Portmanteau / Fusión',
+                presetPortmanteauDesc: 'Fusión fluida de 3–4 letras entre dos palabras clave',
+                presetModifierPairTitle: 'Par Modificador',
+                presetModifierPairDesc: 'Adjetivo breve e impactante antes de tu palabra clave',
+                presetPluralSingularTitle: 'Cambio Singular / Plural',
+                presetPluralSingularDesc: 'Alterna automáticamente entre singular y plural',
+                presetVowelDropTitle: 'Recorte de Vocales (Moderno)',
+                presetVowelDropDesc: 'Reduce vocales internas para lograr nombres cortos modernos',
                 pronounceTipsTitle: 'Micro-Guía de Pronunciación',
                 tipRuleTitle: 'Regla Básica',
                 tipRuleDesc: 'Alternar [consonant] y [vowel] crea sílabas abiertas fáciles de leer y recordar.',
@@ -3574,7 +3757,7 @@
                 softConsTitle: 'Exclui letras pesadas (k, q, x, z) para nomes mais naturais',
                 moreStylesLabel: 'Mais estilos',
                 lessStylesLabel: 'Menos estilos',
-                viewAllStylesLabel: 'Ver todos os estilos (8)',
+                viewAllStylesLabel: 'Ver todos os estilos (15)',
                 sheetStylesTitle: 'Escolha um Estilo de Nome',
                 sheetStylesSub: 'Toque em um estilo para ver os domínios gerados',
                 presetAnyCvTitle: 'Final Suave',
@@ -3585,6 +3768,24 @@
                 presetNatural3Title: '2 Palavras + Vogal',
                 presetSwapVowelTitle: 'Mudar Última Vogal',
                 presetSwapConsTitle: 'Mudar Última Consoante',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: 'Estratégias .com',
+                comPresetsHelper: 'Estratégias para achar domínios .com livres — clique para gerar e ir aos resultados',
+                presetLivePrefix: 'ex:',
+                presetActionPrefixTitle: 'Prefixo de Ação',
+                presetActionPrefixDesc: 'Verbo curto ou saudação antes da palavra-chave',
+                presetNicheSuffixTitle: 'Sufixo de Nicho',
+                presetNicheSuffixDesc: 'Sufixo comercial ou de estúdio após a palavra-chave',
+                presetDoubleTwistTitle: 'Toque de Letra Dupla',
+                presetDoubleTwistDesc: 'Duplica vogal ou consoante para um toque marcante',
+                presetPortmanteauTitle: 'Portmanteau / Fusão',
+                presetPortmanteauDesc: 'Fusão suave de 3–4 letras entre duas palavras-chave',
+                presetModifierPairTitle: 'Par Modificador',
+                presetModifierPairDesc: 'Adjetivo curto e forte antes da palavra-chave',
+                presetPluralSingularTitle: 'Troca Singular / Plural',
+                presetPluralSingularDesc: 'Alterna automaticamente entre singular e plural',
+                presetVowelDropTitle: 'Corte de Vogais (Moderno)',
+                presetVowelDropDesc: 'Remove vogais internas para nomes curtos modernos',
                 pronounceTipsTitle: 'Micro-Dicas de Pronúncia',
                 tipRuleTitle: 'Regra Básica',
                 tipRuleDesc: 'Alternar [consonant] e [vowel] cria sílabas abertas fáceis de ler e memorizar.',
@@ -3610,7 +3811,7 @@
                 softConsTitle: 'Exclut les lettres lourdes (k, q, x, z) pour des noms plus fluides',
                 moreStylesLabel: 'Plus de styles',
                 lessStylesLabel: 'Moins de styles',
-                viewAllStylesLabel: 'Voir tous les styles (8)',
+                viewAllStylesLabel: 'Voir tous les styles (15)',
                 sheetStylesTitle: 'Choisir un Style de Nom',
                 sheetStylesSub: 'Touchez un style pour afficher les domaines générés',
                 presetAnyCvTitle: 'Finale Douce',
@@ -3621,6 +3822,24 @@
                 presetNatural3Title: '2 Mots + Voyelle',
                 presetSwapVowelTitle: 'Changer Dernière Voyelle',
                 presetSwapConsTitle: 'Changer Dernière Consonne',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: 'Stratégies .com',
+                comPresetsHelper: 'Stratégies pour trouver des .com disponibles — cliquez pour générer et voir les résultats',
+                presetLivePrefix: 'ex :',
+                presetActionPrefixTitle: 'Préfixe d’Action',
+                presetActionPrefixDesc: 'Verbe court ou salutation avant votre mot-clé',
+                presetNicheSuffixTitle: 'Suffixe de Niche',
+                presetNicheSuffixDesc: 'Suffixe business ou studio après votre mot-clé',
+                presetDoubleTwistTitle: 'Double Lettre Créative',
+                presetDoubleTwistDesc: 'Double une voyelle ou consonne pour un nom de marque',
+                presetPortmanteauTitle: 'Mot-Valise / Fusion',
+                presetPortmanteauDesc: 'Fusion fluide de 3–4 lettres entre deux mots-clés',
+                presetModifierPairTitle: 'Paire Modificatrice',
+                presetModifierPairDesc: 'Adjectif court et fort devant votre mot-clé',
+                presetPluralSingularTitle: 'Bascule Singulier / Pluriel',
+                presetPluralSingularDesc: 'Alterne automatiquement entre singulier et pluriel',
+                presetVowelDropTitle: 'Élision de Voyelles (Moderne)',
+                presetVowelDropDesc: 'Allège les voyelles internes pour un style court moderne',
                 pronounceTipsTitle: 'Micro-Conseils de Prononciation',
                 tipRuleTitle: 'Règle de Base',
                 tipRuleDesc: 'Alterner [consonant] et [vowel] crée des syllabes ouvertes faciles à lire et retenir.',
@@ -3646,7 +3865,7 @@
                 softConsTitle: 'Schließt harte Buchstaben (k, q, x, z) für flüssigere Namen aus',
                 moreStylesLabel: 'Weitere Stile',
                 lessStylesLabel: 'Weniger Stile',
-                viewAllStylesLabel: 'Alle Stile ansehen (8)',
+                viewAllStylesLabel: 'Alle Stile ansehen (15)',
                 sheetStylesTitle: 'Namensstil wählen',
                 sheetStylesSub: 'Tippen Sie auf einen Stil für sofortige Ergebnisse',
                 presetAnyCvTitle: 'Weiche Endung',
@@ -3657,6 +3876,24 @@
                 presetNatural3Title: '2 Wörter + Vokal',
                 presetSwapVowelTitle: 'Letzten Vokal ändern',
                 presetSwapConsTitle: 'Letzten Konsonant ändern',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: '.com-Strategien',
+                comPresetsHelper: 'Strategien für freie .com-Domains — anklicken, um Ergebnisse zu generieren',
+                presetLivePrefix: 'z. B.',
+                presetActionPrefixTitle: 'Aktions-Präfix',
+                presetActionPrefixDesc: 'Kurzes Verb oder Anrede vor Ihrem Keyword',
+                presetNicheSuffixTitle: 'Nischen-Suffix',
+                presetNicheSuffixDesc: 'Business- oder Studio-Endung nach dem Keyword',
+                presetDoubleTwistTitle: 'Doppelbuchstaben-Twist',
+                presetDoubleTwistDesc: 'Verdoppelt Vokal oder Konsonant für Markencharakter',
+                presetPortmanteauTitle: 'Kofferwort / Blend',
+                presetPortmanteauDesc: 'Fließende 3–4-Buchstaben-Mischung zweier Keywords',
+                presetModifierPairTitle: 'Modifikator-Paar',
+                presetModifierPairDesc: 'Starkes kurzes Adjektiv vor Ihrem Keyword',
+                presetPluralSingularTitle: 'Singular / Plural-Wechsel',
+                presetPluralSingularDesc: 'Automatischer Wechsel zwischen Einzahl & Mehrzahl',
+                presetVowelDropTitle: 'Vokal-Kürzung (Modern)',
+                presetVowelDropDesc: 'Kürzt innere Vokale für moderne kurze Namen',
                 pronounceTipsTitle: 'Aussprache-Kurztipps',
                 tipRuleTitle: 'Grundregel',
                 tipRuleDesc: 'Der Wechsel von [consonant] und [vowel] erzeugt offene, leicht merkbare Silben.',
@@ -3682,7 +3919,7 @@
                 softConsTitle: 'Исключает резкие и редкие буквы (k, q, x, z) для более плавного звучания',
                 moreStylesLabel: 'Другие стили',
                 lessStylesLabel: 'Скрыть лишние',
-                viewAllStylesLabel: 'Показать все стили (8)',
+                viewAllStylesLabel: 'Показать все стили (15)',
                 sheetStylesTitle: 'Выберите стиль имени',
                 sheetStylesSub: 'Нажмите на стиль, чтобы сразу увидеть результаты',
                 presetAnyCvTitle: 'Плавное окончание',
@@ -3693,6 +3930,24 @@
                 presetNatural3Title: '2 слова + гласная',
                 presetSwapVowelTitle: 'Заменить последнюю гласную',
                 presetSwapConsTitle: 'Заменить последнюю согласную',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: 'Стратегии .com',
+                comPresetsHelper: 'Стратегии поиска свободных доменов .com — нажмите для генерации и перехода к результатам',
+                presetLivePrefix: 'напр.:',
+                presetActionPrefixTitle: 'Глагольный префикс',
+                presetActionPrefixDesc: 'Короткий глагол или обращение перед ключевым словом',
+                presetNicheSuffixTitle: 'Нишевый суффикс',
+                presetNicheSuffixDesc: 'Бизнес- или студийный суффикс после слова',
+                presetDoubleTwistTitle: 'Двойная буква',
+                presetDoubleTwistDesc: 'Удвоение гласной или согласной для яркого бренда',
+                presetPortmanteauTitle: 'Слияние / Бленд',
+                presetPortmanteauDesc: 'Плавное слияние 3–4 букв из двух ключевых слов',
+                presetModifierPairTitle: 'Эпитет-модификатор',
+                presetModifierPairDesc: 'Короткое сильное прилагательное перед ключевым словом',
+                presetPluralSingularTitle: 'Единственное / Множ. число',
+                presetPluralSingularDesc: 'Переключение между единственным и множественным числом',
+                presetVowelDropTitle: 'Сжатие гласных (Модерн)',
+                presetVowelDropDesc: 'Убирает внутренние гласные для современного стиля',
                 pronounceTipsTitle: 'Краткие советы по звучанию',
                 tipRuleTitle: 'Базовое правило',
                 tipRuleDesc: 'Чередование [consonant] и [vowel] создает открытые слоги, которые легко читать и запоминать.',
@@ -3718,7 +3973,7 @@
                 softConsTitle: 'k, q, x, z を除外して自然で呼びやすい名前を生成します',
                 moreStylesLabel: 'その他のスタイル',
                 lessStylesLabel: '閉じる',
-                viewAllStylesLabel: 'すべてのスタイルを見る (8)',
+                viewAllStylesLabel: 'すべてのスタイルを見る (15)',
                 sheetStylesTitle: 'ネーミングスタイルを選択',
                 sheetStylesSub: 'タップして下の生成結果を確認します',
                 presetAnyCvTitle: 'なめらかな語尾',
@@ -3729,6 +3984,24 @@
                 presetNatural3Title: '2語 + 母音つなぎ',
                 presetSwapVowelTitle: '最後の母音を変更',
                 presetSwapConsTitle: '最後の子音を変更',
+                comPresetsLabel: '.COM AVAILABILITY STRATEGIES',
+                comPresetsBadge: '.com 取得戦略',
+                comPresetsHelper: '空いている .com ドメインを見つける戦略 — クリックで生成し結果テーブルへ移動',
+                presetLivePrefix: '例:',
+                presetActionPrefixTitle: 'アクション接頭語',
+                presetActionPrefixDesc: 'キーワードの前に短い動詞や挨拶を付加',
+                presetNicheSuffixTitle: 'ニッチ接尾語',
+                presetNicheSuffixDesc: 'キーワードの後にビジネス/スタジオ語を付加',
+                presetDoubleTwistTitle: '重ね文字アレンジ',
+                presetDoubleTwistDesc: '母音や子音を重ねてブランド感のある造語に',
+                presetPortmanteauTitle: 'かばん語 / ブレンド',
+                presetPortmanteauDesc: '2つのキーワードの前後3〜4文字を滑らかに結合',
+                presetModifierPairTitle: '修飾語ペア',
+                presetModifierPairDesc: '短い形容詞をキーワードの前に組み合わせ',
+                presetPluralSingularTitle: '単数形 / 複数形切替',
+                presetPluralSingularDesc: '英語の単数形と複数形 (-s / -es) を自動生成',
+                presetVowelDropTitle: '母音省略（モダン短縮）',
+                presetVowelDropDesc: '中間の母音を省いてモダンで短い名称を生成',
                 pronounceTipsTitle: '発音しやすいネーミングのヒント',
                 tipRuleTitle: '基本ルール',
                 tipRuleDesc: '[consonant] と [vowel] を交互に並べると、読みやすく覚えやすい開音節になります。',
@@ -5409,6 +5682,31 @@
                 uiSheetSwapVowelTitle: t.presetSwapVowelTitle,
                 uiPresetSwapConsTitle: t.presetSwapConsTitle,
                 uiSheetSwapConsTitle: t.presetSwapConsTitle,
+                uiComPresetsLabel: t.comPresetsLabel,
+                uiSheetComPresetsLabel: t.comPresetsLabel,
+                uiComPresetsBadge: t.comPresetsBadge,
+                uiComPresetsHelper: t.comPresetsHelper,
+                uiPresetActionPrefixTitle: t.presetActionPrefixTitle,
+                uiSheetActionPrefixTitle: t.presetActionPrefixTitle,
+                uiPresetActionPrefixDesc: t.presetActionPrefixDesc,
+                uiPresetNicheSuffixTitle: t.presetNicheSuffixTitle,
+                uiSheetNicheSuffixTitle: t.presetNicheSuffixTitle,
+                uiPresetNicheSuffixDesc: t.presetNicheSuffixDesc,
+                uiPresetDoubleTwistTitle: t.presetDoubleTwistTitle,
+                uiSheetDoubleTwistTitle: t.presetDoubleTwistTitle,
+                uiPresetDoubleTwistDesc: t.presetDoubleTwistDesc,
+                uiPresetPortmanteauTitle: t.presetPortmanteauTitle,
+                uiSheetPortmanteauTitle: t.presetPortmanteauTitle,
+                uiPresetPortmanteauDesc: t.presetPortmanteauDesc,
+                uiPresetModifierPairTitle: t.presetModifierPairTitle,
+                uiSheetModifierPairTitle: t.presetModifierPairTitle,
+                uiPresetModifierPairDesc: t.presetModifierPairDesc,
+                uiPresetPluralSingularTitle: t.presetPluralSingularTitle,
+                uiSheetPluralSingularTitle: t.presetPluralSingularTitle,
+                uiPresetPluralSingularDesc: t.presetPluralSingularDesc,
+                uiPresetVowelDropTitle: t.presetVowelDropTitle,
+                uiSheetVowelDropTitle: t.presetVowelDropTitle,
+                uiPresetVowelDropDesc: t.presetVowelDropDesc,
                 uiPronounceTipsTitle: t.pronounceTipsTitle,
                 uiTipRuleTitle: t.tipRuleTitle,
                 uiTipRuleDesc: t.tipRuleDesc,
@@ -5424,6 +5722,7 @@
             const softConsTooltipEl = document.getElementById('uiSoftConsTooltip');
             if (softConsTooltipEl && t.softConsTitle) softConsTooltipEl.setAttribute('title', t.softConsTitle);
             updateMoreStylesButtonLabel();
+            updatePresetLiveExamples();
             syncActivePresetUi();
             document.getElementById('uiGenBtn').innerText = t.genBtn;
             const microRfcEl = document.getElementById('uiMicroRfc');
@@ -6408,6 +6707,392 @@
             return out;
         }
 
+        const ACTION_PREFIX_WORDS = ['get', 'try', 'use', 'go', 'my', 'hey'];
+        const NICHE_SUFFIX_WORDS = ['hq', 'lab', 'spot', 'co', 'club', 'studio', 'craft', 'box'];
+        const MODIFIER_PAIR_WORDS = ['fresh', 'daily', 'pure', 'true', 'raw', 'urban'];
+
+        function toAsciiStem(str) {
+            return String(str || '')
+                .normalize('NFD')
+                .replace(/[\u0300-\u036f]/g, '')
+                .toLowerCase()
+                .replace(/[^a-z0-9]/g, '');
+        }
+
+        function buildCombinedKeywordTargets(activeKeywords, wordPermOptions) {
+            const kws = (activeKeywords || []).map(k => String(k || '').trim()).filter(Boolean);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include2Words = wordPermOptions ? wordPermOptions.include2Words !== false : true;
+            const targets = [];
+            const seen = new Set();
+            const addTarget = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && !seen.has(clean)) {
+                    seen.add(clean);
+                    targets.push(clean);
+                }
+            };
+
+            if (kws.length >= 2 && include2Words) {
+                const pairOrders = permuteWords([kws[0], kws[1]]);
+                if (includeNoDash) {
+                    pairOrders.forEach(pair => addTarget(pair.map(w => w.replace(/-/g, '')).join('')));
+                }
+                if (includeDash) {
+                    pairOrders.forEach(pair => addTarget(pair.join('-')));
+                }
+            }
+            kws.forEach(kw => {
+                if (includeNoDash && !includeDash) {
+                    addTarget(kw.replace(/-/g, ''));
+                } else {
+                    addTarget(kw);
+                }
+            });
+            if (kws.length >= 3 && include2Words) {
+                for (let i = 0; i < kws.length; i++) {
+                    for (let j = i + 1; j < kws.length; j++) {
+                        permuteWords([kws[i], kws[j]]).forEach(pair => {
+                            if (includeNoDash) addTarget(pair.map(w => w.replace(/-/g, '')).join(''));
+                            if (includeDash) addTarget(pair.join('-'));
+                        });
+                    }
+                }
+            }
+            return targets;
+        }
+
+        function buildAffixStrategyVariants(affixList, position, activeKeywords, wordPermOptions) {
+            const targets = buildCombinedKeywordTargets(activeKeywords, wordPermOptions);
+            if (targets.length === 0) return [];
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length <= 63 && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            affixList.forEach(affix => {
+                targets.forEach(target => {
+                    const noDashTarget = target.replace(/-/g, '');
+                    if (includeNoDash || !includeDash) {
+                        add(position === 'prefix' ? (affix + noDashTarget) : (noDashTarget + affix));
+                    }
+                    if (includeDash) {
+                        add(position === 'prefix' ? (affix + '-' + target) : (target + '-' + affix));
+                    }
+                });
+            });
+            return out;
+        }
+
+        function buildActionPrefixVariants(activeKeywords, wordPermOptions) {
+            return buildAffixStrategyVariants(ACTION_PREFIX_WORDS, 'prefix', activeKeywords, wordPermOptions);
+        }
+
+        function buildNicheSuffixVariants(activeKeywords, wordPermOptions) {
+            return buildAffixStrategyVariants(NICHE_SUFFIX_WORDS, 'suffix', activeKeywords, wordPermOptions);
+        }
+
+        function buildModifierPairVariants(activeKeywords, wordPermOptions) {
+            return buildAffixStrategyVariants(MODIFIER_PAIR_WORDS, 'prefix', activeKeywords, wordPermOptions);
+        }
+
+        function buildDoubleLetterTwistVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const consPool = (activeConsonants && activeConsonants.length > 0) ? activeConsonants : softConsonants;
+            const activeConsSet = new Set(consPool);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length <= 63 && !/(.)\1\1/.test(clean) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const twistSingleWord = (w) => {
+                const list = [];
+                if (!w) return list;
+                const lastCh = w[w.length - 1];
+                // 1. Brandable ending consonant or doubled tail (respecting activeConsonants)
+                if (/^[aeiou]{2}$/.test(w.slice(-2)) && activeConsSet.has('r')) {
+                    list.push(w + 'r');
+                }
+                if (!/[aeiou]/.test(lastCh) && activeConsSet.has(lastCh) && !/[hwy]/.test(lastCh)) {
+                    list.push(w + lastCh + 'y');
+                    list.push(w + lastCh);
+                    list.push(w + lastCh + 'er');
+                }
+                // 2. Double last/inner single vowel (avoiding triple identical letters)
+                for (let i = w.length - 1; i >= 0; i--) {
+                    const ch = w[i];
+                    if (/[aeiou]/.test(ch) && w[i - 1] !== ch && w[i + 1] !== ch) {
+                        list.push(w.slice(0, i) + ch + w.slice(i));
+                    }
+                }
+                // 3. Double inner single consonant (respecting activeConsonants)
+                for (let i = w.length - 1; i >= 1; i--) {
+                    const ch = w[i];
+                    if (!/[aeiouhwy]/.test(ch) && activeConsSet.has(ch) && w[i - 1] !== ch && w[i + 1] !== ch) {
+                        list.push(w.slice(0, i) + ch + w.slice(i));
+                    }
+                }
+                // 4. Append soft doubled consonant tail (e.g. brew -> brewss, coffee -> coffeess)
+                const softDoubleTails = ['s', 'l', 'r', 'n', 't'].filter(c => activeConsSet.has(c));
+                softDoubleTails.forEach(c => {
+                    if (lastCh !== c) {
+                        list.push(w + c + c);
+                    }
+                });
+                return list;
+            };
+
+            const perWordTwists = words.map(w => twistSingleWord(w));
+            const maxTwistLen = perWordTwists.reduce((max, arr) => Math.max(max, arr.length), 0);
+            for (let i = 0; i < maxTwistLen; i++) {
+                perWordTwists.forEach(list => {
+                    if (i < list.length) add(list[i]);
+                });
+            }
+
+            if (words.length >= 2) {
+                const pairTwists = (w1, w2) => {
+                    const t1 = twistSingleWord(w1).slice(0, 4);
+                    const t2 = twistSingleWord(w2).slice(0, 4);
+                    t2.forEach(v2 => {
+                        if (includeNoDash || !includeDash) add(w1 + v2);
+                        if (includeDash) add(w1 + '-' + v2);
+                    });
+                    t1.forEach(v1 => {
+                        if (includeNoDash || !includeDash) add(v1 + w2);
+                        if (includeDash) add(v1 + '-' + w2);
+                    });
+                };
+                pairTwists(words[0], words[1]);
+                if (wordPermOptions && wordPermOptions.include2Words !== false) {
+                    pairTwists(words[1], words[0]);
+                }
+            }
+            return out;
+        }
+
+        function isSmoothPortmanteau(candidate) {
+            if (!candidate || candidate.length < 4 || candidate.length > 63) return false;
+            if (/(.)\1\1/.test(candidate)) return false;
+            if (/[bcdfghjklmnpqrstvwxyz]{4,}/.test(candidate)) return false;
+            if (/[bcdfghjklmnpqrstvwxyz]{2}([bcdfghjklmnpqrstvwxyz])\1/.test(candidate)) return false;
+            return /[aeiou]/.test(candidate);
+        }
+
+        function buildPortmanteauVariants(activeKeywords, activeConsonants) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const consPool = (activeConsonants && activeConsonants.length > 0) ? activeConsonants : softConsonants;
+            const activeConsSet = new Set(consPool);
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                if (isSmoothPortmanteau(val) && !seen.has(val)) {
+                    seen.add(val);
+                    out.push(val);
+                }
+            };
+
+            if (words.length >= 2) {
+                const pairList = [];
+                for (let i = 0; i < words.length; i++) {
+                    for (let j = 0; j < words.length; j++) {
+                        if (i !== j) pairList.push([words[i], words[j]]);
+                    }
+                }
+                const prefLens = [3, 4, 2];
+                const sufLens = [4, 3, 2];
+                prefLens.forEach(pLen => {
+                    sufLens.forEach(sLen => {
+                        pairList.forEach(([w1, w2]) => {
+                            if (w1.length < pLen || w2.length < sLen) return;
+                            const head = w1.slice(0, pLen);
+                            const tail = w2.slice(-sLen);
+                            if (head === w1 && tail === w2) return;
+                            add(head + tail);
+                            if (head[head.length - 1] === tail[0] && tail.length > 1) {
+                                add(head + tail.slice(1));
+                            }
+                        });
+                    });
+                });
+            }
+
+            // Single-keyword or fallback blends using soft-letter-aware suffixes
+            const singleBase = words[0];
+            const brandSuffixes = ['ly', 'fy', 'ify', 'era', 'ora', 'io', 'ia', 'up', 'go', 'lab', 'hub', 'zen', 'box']
+                .filter(suf => Array.from(suf).every(ch => vowels.includes(ch) || activeConsSet.has(ch)));
+            [3, 4].forEach(pLen => {
+                if (singleBase.length >= pLen) {
+                    const head = singleBase.slice(0, pLen);
+                    brandSuffixes.forEach(suf => {
+                        add(head + suf);
+                    });
+                }
+            });
+            return out;
+        }
+
+        function flipEnglishSingularPlural(word) {
+            const w = toAsciiStem(word);
+            const out = [];
+            if (!w || w.length < 2) return out;
+            // Generate plural form (skip words already ending in plural single -s unless uninflected -ss/-us/-is words)
+            if (/(?:ss|sh|ch|x|z)$/.test(w) || /^(?:bus|gas|lens|plus)$/.test(w)) {
+                out.push(w + 'es');
+            } else if (/[bcdfghjklmnpqrstvwxz]y$/.test(w)) {
+                out.push(w.slice(0, -1) + 'ies');
+            } else if (!w.endsWith('s')) {
+                out.push(w + 's');
+            }
+            // Generate singular form
+            if (w.length > 4 && w.endsWith('ies')) {
+                out.push(w.slice(0, -3) + 'y');
+            } else if (w.length > 4 && /(?:ches|shes|xes|zes|sses)$/.test(w)) {
+                out.push(w.slice(0, -2));
+            } else if (w.length > 3 && w.endsWith('s') && !/(?:ss|us|is)$/.test(w)) {
+                out.push(w.slice(0, -1));
+            }
+            return [...new Set(out)].filter(v => v && v !== w);
+        }
+
+        function buildPluralSingularVariants(activeKeywords, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length <= 63 && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            words.forEach(w => {
+                flipEnglishSingularPlural(w).forEach(add);
+            });
+
+            if (words.length >= 2) {
+                const pairs = permuteWords([words[0], words[1]]);
+                pairs.forEach(([w1, w2]) => {
+                    flipEnglishSingularPlural(w2).forEach(f2 => {
+                        if (includeNoDash || !includeDash) add(w1 + f2);
+                        if (includeDash) add(w1 + '-' + f2);
+                    });
+                    flipEnglishSingularPlural(w1).forEach(f1 => {
+                        if (includeNoDash || !includeDash) add(f1 + w2);
+                        if (includeDash) add(f1 + '-' + w2);
+                    });
+                });
+            }
+            return out;
+        }
+
+        function buildWordVowelDrops(word, keepAtLeastOneVowel) {
+            const w = toAsciiStem(word);
+            const variants = [];
+            if (!w || w.length < 3) return variants;
+            const vowelIndices = [];
+            for (let i = 0; i < w.length; i++) {
+                if (/[aeiou]/.test(w[i])) vowelIndices.push(i);
+            }
+            if (vowelIndices.length === 0) return variants;
+
+            // Drop single interior/later vowel (preserve opening character if it is a vowel or keep >=1 vowel if required)
+            for (let idx = vowelIndices.length - 1; idx >= 0; idx--) {
+                const dropPos = vowelIndices[idx];
+                if (dropPos === 0 && keepAtLeastOneVowel) continue;
+                const cand = w.slice(0, dropPos) + w.slice(dropPos + 1);
+                if (cand.length >= 2 && (!keepAtLeastOneVowel || /[aeiou]/.test(cand))) {
+                    variants.push(cand);
+                }
+            }
+            // Also drop all interior vowels after first vowel (preserving first syllable vowel when keepAtLeastOneVowel)
+            const firstV = vowelIndices[0];
+            if (vowelIndices.length >= 2) {
+                const keepFirstOnly = w.slice(0, firstV + 1) + w.slice(firstV + 1).replace(/[aeiou]/g, '');
+                if (keepFirstOnly.length >= 2 && keepFirstOnly !== w) {
+                    variants.push(keepFirstOnly);
+                }
+            }
+            if (!keepAtLeastOneVowel) {
+                const allDropped = w.replace(/[aeiou]/g, '');
+                if (allDropped.length >= 2 && allDropped !== w) {
+                    variants.unshift(allDropped);
+                }
+            }
+            return [...new Set(variants)].filter(v => v && v !== w);
+        }
+
+        function buildVowelDropVariants(activeKeywords, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val, allowNoVowelFallback) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length >= 3 && clean.length <= 63 && (allowNoVowelFallback || /[aeiou]/.test(clean)) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            if (words.length >= 2) {
+                const pairs = (wordPermOptions && wordPermOptions.include2Words !== false)
+                    ? permuteWords([words[0], words[1]])
+                    : [[words[0], words[1]]];
+                pairs.forEach(([w1, w2]) => {
+                    const drops1 = buildWordVowelDrops(w1, true);
+                    const drops2All = buildWordVowelDrops(w2, false);
+                    // 1. Keep w1 intact (with opening syllable vowel) + drop inner vowels in w2 (e.g. coffeeshp)
+                    drops2All.forEach(d2 => {
+                        if (includeNoDash || !includeDash) add(w1 + d2);
+                        if (includeDash) add(w1 + '-' + d2);
+                    });
+                    // 2. Drop inner vowel in w1 (keep >=1 vowel) + keep w2 intact (e.g. cffeeshop)
+                    drops1.forEach(d1 => {
+                        if (includeNoDash || !includeDash) add(d1 + w2);
+                        if (includeDash) add(d1 + '-' + w2);
+                    });
+                    // 3. Combined light drops
+                    if (drops1[0] && drops2All[0]) {
+                        if (includeNoDash || !includeDash) add(drops1[0] + drops2All[0]);
+                        if (includeDash) add(drops1[0] + '-' + drops2All[0]);
+                    }
+                });
+            }
+
+            words.forEach(w => {
+                buildWordVowelDrops(w, true).forEach(v => add(v, false));
+            });
+
+            if (out.length === 0 && words.length === 1 && words[0].length >= 4) {
+                buildWordVowelDrops(words[0], false).forEach(v => add(v, true));
+            }
+            return out;
+        }
+
         function generateDomains(options) {
             syncAllInputClearButtons();
             if (analysisSkeletonTimer) {
@@ -6469,6 +7154,16 @@
             const swapLastConsVariants = buildLastConsonantVariants(activeKeywords, activeConsonants, wordPermOptions);
             const short4CvcVcvCombined = buildShort4CvcVcvPatterns(activeKeywords, activeConsonants);
             const cvcVcvSuffixes = buildCvcVcvSuffixPool(activeConsonants);
+            const actionPrefixVariants = buildActionPrefixVariants(activeKeywords, wordPermOptions);
+            const nicheSuffixVariants = buildNicheSuffixVariants(activeKeywords, wordPermOptions);
+            const doubleLetterTwistVariants = buildDoubleLetterTwistVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const portmanteauVariants = buildPortmanteauVariants(activeKeywords, activeConsonants);
+            const modifierPairVariants = buildModifierPairVariants(activeKeywords, wordPermOptions);
+            const pluralSingularVariants = buildPluralSingularVariants(activeKeywords, wordPermOptions);
+            const vowelDropVariants = buildVowelDropVariants(activeKeywords, wordPermOptions);
+            const prefixKw1Pool = keyword ? [toAsciiStem(keyword).slice(0, 3), toAsciiStem(keyword).slice(0, 4)].filter(Boolean) : [''];
+            const suffixKw2Pool = keyword2 ? [toAsciiStem(keyword2).slice(-4), toAsciiStem(keyword2).slice(-3)].filter(Boolean) : [''];
+
             const placeholderMap = {
                 '[primary]': [keyword],
                 '[keyword]': [keyword],
@@ -6500,6 +7195,17 @@
                 '[words-dash]': wordsDashVariants.length > 0 ? wordsDashVariants : [''],
                 '[swap-last-vowel]': swapLastVowelVariants.length > 0 ? swapLastVowelVariants : [''],
                 '[swap-last-cons]': swapLastConsVariants.length > 0 ? swapLastConsVariants : [''],
+                '[get|try|use|go|my|hey]': ACTION_PREFIX_WORDS,
+                '[hq|lab|spot|co|club|studio|craft|box]': NICHE_SUFFIX_WORDS,
+                '[fresh|daily|pure|true|raw|urban]': MODIFIER_PAIR_WORDS,
+                '[double-vowel|double-cons]': doubleLetterTwistVariants.length > 0 ? doubleLetterTwistVariants : [''],
+                '[double-vowel / double-cons]': doubleLetterTwistVariants.length > 0 ? doubleLetterTwistVariants : [''],
+                '[prefix-kw1]': prefixKw1Pool.length > 0 ? prefixKw1Pool : [''],
+                '[suffix-kw2]': suffixKw2Pool.length > 0 ? suffixKw2Pool : [''],
+                '[portmanteau]': portmanteauVariants.length > 0 ? portmanteauVariants : [''],
+                '[singular<->plural]': pluralSingularVariants.length > 0 ? pluralSingularVariants : [''],
+                '[singular <-> plural]': pluralSingularVariants.length > 0 ? pluralSingularVariants : [''],
+                '[drop-inner-vowels]': vowelDropVariants.length > 0 ? vowelDropVariants : [''],
                 '[vokal]': vowels,
                 '[vowel]': vowels,
                 '[vocal]': vowels,
@@ -6561,11 +7267,22 @@
                 wordOrderResult.variants.forEach(variant => rawPatternSet.add(variant));
             }
 
-            const FORMULA_USES_KEYWORD_RE = /\[(?:any|primary|keyword|palabra_clave|palavra_chave|mot_cle|schlüsselwort|ключевое_слово|キーワード|secondary|keyword2|palabra_clave2|palavra_chave2|mot_cle2|schlüsselwort2|ключевое_слово2|キーワード2|tertiary|keyword3|palabra_clave3|palavra_chave3|mot_cle3|schlüsselwort3|ключевое_слово3|キーワード3|short4|words-dash|swap-last-vowel|swap-last-cons)\]/i;
+            const FORMULA_USES_KEYWORD_RE = /\[(?:any|primary|keyword|palabra_clave|palavra_chave|mot_cle|schlüsselwort|ключевое_слово|キーワード|secondary|keyword2|palabra_clave2|palavra_chave2|mot_cle2|schlüsselwort2|ключевое_слово2|キーワード2|tertiary|keyword3|palabra_clave3|palavra_chave3|mot_cle3|schlüsselwort3|ключевое_слово3|キーワード3|short4|words-dash|swap-last-vowel|swap-last-cons|double-vowel|double-cons|prefix-kw1|suffix-kw2|portmanteau|singular\s*<->\s*plural|drop-inner-vowels)\]/i;
             if (formula && (activeKeywords.length > 0 || !FORMULA_USES_KEYWORD_RE.test(formula))) {
-                const formulaPatterns = (/^\s*\[short4\]\s*\+\s*\[cvc\|vcv\]\s*$/i.test(formula))
-                    ? short4CvcVcvCombined
-                    : expand(formula);
+                let formulaPatterns;
+                if (/^\s*\[short4\]\s*\+\s*\[cvc\|vcv\]\s*$/i.test(formula)) {
+                    formulaPatterns = short4CvcVcvCombined;
+                } else if (/^\s*\[get\|try\|use\|go\|my\|hey\]\s*\+\s*\[any\]\s*$/i.test(formula)) {
+                    formulaPatterns = actionPrefixVariants;
+                } else if (/^\s*\[any\]\s*\+\s*\[hq\|lab\|spot\|co\|club\|studio\|craft\|box\]\s*$/i.test(formula)) {
+                    formulaPatterns = nicheSuffixVariants;
+                } else if (/^\s*\[fresh\|daily\|pure\|true\|raw\|urban\]\s*\+\s*\[any\]\s*$/i.test(formula)) {
+                    formulaPatterns = modifierPairVariants;
+                } else if (/^\s*\[prefix-kw1\]\s*\+\s*\[suffix-kw2\]\s*$/i.test(formula)) {
+                    formulaPatterns = portmanteauVariants;
+                } else {
+                    formulaPatterns = expand(formula);
+                }
                 formulaPatterns.forEach(pat => {
                     if (pat) rawPatternSet.add(pat);
                 });
@@ -9971,8 +10688,95 @@
             'cvc-v': '[words-dash]',
             'natural-3': '[any] + [vowel] + [secondary]',
             'swap-vowel': '[swap-last-vowel]',
-            'swap-cons': '[swap-last-cons]'
+            'swap-cons': '[swap-last-cons]',
+            'action-prefix': '[get|try|use|go|my|hey] + [any]',
+            'niche-suffix': '[any] + [hq|lab|spot|co|club|studio|craft|box]',
+            'double-twist': '[double-vowel / double-cons]',
+            'portmanteau-blend': '[prefix-kw1] + [suffix-kw2]',
+            'modifier-pair': '[fresh|daily|pure|true|raw|urban] + [any]',
+            'plural-singular': '[singular <-> plural]',
+            'vowel-drop': '[drop-inner-vowels]'
         };
+
+        const COM_AVAIL_PRESETS = [
+            {
+                id: 'action-prefix',
+                category: 'com-availability',
+                titleKey: 'presetActionPrefixTitle',
+                descKey: 'presetActionPrefixDesc',
+                patternPreview: '[get|try|use|go|my|hey] + [any]',
+                formula: '[get|try|use|go|my|hey] + [any]',
+                cardId: 'presetCardActionPrefix',
+                liveIds: ['uiPresetActionPrefixLive', 'uiSheetActionPrefixLive'],
+                generate: (kws, activeCons, opts) => buildActionPrefixVariants(kws, opts)
+            },
+            {
+                id: 'niche-suffix',
+                category: 'com-availability',
+                titleKey: 'presetNicheSuffixTitle',
+                descKey: 'presetNicheSuffixDesc',
+                patternPreview: '[any] + [hq|lab|spot|co|club|studio|craft|box]',
+                formula: '[any] + [hq|lab|spot|co|club|studio|craft|box]',
+                cardId: 'presetCardNicheSuffix',
+                liveIds: ['uiPresetNicheSuffixLive', 'uiSheetNicheSuffixLive'],
+                generate: (kws, activeCons, opts) => buildNicheSuffixVariants(kws, opts)
+            },
+            {
+                id: 'double-twist',
+                category: 'com-availability',
+                titleKey: 'presetDoubleTwistTitle',
+                descKey: 'presetDoubleTwistDesc',
+                patternPreview: '[double-vowel / double-cons]',
+                formula: '[double-vowel / double-cons]',
+                cardId: 'presetCardDoubleTwist',
+                liveIds: ['uiPresetDoubleTwistLive', 'uiSheetDoubleTwistLive'],
+                generate: (kws, activeCons, opts) => buildDoubleLetterTwistVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'portmanteau-blend',
+                category: 'com-availability',
+                titleKey: 'presetPortmanteauTitle',
+                descKey: 'presetPortmanteauDesc',
+                patternPreview: '[prefix-kw1] + [suffix-kw2]',
+                formula: '[prefix-kw1] + [suffix-kw2]',
+                cardId: 'presetCardPortmanteau',
+                liveIds: ['uiPresetPortmanteauLive', 'uiSheetPortmanteauLive'],
+                generate: (kws, activeCons) => buildPortmanteauVariants(kws, activeCons)
+            },
+            {
+                id: 'modifier-pair',
+                category: 'com-availability',
+                titleKey: 'presetModifierPairTitle',
+                descKey: 'presetModifierPairDesc',
+                patternPreview: '[fresh|daily|pure|true|raw|urban] + [any]',
+                formula: '[fresh|daily|pure|true|raw|urban] + [any]',
+                cardId: 'presetCardModifierPair',
+                liveIds: ['uiPresetModifierPairLive', 'uiSheetModifierPairLive'],
+                generate: (kws, activeCons, opts) => buildModifierPairVariants(kws, opts)
+            },
+            {
+                id: 'plural-singular',
+                category: 'com-availability',
+                titleKey: 'presetPluralSingularTitle',
+                descKey: 'presetPluralSingularDesc',
+                patternPreview: '[singular <-> plural]',
+                formula: '[singular <-> plural]',
+                cardId: 'presetCardPluralSingular',
+                liveIds: ['uiPresetPluralSingularLive', 'uiSheetPluralSingularLive'],
+                generate: (kws, activeCons, opts) => buildPluralSingularVariants(kws, opts)
+            },
+            {
+                id: 'vowel-drop',
+                category: 'com-availability',
+                titleKey: 'presetVowelDropTitle',
+                descKey: 'presetVowelDropDesc',
+                patternPreview: '[drop-inner-vowels]',
+                formula: '[drop-inner-vowels]',
+                cardId: 'presetCardVowelDrop',
+                liveIds: ['uiPresetVowelDropLive', 'uiSheetVowelDropLive'],
+                generate: (kws, activeCons, opts) => buildVowelDropVariants(kws, opts)
+            }
+        ];
         let presetBadgeTimer = null;
         let formulaHasCursorPlacement = false;
         let formulaSelectionStart = null;
@@ -10097,8 +10901,58 @@
             document.body.classList.remove('overflow-hidden');
         }
 
-        function updatePresetLiveExamples() {
-            // Live examples intentionally removed for fast glance-readable style cards.
+        function updatePresetLiveExamples(kw1InputVal, kw2InputVal) {
+            const t = dict[currentLang] || dict.en;
+            const rawKw1 = typeof kw1InputVal === 'string'
+                ? kw1InputVal
+                : (document.getElementById('keywordInput')?.value || '');
+            const rawKw2 = typeof kw2InputVal === 'string'
+                ? kw2InputVal
+                : (document.getElementById('keyword2Input')?.value || '');
+
+            const cleanKw1 = toAsciiStem(rawKw1);
+            const cleanKw2 = toAsciiStem(rawKw2);
+            const demoKws = cleanKw1
+                ? (cleanKw2 ? [cleanKw1, cleanKw2] : [cleanKw1])
+                : ['coffee', 'shop'];
+
+            const activeUiLang = getSelectedHeaderLanguageCode();
+            const softConsEl = document.getElementById('softConsonantsCheckbox');
+            const activeConsonants = (softConsEl && softConsEl.checked) ? getSoftConsonantsForLang(activeUiLang) : consonants;
+            const permDashEl = document.getElementById('wordPermDashCheckbox');
+            const permNoDashEl = document.getElementById('wordPermNoDashCheckbox');
+            const previewOpts = {
+                include2Words: true,
+                include1Word: true,
+                includeDash: permDashEl ? permDashEl.checked : false,
+                includeNoDash: permNoDashEl ? permNoDashEl.checked : true
+            };
+            const prefix = t.presetLivePrefix || 'e.g.';
+
+            COM_AVAIL_PRESETS.forEach((preset) => {
+                const rawCandidates = preset.generate(demoKws, activeConsonants, previewOpts);
+                const validSamples = [];
+                const seenSamples = new Set();
+                for (let i = 0; i < rawCandidates.length && validSamples.length < 2; i++) {
+                    const dom = validateRfc1035Domain(rawCandidates[i], '.com');
+                    if (dom && !seenSamples.has(dom)) {
+                        seenSamples.add(dom);
+                        validSamples.push(dom);
+                    }
+                }
+                const sampleText = validSamples.length > 0 ? `${prefix} ${validSamples.join(', ')}` : '';
+                preset.liveIds.forEach((elId) => {
+                    const el = document.getElementById(elId);
+                    if (el && sampleText) {
+                        el.textContent = sampleText;
+                    }
+                });
+                const cardEl = document.getElementById(preset.cardId);
+                if (cardEl) {
+                    const desc = t[preset.descKey] || '';
+                    cardEl.setAttribute('title', sampleText ? `${desc} (${sampleText})` : desc);
+                }
+            });
         }
 
         function syncActivePresetUi(explicitPresetId) {
