@@ -3225,6 +3225,11 @@
                 editOptionsShortcut: 'Edit Keywords & Pattern',
                 thNum: '#', thDomain: 'Domain Name', thChars: 'Chars', thExt: 'EXT', thAvail: 'Availability', thInspect: 'Inspect',
                 availCheckBtn: 'Check', availChecking: 'Checking...', availAvailable: 'Available', availTaken: 'Taken', availNoNs: 'No NS', availRetry: 'Retry',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'Likely available via DNS/NS (NXDOMAIN) — Public RDAP unavailable for this TLD; verify at registrar',
+                availDnsFallbackTitle: 'Likely available via DNS/NS fallback (NXDOMAIN) — Registry RDAP rate-limited or blocked CORS; verify at registrar',
+                availTakenNsTitle: 'NS record found via DNS',
+                availNoNsTitle: 'DNS NOERROR without NS record (unverified by RDAP) — Click to re-check',
                 availOverLimit: '>30 chars', availOverLimitTitle: 'Availability check is limited to domains up to 30 characters',
                 statusFilterLabel: 'Filter by availability status', statusOptAll: 'Select Status: All', statusOptAvailCheck: 'Available & Check', statusOptAvailable: 'Available', statusOptTaken: 'Taken', statusOptCheck: 'Check',
                 selectAllAria: 'Select all visible domains', selectDomainAria: 'Select domain', copyDomainTitle: 'Copy domain',
@@ -3300,6 +3305,11 @@
                 editOptionsShortcut: 'Ubah Kata Kunci & Pola',
                 thNum: '#', thDomain: 'Nama Domain', thChars: 'Karakter', thExt: 'EXT', thAvail: 'Status', thInspect: 'Cek',
                 availCheckBtn: 'Check', availChecking: 'Mengecek...', availAvailable: 'Available', availTaken: 'Taken', availNoNs: 'No NS', availRetry: 'Ulangi',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'Kemungkinan tersedia via DNS/NS (NXDOMAIN) — RDAP publik tidak tersedia untuk TLD ini; pastikan di registrar',
+                availDnsFallbackTitle: 'Kemungkinan tersedia via fallback DNS/NS (NXDOMAIN) — RDAP registry kena rate-limit/CORS; pastikan di registrar',
+                availTakenNsTitle: 'Record NS ditemukan via DNS',
+                availNoNsTitle: 'DNS NOERROR tanpa record NS (belum terverifikasi RDAP) — Klik untuk cek ulang',
                 availOverLimit: '>30 kar.', availOverLimitTitle: 'Cek ketersediaan dibatasi untuk domain maksimal 30 karakter',
                 statusFilterLabel: 'Filter berdasarkan status ketersediaan', statusOptAll: 'Pilih Status: Semua', statusOptAvailCheck: 'Available & Check', statusOptAvailable: 'Available', statusOptTaken: 'Taken', statusOptCheck: 'Check',
                 selectAllAria: 'Pilih semua domain yang terlihat', selectDomainAria: 'Pilih domain', copyDomainTitle: 'Salin domain',
@@ -3375,6 +3385,11 @@
                 editOptionsShortcut: 'Editar Palabras y Patrón',
                 thNum: '#', thDomain: 'Dominio', thChars: 'Long.', thExt: 'EXT', thAvail: 'Estado', thInspect: 'Inspección',
                 availCheckBtn: 'Check', availChecking: 'Verificando...', availAvailable: 'Disponible', availTaken: 'Ocupado', availNoNs: 'Sin NS', availRetry: 'Reintentar',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'Probablemente disponible vía DNS/NS (NXDOMAIN) — Sin RDAP público para este TLD; verificar en registrador',
+                availDnsFallbackTitle: 'Probablemente disponible vía respaldo DNS/NS (NXDOMAIN) — RDAP limitado o bloqueado por CORS; verificar en registrador',
+                availTakenNsTitle: 'Registro NS encontrado vía DNS',
+                availNoNsTitle: 'DNS NOERROR sin registro NS (sin verificar por RDAP) — Clic para reintentar',
                 availOverLimit: '>30 car.', availOverLimitTitle: 'La verificación se limita a dominios de hasta 30 caracteres',
                 statusFilterLabel: 'Filtrar por disponibilidad', statusOptAll: 'Elegir Estado: Todos', statusOptAvailCheck: 'Disponible y Check', statusOptAvailable: 'Disponible', statusOptTaken: 'Ocupado', statusOptCheck: 'Check',
                 selectAllAria: 'Seleccionar todos los dominios visibles', selectDomainAria: 'Seleccionar dominio', copyDomainTitle: 'Copiar dominio',
@@ -3450,6 +3465,11 @@
                 editOptionsShortcut: 'Editar Palavras e Padrão',
                 thNum: '#', thDomain: 'Domínio', thChars: 'Tam.', thExt: 'EXT', thAvail: 'Status', thInspect: 'Analisar',
                 availCheckBtn: 'Check', availChecking: 'Verificando...', availAvailable: 'Disponível', availTaken: 'Registrado', availNoNs: 'Sem NS', availRetry: 'Tentar',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'Provavelmente disponível via DNS/NS (NXDOMAIN) — Sem RDAP público para este TLD; confirmar no registrador',
+                availDnsFallbackTitle: 'Provavelmente disponível via fallback DNS/NS (NXDOMAIN) — RDAP limitado ou bloqueado por CORS; confirmar no registrador',
+                availTakenNsTitle: 'Registro NS encontrado via DNS',
+                availNoNsTitle: 'DNS NOERROR sem registro NS (não verificado por RDAP) — Clique para reavaliar',
                 availOverLimit: '>30 car.', availOverLimitTitle: 'A verificação é limitada a domínios com até 30 caracteres',
                 statusFilterLabel: 'Filtrar por disponibilidade', statusOptAll: 'Selecionar Status: Todos', statusOptAvailCheck: 'Disponível e Check', statusOptAvailable: 'Disponível', statusOptTaken: 'Registrado', statusOptCheck: 'Check',
                 selectAllAria: 'Selecionar todos os domínios visíveis', selectDomainAria: 'Selecionar domínio', copyDomainTitle: 'Copiar domínio',
@@ -3525,6 +3545,11 @@
                 editOptionsShortcut: 'Modifier Mots & Modèles',
                 thNum: '#', thDomain: 'Nom de domaine', thChars: 'Car.', thExt: 'EXT', thAvail: 'Statut', thInspect: 'Analyser',
                 availCheckBtn: 'Check', availChecking: 'Vérification...', availAvailable: 'Disponible', availTaken: 'Pris', availNoNs: 'Sans NS', availRetry: 'Réessayer',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'Probablement disponible via DNS/NS (NXDOMAIN) — RDAP public absent pour ce TLD ; vérifier chez le registraire',
+                availDnsFallbackTitle: 'Probablement disponible via repli DNS/NS (NXDOMAIN) — RDAP limité ou bloqué par CORS ; vérifier chez le registraire',
+                availTakenNsTitle: 'Enregistrement NS détecté via DNS',
+                availNoNsTitle: 'DNS NOERROR sans NS (non vérifié par RDAP) — Cliquer pour revérifier',
                 availOverLimit: '>30 car.', availOverLimitTitle: 'La vérification est limitée aux domaines de 30 caractères maximum',
                 statusFilterLabel: 'Filtrer par disponibilité', statusOptAll: 'Choisir Statut : Tous', statusOptAvailCheck: 'Disponible & Check', statusOptAvailable: 'Disponible', statusOptTaken: 'Pris', statusOptCheck: 'Check',
                 selectAllAria: 'Sélectionner tous les domaines visibles', selectDomainAria: 'Sélectionner le domaine', copyDomainTitle: 'Copier le domaine',
@@ -3600,6 +3625,11 @@
                 editOptionsShortcut: 'Keywords & Muster ändern',
                 thNum: '#', thDomain: 'Domainname', thChars: 'Zeichen', thExt: 'EXT', thAvail: 'Status', thInspect: 'Prüfen',
                 availCheckBtn: 'Check', availChecking: 'Prüfe...', availAvailable: 'Frei', availTaken: 'Belegt', availNoNs: 'Kein NS', availRetry: 'Erneut',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'Wahrscheinlich frei per DNS/NS (NXDOMAIN) — Kein öffentliches RDAP für diese TLD; beim Registrar prüfen',
+                availDnsFallbackTitle: 'Wahrscheinlich frei per DNS/NS-Fallback (NXDOMAIN) — RDAP-Limit/CORS-Block; beim Registrar prüfen',
+                availTakenNsTitle: 'NS-Eintrag über DNS gefunden',
+                availNoNsTitle: 'DNS NOERROR ohne NS-Eintrag (nicht per RDAP bestätigt) — Erneut prüfen',
                 availOverLimit: '>30 Z.', availOverLimitTitle: 'Verfügbarkeitsprüfung ist auf Domains bis 30 Zeichen begrenzt',
                 statusFilterLabel: 'Nach Verfügbarkeit filtern', statusOptAll: 'Status wählen: Alle', statusOptAvailCheck: 'Frei & Check', statusOptAvailable: 'Frei', statusOptTaken: 'Belegt', statusOptCheck: 'Check',
                 selectAllAria: 'Alle sichtbaren Domains auswählen', selectDomainAria: 'Domain auswählen', copyDomainTitle: 'Domain kopieren',
@@ -3675,6 +3705,11 @@
                 editOptionsShortcut: 'Изменить слова и шаблон',
                 thNum: '#', thDomain: 'Домен', thChars: 'Длина', thExt: 'EXT', thAvail: 'Статус', thInspect: 'Проверка',
                 availCheckBtn: 'Check', availChecking: 'Проверка...', availAvailable: 'Свободен', availTaken: 'Занят', availNoNs: 'Нет NS', availRetry: 'Повтор',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'Вероятно свободен по DNS/NS (NXDOMAIN) — Публичный RDAP недоступен для этой зоны; уточните у регистратора',
+                availDnsFallbackTitle: 'Вероятно свободен по резервному DNS/NS (NXDOMAIN) — RDAP ограничен/CORS; уточните у регистратора',
+                availTakenNsTitle: 'Найдена NS-запись через DNS',
+                availNoNsTitle: 'DNS NOERROR без NS-записи (не подтверждено RDAP) — Нажмите для повтора',
                 availOverLimit: '>30 симв.', availOverLimitTitle: 'Проверка доступности ограничена доменами до 30 символов',
                 statusFilterLabel: 'Фильтр по статусу доступности', statusOptAll: 'Выбор статуса: Все', statusOptAvailCheck: 'Свободен и Check', statusOptAvailable: 'Свободен', statusOptTaken: 'Занят', statusOptCheck: 'Check',
                 selectAllAria: 'Выбрать все видимые домены', selectDomainAria: 'Выбрать домен', copyDomainTitle: 'Копировать домен',
@@ -3750,6 +3785,11 @@
                 editOptionsShortcut: 'キーワード・パターンを変更',
                 thNum: '#', thDomain: 'ドメイン名', thChars: '文字数', thExt: 'EXT', thAvail: '空き状況', thInspect: '調査',
                 availCheckBtn: 'Check', availChecking: '確認中...', availAvailable: '取得可能', availTaken: '登録済', availNoNs: 'NSなし', availRetry: '再試行',
+                availDnsBadge: 'DNS', availNsBadge: 'NS',
+                availDnsLikelyTitle: 'DNS/NS判定により取得可能見込み (NXDOMAIN) — このTLDは公開RDAP非対応のためレジストラで最終確認してください',
+                availDnsFallbackTitle: 'DNS/NSフォールバック判定 (NXDOMAIN) — レジストリRDAPの制限/CORSのためレジストラで最終確認してください',
+                availTakenNsTitle: 'DNSでNSレコードを確認',
+                availNoNsTitle: 'DNS NOERROR・NSなし（RDAP未確認）— クリックして再確認',
                 availOverLimit: '30文字超', availOverLimitTitle: '空き状況チェックは30文字以下のドメインのみ対応しています',
                 statusFilterLabel: '空き状況で絞り込み', statusOptAll: 'ステータス選択: すべて', statusOptAvailCheck: '取得可能 & Check', statusOptAvailable: '取得可能', statusOptTaken: '登録済', statusOptCheck: 'Check',
                 selectAllAria: '表示中のドメインをすべて選択', selectDomainAria: 'ドメインを選択', copyDomainTitle: 'ドメインをコピー',
@@ -4425,7 +4465,7 @@
                 local: []
             },
             en: {
-                global: ['.com', '.net', '.io', '.ai', '.co'],
+                global: ['.com', '.net', '.org', '.io', '.ai', '.co'],
                 local: ['.us', '.co.uk', '.ca', '.au']
             },
             id: {
@@ -4445,7 +4485,7 @@
                 local: ['.fr', '.ca', '.be', '.ch']
             },
             de: {
-                global: ['.com', '.net', '.eu', '.io'],
+                global: ['.com', '.net', '.org', '.eu', '.io'],
                 local: ['.de', '.at', '.ch']
             },
             ru: {
@@ -4453,7 +4493,7 @@
                 local: ['.ru', '.рф', '.su', '.by']
             },
             ja: {
-                global: ['.com', '.net', '.io', '.ai'],
+                global: ['.com', '.net', '.org', '.io', '.ai'],
                 local: ['.jp', '.co.jp', '.ne.jp', '.or.jp']
             }
         };
@@ -8586,10 +8626,13 @@
         };
         const MIN_AUTO_CHECK_MAX_CHAR_OPTION = 4;
         const MAX_AUTO_CHECK_MAX_CHAR_OPTION = 16;
-        const AUTO_CHECK_CONCURRENCY = 2;
+        // Low-concurrency & respectful pacing (~1-2 req/s) to prevent HTTP 429 & timeouts on .ai / .org RDAP registries
+        const AUTO_CHECK_CONCURRENCY = 1;
         const AUTO_CHECK_BATCH_SIZE = 4;
-        const AUTO_CHECK_STAGGER_MS = 120;
-        const AUTO_CHECK_BATCH_PAUSE_MS = 180;
+        const AUTO_CHECK_STAGGER_MS = 550;
+        const AUTO_CHECK_DOH_STAGGER_MS = 180;
+        const AUTO_CHECK_BATCH_PAUSE_MS = 450;
+        const RDAP_HOST_MIN_INTERVAL_MS = 850;
         const AVAILABILITY_ERROR_RETRY_COOLDOWN_MS = 20 * 1000;
         const MAX_CHECK_DOMAIN_LENGTH = 30;
         const AVAILABILITY_CACHE_STORAGE_KEY = 'domainAvailabilityCacheV1';
@@ -8603,6 +8646,7 @@
         const availabilityInFlight = new Map();
         const autoCheckPendingDomains = new Set();
         const rdapHostCooldownUntil = new Map();
+        const rdapHostNextSlotAt = new Map();
         // null = empty/Auto (standard AUTO_CHECK_EXTENSION_MAX_LENGTH_EXCLUSIVE rules); integer 4..16 = global max charLength override
         let autoCheckMaxCharLengthOverride = null;
         let autoCheckDebounceTimer = null;
@@ -8629,7 +8673,7 @@
         }
 
         function canonicalizeAvailabilityStatus(rawStatus) {
-            if (rawStatus === 'available') return 'available';
+            if (rawStatus === 'available' || rawStatus === 'dns-available') return 'available';
             if (rawStatus === 'taken') return 'taken';
             return 'check';
         }
@@ -8670,16 +8714,21 @@
             const rawStatus = typeof rawEntry.rawStatus === 'string' && rawEntry.rawStatus
                 ? rawEntry.rawStatus
                 : (typeof rawEntry.status === 'string' ? rawEntry.status : 'check');
+            const verifySource = typeof rawEntry.verifySource === 'string' ? rawEntry.verifySource : '';
+            // Invalidate pre-fix legacy 'no-ns' cache entries that lacked verifySource so .io/.co re-evaluate NXDOMAIN cleanly
+            if (rawStatus === 'no-ns' && !verifySource) return null;
             const status = canonicalizeAvailabilityStatus(rawEntry.status || rawStatus);
             const checkedAt = Number(rawEntry.checkedAt);
             if (!Number.isFinite(checkedAt) || checkedAt <= 0) return null;
             const ttlMs = clampAvailabilityTtlMs(rawEntry.ttlMs, getConfiguredAvailabilityTtlMs(status));
             return {
                 status,
-                rawStatus: rawStatus === 'available' || rawStatus === 'taken' || rawStatus === 'no-ns' || rawStatus === 'error'
+                rawStatus: rawStatus === 'available' || rawStatus === 'dns-available' || rawStatus === 'taken' || rawStatus === 'no-ns' || rawStatus === 'error'
                     ? rawStatus
                     : status,
                 method: typeof rawEntry.method === 'string' ? rawEntry.method : '',
+                verifySource,
+                rdapReason: typeof rawEntry.rdapReason === 'string' ? rawEntry.rdapReason : '',
                 checkedAt,
                 ttlMs
             };
@@ -8881,6 +8930,8 @@
                 status,
                 rawStatus,
                 method: typeof entry.method === 'string' ? entry.method : '',
+                verifySource: typeof entry.verifySource === 'string' ? entry.verifySource : '',
+                rdapReason: typeof entry.rdapReason === 'string' ? entry.rdapReason : '',
                 checkedAt: Number.isFinite(Number(entry.checkedAt)) && Number(entry.checkedAt) > 0
                     ? Number(entry.checkedAt)
                     : nowMs,
@@ -8928,11 +8979,11 @@
             return `${diffHr}h ago`;
         }
 
-        const KNOWN_RDAP_SERVERS = {
+        // Offline fallback ONLY for TLDs officially present in IANA RDAP Bootstrap (excludes .io, .co, .us which lack IANA RDAP)
+        const IANA_FALLBACK_RDAP_SERVERS = {
             com: 'https://rdap.verisign.com/com/v1/',
             net: 'https://rdap.verisign.com/net/v1/',
             org: 'https://rdap.publicinterestregistry.org/rdap/',
-            io: 'https://rdap.identitydigital.services/rdap/',
             ai: 'https://rdap.identitydigital.services/rdap/',
             info: 'https://rdap.identitydigital.services/rdap/',
             pro: 'https://rdap.identitydigital.services/rdap/',
@@ -8956,7 +9007,6 @@
             uk: 'https://rdap.nominet.uk/uk/',
             br: 'https://rdap.registro.br/',
             nl: 'https://rdap.sidn.nl/',
-            us: 'https://rdap.nic.us/',
             ch: 'https://rdap.nic.ch/',
             ru: 'https://rdap.tcinet.ru/',
             su: 'https://rdap.tcinet.ru/',
@@ -8966,14 +9016,12 @@
         async function loadIanaRdapMap() {
             if (!ianaRdapBootstrapPromise) {
                 ianaRdapBootstrapPromise = (async () => {
-                    const map = Object.assign({}, KNOWN_RDAP_SERVERS);
                     try {
-                        const cached = sessionStorage.getItem('ianaRdapTldMapV1');
+                        const cached = sessionStorage.getItem('ianaRdapTldMapV2');
                         if (cached) {
                             const parsed = JSON.parse(cached);
                             if (parsed && typeof parsed === 'object' && Object.keys(parsed).length > 0) {
-                                Object.assign(map, parsed);
-                                return map;
+                                return parsed;
                             }
                         }
                     } catch (e) {}
@@ -8986,7 +9034,7 @@
                         if (res.ok) {
                             const data = await res.json();
                             const services = Array.isArray(data && data.services) ? data.services : [];
-                            const extracted = {};
+                            const authoritativeMap = {};
                             services.forEach((entry) => {
                                 const tlds = Array.isArray(entry[0]) ? entry[0] : [];
                                 const urls = Array.isArray(entry[1]) ? entry[1] : [];
@@ -8995,20 +9043,20 @@
                                 const normalizedUrl = httpsUrl.endsWith('/') ? httpsUrl : `${httpsUrl}/`;
                                 tlds.forEach((tld) => {
                                     const key = String(tld || '').toLowerCase();
-                                    if (key && !map[key]) {
-                                        map[key] = normalizedUrl;
-                                        extracted[key] = normalizedUrl;
+                                    if (key && !authoritativeMap[key]) {
+                                        authoritativeMap[key] = normalizedUrl;
                                     }
                                 });
                             });
-                            try {
-                                if (Object.keys(extracted).length > 0) {
-                                    sessionStorage.setItem('ianaRdapTldMapV1', JSON.stringify(extracted));
-                                }
-                            } catch (e) {}
+                            if (Object.keys(authoritativeMap).length > 0) {
+                                try {
+                                    sessionStorage.setItem('ianaRdapTldMapV2', JSON.stringify(authoritativeMap));
+                                } catch (e) {}
+                                return authoritativeMap;
+                            }
                         }
                     } catch (e) {}
-                    return map;
+                    return Object.assign({}, IANA_FALLBACK_RDAP_SERVERS);
                 })();
             }
             return ianaRdapBootstrapPromise;
@@ -9018,7 +9066,8 @@
             const asciiDomain = toAsciiDomain(domain) || String(domain || '').toLowerCase();
             const parts = asciiDomain.split('.');
             const topTld = parts[parts.length - 1] || '';
-            if (KNOWN_RDAP_SERVERS[topTld]) return KNOWN_RDAP_SERVERS[topTld];
+            if (!topTld) return '';
+            // Always validate against authoritative IANA RDAP Bootstrap first so .io / .co bypass RDAP cleanly
             const map = await loadIanaRdapMap();
             return map[topTld] || '';
         }
@@ -9031,23 +9080,32 @@
             }
         }
 
-        async function waitForRdapHostCooldown(rdapUrl) {
+        async function acquireRdapHostSlot(rdapUrl) {
             const host = getRdapHostFromUrl(rdapUrl);
             if (!host) return;
-            const until = rdapHostCooldownUntil.get(host) || 0;
-            const waitMs = until - Date.now();
+            const now = Date.now();
+            const cooldownUntil = rdapHostCooldownUntil.get(host) || 0;
+            const nextSlot = rdapHostNextSlotAt.get(host) || 0;
+            const targetStart = Math.max(now, cooldownUntil, nextSlot);
+            rdapHostNextSlotAt.set(host, targetStart + RDAP_HOST_MIN_INTERVAL_MS);
+            const waitMs = targetStart - now;
             if (waitMs > 0) {
-                await new Promise((resolve) => setTimeout(resolve, Math.min(waitMs, 2500)));
+                await new Promise((resolve) => setTimeout(resolve, Math.min(waitMs, 6000)));
             }
         }
 
         function recordRdapHostCooldown(rdapUrl, cooldownMs) {
             const host = getRdapHostFromUrl(rdapUrl);
             if (!host) return;
-            const nextUntil = Date.now() + Math.min(4000, Math.max(400, cooldownMs));
+            const clampedMs = Math.min(12000, Math.max(1200, cooldownMs));
+            const nextUntil = Date.now() + clampedMs;
             const prevUntil = rdapHostCooldownUntil.get(host) || 0;
             if (nextUntil > prevUntil) {
                 rdapHostCooldownUntil.set(host, nextUntil);
+            }
+            const prevSlot = rdapHostNextSlotAt.get(host) || 0;
+            if (nextUntil > prevSlot) {
+                rdapHostNextSlotAt.set(host, nextUntil);
             }
         }
 
@@ -9066,10 +9124,12 @@
             const encoded = encodeURIComponent(asciiDomain);
             const endpoints = [
                 {
+                    name: 'cloudflare',
                     url: `https://cloudflare-dns.com/dns-query?name=${encoded}&type=NS`,
                     headers: { 'Accept': 'application/dns-json' }
                 },
                 {
+                    name: 'google',
                     url: `https://dns.google/resolve?name=${encoded}&type=NS`,
                     headers: { 'Accept': 'application/json' }
                 }
@@ -9090,21 +9150,28 @@
                         continue;
                     }
                     const hasNsAnswer = data.Status === 0 && Array.isArray(data.Answer) && data.Answer.some(r => r && r.type === 2);
-                    return { ok: true, hasNs: hasNsAnswer };
+                    const isNxdomain = data.Status === 3;
+                    return {
+                        ok: true,
+                        hasNs: hasNsAnswer,
+                        nxdomain: isNxdomain,
+                        dnsStatus: data.Status,
+                        resolver: endpoints[i].name
+                    };
                 } catch (e) {}
             }
-            return { ok: false, hasNs: false, rateLimited };
+            return { ok: false, hasNs: false, nxdomain: false, dnsStatus: null, rateLimited };
         }
 
         async function checkRdapAvailability(domain) {
             const asciiDomain = toAsciiDomain(domain) || String(domain || '').toLowerCase();
             const rdapBase = await getRdapBaseUrlForDomain(asciiDomain);
             if (!rdapBase) {
-                return { status: 'no-rdap', method: 'RDAP' };
+                return { status: 'no-rdap', reason: 'not-in-iana-bootstrap', method: 'RDAP' };
             }
             const rdapUrl = `${rdapBase}domain/${encodeURIComponent(asciiDomain)}`;
             for (let attempt = 0; attempt < 2; attempt++) {
-                await waitForRdapHostCooldown(rdapUrl);
+                await acquireRdapHostSlot(rdapUrl);
                 try {
                     const res = await fetchWithTimeout(
                         rdapUrl,
@@ -9112,41 +9179,52 @@
                         5500
                     );
                     if (res.status === 200) {
-                        return { status: 'taken', method: 'RDAP' };
+                        return { status: 'taken', httpStatus: 200, method: 'RDAP' };
                     }
                     if (res.status === 404) {
-                        return { status: 'not-registered', method: 'RDAP' };
+                        return { status: 'not-registered', httpStatus: 404, method: 'RDAP' };
                     }
                     if (res.status === 429 || res.status >= 500) {
                         const retryHeader = Number(res.headers && res.headers.get && res.headers.get('Retry-After'));
                         const backoffMs = Number.isFinite(retryHeader) && retryHeader > 0
-                            ? Math.min(2000, Math.max(400, retryHeader * 1000))
-                            : (res.status === 429 ? 950 : 500);
+                            ? Math.min(12000, Math.max(1500, retryHeader * 1000))
+                            : (res.status === 429 ? 2500 : 1200);
                         recordRdapHostCooldown(rdapUrl, backoffMs);
-                        if (attempt === 0) {
+                        if (attempt === 0 && backoffMs <= 2500) {
                             await new Promise((resolve) => setTimeout(resolve, backoffMs));
                             continue;
                         }
+                        return {
+                            status: 'error',
+                            reason: res.status === 429 ? 'rate-limit' : 'http-error',
+                            method: 'RDAP',
+                            rateLimited: res.status === 429,
+                            httpStatus: res.status
+                        };
                     }
                     return {
                         status: 'error',
+                        reason: 'http-error',
                         method: 'RDAP',
-                        rateLimited: res.status === 429,
+                        rateLimited: false,
                         httpStatus: res.status
                     };
                 } catch (e) {
-                    if (attempt === 0) {
-                        await new Promise((resolve) => setTimeout(resolve, 300));
+                    const isTimeout = Boolean(e && e.name === 'AbortError');
+                    if (isTimeout && attempt === 0) {
+                        await new Promise((resolve) => setTimeout(resolve, 400));
                         continue;
                     }
                     return {
                         status: 'error',
+                        reason: isTimeout ? 'timeout' : 'cors-or-network',
                         method: 'RDAP',
-                        timedOut: Boolean(e && e.name === 'AbortError')
+                        timedOut: isTimeout,
+                        networkOrCorsError: !isTimeout
                     };
                 }
             }
-            return { status: 'error', method: 'RDAP' };
+            return { status: 'error', reason: 'unknown', method: 'RDAP' };
         }
 
         function getAnalysisFilterStatus() {
@@ -10599,7 +10677,7 @@
                 updateDomainAvailabilityCell(domain, true);
 
                 try {
-                    // 1. Primary Check: Query RDAP first
+                    // 1. Primary Check: Validate IANA Bootstrap & query RDAP when listed
                     const rdapResult = await checkRdapAvailability(normDomain);
 
                     if (rdapResult.status === 'taken') {
@@ -10607,7 +10685,8 @@
                         const saved = setAvailabilityCacheEntry(normDomain, {
                             status: 'taken',
                             rawStatus: 'taken',
-                            method: 'RDAP'
+                            method: 'RDAP',
+                            verifySource: 'rdap'
                         });
                         updateDomainAvailabilityCell(domain, false);
                         return saved;
@@ -10621,7 +10700,8 @@
                             const saved = setAvailabilityCacheEntry(normDomain, {
                                 status: 'check',
                                 rawStatus: 'error',
-                                method: 'DNS'
+                                method: 'DNS',
+                                verifySource: 'dns-error'
                             });
                             updateDomainAvailabilityCell(domain, false);
                             return saved;
@@ -10631,7 +10711,8 @@
                             const saved = setAvailabilityCacheEntry(normDomain, {
                                 status: 'taken',
                                 rawStatus: 'taken',
-                                method: 'NS'
+                                method: 'NS',
+                                verifySource: 'dns-ns'
                             });
                             updateDomainAvailabilityCell(domain, false);
                             return saved;
@@ -10640,23 +10721,35 @@
                         const saved = setAvailabilityCacheEntry(normDomain, {
                             status: 'available',
                             rawStatus: 'available',
-                            method: 'RDAP'
+                            method: 'RDAP',
+                            verifySource: 'rdap'
                         });
                         updateDomainAvailabilityCell(domain, false);
-                        if (saved && saved.status === 'available' && normDomain.length <= AVAILABLE_DOMAIN_LOG_MAX_LENGTH) {
+                        if (saved && saved.status === 'available' && saved.rawStatus === 'available' && saved.method === 'RDAP' && normDomain.length <= AVAILABLE_DOMAIN_LOG_MAX_LENGTH) {
                             logAvailableDomainToD1(normDomain, saved, normalizedSource);
                         }
                         return saved;
                     }
 
                     if (rdapResult.status === 'no-rdap') {
-                        // TLD has no official RDAP endpoint -> check NS/DNS records
+                        // TLD not in IANA RDAP Bootstrap (.io, .co, .us) -> skip RDAP & verify via DoH NS query
                         const nsResult = await checkNsViaDoh(normDomain);
                         if (nsResult.ok && nsResult.hasNs) {
                             const saved = setAvailabilityCacheEntry(normDomain, {
                                 status: 'taken',
                                 rawStatus: 'taken',
-                                method: 'NS'
+                                method: 'NS',
+                                verifySource: 'dns-ns'
+                            });
+                            updateDomainAvailabilityCell(domain, false);
+                            return saved;
+                        }
+                        if (nsResult.ok && nsResult.nxdomain) {
+                            const saved = setAvailabilityCacheEntry(normDomain, {
+                                status: 'available',
+                                rawStatus: 'dns-available',
+                                method: 'DNS-NS',
+                                verifySource: 'dns-ns'
                             });
                             updateDomainAvailabilityCell(domain, false);
                             return saved;
@@ -10665,7 +10758,8 @@
                             const saved = setAvailabilityCacheEntry(normDomain, {
                                 status: 'check',
                                 rawStatus: 'error',
-                                method: 'DNS'
+                                method: 'DNS',
+                                verifySource: 'dns-error'
                             });
                             updateDomainAvailabilityCell(domain, false);
                             return saved;
@@ -10673,17 +10767,56 @@
                         const saved = setAvailabilityCacheEntry(normDomain, {
                             status: 'check',
                             rawStatus: 'no-ns',
-                            method: 'NS'
+                            method: 'NS',
+                            verifySource: 'dns-ns'
                         });
                         updateDomainAvailabilityCell(domain, false);
                         return saved;
                     }
 
-                    // RDAP timed out, errored, or hit rate limits (429/5xx) -> keep/set status to Check
+                    // 3. Fallback DoH when RDAP fails due to CORS, network error, timeout, or 429 (.ai, .org, etc.)
+                    const fallbackNs = await checkNsViaDoh(normDomain);
+                    if (fallbackNs.ok && fallbackNs.hasNs) {
+                        const saved = setAvailabilityCacheEntry(normDomain, {
+                            status: 'taken',
+                            rawStatus: 'taken',
+                            method: 'NS',
+                            verifySource: 'dns-fallback',
+                            rdapReason: rdapResult.reason || ''
+                        });
+                        updateDomainAvailabilityCell(domain, false);
+                        return saved;
+                    }
+                    if (fallbackNs.ok && fallbackNs.nxdomain) {
+                        const saved = setAvailabilityCacheEntry(normDomain, {
+                            status: 'available',
+                            rawStatus: 'dns-available',
+                            method: 'DNS-NS',
+                            verifySource: 'dns-fallback',
+                            rdapReason: rdapResult.reason || ''
+                        });
+                        updateDomainAvailabilityCell(domain, false);
+                        return saved;
+                    }
+                    if (fallbackNs.ok) {
+                        const saved = setAvailabilityCacheEntry(normDomain, {
+                            status: 'check',
+                            rawStatus: 'no-ns',
+                            method: 'NS',
+                            verifySource: 'dns-fallback',
+                            rdapReason: rdapResult.reason || ''
+                        });
+                        updateDomainAvailabilityCell(domain, false);
+                        return saved;
+                    }
+
+                    // Both RDAP and DoH failed -> keep/set status to Check
                     const saved = setAvailabilityCacheEntry(normDomain, {
                         status: 'check',
                         rawStatus: 'error',
-                        method: 'RDAP'
+                        method: 'RDAP',
+                        verifySource: 'rdap',
+                        rdapReason: rdapResult.reason || ''
                     });
                     updateDomainAvailabilityCell(domain, false);
                     return saved;
@@ -10691,7 +10824,8 @@
                     const saved = setAvailabilityCacheEntry(normDomain, {
                         status: 'check',
                         rawStatus: 'error',
-                        method: 'RDAP'
+                        method: 'RDAP',
+                        verifySource: 'rdap'
                     });
                     updateDomainAvailabilityCell(domain, false);
                     return saved;
@@ -10884,10 +11018,12 @@
                                 updateDomainAvailabilityCell(nextDomain, false);
                                 continue;
                             }
-                            await checkSingleDomainAvailability(nextDomain, false, 'auto');
+                            const checkedEntry = await checkSingleDomainAvailability(nextDomain, false, 'auto');
                             if (genId !== autoCheckGenerationId) return;
                             if (cursor < batch.length) {
-                                await new Promise((resolve) => setTimeout(resolve, AUTO_CHECK_STAGGER_MS));
+                                const usedDohOnly = checkedEntry && checkedEntry.verifySource === 'dns-ns' && checkedEntry.method !== 'RDAP';
+                                const stepStagger = usedDohOnly ? AUTO_CHECK_DOH_STAGGER_MS : AUTO_CHECK_STAGGER_MS;
+                                await new Promise((resolve) => setTimeout(resolve, stepStagger));
                             }
                         }
                     });
@@ -10917,6 +11053,8 @@
             const availableLabel = escapeHtmlText(t.availAvailable || 'Available');
             const takenLabel = escapeHtmlText(t.availTaken || 'Taken');
             const noNsLabel = escapeHtmlText(t.availNoNs || 'No NS');
+            const dnsTagLabel = escapeHtmlText(t.availDnsBadge || 'DNS');
+            const nsTagLabel = escapeHtmlText(t.availNsBadge || 'NS');
             const recheckTitle = escapeHtmlAttr(t.availRecheckTitle || 'Re-check availability (bypass cache)');
 
             if (entry) {
@@ -10927,14 +11065,26 @@
                     return `<span class="inline-flex items-center gap-1.5 px-2 py-1 text-[11px] font-medium rounded-md bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/70 whitespace-nowrap"><span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse"></span>${checkingLabel}</span>`;
                 }
                 if (entry.status === 'available') {
+                    const isDnsBased = entry.rawStatus === 'dns-available' || entry.method === 'DNS-NS';
+                    if (isDnsBased) {
+                        const dnsNoteBase = entry.verifySource === 'dns-fallback'
+                            ? (t.availDnsFallbackTitle || 'Likely available via DNS/NS fallback (NXDOMAIN) — Registry RDAP rate-limited or blocked CORS; verify at registrar')
+                            : (t.availDnsLikelyTitle || 'Likely available via DNS/NS (NXDOMAIN) — Public RDAP unavailable for this TLD; verify at registrar');
+                        return `<span class="inline-flex items-center gap-1 whitespace-nowrap"><span title="${escapeHtmlAttr(dnsNoteBase + ageSuffix)}" class="inline-flex items-center gap-1 px-2 py-0.5 text-[11px] sm:text-[12px] font-semibold rounded-md bg-teal-50 text-teal-800 border border-teal-200 whitespace-nowrap">${availableLabel}<span class="px-1 py-px text-[9.5px] font-mono font-bold uppercase tracking-tight rounded bg-teal-100 text-teal-900 border border-teal-300/80">${dnsTagLabel}</span></span><button type="button" data-recheck-domain="${safeDomainAttr}" onclick="checkSingleDomainAvailability(this.getAttribute('data-recheck-domain'), true, 'manual')" title="${recheckTitle}" aria-label="${recheckTitle}: ${safeDomainAttr}" class="inline-flex items-center justify-center w-6 h-6 rounded-md border border-[#E2E8F0] bg-[#FFFFFF] text-[#64748B] hover:border-[#EA580C] hover:text-[#EA580C] transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EA580C]"><svg aria-hidden="true" class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg></button></span>`;
+                    }
                     return `<span class="inline-flex items-center gap-1 whitespace-nowrap"><span title="${escapeHtmlAttr('RDAP 404 · NS empty' + ageSuffix)}" class="inline-flex items-center gap-1 px-2 py-0.5 text-[11px] sm:text-[12px] font-semibold rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 whitespace-nowrap">${availableLabel}</span><button type="button" data-recheck-domain="${safeDomainAttr}" onclick="checkSingleDomainAvailability(this.getAttribute('data-recheck-domain'), true, 'manual')" title="${recheckTitle}" aria-label="${recheckTitle}: ${safeDomainAttr}" class="inline-flex items-center justify-center w-6 h-6 rounded-md border border-[#E2E8F0] bg-[#FFFFFF] text-[#64748B] hover:border-[#EA580C] hover:text-[#EA580C] transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EA580C]"><svg aria-hidden="true" class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg></button></span>`;
                 }
                 if (entry.status === 'taken') {
-                    const methodNote = (entry.method === 'NS' ? 'NS Record found' : 'RDAP 200') + ageSuffix;
-                    return `<span class="inline-flex items-center gap-1 whitespace-nowrap"><span title="${escapeHtmlAttr(methodNote)}" class="inline-flex items-center gap-1 px-2 py-0.5 text-[11px] sm:text-[12px] font-semibold rounded-md bg-rose-50 text-rose-700 border border-rose-200 whitespace-nowrap">${takenLabel}</span><button type="button" data-recheck-domain="${safeDomainAttr}" onclick="checkSingleDomainAvailability(this.getAttribute('data-recheck-domain'), true, 'manual')" title="${recheckTitle}" aria-label="${recheckTitle}: ${safeDomainAttr}" class="inline-flex items-center justify-center w-6 h-6 rounded-md border border-[#E2E8F0] bg-[#FFFFFF] text-[#64748B] hover:border-[#EA580C] hover:text-[#EA580C] transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EA580C]"><svg aria-hidden="true" class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg></button></span>`;
+                    const isNsMethod = entry.method === 'NS';
+                    const methodNote = (isNsMethod ? (t.availTakenNsTitle || 'NS record found via DNS') : 'RDAP 200') + ageSuffix;
+                    const nsTagHtml = isNsMethod
+                        ? `<span class="px-1 py-px text-[9.5px] font-mono font-bold uppercase tracking-tight rounded bg-rose-100 text-rose-800 border border-rose-300/80">${nsTagLabel}</span>`
+                        : '';
+                    return `<span class="inline-flex items-center gap-1 whitespace-nowrap"><span title="${escapeHtmlAttr(methodNote)}" class="inline-flex items-center gap-1 px-2 py-0.5 text-[11px] sm:text-[12px] font-semibold rounded-md bg-rose-50 text-rose-700 border border-rose-200 whitespace-nowrap">${takenLabel}${nsTagHtml}</span><button type="button" data-recheck-domain="${safeDomainAttr}" onclick="checkSingleDomainAvailability(this.getAttribute('data-recheck-domain'), true, 'manual')" title="${recheckTitle}" aria-label="${recheckTitle}: ${safeDomainAttr}" class="inline-flex items-center justify-center w-6 h-6 rounded-md border border-[#E2E8F0] bg-[#FFFFFF] text-[#64748B] hover:border-[#EA580C] hover:text-[#EA580C] transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EA580C]"><svg aria-hidden="true" class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg></button></span>`;
                 }
                 if (entry.rawStatus === 'no-ns') {
-                    return `<button type="button" data-check-domain="${safeDomainAttr}" onclick="checkSingleDomainAvailability(this.getAttribute('data-check-domain'), true, 'manual')" title="${escapeHtmlAttr('No NS record (RDAP unavailable for this TLD)' + ageSuffix + ' — Click to re-check')}" class="inline-flex items-center justify-center min-h-[28px] px-2 py-0.5 text-[11px] sm:text-[12px] font-medium rounded-md border border-[#CBD5E1] bg-[#F1F5F9] text-[#475569] hover:border-[#EA580C] hover:text-[#C2410C] transition-colors whitespace-nowrap">${noNsLabel}</button>`;
+                    const noNsTitle = (t.availNoNsTitle || 'DNS NOERROR without NS record (unverified by RDAP) — Click to re-check') + ageSuffix;
+                    return `<button type="button" data-check-domain="${safeDomainAttr}" onclick="checkSingleDomainAvailability(this.getAttribute('data-check-domain'), true, 'manual')" title="${escapeHtmlAttr(noNsTitle)}" class="inline-flex items-center justify-center min-h-[28px] px-2 py-0.5 text-[11px] sm:text-[12px] font-medium rounded-md border border-[#CBD5E1] bg-[#F1F5F9] text-[#475569] hover:border-[#EA580C] hover:text-[#C2410C] transition-colors whitespace-nowrap">${noNsLabel}</button>`;
                 }
                 if (entry.rawStatus === 'error') {
                     return `<button type="button" data-check-domain="${safeDomainAttr}" onclick="checkSingleDomainAvailability(this.getAttribute('data-check-domain'), true, 'manual')" title="${escapeHtmlAttr('Lookup timed out or rate-limited' + ageSuffix + ' — Click to check again')}" aria-label="${escapeHtmlAttr((t.availCheckBtn || 'Check') + ': ' + domain)}" class="inline-flex items-center justify-center min-h-[30px] px-2.5 py-0.5 text-[11px] sm:text-[12px] font-semibold rounded-md border border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-colors whitespace-nowrap">${checkLabel}</button>`;
