@@ -212,7 +212,7 @@ Bagian ini merangkum arsitektur antarmuka, optimasi mobile, serta mekanisme cach
    - Baris atas (`#domainAnalysisPrimaryRow`) menampilkan judul `Domain Results` (`#uiAnalysisTitle`), indikator seleksi dinamis (`#domainSelectionBadgeWrap` di `#domainAnalysisHeaderLeft` yang hanya muncul saat ≥ 1 baris dipilih beserta tombol `Clear`), toggle `Available only` (`#uiAvailOnlyBtn`), filter teks cepat (`#analysisFilterInput` di `#domainFilterInputWrap`, dilengkapi tombol `×` merah adaptif mode terang/gelap `#clearAnalysisFilterInputBtn`), tombol `Copy` (`#uiBatchCopyBtn`), dan tombol toggle `More Tools / Bulk` (`#uiMoreToolsToggleBtn`). Khusus pada **tampilan mobile vertikal (portrait mobile)** (`@media (max-width: 639px) and (orientation: portrait), (max-width: 479px)`), `#uiAnalysisTitle` dan `#uiBatchCopyBtn` disembunyikan secara visual melalui CSS (elemen tetap utuh di HTML DOM) agar kontrol `Available only`, input filter domain, dan `More Tools / Bulk` tersusun padat memanfaatkan lebar penuh di atas `FILTER EXT:` dan header tabel hasil, sementara di tablet, desktop, maupun mobile landscape tampil normal.
    - Baris kedua (`#domainSecondaryToolbarRow`) menggabungkan deretan tombol shortcut ekstensi aktif (`#domainExtShortcutBar`: `FILTER EXT:` + `All` + ekstensi aktif) di kiri dengan panel kontrol lanjutan (`#domainAdvancedToolsPanel`) di sisi kanan pada **satu baris horizontal yang sama** (dengan `flex-wrap` otomatis bila lebar layar sempit, sehingga membuka `More Tools / Bulk` tidak menambah tinggi vertikal pada layar desktop).
    - Kontrol lanjutan (*power-user*: `#uiBatchCopyMenuBtn` khusus tampilan mobile vertikal, `Start Over`, `#analysisStatusFilter`, `Remove Selected`, `Copy MD`, `Export .txt`, dan `Bulk Check`) dirender langsung di dalam HTML DOM statis sejak awal pada `#domainAdvancedToolsPanel` (default tersembunyi dengan class `hidden` agar tetap terbaca oleh perayap/Googlebot tanpa bergantung pada injeksi JS).
-   - Tabel domain memakai header oranye `#EA580C` (hover `#C2410C` saat kolom disortir) dengan baris selang-seling adaptif terang/gelap (`#FFFFFF`/`#F8FAFC` dan `dark:bg-slate-900`/`dark:bg-slate-800/40`), menampilkan kolom berurutan `AVAILABILITY` · `[checkbox]` · `DOMAIN NAME` · `SCORE` · `CHARS` · `EXT` (sortable, berisi ekstensi TLD/ccTLD seperti `.com`, `.net`, `.co`, `.id`, `.my.id`, `.co.jp`, dll.) · `INSPECT` (`BL`, `WM`, `GG`) · `#`.
+   - Tabel domain memakai header oranye `#EA580C` (hover `#C2410C` saat kolom disortir) dengan baris selang-seling adaptif terang/gelap (`#FFFFFF`/`#F8FAFC` dan `dark:bg-slate-900`/`dark:bg-slate-800/40`), menampilkan kolom berurutan `AVAILABILITY` · `[checkbox]` · `DOMAIN NAME` · `SCORE` · `CHARS` · `EXT` (sortable, berisi ekstensi TLD/ccTLD seperti `.com`, `.net`, `.co`, `.id`, `.my.id`, `.co.jp`, dll.) · `INSPECT` (`BL`, `WM`, `GG`) · `#`. Saat pertama kali digenerate, dimuat ulang, atau di-reset (`Start Over`), tabel otomatis memakai **SOP pengurutan default** (`CHARS` terpendek → bobot prioritas TLD → alfabetis `A–Z`), sementara klik header kolom (`toggleAnalysisSort`) tetap memungkinkan pengurutan interaktif oleh pengguna.
 3. **Share & Export Link (`#shareExportSection`)**:
    - Responsif penuh: bertumpuk full-width (`grid-cols-1`) di smartphone, sejajar di tablet/desktop (`sm:flex` / `sm:grid-cols-3` / `md:flex`), dengan tombol berwarna-warni selaras palet halaman (`#0C723F`, `#131354`, `#578686`, `#2165b3`, `#f05422`, `#B87900`, `#de3723`).
 4. **Konten Edukasi, FAQ, & Context Cards (`#editorial-design-tokens`)**:
@@ -540,7 +540,7 @@ Jika Anda mengedit file `lib/lexicon/<lang>.json` langsung di editor teks tanpa 
 
 ---
 
-### G. Kebijakan Generasi Domain, Pemeringkatan Ejaan Alami, Auto-Check 24 Teratas & Filter Default (`index.html`)
+### G. Kebijakan Generasi Domain, SOP Pengurutan Default, Auto-Check 24 Teratas & Filter Default (`index.html`)
 
 Bagian ini mendokumentasikan aturan aktif pada mesin generator, pemeringkatan, dan pengecekan ketersediaan sisi klien di `index.html` (yang dikompilasi ke halaman beranda statis 8 bahasa di `dist/`):
 
@@ -571,29 +571,36 @@ Bagian ini mendokumentasikan aturan aktif pada mesin generator, pemeringkatan, d
   - `sanitizeKeywordToken` (dan `buildWordsDashVariants` berbasis code point Unicode `Array.from`) menormalisasi input ke NFC, mengatur penggantian spasi serta pembersihan tanda hubung sesuai opsi pemisah aktif (`spaceReplacement: ''` dan `stripDash: true` saat **Tanpa Dash** / `includeDash === false`, atau `'-'` saat **Pakai Dash (-)** aktif), mempertahankan huruf/angka/tanda diakritik Unicode (`\p{L}\p{N}\p{M}-`), serta memangkas aman label non-ASCII bila panjang Punycode `toAsciiLabel()` melampaui 63 karakter ASCII sehingga kata kunci non-Latin (seperti bahasa **RU** Kiril dan **JA** Jepang) tetap menghasilkan domain IDN yang valid. `buildWordOrderVariants` juga memastikan seluruh varian saat **Tanpa Dash** aktif terbebas dari tanda hubung (`-`) yang tidak disengaja, termasuk untuk sisa frasa multi-kata di `#keyword2Input`.
   - `validateRfc1035Domain` memvalidasi setiap label dalam bentuk ASCII/ACE (`xn--...`, panjang label 1–63 karakter, huruf/angka/tanda hubung internal, total panjang ASCII ≤ 253 karakter) sehingga keyword maupun ekstensi non-Latin (seperti **`.рф`** / `xn--p1ai`) lolos validasi, tampil rapi dalam bentuk Unicode di tabel, dan otomatis dikonversi ke Punycode untuk lookup RDAP (`rdap.tcinet.ru`), NS DoH, pencatatan D1 (`/api/log-available-domain`), maupun tautan cek massal.
 
-#### 2. Urutan Eksekusi Wajib & Pemeringkatan Berbasis Kealamian Ejaan
+#### 2. Urutan Eksekusi Wajib, SOP Pengurutan Default & Evaluasi Skor Ejaan Alami
 - **Alur Eksekusi (`generateDomains`)**:
-  `Generate` → `Hitung Skor Gabungan (70% Brand/Pronounceability + 30% Natural Spelling)` → `Sortir Tertinggi ke Terendah` → `Batas Tampilan (MAX_DOMAINS = 200)` → `Auto-Check 24 Teratas`.
-- **Evaluasi SLD Murni (`calculateSpellingNaturalness(label, lang)`)**:
-  - Menilai **hanya bagian SLD/label sebelum TLD** (mis. `"boxal"` dari `"boxal.com"`, bukan ekstensinya), menghasilkan skor **`0–100`** untuk 8 bahasa aktif (`EN`, `ID`, `ES`, `PT`, `FR`, `DE`, `RU`, `JA`), serta di-*memoize* per `sld` agar ringan.
-  - **Rumus Peringkat Gabungan**:
-    ```text
-    combinedScore = round((overall_heuristic_score * 0.70 + naturalScore * 0.30) * 100) / 100
-    ```
-  - **Urutan *Tie-Breaker***: `combinedScore` lebih tinggi → `naturalScore` lebih tinggi → panjang SLD lebih pendek → panjang domain penuh lebih pendek → alfabetis (`localeCompare`).
-- **Aturan Skor & Penyesuaian Bahasa**:
+  `Generate` → `Sortir SOP Default Deterministik (compareDomainsDefaultSop)` → `Batas Tampilan (MAX_DOMAINS = 200)` → `Auto-Check 24 Teratas`.
+- **SOP Pengurutan Default Global (`getDomainTldSortWeight` & `compareDomainsDefaultSop`)**:
+  Berlaku secara global dan deterministik sebagai urutan awal pada seluruh mode & preset generasi (*Basic*, *Shuffle Keywords*, *Custom Pattern*, *Pronounceable Styles*, maupun *.COM Availability Strategies*):
+  1. **Kriteria Utama — `CHARS` Terpendek (`domain.length` Ascending)**: Mengurutkan kandidat domain dari jumlah karakter paling sedikit ke paling banyak sesuai nilai kolom `CHARS` pada tabel.
+  2. **Tie-Breaker 1 — Bobot Prioritas TLD (`getDomainTldSortWeight`)**: Jika dua atau lebih kandidat memiliki jumlah `CHARS` yang sama persis, diurutkan dari prioritas TLD tertinggi ke terendah:
+     - **Prioritas `1`**: `.com`
+     - **Prioritas `2`**: `.net`
+     - **Prioritas `3`**: `.org`
+     - **Prioritas `4`**: TLD lain yang panjangnya tepat **2 huruf** (2-letter TLD / ccTLD, mis. `.id`, `.io`, `.ai`, `.co`, `.me`, `.tv`, `.us`, `.рф`)
+     - **Prioritas `5`**: TLD lainnya yang panjangnya **> 2 huruf** atau ccTLD multi-bagian (mis. `.app`, `.dev`, `.shop`, `.xyz`, `.online`, `.store`, `.my.id`, `.co.uk`)
+  3. **Tie-Breaker 2 — Alfabetis (`A–Z`)**: Jika jumlah `CHARS` dan kategori bobot TLD sama, diurutkan secara alfabetis (`localeCompare` huruf kecil dengan fallback perbandingan string deterministik) berdasarkan nama domain lengkap agar hasil tidak pernah acak.
+- **Sorting Manual Tabel & Pemulihan SOP Default (`sortAnalysisDomains`, `toggleAnalysisSort`, `resetToHome`)**:
+  - Ketika pengguna mengklik header kolom (`AVAILABILITY`, `DOMAIN NAME`, `SCORE`, `CHARS`, `EXT`), `sortAnalysisDomains()` mengurutkan tabel sesuai kolom & arah (`asc`/`desc`) pilihan pengguna (dengan `chars` mempertahankan `compareDomainsDefaultSop` sebagai pemutus seri).
+  - Setiap kali `generateDomains()` dijalankan (termasuk klik preset, contoh cepat, perubahan input, atau `resetFormInputs`) maupun saat **Start Over (`resetToHome`)** ditekan, `analysisSortKey` otomatis di-reset ke `null` dan tabel kembali menampilkan urutan SOP default secara konsisten dengan `lastGeneratedDomains` dan `#outputBox`.
+- **Evaluasi Skor Heuristik & Kealamian Ejaan (`computeDomainScores` & `calculateSpellingNaturalness`)**:
+  - Fungsi `calculateSpellingNaturalness(label, lang)` menilai bagian SLD/label sebelum TLD (`0–100` untuk 8 bahasa aktif `EN`, `ID`, `ES`, `PT`, `FR`, `DE`, `RU`, `JA`) dan dipakai oleh `computeDomainScores(...)` bersama 7 sub-skor untuk menampilkan kolom **`SCORE` (`overall_heuristic_score`)** di tabel serta mencatat skor ke Cloudflare D1 (`functions/api/log-available-domain.js`), **tanpa menimpa urutan SOP default** ataupun menghapus domain dari daftar hasil:
   - **Boost Akhiran Mulus (`SPELLING_BRANDABLE_SMOOTH_SUFFIXES`)**: Memberi bonus bila label tidak memiliki penalti fonetik mayor dan berakhiran pola yang mudah dieja (`-tools`, `-ify`, `-hub`, `-lab`, `-box`, `-ly`, `-io`, `-al`, `-el`, `-er`, `-or`, `-o`, `-a`, `-y`).
   - **Bahasa Inggris (`EN`)**: Menurunkan skor akhiran canggung `-j`, `-q`, `-v`, `-x`, `-z` pada kata rekaan/gabungan (kecuali kata umum/singkatan standar seperti `fix`, `box`, `mix`, `quiz`, `jazz`, `buzz`), akhiran rawan salah ketik `-ah`/`-ih`/`-uh`, akhiran huruf ganda tak wajar (`-yy`, `-aa`, `-ckk`, `-ssz`, di luar `EN_RECOGNIZED_DOUBLE_ENDINGS` seperti `ll`, `ss`, `ff`, `tt`, `dd`, `rr`, `gg`, `bb`, `nn`, `mm`, `pp`), serta gugus konsonan berat (`HEAVY_UNNATURAL_CLUSTERS_RE`: `xtr`, `qzt`, `pph`, `ngh`, `zzk`, `vwx`, `jq`, `qj`, `qz`, `zq`, `qx`, `xq`, `xz`, `zx`, `vx`, `xv`), sementara akhiran alami Inggris (`-st`, `-nd`, `-ld`, `-ft`, `-mp`, `-nt`, `-ck`, `-sh`, `-ch`, `-th`, `-ng`) tetap diizinkan.
   - **Bahasa Indonesia (`ID`)**: Menurunkan skor kombinasi/akhiran yang kaku atau membelit lidah (`-cj`, `-dj`, `-qh`, `-xh`, `-zj`, `-nstr`, `-bstr`, `-qzt`, `-vwx`, `HEAVY_UNNATURAL_CLUSTERS_RE`, dan akhiran huruf ganda tak wajar), dengan pengecualian untuk bunyi/kata alami Indonesia (`-ng`, `-ny`, `-kh`, `-sy`, `max`, `pro`, `fix`, `id`, `ku`, `mu`, `in`, dll.).
   - **Bahasa Lain (`ES`, `PT`, `FR`, `DE`, `RU`, `JA`)**: Penyesuaian fonetik & keterbacaan ringan sesuai karakter tiap bahasa (mis. akhiran vokal/`-n` pada `JA`, `-er/-el/-en/-ig/-ik/-sch` pada `DE`, `-ov/-ev/-in/-sk` pada `RU`, `-a/-o/-e/-ar/-er/-or/-al` pada `ES`/`PT`, `-e/-er/-ir/-ie/-io/-st` pada `FR`).
 - **Kebijakan Non-Destruktif (Dilarang Menghapus Domain)**:
-  Domain berskor rendah **tidak pernah dihapus, difilter keluar, atau disembunyikan** dari daftar hasil—hanya diturunkan peringkatnya agar domain yang lebih alami muncul di posisi teratas terlebih dahulu.
+  Domain berskor rendah **tidak pernah dihapus, difilter keluar, atau disembunyikan** dari daftar hasil, dan tetap tampil pada posisi SOP default (`CHARS` terpendek → prioritas TLD → alfabetis `A–Z`).
 - **Paritas Skor D1 (`overall_heuristic_score`)**:
   `computeDomainScores(...)` beserta 7 sub-skornya tetap identik 100% dengan `functions/api/log-available-domain.js` (termasuk penambahan `.eu`, `.by`, dan `.xn--p1ai` / `.рф`) untuk menjaga keselarasan pencatatan skor ke Cloudflare D1.
 
 #### 3. Pipeline Pengecekan Ketersediaan Domain (Cache-First, Cap 24 Teratas, RDAP-First & Throttling)
 - **Pra-Cek (Urutkan → Baca Cache → Batas 24 Teratas)**:
-  - Kandidat hasil selalu diurutkan lebih dulu berdasarkan skor gabungan **Brand + Natural Spelling** agar domain terbaik menempati 24 posisi teratas.
+  - Kandidat hasil selalu diurutkan lebih dulu sesuai **SOP pengurutan default (`CHARS` paling sedikit → bobot prioritas TLD → alfabetis `A–Z`)** agar 24 kandidat terpendek berprioritas tertinggi menempati 24 posisi teratas.
   - Sebelum melakukan permintaan jaringan, `scheduleAutoAvailabilityChecks` dan `checkSingleDomainAvailability` membaca cache sesi/lokal (`localStorage` + fallback `sessionStorage`) melalui `isCachedDomainReadyForAutoSkip`. Domain yang sudah valid di cache (misalnya setelah ganti filter atau menekan `Start Over`) langsung ditampilkan tanpa memanggil RDAP/DNS ulang.
   - Auto-check hanya dijalankan pada **24 domain teratas** (`AUTO_CHECK_LIMIT = 24`, indeks `0` sampai `23`, panjang ASCII ≤ `MAX_CHECK_DOMAIN_LENGTH = 30`). Baris tambahan (termasuk hasil klik **Show More (+24)**) tetap berstatus **`Check`** sampai pengguna menekan tombol cek per baris atau **Bulk Check**.
 - **Verifikasi Utama (RDAP-First, Lalu NS Sekunder)**:
