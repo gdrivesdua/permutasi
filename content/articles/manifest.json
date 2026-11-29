@@ -7,6 +7,187 @@
   ],
   "articles": [
     {
+      "id": "how-to-choose-a-domain-name",
+      "section": "guides",
+      "defaultSlug": "how-to-choose-a-domain-name",
+      "slugByLang": {
+        "es": "como-elegir-nombre-de-dominio",
+        "pt": "como-escolher-nome-de-dominio",
+        "fr": "choisir-un-nom-de-domaine",
+        "de": "domain-namen-richtig-waehlen"
+      },
+      "articleType": "Article",
+      "isPillar": true,
+      "changefreq": "monthly",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "name": "Domain Name Editorial",
+        "role": "Domain Naming & On-Page SEO Research",
+        "url": "/about.html"
+      },
+      "relatedIds": [
+        "what-is-a-domain-name",
+        "rfc-1035-domain-compliance",
+        "offline-browser-domain-generator"
+      ],
+      "locales": {
+        "id": {
+          "published": true,
+          "title": "Cara Memilih Nama Domain Bagus, Brandable & SEO (2027)",
+          "metaDesc": "Panduan lengkap cara memilih nama domain yang mudah diingat, cocok untuk branding, dan bagus untuk SEO. Termasuk checklist + contoh nyata.",
+          "keywords": "cara memilih nama domain, nama domain yang bagus, domain brandable, domain seo friendly, tips memilih domain, radio test domain",
+          "h1": "Cara Memilih Nama Domain yang Bagus, Brandable & SEO-Friendly (2027)",
+          "excerpt": "Panduan lengkap memilih nama domain yang singkat, lolos Radio Test, aman secara merek dagang PDKI DJKI, patuh RFC 1035, plus strategi brainstorming berbasis pola, contoh bagus vs buruk, dan checklist sebelum beli."
+        },
+        "en": {
+          "published": true,
+          "title": "How to Choose a Good, Brandable & SEO Domain Name (2027)",
+          "metaDesc": "Complete guide on how to choose a memorable, brandable, and SEO-friendly domain name in 2027. Includes 10 criteria, real examples, and a pre-buy checklist.",
+          "keywords": "how to choose a domain name, good domain name, brandable domain, seo friendly domain, domain naming tips, domain radio test",
+          "h1": "How to Choose a Good, Brandable & SEO-Friendly Domain Name (2027)",
+          "excerpt": "A step-by-step guide to choosing a short, Radio-Test-ready, trademark-safe domain name—covering 10 proven criteria, pattern-based brainstorming formulas, good vs. bad examples, and a pre-purchase checklist."
+        },
+        "es": {
+          "published": true,
+          "title": "Cómo Elegir un Nombre de Dominio SEO y Memorable (2027)",
+          "metaDesc": "Guía completa para elegir un nombre de dominio fácil de recordar, ideal para tu marca y amigable con el SEO en 2027. Incluye checklist y ejemplos reales.",
+          "keywords": "cómo elegir un nombre de dominio, buen nombre de dominio, dominio brandable, dominio seo friendly, consejos elegir dominio",
+          "h1": "Cómo Elegir un Nombre de Dominio Bueno, Brandable y SEO-Friendly (2027)",
+          "excerpt": "Guía práctica con 10 criterios clave para elegir un dominio corto, claro en la prueba de radio, libre de marcas en OEPM/IMPI y optimizado para SEO, más estrategias de brainstorming, ejemplos y checklist final."
+        },
+        "pt": {
+          "published": true,
+          "title": "Como Escolher um Nome de Domínio Bom e SEO-Friendly (2027)",
+          "metaDesc": "Guia completo para escolher um nome de domínio memorável, forte para branding e otimizado para SEO em 2027. Inclui 10 critérios, exemplos e checklist.",
+          "keywords": "como escolher nome de domínio, bom nome de domínio, domínio brandable, domínio seo friendly, dicas registro domínio",
+          "h1": "Como Escolher um Nome de Domínio Bom, Brandable e SEO-Friendly (2027)",
+          "excerpt": "Passo a passo completo com 10 critérios para escolher um domínio curto, aprovado no Teste do Rádio, seguro no INPI, com estratégias de geração por padrões, comparativo real e checklist pré-compra."
+        },
+        "fr": {
+          "published": true,
+          "title": "Choisir un Bon Nom de Domaine SEO et Marque (2027)",
+          "metaDesc": "Guide complet pour choisir un nom de domaine mémorable, fort pour votre marque et optimisé SEO en 2027 : 10 critères, exemples et checklist finale.",
+          "keywords": "comment choisir un nom de domaine, bon nom de domaine, domaine de marque, domaine seo friendly, test radio domaine",
+          "h1": "Comment Choisir un Bon Nom de Domaine, Brandable et SEO-Friendly (2027)",
+          "excerpt": "Méthode complète en 10 critères pour trouver un domaine court, fluide au Test Radio, vérifié auprès de l’INPI et conforme RFC 1035, avec formules de brainstorming, exemples comparés et checklist finale."
+        },
+        "de": {
+          "published": true,
+          "title": "Guten Domainnamen wählen: Marke und SEO-Guide 2027",
+          "metaDesc": "Praxis-Leitfaden 2027: So wählen Sie einen einprägsamen, markenstarken und SEO-freundlichen Domainnamen. Mit 10 Kriterien, Beispielen und Kauf-Checkliste.",
+          "keywords": "guten domainnamen wählen, domain finden tipps, brandable domain, seo freundliche domain, radio test domain",
+          "h1": "Wie Sie einen guten, markenstarken und SEO-freundlichen Domainnamen wählen (2027)",
+          "excerpt": "Der komplette Leitfaden mit 10 Kriterien für kurze, einprägsame und beim DPMA markensichere Domainnamen — inklusive Brainstorming-Strategien, Praxisbeispielen und Checkliste vor dem Kauf."
+        },
+        "ru": {
+          "published": true,
+          "title": "Как выбрать хорошее доменное имя для бренда и SEO (2027)",
+          "metaDesc": "Полное руководство по выбору запоминающегося и SEO-дружелюбного домена в 2027 году: 10 критериев, стратегии генерации, примеры и чек-лист перед покупкой.",
+          "keywords": "как выбрать доменное имя, хороший домен для сайта, брендовый домен, seo домен, проверка домена",
+          "h1": "Как выбрать хорошее, брендовое и SEO-дружелюбное доменное имя (2027)",
+          "excerpt": "Подробное руководство по 10 критериям отбора домена: от радио-теста и стандарта RFC 1035 до проверки в Роспатенте, стратегий подбора по шаблонам, разбора примеров и финального чек-листа."
+        },
+        "ja": {
+          "published": true,
+          "title": "良いドメイン名の選び方｜ブランディング＆SEO完全ガイド（2027年版）",
+          "metaDesc": "覚えやすくブランド力とSEO効果を高めるドメイン名の選び方を2027年最新基準で徹底解説。10の選定基準、発想法、良い例・悪い例、購入前チェックリスト付き。",
+          "keywords": "ドメイン名の選び方, 良いドメイン名, ブランディング ドメイン, SEO ドメイン, ドメイン 決め方",
+          "h1": "良いドメイン名の選び方：ブランド力とSEOを高める完全ガイド（2027年版）",
+          "excerpt": "6〜14文字の短さ、ラジオテスト、J-PlatPat商標調査、RFC 1035準拠まで10の選定基準を網羅。パターン生成の発想法、業種別の良い例・悪い例、購入前チェックリストを実践的に解説します。"
+        }
+      }
+    },
+    {
+      "id": "what-is-a-domain-name",
+      "section": "guides",
+      "defaultSlug": "what-is-a-domain-name",
+      "slugByLang": {
+        "id": "apa-itu-domain-name"
+      },
+      "articleType": "Article",
+      "isPillar": true,
+      "changefreq": "monthly",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "name": "Domain Name Editorial",
+        "role": "Domain Naming & On-Page SEO Research",
+        "url": "/about.html"
+      },
+      "relatedIds": [
+        "rfc-1035-domain-compliance",
+        "offline-browser-domain-generator",
+        "no-tracking-privacy-architecture"
+      ],
+      "locales": {
+        "id": {
+          "published": true,
+          "title": "Apa Itu Domain Name? Arti, Fungsi, Jenis & Tren 2026",
+          "metaDesc": "Apa itu domain name? Pelajari pengertian domain, cara kerja DNS, fungsi, jenis ekstensi .id/.com, perbedaan hosting, dan 8 tren domain 2026 untuk pemula.",
+          "keywords": "apa itu domain, domain name, pengertian domain, tren domain 2026, cara kerja dns, jenis domain, cek nama domain",
+          "h1": "Apa Itu Domain Name? Pengertian, Fungsi, Jenis, dan Tren 2026 (Panduan Pemula)",
+          "excerpt": "Panduan lengkap pemula digital tentang apa itu domain name: pengertian teknis yang mudah dicerna, cara kerja DNS, 5 fungsi strategis, jenis ekstensi .id dan .com, perbedaan dengan hosting, plus 8 tren domain 2026."
+        },
+        "en": {
+          "published": true,
+          "title": "What Is a Domain Name? Meaning, Types & 2026 Trends",
+          "metaDesc": "What is a domain name? Clear domain definition for beginners: how DNS works, domain types, domain vs hosting, brandable examples, and 8 domain trends in 2026.",
+          "keywords": "what is domain, domain definition, domain name, domain trends 2026, how DNS works, domain vs hosting, types of domains",
+          "h1": "What Is a Domain Name? Definition, Functions, Types, and 2026 Trends (Beginner Guide)",
+          "excerpt": "A complete beginner-friendly guide explaining domain definitions, how DNS translates names to IP addresses, core business functions, gTLD vs ccTLD extensions, domain vs hosting, and 8 domain naming trends in 2026."
+        },
+        "es": {
+          "published": true,
+          "title": "¿Qué Es un Nombre de Dominio? Guía y Tendencias 2026",
+          "metaDesc": "¿Qué es un dominio? Definición clara para principiantes: cómo funciona el DNS, funciones, tipos (.com, .es, .mx), diferencia con hosting y 8 tendencias 2026.",
+          "keywords": "qué es un dominio, nombre de dominio, definición de dominio, tendencias dominios 2026, cómo funciona DNS, dominio vs hosting",
+          "h1": "¿Qué Es un Nombre de Dominio? Definición, Funciones, Tipos y Tendencias 2026",
+          "excerpt": "Guía completa para principiantes digitales sobre qué es un nombre de dominio, cómo funciona el sistema DNS, tipos de extensiones (.com, .es, .mx), diferencia frente al hosting y las 8 tendencias clave de 2026."
+        },
+        "pt": {
+          "published": true,
+          "title": "O Que É Domínio? Significado, Tipos e Tendências 2026",
+          "metaDesc": "O que é domínio? Entenda a definição de domínio, como funciona o DNS, tipos (.com.br, .pt), diferença para hospedagem e 8 tendências para 2026.",
+          "keywords": "o que é domínio, nome de domínio, definição de domínio, tendências domínios 2026, como funciona DNS, domínio vs hospedagem",
+          "h1": "O Que É um Nome de Domínio? Definição, Funções, Tipos e Tendências 2026",
+          "excerpt": "Guia prático para iniciantes digitais: entenda o que é um nome de domínio, como o DNS traduz endereços IP, tipos de extensões (.com.br, .pt, .com), diferenças para hospedagem e 8 tendências de 2026."
+        },
+        "fr": {
+          "published": true,
+          "title": "Qu’est-ce qu’un Nom de Domaine ? Types & Tendances 2026",
+          "metaDesc": "Qu’est-ce qu’un nom de domaine ? Définition claire pour débutants : rôle du DNS, types (.fr, .com), différence avec l’hébergement et 8 tendances domaine 2026.",
+          "keywords": "qu’est-ce qu’un nom de domaine, définition domaine, nom de domaine, tendances domaine 2026, fonctionnement DNS, domaine vs hébergement",
+          "h1": "Qu’est-ce qu’un Nom de Domaine ? Définition, Fonctions, Types et Tendances 2026",
+          "excerpt": "Guide complet pour débutants : définition du nom de domaine, fonctionnement du DNS, rôles clés pour votre marque, types d’extensions (.fr, .com), différence avec l’hébergement et 8 tendances pour 2026."
+        },
+        "de": {
+          "published": true,
+          "title": "Was ist eine Domain? Bedeutung, Arten & Trends 2026",
+          "metaDesc": "Was ist eine Domain? Verständliche Definition für Einsteiger: DNS-Funktion, Domain-Arten (.de, .com), Unterschied zum Hosting und 8 Domain-Trends 2026.",
+          "keywords": "was ist eine domain, domain definition, domainname, domain trends 2026, wie funktioniert DNS, domain vs hosting",
+          "h1": "Was ist eine Domain? Definition, Funktionen, Arten und Trends 2026",
+          "excerpt": "Der praxisnahe Einsteiger-Guide: klare Domain-Definition, wie DNS Namen in IP-Adressen auflöst, wichtige Domain-Arten (.de, .at, .ch, .com), Domain vs. Hosting und 8 Domain-Trends für 2026."
+        },
+        "ru": {
+          "published": true,
+          "title": "Что такое доменное имя? Виды, функции и тренды 2026",
+          "metaDesc": "Что такое домен? Понятное определение для новичков: как работает DNS, функции, виды (.ru, .com, .рф), отличие от хостинга и 8 доменных трендов 2026 года.",
+          "keywords": "что такое домен, доменное имя, определение домена, тренды доменов 2026, как работает DNS, домен и хостинг",
+          "h1": "Что такое доменное имя? Определение, функции, виды и тренды 2026 года",
+          "excerpt": "Подробный гид для новичков: понятное определение домена, принцип работы DNS, 5 стратегических функций, типы доменов (.ru, .com), отличие от хостинга и 8 главных трендов 2026 года."
+        },
+        "ja": {
+          "published": true,
+          "title": "ドメイン名とは？意味・仕組み・種類と2026年最新トレンド",
+          "metaDesc": "ドメイン名とは何かを初心者向けに解説。ドメインの定義、DNSの仕組み、ビジネスでの役割、.jp/.comなどの種類、サーバーとの違い、2026年のドメイン最新トレンド8選まで網羅。",
+          "keywords": "ドメインとは, ドメイン名, ドメイン 意味, ドメイン トレンド 2026, DNS 仕組み, ドメイン サーバー 違い",
+          "h1": "ドメイン名とは？定義・役割・種類と2026年最新トレンド（初心者向け完全ガイド）",
+          "excerpt": "デジタル初心者向けの完全解説。ドメイン名の基本定義、DNSがIPアドレスへ変換する仕組み、主要な役割、.jpや.comなどTLDの種類、サーバーとの違い、2026年の8大トレンドまで分かりやすくまとめました。"
+        }
+      }
+    },
+    {
       "id": "40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi",
       "section": "guides",
       "defaultSlug": "the-most-memorable-domain-name-patterns-for-online-shops-data-driven-study-available-domain-name",

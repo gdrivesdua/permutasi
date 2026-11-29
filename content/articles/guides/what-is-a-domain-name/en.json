@@ -1,0 +1,350 @@
+{
+  "id": "what-is-a-domain-name",
+  "lang": "en",
+  "readingTimeMinutes": 11,
+  "breadcrumbLabel": "What Is a Domain Name?",
+  "keyTakeaways": [
+    "A domain name is the unique human-readable web address (such as domainname.web.id or brewcraft.com) that maps to numerical IP addresses so visitors can reach your website effortlessly.",
+    "Beyond serving as an address, a custom domain builds instant brand trust, unlocks professional email (@yourbrand.com), supports word-of-mouth marketing, and keeps your SEO equity portable across hosts.",
+    "Domain, hosting, and website are three distinct layers: the domain is the street address, hosting is the land and building, and the website is everything inside.",
+    "2026 domain trends emphasize brandable names over rigid keyword-stuffed domains, built-in WHOIS/RDAP privacy, stronger DNS security (DNSSEC + 2FA), and smarter pattern discovery via tools like domainname.web.id."
+  ],
+  "sections": [
+    {
+      "anchor": "introduction-domain-basics",
+      "heading": "1. Introduction: Why Understanding Domain Names Matters for Digital Beginners",
+      "paragraphs": [
+        "If you have heard people talk about buying a \"domain\" but still feel unsure what it actually does, you are not alone. Many first-time website creators—whether university students launching an online portfolio, freelancers setting up a client landing page, small business owners opening their first storefront, or content creators building an independent hub—routinely mix up domains, web hosting, and the website itself.",
+        "Relying solely on social media handles or third-party marketplaces leaves your online presence vulnerable to algorithm shifts, account locks, or sudden fee hikes. Owning a custom domain gives you a permanent corner of the open web that remains yours regardless of which software or hosting provider you use underneath. Learning **what a domain is** and how the naming ecosystem works is the single smartest step before registering your first address.",
+        "This beginner-friendly pillar guide covers the complete **domain definition**, how the Domain Name System (DNS) translates addresses behind the scenes, five practical reasons a custom domain accelerates growth, the main domain extension and hierarchy types, how domains differ from hosting, real examples of strong versus weak names, and **8 key domain name trends for 2026**. Whenever you are ready to brainstorm and check live ideas, you can start directly at **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    },
+    {
+      "anchor": "what-is-a-domain-name",
+      "heading": "2. What Is a Domain Name? Definition and Anatomy",
+      "paragraphs": [
+        "A **domain name** is a unique, human-friendly text address used to locate and access a website or online service on the internet. Under the hood, computers and servers communicate using numerical **IP addresses** (Internet Protocol addresses), such as `192.0.2.44` (IPv4) or long hexadecimal strings (IPv6). Because people remember words far more reliably than strings of digits, the internet maps readable names like `google.com`, `wikipedia.org`, or `domainname.web.id` directly to those server numbers.",
+        "At its core, a simple **domain definition** is your unique digital street address. Just like two different houses cannot share the exact same street address and postal city, no two public websites on the open internet can hold the exact same domain name and extension at the same time.",
+        "Under DNS syntax rules (RFC 1035), standard domain names use lowercase ASCII letters `a–z`, numbers `0–9`, and internal hyphens `-` (never at the beginning or end of a label), with no spaces allowed."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 The Two Essential Parts of a Domain Name",
+          "paragraphs": [
+            "Every standard web address is made up of two core pieces separated by a dot:"
+          ],
+          "bullets": [
+            "**Second-Level Domain (SLD / Core Name)**: The distinctive name you choose for your brand, project, or personal identity—for example, `domainname` in `domainname.web.id` or `brewcraft` in `brewcraft.com`.",
+            "**Top-Level Domain (TLD / Extension)**: The ending label on the far right after the final dot—such as `.com`, `.net`, `.org`, `.io`, `.ai`, or country-specific endings like `.us`, `.uk`, `.ca`, and `.id`."
+          ]
+        },
+        {
+          "heading": "2.2 The Street Address Analogy",
+          "paragraphs": [
+            "Picture the internet as an enormous global city where every website is a storefront, studio, or home. Visitors and search engines need a dependable way to find your door:",
+            "In this analogy, the **IP Address** works like raw GPS latitude and longitude coordinates (accurate for computers, nearly impossible for humans to memorize or share in conversation). Your **Domain Name** is the clear street name and building number (`742 Maple Avenue`) that anyone can remember, type, or say out loud."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domain Name vs. Full URL: What Is the Difference?",
+        "body": "Beginners often confuse a **domain** with a full **URL** (Uniform Resource Locator). In `https://domainname.web.id/guides/what-is-a-domain-name/`, the domain is only `domainname.web.id`. The `https://` prefix indicates encrypted transport, and `/guides/what-is-a-domain-name/` points to a specific page path inside the site."
+      }
+    },
+    {
+      "anchor": "how-domain-names-work-dns",
+      "heading": "3. How a Domain Name Works Behind the Scenes (DNS Made Simple)",
+      "paragraphs": [
+        "When you type a web address into Chrome, Safari, or a mobile browser, how does your device locate the exact server out of millions worldwide? It uses **DNS (Domain Name System)**—often described as the phonebook of the internet—to resolve names into IP addresses within milliseconds.",
+        "Here is what happens step by step whenever someone visits `https://domainname.web.id`:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Browser & Device Cache Check",
+          "text": "Your browser first checks local memory to see whether it already resolved that domain's IP address recently."
+        },
+        {
+          "label": "2. Recursive DNS Resolver Lookup",
+          "text": "If not cached, your device asks a recursive resolver—operated by your internet provider or public DNS services like Cloudflare (1.1.1.1) or Google (8.8.8.8)."
+        },
+        {
+          "label": "3. Root & TLD Registry Nameservers",
+          "text": "The resolver queries the internet root servers to find which authoritative registry manages the extension (.com, .org, .id, etc.)."
+        },
+        {
+          "label": "4. Authoritative DNS Response",
+          "text": "Your domain's authoritative nameserver replies with the current A/AAAA IP address record pointing to your web hosting server."
+        },
+        {
+          "label": "5. Secure Server Connection",
+          "text": "Your browser connects directly to that hosting IP over HTTPS and renders the webpage on screen."
+        }
+      ]
+    },
+    {
+      "anchor": "functions-of-a-domain-name",
+      "heading": "4. Five Core Functions of a Domain Name for Beginners, Freelancers & Small Businesses",
+      "paragraphs": [
+        "A domain is far more than a shortcut for an IP address. Choosing the right name early directly shapes how trustworthy you look, how easily clients contact you, and how resilient your online presence stays as you grow."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Permanent Web Address and Hosting Portability",
+          "paragraphs": [
+            "Your domain acts as a stable front door. Even if you start on an entry-level website builder today and migrate to a dedicated cloud server two years from now, you only update your DNS records—not your public address. Every bookmark, social bio link, and Google Search ranking continues pointing seamlessly to your site."
+          ]
+        },
+        {
+          "heading": "4.2 Instant Branding and Visitor Credibility",
+          "paragraphs": [
+            "Compare `best-deals-store99.blogspot.com` with `craftgoods.com` or `alexmiller.dev`. A dedicated custom domain signals permanence, professionalism, and accountability—critical factors when first-time buyers decide whether to enter a credit card or hire a freelancer."
+          ]
+        },
+        {
+          "heading": "4.3 Branded Business Email (@yourbrand.com)",
+          "paragraphs": [
+            "Owning a domain lets you configure professional email addresses such as `hello@yourbrand.com`, `support@yourshop.co`, or `alex@millerstudio.com`. Custom email addresses command dramatically higher trust with corporate clients, sponsors, and newsletter subscribers than generic free webmail accounts."
+          ]
+        },
+        {
+          "heading": "4.4 Word-of-Mouth Marketing and the Radio Test",
+          "paragraphs": [
+            "A crisp domain passes the **Radio Test**: if someone hears your website name once on a podcast, video, or phone call, they can spell and type it accurately without asking for clarification. That frictionless recall multiplies every offline mention, QR code, and business card."
+          ]
+        },
+        {
+          "heading": "4.5 Long-Term Digital Equity and SEO Compounding",
+          "paragraphs": [
+            "Search engines accumulate authority signals—backlinks, topical trust, and user recognition—around your domain name over time. Investing content into your own domain builds equity you genuinely own instead of feeding someone else's platform."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "types-of-domain-names",
+      "heading": "5. Types of Domain Names by Extension, Hierarchy & Use Case",
+      "paragraphs": [
+        "When searching for your first domain, seeing hundreds of suffixes can feel overwhelming. Understanding the main categories simplifies the decision."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Categories Based on Top-Level Domain (TLD)",
+          "paragraphs": [
+            "Top-Level Domains fall into four practical groups:"
+          ],
+          "bullets": [
+            "**Generic TLDs (gTLDs)**: Classic global extensions like `.com` (the universal trust leader for businesses), `.net` (originally for network providers, widely used for tech or alternatives), and `.org` (trusted standard for nonprofits, open-source communities, and associations).",
+            "**Country-Code TLDs (ccTLDs)**: Two-letter regional extensions tied to countries and territories—such as `.us`, `.uk`, `.ca`, `.de`, `.au`, or `.id` (including `.web.id` like `domainname.web.id`). Google uses pure regional ccTLDs as strong local geotargeting signals.",
+            "**Globalized ccTLDs**: Extensions like `.io` (British Indian Ocean Territory), `.ai` (Anguilla), and `.co` (Colombia) that Google treats similarly to gTLDs because global startups and AI software teams widely adopt them.",
+            "**New gTLDs**: Purpose-built modern endings such as `.shop`, `.store`, `.online`, `.app`, `.dev`, and `.blog` that communicate what your site offers immediately."
+          ]
+        },
+        {
+          "heading": "5.2 Hierarchy Levels Inside Any Domain",
+          "paragraphs": [
+            "DNS reads domains from right to left across three practical tiers:"
+          ],
+          "bullets": [
+            "**Top-Level Domain (TLD)**: The rightmost extension (`.com`, `.org`, or multi-part national suffixes like `.co.uk` and `.web.id`).",
+            "**Second-Level Domain (SLD)**: Your custom brand identifier to the left of the extension (e.g., `domainname` in `domainname.web.id`).",
+            "**Subdomain**: An optional prefix to organize sections without buying another domain—such as `blog.yourbrand.com` or `shop.yourbrand.com`."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Quick Extension Selection Guide for First-Time Creators, Freelancers & Businesses",
+        "headers": [
+          "Audience / Profile",
+          "Recommended Extensions",
+          "Why It Works"
+        ],
+        "rows": [
+          [
+            "Students & Personal Portfolios",
+            ".com, .dev, .me, local ccTLD",
+            "Memorable on resumes and LinkedIn profiles; .dev conveys coding credibility cleanly."
+          ],
+          [
+            "Freelancers & Consultants",
+            ".com, .co, local ccTLD",
+            "Projects authority on proposals and pairs naturally with branded email like hello@yourname.com."
+          ],
+          [
+            "Small Businesses & E-Commerce",
+            ".com, .shop, .store, local ccTLD",
+            ".com delivers maximum global buyer trust; .shop/.store clarify commercial intent when short .coms are taken."
+          ],
+          [
+            "Content Creators & Newsletters",
+            ".com, .fm, .tv, .blog",
+            "Easy to speak aloud in videos or podcasts and serves as an algorithm-proof home base."
+          ],
+          [
+            "Tech Startups & AI/SaaS Tools",
+            ".com, .ai, .io, .app",
+            "Recognized immediately by developers, early adopters, and investors worldwide."
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "domain-vs-hosting-vs-website",
+      "heading": "6. Difference Between a Domain Name, Web Hosting, and a Website",
+      "paragraphs": [
+        "One of the most frequent surprises for newcomers is discovering that registering a domain alone does not put a live webpage online. You need three separate ingredients working together—even when an all-in-one platform bundles them behind a single dashboard."
+      ],
+      "table": {
+        "caption": "Domain vs. Hosting vs. Website Explained",
+        "headers": [
+          "Component",
+          "What It Does",
+          "House Analogy",
+          "Examples"
+        ],
+        "rows": [
+          [
+            "**Domain Name**",
+            "The public address visitors type to find your site.",
+            "Street name & house number",
+            "`domainname.web.id`, `brewcraft.com`"
+          ],
+          [
+            "**Web Hosting**",
+            "Always-on server space storing your HTML, images, code, and databases.",
+            "Land plot & building structure",
+            "Cloudflare Pages, VPS, Shared Hosting"
+          ],
+          [
+            "**Website**",
+            "The actual pages, articles, design, and products visitors interact with.",
+            "Furniture, rooms & interior contents",
+            "WordPress site, online store, portfolio"
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "domain-name-trends-2026",
+      "heading": "7. Domain Name Trends in 2026: 8 Shifts Every First-Time Searcher Should Know",
+      "paragraphs": [
+        "How creators, startups, and small businesses pick and protect domain names in 2026 looks notably different from even a few years ago. Understanding these eight shifts helps you avoid dated naming habits and choose an address built to last:"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Stronger Adoption of Local ccTLDs Alongside .com",
+          "paragraphs": [
+            "Regional businesses increasingly lead with strong country extensions (such as `.uk`, `.ca`, `.de`, `.id`, or `.com.au`) because short, clean `.com` terms are crowded while local extensions carry immediate consumer familiarity and clear regional SEO signals."
+          ]
+        },
+        {
+          "heading": "2. Brandable Names Outperform Exact-Match Keywords",
+          "paragraphs": [
+            "In 2026, short, distinctive, brandable names like `notion.so` or `kopinikmat.id` consistently beat awkward exact-match keyword domains like `best-cheap-coffee-delivery-online.com`. Brandable names age better, inspire trust, and let your business expand into new product lines without outgrowing its URL."
+          ]
+        },
+        {
+          "heading": "3. Transparent Modern Registrars Gain Market Share",
+          "paragraphs": [
+            "Following the shutdown of Google Domains, buyers have migrated heavily toward transparent, security-focused registrars such as Cloudflare Registrar (at-cost pricing), Porkbun, Namecheap, and Spaceship—avoiding deceptive first-year teaser rates with steep renewal markups."
+          ]
+        },
+        {
+          "heading": "4. Built-In Domain Privacy Is the Baseline Expectation",
+          "paragraphs": [
+            "WHOIS/RDAP privacy redaction is now expected by default at little or no extra cost across reputable registrars, shielding personal emails, phone numbers, and street addresses from automated scrapers and spam."
+          ]
+        },
+        {
+          "heading": "5. Pattern-Driven & AI Domain Generators Speed Up Discovery",
+          "paragraphs": [
+            "With over 350 million domains already registered worldwide, guessing names manually is slow and frustrating. First-time searchers now use permutation engines and linguistic filters—such as **[domainname.web.id](https://domainname.web.id)**—to generate pronounceable combinations and verify availability in seconds."
+          ]
+        },
+        {
+          "heading": "6. Short & Aged Domains Remain Active Digital Assets",
+          "paragraphs": [
+            "Crisp two-syllable `.com` and category-defining names continue trading actively as digital real estate. If you ever consider buying an existing or expired domain, always inspect its archive history via Wayback Machine and check backlink quality first so you never inherit spam penalties."
+          ]
+        },
+        {
+          "heading": "7. DNS Security & Account Hardening Become Standard Practice",
+          "paragraphs": [
+            "Domain hijacking prevention—through hardware passkeys or app-based 2FA, registrar transfer locks (`ClientTransferProhibited`), multi-year renewals for flagship brands, and DNSSEC—is treated as mandatory hygiene even for solo creators."
+          ]
+        },
+        {
+          "heading": "8. Mainstream Acceptance of Purpose-Driven New gTLDs",
+          "paragraphs": [
+            "While `.com` remains the gold standard for broad consumer recognition, modern endings like `.ai`, `.app`, `.dev`, `.shop`, and `.online` have earned genuine trust among digital-native shoppers and software users."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "The 2026 Takeaway",
+        "body": "Choosing a domain in 2026 is not about grabbing whatever happens to be free—it is about pairing a **short, memorable, brandable name** with the right extension, strong account security, and verified availability via [domainname.web.id](https://domainname.web.id)."
+      }
+    },
+    {
+      "anchor": "good-vs-bad-domains-and-steps",
+      "heading": "8. Good vs. Bad Domain Examples and 4 Steps to Find Your First Name",
+      "paragraphs": [
+        "Before paying for registration, compare your shortlist against proven naming qualities so you do not regret your choice six months after launch."
+      ],
+      "subsections": [
+        {
+          "heading": "8.1 What Good vs. Weak Domain Names Look Like",
+          "paragraphs": [
+            "**Strong domain names** are short (ideally 6–14 characters before the dot), intuitive to spell on first hearing, aligned with your brand personality, free of numbers or hyphens, and registered on a trusted TLD—such as `domainname.web.id`, `brewcraft.com`, or `clearnotes.io`.",
+            "**Weak domain names** stack hyphens, cram multiple generic modifiers, use confusing spellings or digits (`4`/`2`), and feel instantly spammy—such as `best-discount-shoes-2024-shop.com`."
+          ]
+        },
+        {
+          "heading": "8.2 Four-Step Beginner Search Workflow at domainname.web.id",
+          "paragraphs": [
+            "Follow this quick checklist to go from blank page to shortlist:"
+          ],
+          "bullets": [
+            "**Step 1 — Pick 1–2 Core Keywords**: Write down your niche, craft, or project focus (for example, `coffee`, `craft`, `studio`, or `notes`).",
+            "**Step 2 — Generate Smart Variations**: Enter your keywords at [domainname.web.id](https://domainname.web.id) and test pronounceable patterns, prefix/suffix strategies, or blended combinations.",
+            "**Step 3 — Filter Short & Readable Winners**: Sort by shortest character length, speak top candidates out loud (Radio Test), and run live availability checks right inside the table.",
+            "**Step 4 — Double-Check Trademarks Before Registering**: Search trademark databases (USPTO, EUIPO, or your national registry) before buying at a reputable registrar, then turn on WHOIS privacy and 2FA immediately."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "conclusion",
+      "heading": "9. Conclusion: Claim Your Digital Corner Today",
+      "paragraphs": [
+        "Your domain name is the foundation of everything you build online. It turns cryptic server numbers into a memorable brand, powers trustworthy business email, boosts word-of-mouth referrals, and protects your SEO authority for years to come.",
+        "Keep the essentials in mind: a domain is your address (separate from hosting and site files), clean brandable names beat cluttered exact-match strings in 2026, and locking down privacy plus 2FA protects your asset from day one.",
+        "Ready to discover a short, memorable name for your portfolio, freelance practice, creator brand, or small business? Generate combinations and check availability for free at **[domainname.web.id](https://domainname.web.id)** right now."
+      ]
+    }
+  ],
+  "methodologyNote": "This beginner's guide aligns with RFC 1035 DNS syntax standards, real-time RDAP and DNS-over-HTTPS (DoH) lookup architecture, and current 2026 on-page SEO and registrar security best practices. Live availability indicators reflect lookup timing and should always be confirmed at an accredited registrar alongside trademark clearance.",
+  "faqs": [
+    {
+      "q": "Do you own a domain name forever once you buy it?",
+      "a": "No—domain names are leased on renewable terms (typically 1 to 10 years at a time). You keep full ownership rights as long as you renew before expiration, so enabling auto-renew and keeping payment details current is essential."
+    },
+    {
+      "q": "Should beginners choose .com or a local country extension?",
+      "a": "Choose .com when targeting an international audience or building a broad consumer brand. Choose your local ccTLD (such as .uk, .ca, .de, or .id) if your customers are primarily domestic and local `.com` options are already taken."
+    },
+    {
+      "q": "Do I have to buy my domain and web hosting from the same company?",
+      "a": "Not at all. Many site owners keep their domain at a transparent specialist registrar (for predictable renewal rates and stronger security) and point its DNS records toward a separate hosting provider."
+    },
+    {
+      "q": "What is the ideal length for a domain name?",
+      "a": "While technical standards permit up to 63 characters per label, the sweet spot for branding and typing convenience on mobile screens is 6 to 14 characters before the extension, with zero hyphens or numbers."
+    },
+    {
+      "q": "What should I do if my first-choice .com domain is already taken?",
+      "a": "Avoid adding random digits or dashes. Instead, use domainname.web.id to explore clean action prefixes, suffixes, or two-word blends—or pair your exact brand name with a respected alternative like .co, .io, .ai, or your local country TLD."
+    }
+  ]
+}

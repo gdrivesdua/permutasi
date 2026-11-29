@@ -1,0 +1,350 @@
+{
+  "id": "what-is-a-domain-name",
+  "lang": "de",
+  "readingTimeMinutes": 12,
+  "breadcrumbLabel": "Was ist eine Domain?",
+  "keyTakeaways": [
+    "Ein Domain-Name ist eine eindeutige, menschenlesbare Webadresse (wie domainname.web.id oder kaffeewerk.de), die numerische IP-Adressen ersetzt und Websites leicht erreichbar macht.",
+    "Über die bloße Adresse hinaus stärkt eine eigene Domain Markenvertrauen, ermöglicht professionelle E-Mails (@ihremarke.de), erleichtert Mundpropaganda und schützt Ihre SEO-Autorität bei Hosting-Wechseln.",
+    "Domain, Hosting und Website sind drei getrennte Ebenen: Die Domain ist die Straßenadresse, Hosting ist Grundstück und Gebäude, und die Website ist die Inneneinrichtung.",
+    "Die Domain-Trends 2026 betonen kurze, markenstarke (brandable) Namen statt starrer Keyword-Ketten, standardmäßigen WHOIS/RDAP-Datenschutz, DNSSEC-Sicherheit und Mustersuche über domainname.web.id."
+  ],
+  "sections": [
+    {
+      "anchor": "einfuehrung-domain",
+      "heading": "1. Einführung: Warum das Wissen über Domain-Namen für digitale Einsteiger unverzichtbar ist",
+      "paragraphs": [
+        "Sie haben schon oft davon gehört, eine \"Domain\" zu registrieren, sind sich aber unsicher, was genau dahintersteckt? Viele Einsteiger — Studierende beim Aufbau ihres Portfolios, Freelancer mit der ersten Projektseite, Gründer kleiner Unternehmen im E-Commerce oder Content-Creator auf der Suche nach Unabhängigkeit — verwechseln anfangs Domain, Webhosting und Website.",
+        "Wer sich ausschließlich auf Social-Media-Profile oder Marktplätze verlässt, bleibt jederzeit von Algorithmus-Änderungen oder Kontosperrungen abhängig. Ein eigener Domain-Name sichert Ihnen eine dauerhafte, eigenständige Adresse im offenen Web, solange Sie die Registrierung verlängern. Zu verstehen, **was eine Domain ist** (*domain definition*) und wie das Namenssystem arbeitet, ist daher der wichtigste erste Schritt vor dem Website-Start.",
+        "Dieser Einsteiger-Leitfaden erklärt verständlich die Grundlagen von Domain-Namen, wie DNS im Hintergrund funktioniert, fünf zentrale Vorteile für Karriere und Geschäft, Domain-Arten nach Endung und Hierarchie, Unterschiede zum Webhosting, starke vs. schwache Beispiele sowie **8 wichtige Domain-Trends für 2026**. Eigene Namensideen testen Sie jederzeit kostenlos auf **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    },
+    {
+      "anchor": "was-ist-ein-domain-name",
+      "heading": "2. Was ist ein Domain-Name? Definition und Aufbau",
+      "paragraphs": [
+        "Ein **Domain-Name** ist eine eindeutige, einprägsame Textadresse im Internet, über die Besucher eine Website aufrufen. Auf Netzwerkebene kommunizieren Server eigentlich über numerische **IP-Adressen** (etwa `192.0.2.44` bei IPv4 oder lange Hexadezimalfolgen bei IPv6). Da sich Menschen Wörter deutlich leichter merken als Ziffernkolonnen, verknüpft das Internet lesbare Namen wie `google.com`, `wikipedia.org` oder `domainname.web.id` direkt mit diesen Server-IPs.",
+        "Einfach gesagt ist Ihre Domain Ihr unverwechselbarer digitaler Name und Ihre Hausadresse im Netz. Keine zwei öffentlichen Websites weltweit können zur gleichen Zeit denselben Namen mit derselben Endung besitzen.",
+        "Nach dem technischen DNS-Standard (RFC 1035) bestehen klassische Domains aus Kleinbuchstaben `a–z`, Ziffern `0–9` sowie Bindestrichen `-` im Inneren (nie am Anfang oder Ende) und enthalten keine Leerzeichen."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Die zwei Hauptbestandteile einer Domain",
+          "paragraphs": [
+            "Jede Webadresse setzt sich aus zwei Kernbausteinen zusammen, die durch einen Punkt getrennt sind:"
+          ],
+          "bullets": [
+            "**Second-Level-Domain (SLD / Hauptname)**: Ihr individuell gewählter Marken-, Projekt- oder Personenname, zum Beispiel `domainname` bei `domainname.web.id` oder `kaffeewerk` bei `kaffeewerk.de`.",
+            "**Top-Level-Domain (TLD / Endung)**: Der letzte Abschnitt ganz rechts nach dem abschließenden Punkt, etwa `.com`, `.de`, `.at`, `.ch`, `.org`, `.net` oder `.shop`."
+          ]
+        },
+        {
+          "heading": "2.2 Die Hausadressen-Analogie",
+          "paragraphs": [
+            "Stellen Sie sich das Internet als riesige Stadt vor, in der jede Website ein Geschäft oder Wohnhaus darstellt. Damit Gäste zuverlässig ankommen, braucht jedes Haus eine klare Anschrift:",
+            "Die **IP-Adresse** entspricht dabei exakten GPS-Koordinaten (ideal für Computer, im Gespräch unmöglich zu merken), während der **Domain-Name** dem Straßennamen samt Hausnummer (`Hauptstraße 10`) entspricht — kurz, verständlich und alltagstauglich."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domain vs. vollständige URL: Worin liegt der Unterschied?",
+        "body": "Einsteiger verwechseln oft **Domain** und **URL** (*Uniform Resource Locator*). Bei `https://domainname.web.id/de/guides/` lautet die eigentliche Domain nur `domainname.web.id`. `https://` beschreibt das verschlüsselte Protokoll und `/de/guides/` den konkreten Seitenpfad."
+      }
+    },
+    {
+      "anchor": "wie-funktioniert-dns",
+      "heading": "3. Wie funktioniert eine Domain technisch? (DNS einfach erklärt)",
+      "paragraphs": [
+        "Sobald Sie eine Webadresse eintippen, übersetzt das **DNS (Domain Name System)** — das globale Adressbuch des Internets — den Namen in wenigen Millisekunden in die passende Server-IP.",
+        "So läuft die Auflösung beim Aufruf von `https://domainname.web.id` Schritt für Schritt ab:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Lokaler Browser-Cache",
+          "text": "Browser und Betriebssystem prüfen zuerst, ob die IP-Adresse dieser Domain bereits kürzlich gespeichert wurde."
+        },
+        {
+          "label": "2. Anfrage an den DNS-Resolver",
+          "text": "Ohne Cache-Treffer fragt Ihr Gerät einen rekursiven Resolver (z. B. vom Internetanbieter oder Cloudflare `1.1.1.1` / Google `8.8.8.8`)."
+        },
+        {
+          "label": "3. Root- und TLD-Nameserver",
+          "text": "Der Resolver ermittelt, welche offizielle Vergabestelle für die Endung (`.com`, `.de`, `.ch`, `.id`) zuständig ist."
+        },
+        {
+          "label": "4. Antwort des autoritativen Nameservers",
+          "text": "Der verwaltende DNS-Server liefert den aktuellen `A`/`AAAA`-Eintrag mit der IP-Adresse Ihres Webhostings."
+        },
+        {
+          "label": "5. HTTPS-Verbindung und Seitenaufbau",
+          "text": "Ihr Browser verbindet sich verschlüsselt mit dieser Server-IP und lädt die Website."
+        }
+      ]
+    },
+    {
+      "anchor": "funktionen-einer-domain",
+      "heading": "4. Fünf wichtige Funktionen einer eigenen Domain für Freelancer, KMU & Creator",
+      "paragraphs": [
+        "Eine eigene Domain leistet weit mehr als bloße Adressierung: Sie prägt Vertrauen, Professionalität und langfristige Sichtbarkeit."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Feste Adresse und volle Portabilität beim Hosting-Wechsel",
+          "paragraphs": [
+            "Ihre Domain bleibt Ihr dauerhaftes Eingangstor. Wechseln Sie später vom Einsteiger-Baukasten auf einen leistungsstarken Cloud-Server, passen Sie lediglich die DNS-Einträge an — Backlinks, Lesezeichen und Google-Rankings bleiben vollständig erhalten."
+          ]
+        },
+        {
+          "heading": "4.2 Starke Marke und sofortige Glaubwürdigkeit",
+          "paragraphs": [
+            "Vergleichen Sie `billig-shop99.blogspot.com` mit `kaffeewerk.de` oder `lernstudio.ch`. Eine eigene Domain signalisiert Verlässlichkeit, Beständigkeit und Seriosität."
+          ]
+        },
+        {
+          "heading": "4.3 Professionelle E-Mail-Adressen (@ihremarke.de)",
+          "paragraphs": [
+            "Mit eigener Domain richten Sie Adressen wie `hallo@ihremarke.de` oder `kontakt@kanzlei-muster.at` ein. Angebote und Bewerbungen wirken dadurch deutlich professioneller als über kostenlose Freemail-Konten."
+          ]
+        },
+        {
+          "heading": "4.4 Mundpropaganda und Radio-Test",
+          "paragraphs": [
+            "Kurze Namen bestehen den *Radio Test*: Wer Ihre Adresse einmal im Podcast, Video oder Gespräch hört, schreibt sie auf Anhieb fehlerfrei — ideal für Visitenkarten, Verpackungen und QR-Codes."
+          ]
+        },
+        {
+          "heading": "4.5 Digitales Eigentum und wachsende SEO-Autorität",
+          "paragraphs": [
+            "Suchmaschinen sammeln Vertrauenssignale und Verlinkungen rund um Ihre Domain. Jeder Fachartikel zahlt direkt auf Ihr eigenes digitales Fundament ein."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "domain-arten",
+      "heading": "5. Arten von Domains nach Endung und Hierarchie",
+      "paragraphs": [
+        "Die richtige Kategorie richtet sich nach Zielmarkt, Branche und gewünschter Wirkung."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Einteilung nach Top-Level-Domain (TLD)",
+          "paragraphs": [
+            "Gängige Endungen gliedern sich in vier Gruppen:"
+          ],
+          "bullets": [
+            "**Klassische gTLDs**: `.com` (weltweiter Standard für Unternehmen), `.net` (ursprünglich Netzwerke/Technik) und `.org` (etabliert für Vereine, Stiftungen und Open-Source-Communities).",
+            "**Länder-ccTLDs**: `.de` (Deutschland), `.at` (Österreich), `.ch` (Schweiz), `.id` oder `.web.id` (Indonesien, z. B. `domainname.web.id`). Sie liefern Google starke regionale Geotargeting-Signale.",
+            "**Globalisierte ccTLDs**: `.io`, `.ai` und `.co` werden weltweit von Software- und KI-Startups genutzt.",
+            "**Thematische neue gTLDs**: `.shop`, `.store`, `.online`, `.app`, `.dev` und `.blog` zeigen sofort das Thema Ihrer Website."
+          ]
+        },
+        {
+          "heading": "5.2 Strukturelle Ebenen einer Domain",
+          "paragraphs": [
+            "Das DNS liest Adressen von rechts nach links in drei Ebenen:"
+          ],
+          "bullets": [
+            "**Top-Level-Domain (TLD)**: Die Endung ganz rechts (`.de`, `.com`, `.web.id`).",
+            "**Second-Level-Domain (SLD)**: Ihr gewählter Hauptname (`kaffeewerk`, `domainname`).",
+            "**Subdomain**: Optionale Vorsätze ohne Zusatzkosten, etwa `blog.ihremarke.de` oder `shop.ihremarke.de`."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Kurzübersicht: Welche Domain-Endung passt zu welchem Profil (18–35 Jahre)?",
+        "headers": [
+          "Zielgruppe",
+          "Empfohlene Endungen",
+          "Praxis- & SEO-Vorteil"
+        ],
+        "rows": [
+          [
+            "Studierende & Portfolios",
+            ".de, .com, .dev, .me",
+            "Überzeugend im Lebenslauf und auf LinkedIn bei niedrigen Jahreskosten."
+          ],
+          [
+            "Freelancer & Berater",
+            ".de, .at, .ch, .com, .co",
+            "Stärkt Vertrauen bei Kundenangeboten und ermöglicht professionelle E-Mails."
+          ],
+          [
+            "KMU & Online-Shops",
+            ".de, .at, .ch, .com, .shop",
+            "DACH-Endungen schaffen hohes Kaufvertrauen im Heimatmarkt und klare lokale Relevanz."
+          ],
+          [
+            "Content-Creator & Medien",
+            ".de, .com, .blog, .tv",
+            "Leicht auszusprechen in Videos/Podcasts und unabhängig von Plattform-Algorithmen."
+          ],
+          [
+            "Tech-Startups & SaaS/AI",
+            ".com, .ai, .io, .app",
+            "International sofort bei Entwicklern, Nutzern und Investoren verankert."
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "unterschied-domain-hosting-website",
+      "heading": "6. Unterschied zwischen Domain, Hosting und Website",
+      "paragraphs": [
+        "Mit dem Kauf einer Domain allein ist noch keine Seite online: Drei Bausteine greifen ineinander."
+      ],
+      "table": {
+        "caption": "Domain vs. Hosting vs. Website im Vergleich",
+        "headers": [
+          "Komponente",
+          "Aufgabe",
+          "Haus-Analogie",
+          "Beispiele"
+        ],
+        "rows": [
+          [
+            "**Domain**",
+            "Eindeutige Webadresse für den Browser.",
+            "Straße und Hausnummer",
+            "`domainname.web.id`, `kaffeewerk.de`"
+          ],
+          [
+            "**Hosting**",
+            "Dauerhaft erreichbarer Speicherplatz für Code, Bilder und Datenbanken.",
+            "Grundstück und Gebäude",
+            "Cloud Hosting, VPS, Cloudflare Pages"
+          ],
+          [
+            "**Website**",
+            "Sichtbare Seiten, Design, Texte und Shop-Angebote.",
+            "Möbel und Einrichtung",
+            "WordPress-Site, Online-Shop, Portfolio"
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "domain-trends-2026",
+      "heading": "7. Domain-Name-Trends 2026: 8 Entwicklungen für neue Website-Betreiber",
+      "paragraphs": [
+        "Wer 2026 eine Domain auswählt, achtet stärker denn je auf Markenwirkung, Datenschutz und Sicherheit. Diese 8 Trends prägen den Markt:"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Starke Position nationaler ccTLDs (.de, .at, .ch, .id) neben .com",
+          "paragraphs": [
+            "Regionale Unternehmen setzen bevorzugt auf vertraute Länderendungen, da kurze Namen hier noch häufiger frei sind und heimische Kunden direkt Vertrauen fassen."
+          ]
+        },
+        {
+          "heading": "2. Brandable Domains schlagen starre Exact-Match-Keywords",
+          "paragraphs": [
+            "Kurze, eigenständige Markennamen setzen sich gegen überladene Keyword-Konstrukte wie `guenstige-schuhe-online-kaufen.de` durch — sie wirken seriöser und bleiben langfristig flexibel."
+          ]
+        },
+        {
+          "heading": "3. Transparente moderne Registrare gewinnen weiter Anteile",
+          "paragraphs": [
+            "Nach dem Aus von Google Domains wechseln viele Nutzer zu Registraren mit fairen Verlängerungspreisen und starker Sicherheit wie Cloudflare Registrar, Porkbun, Namecheap, Spaceship oder spezialisierten DENIC-Partnern."
+          ]
+        },
+        {
+          "heading": "4. WHOIS/RDAP-Datenschutz als selbstverständlicher Standard",
+          "paragraphs": [
+            "Die datenschutzkonforme Abschirmung privater Kontaktdaten vor Spam und automatisiertem Auslesen gehört bei seriösen Anbietern heute kostenlos zum Basisumfang."
+          ]
+        },
+        {
+          "heading": "5. Muster-Generatoren und KI beschleunigen die Namensfindung",
+          "paragraphs": [
+            "Da klassische Einzelwörter meist vergeben sind, nutzen Einsteiger clevere Kombinationswerkzeuge wie **[domainname.web.id](https://domainname.web.id)**, um in Sekunden aussprechbare, verfügbare Varianten zu entdecken."
+          ]
+        },
+        {
+          "heading": "6. Kurze und etablierte Domains bleiben gefragte digitale Assets",
+          "paragraphs": [
+            "Knappe Namen besitzen weiterhin hohen Wiedererkennungs- und Marktwert. Bei gebrauchten Domains sollten vor dem Kauf unbedingt das Archiv (Wayback Machine) und das Backlink-Profil geprüft werden."
+          ]
+        },
+        {
+          "heading": "7. DNS-Sicherheit und Kontoschutz werden Pflichtprogramm",
+          "paragraphs": [
+            "Zwei-Faktor-Authentifizierung (2FA/Passkeys), Transfersperren (`ClientTransferProhibited`), mehrjährige Laufzeiten und **DNSSEC** schützen zuverlässig vor Domain-Übernahmen."
+          ]
+        },
+        {
+          "heading": "8. Breite Akzeptanz thematischer neuer gTLDs",
+          "paragraphs": [
+            "Endungen wie `.shop`, `.store`, `.app`, `.dev`, `.ai` und `.online` werden im Alltag selbstverständlich akzeptiert, wenn sie sauber zu Marke und Thema passen."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Fazit zu den Domain-Trends 2026",
+        "body": "Erfolgreiche Domainwahl 2026 verbindet einen **kurzen, markenstarken Namen**, die passende Endung, aktiven 2FA- und Datenschutz sowie eine direkte Verfügbarkeitsprüfung über [domainname.web.id](https://domainname.web.id)."
+      }
+    },
+    {
+      "anchor": "gute-vs-schlechte-beispiele",
+      "heading": "8. Gute vs. schlechte Domain-Beispiele & 4 Schritte zur ersten Domain",
+      "paragraphs": [
+        "Prüfen Sie Ihre Favoriten vor dem Kauf anhand klarer Kriterien."
+      ],
+      "subsections": [
+        {
+          "heading": "8.1 Woran Sie starke und schwache Domain-Namen erkennen",
+          "paragraphs": [
+            "**Gute Domains** bleiben kurz (6 bis 14 Zeichen vor dem Punkt), sind nach einmaligem Hören richtig buchstabierbar und verzichten auf überflüssige Ziffern oder Bindestriche — wie `domainname.web.id`, `kaffeewerk.de` oder `lernstudio.ch`.",
+            "**Schwache Domains** wirken durch Ketten von Bindestrichen, Zahlen-Ersatzschreibweisen oder Keyword-Füllung schnell unseriös — wie `bester-schuh-discount-online-2024.de`."
+          ]
+        },
+        {
+          "heading": "8.2 In 4 Schritten zum eigenen Namen auf domainname.web.id",
+          "paragraphs": [
+            "So gelangen Sie strukturiert zu Ihrer Wunschadresse:"
+          ],
+          "bullets": [
+            "**Schritt 1 — 1 bis 2 Kernbegriffe festlegen**: Notieren Sie Ihr Thema oder Fachgebiet (z. B. `kaffee`, `werk`, `studio`, `fokus`).",
+            "**Schritt 2 — Muster auf domainname.web.id testen**: Geben Sie Ihre Begriffe bei [domainname.web.id](https://domainname.web.id) ein und kombinieren Sie Präfixe, Suffixe oder Wortverschmelzungen.",
+            "**Schritt 3 — Kürzeste Radio-Test-Sieger filtern**: Sortieren Sie nach Zeichenlänge, sprechen Sie Kandidaten laut aus und prüfen Sie die Live-Verfügbarkeit.",
+            "**Schritt 4 — Markenrechte klären & sicher registrieren**: Prüfen Sie das Markenregister (DPMA, EUIPO, IGE), registrieren Sie die Domain und aktivieren Sie sofort 2FA."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "fazit",
+      "heading": "9. Fazit: Starten Sie jetzt mit Ihrer eigenen Webadresse",
+      "paragraphs": [
+        "Ein Domain-Name bildet das stabile Fundament Ihrer Online-Präsenz: Er ersetzt unhandliche IP-Nummern, schafft Vertrauen per E-Mail, erleichtert Weiterempfehlungen und sammelt nachhaltig SEO-Wert.",
+        "Denken Sie an die Kernregeln: Domain, Hosting und Website erfüllen getrennte Aufgaben; 2026 schlagen kurze, markenstarke Namen überladene Keyword-Phrasen; und Datenschutz plus 2FA gehören von Anfang an dazu.",
+        "Bereit für Ihre erste Wunschadresse? Finden Sie Ideen und prüfen Sie die Verfügbarkeit kostenlos auf **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    }
+  ],
+  "methodologyNote": "Dieser Leitfaden basiert auf dem DNS-Standard RFC 1035, Echtzeit-Prüfungen per RDAP und DNS-over-HTTPS (DoH) sowie aktuellen On-Page-SEO- und Sicherheitsstandards 2026. Endgültige Verfügbarkeit und Markenrechte sollten vor dem Kauf stets bestätigt werden.",
+  "faqs": [
+    {
+      "q": "Kauft man eine Domain einmalig für immer?",
+      "a": "Nein. Domains werden für verlängerbare Laufzeiten von 1 bis 10 Jahren registriert. Solange Sie rechtzeitig verlängern, behalten Sie die volle Kontrolle."
+    },
+    {
+      "q": "Ist .com oder eine lokale Endung wie .de besser?",
+      "a": "Für den DACH-Raum genießen .de, .at und .ch höchstes lokales Vertrauen und starke regionale Relevanz; .com empfiehlt sich besonders bei internationaler Ausrichtung."
+    },
+    {
+      "q": "Müssen Domain und Hosting beim selben Anbieter liegen?",
+      "a": "Nein. Sie können die Domain getrennt bei einem günstigen, sicheren Registrar verwalten und per DNS auf jeden gewünschten Hosting-Server verweisen."
+    },
+    {
+      "q": "Wie lang sollte ein Domain-Name idealerweise sein?",
+      "a": "6 bis 14 Zeichen vor der Endung ohne Ziffern oder doppelte Bindestriche gelten als optimal für Merkbarkeit und mobile Eingabe."
+    },
+    {
+      "q": "Was tun, wenn meine Wunsch-.com-Domain bereits vergeben ist?",
+      "a": "Fügen Sie keine willkürlichen Zahlen an. Nutzen Sie domainname.web.id für kurze brandable Variationen oder weichen Sie auf .de, .ch, .co oder passende neue Endungen aus."
+    }
+  ]
+}

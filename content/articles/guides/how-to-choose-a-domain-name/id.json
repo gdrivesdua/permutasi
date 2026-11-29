@@ -1,0 +1,269 @@
+{
+  "id": "how-to-choose-a-domain-name",
+  "lang": "id",
+  "readingTimeMinutes": 12,
+  "breadcrumbLabel": "Cara Memilih Nama Domain",
+  "keyTakeaways": [
+    "Nama domain yang kuat memadukan keringkasan di bawah 14 karakter, pelafalan mulus (lolos Radio Test), serta ruang tumbuh agar bisnis tidak terjebak satu produk sempit.",
+    "Hindari angka, tanda hubung beruntun, serta ejaan alay yang memaksa pengunjung mengetik ulang; pastikan selalu patuh standar RFC 1035 dan bebas sengketa merek di PDKI DJKI.",
+    "Bila ekstensi .com pendek sudah diambil, gunakan strategi kombinasi berbasis pola (Action Prefix, Niche Suffix, Vowel Drop, atau Brand Metaphor) di domainname.web.id daripada memaksakan nama panjang berulang.",
+    "Sebelum checkout di registrar, jalankan checklist wajib: cek riwayat Wayback Machine, profil backlink spam, ketersediaan handle media sosial, serta kecocokan ekstensi .id atau .com dengan target pasar."
+  ],
+  "sections": [
+    {
+      "anchor": "mengapa-nama-domain-krusial",
+      "heading": "1. Mengapa Memilih Nama Domain yang Tepat Sangat Krusial?",
+      "paragraphs": [
+        "Bagi pemilik website pemula—mulai dari mahasiswa yang menyiapkan portofolio karier, freelancer yang membangun laman jasa, hingga pelaku UMKM yang merambah pasar digital—memilih nama domain sering terasa seperti tugas sepele di tahap awal. Padahal, alamat inilah yang pertama kali dilihat calon pelanggan di hasil pencarian Google, kartu nama, bio Instagram, maupun tautan WhatsApp sebelum mereka sempat membaca satu kalimat pun tentang produk Anda.",
+        "Di tahun 2027, persaingan atensi digital semakin padat sementara batas kepercayaan pengguna semakin ketat. Nama domain yang bersih seperti `kopisenja.id` atau `kirimcepat.com` langsung membangun persepsi profesional dalam hitungan detik. Sebaliknya, alamat yang panjang, penuh tanda hubung, atau terdengar membingungkan membuat calon pembeli ragu untuk mengklik, bahkan berisiko mengira situs Anda kurang kredibel.",
+        "Lebih jauh lagi, biaya mengganti nama domain setelah bisnis berjalan jauh lebih mahal daripada meluangkan waktu satu jam ekstra di awal. Rebranding alamat web menuntut migrasi pengalihan `301`, pembaruan ribuan tautan media sosial, penyesuaian ulang identitas email bisnis, serta masa penyesuaian peringkat di mesin pencari. Sebelum melangkah ke teknis pemilihan, jika Anda masih ingin menyegarkan pemahaman dasar tentang DNS dan anatomi alamat web, Anda dapat membaca panduan fondasi kami di [Apa Itu Domain Name?](/id/guides/apa-itu-domain-name/)."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Dampak Langsung ke Branding & Pencarian 2027",
+        "body": "Google memang menilai kualitas konten dan otoritas halaman jauh lebih besar daripada sekadar kata kunci di URL. Namun, nama domain yang pendek, mudah diingat, dan memicu klik (*Click-Through Rate* tinggi) secara tidak langsung memperkuat sinyal merek (*branded search*) yang sangat disukai mesin pencari modern."
+      }
+    },
+    {
+      "anchor": "10-kriteria-nama-domain-bagus",
+      "heading": "2. 10 Kriteria Nama Domain yang Bagus, Brandable, dan SEO-Friendly",
+      "paragraphs": [
+        "Agar tidak sekadar menebak berdasarkan selera sesaat, gunakan sepuluh kriteria objektif berikut sebagai penyaring utama setiap kandidat domain yang Anda pertimbangkan."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Pendek, Padat, dan Mudah Diingat",
+          "paragraphs": [
+            "Otak manusia memproses kata singkat jauh lebih cepat dibandingkan frasa panjang. Idealnya, bagian nama utama atau *Second-Level Domain* (SLD) berada di rentang **6 hingga 14 karakter** dan terdiri dari satu hingga dua kata saja. Semakin sedikit huruf yang harus diketik, semakin kecil peluang typo saat audiens mengetik alamat Anda di layar ponsel."
+          ]
+        },
+        {
+          "heading": "2.2 Mudah Dieja & Lolos \"Radio Test\"",
+          "paragraphs": [
+            "Bayangkan Anda menyebutkan alamat website Anda sekali saja di tengah wawancara podcast, siaran radio, atau obrolan telepon tanpa mengirim pesan teks. Apakah lawan bicara dapat langsung mengetiknya dengan benar pada percobaan pertama? Jika Anda harus mengeja per huruf karena ejaan yang rumit, huruf ganda yang ambigu, atau singkatan tak lazim, kandidat tersebut gagal melewati *Radio Test*. Nama seperti `batiknusa.id` jauh lebih mudah ditangkap telinga ketimbang `bhatieknoesaa.id`."
+          ]
+        },
+        {
+          "heading": "2.3 Relevan dengan Bisnis atau Brand Tanpa Membatasi Ekspansi",
+          "paragraphs": [
+            "Domain yang bagus memberi petunjuk halus tentang nilai atau suasana bisnis Anda tanpa mengunci masa depan produk. Jika hari ini Anda menjual sepatu kulit lokal lalu memilih nama `sepatukulitpriabandung.com`, bisnis Anda akan terasa canggung saat dua tahun kemudian mulai menjual tas kerja atau aksesori kulit wanita. Memilih nama yang lebih luas namun tetap relevan seperti `rekankarya.com` atau `taniakarsa.id` memberi ruang tumbuh yang jauh lebih sehat."
+          ]
+        },
+        {
+          "heading": "2.4 Hindari Angka dan Tanda Hubung Berlebihan (Kepatuhan RFC 1035)",
+          "paragraphs": [
+            "Secara teknis DNS berdasarkan standar [kepatuhan RFC 1035](/id/guides/rfc-1035-domain-compliance/), domain memang boleh memuat angka `0-9` dan tanda hubung `-` di tengah label. Namun untuk kebutuhan branding dan kepercayaan pengguna, angka dan strip sebaiknya dihindari kecuali benar-benar bagian tak terpisahkan dari identitas merek. Ketika Anda menyebut \"lima\" secara lisan, pendengar bingung apakah harus menulis angka `5` atau kata `lima`. Tanda hubung berlapis juga kerap diasosiasikan dengan situs spam berumur pendek dan sering membuat pengunjung salah masuk ke situs milik kompetitor tanpa strip."
+          ]
+        },
+        {
+          "heading": "2.5 Tersedia di .com atau Ekstensi Utama yang Tepat Konteks",
+          "paragraphs": [
+            "Untuk target audiens global atau komersial lintas negara, `.com` masih menjadi standar emas yang paling akrab di ingatan mayoritas pengguna internet. Namun jika fokus bisnis Anda berada di pasar Indonesia, ekstensi lokal seperti `.id`, `.co.id` (untuk badan usaha resmi), atau `.web.id` dan `.my.id` (ramah UMKM serta kreator pemula) justru memberi sinyal kedekatan geografis yang kuat. Untuk perusahaan teknologi, aplikasi SaaS, atau produk kecerdasan buatan, ekstensi modern seperti `.io`, `.ai`, maupun `.co` juga diterima luas oleh audiens teknis."
+          ]
+        },
+        {
+          "heading": "2.6 Brandable dan Punya Karakter Pembeda",
+          "paragraphs": [
+            "Nama deskriptif murni seperti `jualkuekeringmurah.com` terdengar seperti iklan baris biasa dan mudah tertukar dengan puluhan kompetitor lain. Sebaliknya, nama yang *brandable* seperti `sajiansedap.id` atau `pintarpajak.id` terasa seperti entitas tepercaya yang punya kepribadian sendiri. Di hasil pencarian Google, pencari jauh lebih terdorong mengklik merek yang unik dan profesional dibandingkan string kata kunci generik yang terasa kaku."
+          ]
+        },
+        {
+          "heading": "2.7 Bebas dari Merek Dagang Orang Lain (Legal Safety)",
+          "paragraphs": [
+            "Tersedia di panel registrar bukan berarti aman secara hukum. Sebelum membayar tagihan tahunan, periksa apakah nama yang Anda pilih melanggar merek terdaftar di **Pangkalan Data Kekayaan Intelektual (PDKI) DJKI** maupun basis data merek global. Menggunakan nama yang menyerupai merek terkenal dapat memicu gugatan hukum, sengketa pengambilalihan domain melalui kebijakan PANDI atau UDRP, hingga hilangnya seluruh upaya SEO yang sudah Anda bangun bertahun-tahun."
+          ]
+        },
+        {
+          "heading": "2.8 Lancar Diucapkan Secara Fonetik (Vokal & Konsonan Seimbang)",
+          "paragraphs": [
+            "Kombinasi huruf yang terlalu berat konsonannya membuat lidah tersandung saat nama diucapkan cepat. Dalam bahasa Indonesia maupun Inggris, kata dengan pergantian vokal dan konsonan yang alami—rasio vokal sekitar 35% sampai 50%—terasa ringan di telinga dan lebih cepat melekat di ingatan jangka panjang. Hindari tabrakan konsonan canggung di sambungan dua kata, misalnya akhir huruf `k` bertemu `g` atau gugus `xqz` tanpa alasan kuat."
+          ]
+        },
+        {
+          "heading": "2.9 Bersih Secara Visual & Aman dari Ambiguitas Makna",
+          "paragraphs": [
+            "Saat dua kata digabungkan tanpa spasi di URL, huruf di perbatasan kadang membentuk kata baru yang tidak sengaja terdengar negatif, memalukan, atau membingungkan mata pembaca. Selalu tulis calon domain Anda dalam huruf kecil semua (`contohdomain.com`) dan huruf kapital campuran (`ContohDomain.com`), lalu baca ulang dari kiri ke kanan maupun per suku kata untuk memastikan tidak ada arti ganda yang merusak citra merek."
+          ]
+        },
+        {
+          "heading": "2.10 Punya Rekam Jejak Bersih (Bebas Riwayat Spam)",
+          "paragraphs": [
+            "Banyak domain yang terlihat \"baru tersedia\" hari ini sebenarnya pernah didaftarkan oleh pemilik sebelumnya lalu dibiarkan kedaluwarsa. Jika domain tersebut dulunya dipakai untuk jaringan spam atau pengalihan bermasalah, Google bisa saja masih menyimpan sinyal negatif pada reputasinya. Mengaudit sejarah domain sebelum membeli menyelamatkan website baru Anda dari penalti tersembunyi."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "strategi-brainstorming-nama-domain",
+      "heading": "3. Strategi Brainstorming Nama Domain yang Terbukti Efektif",
+      "paragraphs": [
+        "Menemukan `.com` atau `.id` pendek yang masih kosong tidak lagi bisa mengandalkan satu kata kamus tunggal karena hampir semuanya sudah terdaftar sejak bertahun-tahun lalu. Kuncinya adalah memakai metode kombinasi yang terstruktur."
+      ],
+      "subsections": [
+        {
+          "heading": "3.1 Teknik Keyword + Brand (Modifier, Prefix & Suffix)",
+          "paragraphs": [
+            "Daripada memaksa kata kunci tunggal yang sudah penuh, padukan kata inti industri Anda dengan satu kata penguat merek. Anda bisa memakai kata kerja aksi di depan (seperti `buka`, `cari`, `pilih` -> `bukakios.id`, `carikursus.id`), menambahkan akhiran niche di belakang (`rotikita.com`, `danahub.io`), atau memadukan dua kata berpasangan (*Modifier Pair*) seperti `lancarbayar.id` dan `warungsegar.id`. Pendekatan ini tetap membawa sinyal relevansi topik bagi pembaca sekaligus memberi ruang unik untuk identitas merek Anda."
+          ]
+        },
+        {
+          "heading": "3.2 Memanfaatkan Generator Berbasis Pola & Strategi Penamaan",
+          "paragraphs": [
+            "Membuka daftar ide secara manual di kertas sering berhenti di sepuluh kombinasi pertama yang rata-rata sudah dimiliki orang lain. Anda bisa mempercepat riset menggunakan [Domain Name Generator](https://domainname.web.id) yang dirancang khusus dengan tiga kelompok pola penamaan terukur dan langsung memeriksa ketersediaan domain secara real-time:"
+          ],
+          "bullets": [
+            {
+              "label": "Pronounceable Styles",
+              "text": "Cocok untuk membangun nama merek baru yang ringan diucapkan melalui pola [Smooth Ending](/id/guide/any-cv/), [Short & Catchy](/id/guide/cv-cv/), maupun [Vowel Bridge](/id/guide/swap-vowel/) yang menghasilkan ide seperti `rotika`, `kayuno`, `danari`, atau `pesanora`."
+            },
+            {
+              "label": ".COM Availability Strategies",
+              "text": "Dirancang khusus untuk menembus kelangkaan `.com` lewat [Action Prefix](/id/guide/action-prefix/), [Niche Suffix](/id/guide/niche-suffix/), [Double-Letter Twist](/id/guide/double-twist/) (`koppi.com`), [Portmanteau/Blend](/id/guide/portmanteau-blend/) (`segarin.com`), [Modifier Pair](/id/guide/modifier-pair/) (`belanjacepat.com`), hingga [Vowel Drop](/id/guide/vowel-drop/) (`krmpaket.com`)."
+            },
+            {
+              "label": "Brand & Coinage Strategies",
+              "text": "Mengolah kata dasar menjadi merek bernuansa modern dan premium memakai [Compound Suffixes](/id/guide/compound-suffix/) (`bayarify.io`, `kasirflow.com`), [Latin/Greek Roots](/id/guide/latin-greek-roots/) (`nisvara.com`, `danais.id`), [Alliteration](/id/guide/alliteration-match/) (`sedapsaji.id`), serta [Brand Metaphor](/id/guide/brand-metaphor/) (`mercusuar.id`, `kompasbisnis.id`)."
+            }
+          ]
+        },
+        {
+          "heading": "3.3 Cek Ketersediaan Media Sosial, Handle & Legalitas Merek",
+          "paragraphs": [
+            "Setelah mengantongi dua sampai tiga kandidat domain terkuat yang lolos cek ketersediaan RDAP dan DNS, jangan langsung berhenti. Periksa konsistensi username (`@namabrand`) di Instagram, TikTok, YouTube, X, dan LinkedIn. Pemilik website yang cerdas menjaga keseragaman nama di seluruh kanal agar pelanggan yang menemukan konten video Anda dapat langsung mengetik alamat website yang sama tanpa ragu. Lengkapi langkah ini dengan pengecekan di basis data merek dagang PDKI DJKI agar tidak ada konflik hukum di kemudian hari."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Validasi Teknis Otomatis di Generator",
+        "body": "Setiap kandidat yang muncul di [domainname.web.id](https://domainname.web.id) otomatis melewati filter karakter standar RFC 1035, batas panjang karakter, serta penyortiran dari jumlah huruf terpendek terlebih dahulu agar Anda langsung melihat opsi paling ringkas."
+      }
+    },
+    {
+      "anchor": "contoh-domain-bagus-vs-buruk",
+      "heading": "4. Contoh Nama Domain Bagus vs Buruk (Studi Kasus Nyata)",
+      "paragraphs": [
+        "Untuk melihat bagaimana sepuluh kriteria di atas bekerja di dunia nyata, perhatikan perbandingan konkret beberapa skenario bisnis pemula di pasar Indonesia pada tabel berikut."
+      ],
+      "table": {
+        "caption": "Perbandingan Contoh Nama Domain yang Kuat vs Lemah Berdasarkan Kriteria Branding & SEO",
+        "headers": ["Kategori Bisnis", "Contoh Domain Bagus", "Contoh Domain Buruk", "Alasan Utama Pembeda"],
+        "rows": [
+          ["Kedai Kopi & Roastery", "`kopisenja.id` / `koppi.com`", "`kopi-enak-murah-2027.com`", "Ringkas, lolos *Radio Test*, dan terasa seperti merek kafe autentik—bukan iklan spam bertanda hubung dan tahun."],
+          ["Jasa Pengiriman & Logistik", "`kirimcepat.com` / `ruteaman.id`", "`krm-paket-no1-jkt88.net`", "Versi bagus mudah dieja klien korporat dan UMKM, sedangkan versi buruk membingungkan angka dan singkatan."],
+          ["Aplikasi Keuangan UMKM", "`kasirflow.io` / `pintarpajak.id`", "`aplikasi-pembukuan-gratis-anda.org`", "Nama pendek mudah dipakai sebagai ikon aplikasi serta alamat email profesional (`halo@kasirflow.io`)."],
+          ["Katering & Kuliner Rumahan", "`sajiansedap.id` / `warungsegar.my.id`", "`katering-enak-no1-jakarta.com`", "Terlihat hangat, terpercaya, dan tidak membatasi bisnis jika kelak membuka cabang di luar satu kota."],
+          ["Platform Edukasi & Kursus", "`ruangajar.id` / `carikursus.com`", "`xqzstore88.net`", "Menggambarkan inti layanan secara manusiawi, sedangkan string huruf acak berangka sulit diingat maupun dipercaya."]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Perhatikan bahwa seluruh contoh bagus di atas berada di bawah 14 karakter pada bagian nama utamanya, bebas dari tanda hubung, dan tetap relevan bahkan jika skala bisnis berkembang berkali lipat dalam lima tahun ke depan."
+      ]
+    },
+    {
+      "anchor": "checklist-final-sebelum-membeli",
+      "heading": "5. Checklist Final Sebelum Membeli Domain",
+      "paragraphs": [
+        "Jangan terburu-buru menekan tombol bayar sebelum seluruh daftar periksa akhir ini tercentang hijau:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Panjang SLD & Keringkasan",
+          "text": "Apakah nama utama berada di kisaran 5–14 karakter, bebas kata berulang, dan cepat diketik di keyboard ponsel?"
+        },
+        {
+          "label": "2. Uji Pelafalan & Ejaan (Radio Test)",
+          "text": "Coba ucapkan ke tiga teman lewat voice note dan minta mereka menuliskannya kembali tanpa melihat layar."
+        },
+        {
+          "label": "3. Kepatuhan RFC 1035 & Kebersihan Karakter",
+          "text": "Pastikan hanya memakai huruf kecil `a-z`, tanpa angka ambigu, dan tanpa tanda hubung ganda atau di posisi tepi."
+        },
+        {
+          "label": "4. Kesesuaian TLD (.com vs .id / .my.id / .io)",
+          "text": "Pastikan ekstensi cocok dengan target audiens dan anggaran perpanjangan tahunan (bukan hanya harga promo tahun pertama)."
+        },
+        {
+          "label": "5. Cek Legalitas Merek Dagang",
+          "text": "Telusuri nama kandidat di portal PDKI DJKI dan pencarian Google untuk memastikan tidak bertabrakan dengan merek aktif di kelas usaha yang sama."
+        },
+        {
+          "label": "6. Audit Riwayat Domain di Wayback Machine",
+          "text": "Buka arsip web (`web.archive.org`) dan cek apakah domain pernah dipakai untuk konten terlarang, judi, atau spam tautan otomatis."
+        },
+        {
+          "label": "7. Ketersediaan Handle Media Sosial & Email",
+          "text": "Pastikan username media sosial seragam tersedia dan pikirkan bagaimana bentuk alamat email bisnisnya (mis. `tim@rekankarya.com`)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Waspada Biaya Perpanjangan & Privasi WHOIS/RDAP",
+        "body": "Registrar sering menawarkan harga promo tahun pertama yang sangat murah, lalu mengenakan tarif perpanjangan normal jauh lebih tinggi di tahun kedua. Selalu cek tarif perpanjangan reguler dan pastikan fitur perlindungan privasi kontak WHOIS/RDAP sudah aktif secara gratis."
+      }
+    },
+    {
+      "anchor": "kesalahan-umum-memilih-domain",
+      "heading": "6. Kesalahan Umum Saat Memilih Domain (dan Cara Menghindarinya)",
+      "paragraphs": [
+        "Mempelajari jebakan yang paling sering dialami pemilik website pemula akan menghindarkan Anda dari penyesalan mahal di kemudian hari:"
+      ],
+      "bullets": [
+        {
+          "label": "Mengejar Exact Match Domain (EMD) Berlebihan",
+          "text": "Mengisi URL dengan rentetan kata kunci seperti `jualsepatuolahragamurahsurabaya.com` tidak lagi memberikan dorongan peringkat ajaib di algoritma 2027, justru menurunkan kepercayaan pengguna dan terlihat seperti spam."
+        },
+        {
+          "label": "Memakai Ejaan Gaul atau Pengganti Huruf yang Memaksa",
+          "text": "Mengganti huruf `s` dengan `z`, menggandakan huruf secara acak (`gr8t-belanj4`), atau memakai kata bahasa Inggris yang ejaannya sering salah ketik oleh audiens lokal membuat sebagian trafik langsung bocor ke situs lain."
+        },
+        {
+          "label": "Memilih Ekstensi Murah Tahun Pertama yang Kurang Dipercaya",
+          "text": "Ekstensi promo murah memang menggoda di awal, tetapi jika audiens Anda lebih akrab dengan `.com`, `.id`, atau `.web.id`, biaya tambahan untuk ekstensi utama yang kredibel hampir selalu sepadan dalam jangka panjang."
+        },
+        {
+          "label": "Membeli Domain Menggunakan Nama Pihak Ketiga / Agensi",
+          "text": "Pastikan akun registrar dan email pendaftar berada di bawah kendali penuh Anda pribadi atau perusahaan Anda sendiri, bukan dipegang seluruhnya oleh vendor lepas."
+        },
+        {
+          "label": "Lupa Mengecek Makna Ganda Saat Kata Digabung",
+          "text": "Selalu baca gabungan kata tanpa spasi dengan teliti agar tidak menimbulkan salah tafsir yang memalukan saat dicetak di materi promosi atau tampil di halaman hasil pencarian."
+        },
+        {
+          "label": "Menggunakan Nama Kota atau Produk Tunggal Terlalu Kaku",
+          "text": "Jika ada peluang bisnis berkembang ke kota lain atau menambah lini layanan baru, hindari mengunci nama geografis sempit sejak hari pertama kecuali memang bisnis layanan lokal murni."
+        }
+      ]
+    },
+    {
+      "anchor": "kesimpulan-dan-langkah-berikutnya",
+      "heading": "7. Kesimpulan & Langkah Praktis Berikutnya",
+      "paragraphs": [
+        "Nama domain yang bagus di tahun 2027 bukanlah alamat yang paling penuh dijejali kata kunci pencarian, melainkan nama yang **singkat, mudah dilafalkan, lolos Radio Test, aman secara merek dagang, relevan dengan visi jangka panjang, dan bersih secara teknis**.",
+        "Daripada menghabiskan berhari-hari menebak secara manual, mulailah dengan menuliskan dua atau tiga kata kunci utama bisnis Anda, lalu eksplorasi variasi pola *Pronounceable Styles*, *.COM Availability Strategies*, hingga *Brand & Coinage Strategies* langsung di **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)**. Dalam hitungan detik, Anda bisa membandingkan puluhan kombinasi ringkas, memeriksa status ketersediaannya secara langsung lewat RDAP dan DNS, serta mengunci alamat digital terbaik sebelum didahului orang lain."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Berapa panjang ideal nama domain yang bagus untuk branding dan SEO?",
+      "a": "Panjang paling ideal untuk bagian nama utama (SLD) berada di kisaran 6 hingga 14 karakter (1–2 kata singkat). Nama yang pendek lebih mudah diingat, lebih jarang salah ketik di ponsel, dan lebih nyaman dicetak di logo maupun bio media sosial."
+    },
+    {
+      "q": "Apakah nama domain yang mengandung kata kunci masih memengaruhi peringkat SEO di 2027?",
+      "a": "Relevansi kata kunci di URL hanya memberi sinyal konteks ringan. Google jauh lebih memprioritaskan kualitas konten, otoritas topik, pengalaman pengguna, dan pencarian nama merek (branded search). Memakai nama brandable yang natural jauh lebih aman dan kuat daripada menumpuk kata kunci Exact Match Domain."
+    },
+    {
+      "q": "Lebih bagus pilih ekstensi .com atau .id untuk bisnis di Indonesia?",
+      "a": "Pilih .id (atau .co.id/.web.id/.my.id sesuai skala bisnis) jika target audiens utama Anda berada di Indonesia karena memberi sinyal kepercayaan lokal yang kuat. Pilih .com jika Anda membidik pasar global, atau amankan keduanya lalu arahkan salah satunya via redirect 301 agar merek Anda terlindungi penuh."
+    },
+    {
+      "q": "Apakah tanda hubung (-) di nama domain buruk untuk SEO?",
+      "a": "Secara teknis DNS (RFC 1035) tanda hubung tunggal di tengah label tetap valid dan tidak otomatis dihukum mesin pencari. Namun dari sisi branding dan pengalaman pengguna, tanda hubung membuat alamat sulit disampaikan secara lisan, mudah salah ketik, dan kerap terkesan kurang profesional dibanding domain bersih tanpa strip."
+    },
+    {
+      "q": "Bagaimana cara cepat mencari ide nama domain .com atau .id yang masih tersedia?",
+      "a": "Gunakan alat generator berbasis pola seperti domainname.web.id. Masukkan kata kunci bisnis Anda lalu aktifkan strategi Action Prefix, Niche Suffix, Vowel Drop, Smooth Ending, atau Brand Metaphor untuk menghasilkan puluhan kombinasi pendek yang langsung teruji validitas RFC 1035 dan status ketersediaannya."
+    }
+  ]
+}

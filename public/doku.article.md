@@ -286,6 +286,8 @@ Agar artikel pillar, riset data D1, kurasi, dan alat interaktif terkelola rapi t
 │   │   ├── hubs.json                             # Copywriting judul, deskripsi, & SEO per bahasa untuk hub /guides/, /research/, /tools/
 │   │   ├── data/                                 # (Opsional) Arsip snapshot JSON hasil query agregat D1
 │   │   ├── guides/
+│   │   │   ├── how-to-choose-a-domain-name/      # Pillar cara memilih domain & branding 2027 (8 bahasa; id memakai slug Inggris how-to-choose-a-domain-name)
+│   │   │   ├── what-is-a-domain-name/            # Pillar edukasi pemula & Tren 2026 (8 bahasa, slugByLang.id: apa-itu-domain-name)
 │   │   │   ├── 40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi/ # Terbit (id, slugByLang)
 │   │   │   ├── rfc-1035-domain-compliance/       # Pillar terbit (8 bahasa)
 │   │   │   ├── no-tracking-privacy-architecture/ # Pillar terbit (8 bahasa)
@@ -605,7 +607,7 @@ Sebelum hasil build `dist/` di-push ke Cloudflare Pages, `validateArticleManifes
 
 ## Status Implementasi Saat Ini
 1. **Struktur Konten & Template HTML**:
-   - `content/articles/manifest.json` aktif mengelola **4 artikel terbit** di `content/articles/guides/`: 3 artikel pillar E-E-A-T dalam 8 bahasa (`rfc-1035-domain-compliance`, `no-tracking-privacy-architecture`, `offline-browser-domain-generator`) dan 1 studi data/kurasi toko online bahasa Indonesia dengan `slugByLang.id` (`40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi`).
+   - `content/articles/manifest.json` aktif mengelola **6 artikel terbit** di `content/articles/guides/`: 2 artikel pillar edukasi pemula dalam 8 bahasa (`how-to-choose-a-domain-name` untuk panduan memilih domain 2027 dengan slug Inggris pada `id`/`en`/`ru`/`ja` dan slug ASCII lokal untuk `es`/`pt`/`fr`/`de`, serta `what-is-a-domain-name` dengan `slugByLang.id` `/id/guides/apa-itu-domain-name/`), 3 artikel pillar teknis E-E-A-T dalam 8 bahasa (`rfc-1035-domain-compliance`, `no-tracking-privacy-architecture`, `offline-browser-domain-generator`), dan 1 studi data/kurasi toko online bahasa Indonesia dengan `slugByLang.id` (`40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi`).
    - `content/articles/hubs.json` berisi copywriting lokal 8 bahasa (`en`, `id`, `es`, `pt`, `fr`, `de`, `ru`, `ja`) untuk halaman hub `/guides/` (label nav **Articles**/**Artikel**), `/research/`, dan `/tools/`.
     - Template (`templates/article.html`, `templates/article-hub.html`, `templates/guide.html`, `templates/guide-preset.html`, `templates/faq.html`) mendukung `<head>` SEO lengkap (`canonical` trailing slash untuk artikel/hub/guide/preset, `hreflang`, Open Graph), JSON-LD `@graph`, bar metadata E-E-A-T, Key Takeaways, TOC otomatis, tabel/callout/kode, catatan metodologi, Hub-and-Spoke Related Articles, kontrol font pembaca `A− / A+` terpadu (`85%–130%`), menu hamburger mobile terstruktur 3 grup (`#mobileMenuBtn` + `#mobilePageDrawer` dengan `Escape` & backdrop dismiss), serta penempatan slot AdSense kondisional (`assets/adsense-slots.js` + `assets/article-reader.js`).
 2. **Builder & Sitemap (`scripts/site-builder.mjs` & `scripts/build-static.mjs`)**:

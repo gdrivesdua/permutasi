@@ -1,0 +1,270 @@
+{
+  "id": "how-to-choose-a-domain-name",
+  "lang": "fr",
+  "readingTimeMinutes": 12,
+  "breadcrumbLabel": "Choisir un Nom de Domaine",
+  "keyTakeaways": [
+    "Un nom de domaine efficace réunit brièveté (6 à 14 caractères), orthographe limpide dès la première écoute (Test Radio) et liberté d’évolution pour accompagner la croissance de votre offre.",
+    "Évitez les chiffres ambigus, les tirets superflus et les graphies fantaisistes ; vérifiez toujours la conformité technique RFC 1035 ainsi que l’antériorité de marque auprès de l’INPI et de l’EUIPO.",
+    "Lorsque le .com en un seul mot est déjà pris, les formules linguistiques de domainname.web.id — Action Prefix, Niche Suffix, Vowel Drop ou Brand Metaphor — révèlent des noms courts et disponibles.",
+    "Avant de valider l’achat, réalisez un audit complet : historique Wayback Machine, propreté du profil de liens, disponibilité des pseudos sociaux et tarif réel de renouvellement en .com, .fr, .be, .ch, .ca, .io ou .ai."
+  ],
+  "sections": [
+    {
+      "anchor": "pourquoi-le-domaine-compte",
+      "heading": "1. Pourquoi le choix du nom de domaine est-il déterminant ?",
+      "paragraphs": [
+        "Lorsqu’on lance son premier projet numérique — étudiant préparant son portfolio, indépendant lançant son activité de conseil, jeune entreprise ouvrant sa boutique en ligne ou créateur de contenu —, le choix de l’adresse web paraît souvent secondaire face au design du site. En réalité, votre nom de domaine constitue la toute première impression que vous laissez dans les résultats de Google, sur une carte de visite, dans une bio sociale ou dans une signature d’e-mail.",
+        "En 2027, l’attention des internautes se joue en une fraction de seconde et la vigilance envers les sites peu fiables reste élevée. Une adresse nette comme `voileclaire.fr` ou `ateliervif.com` inspire immédiatement confiance et sérieux professionnel. À l’inverse, une URL longue, chargée de tirets ou parsemée de chiffres sème le doute et freine le taux de clic organique.",
+        "Chaque campagne marketing, chaque prise de parole en podcast et chaque recommandation orale ramène tôt ou tard vers cette adresse unique. Si vous devez systématiquement épeler votre nom lettre par lettre, une partie de votre trafic direct s’évapore vers d’autres résultats avant même le chargement de votre page d’accueil.",
+        "Corriger une erreur de nommage plusieurs mois après le lancement coûte également bien plus cher que d’y consacrer une heure supplémentaire au départ. Changer de domaine impose des redirections `301` rigoureuses, la mise à jour de l’ensemble des profils et backlinks, le basculement des adresses e-mail et une phase de réindexation dans les moteurs de recherche. Si vous souhaitez d’abord revoir le rôle technique du DNS, consultez notre guide fondamental sur [Qu’est-ce qu’un nom de domaine](/fr/guides/what-is-a-domain-name/)."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Synergie entre image de marque et SEO en 2027",
+        "body": "Google évalue avant tout la pertinence réelle de vos contenus, l’autorité thématique et la satisfaction des visiteurs plutôt que l’accumulation de mots-clés dans l’URL. Un domaine court et mémorisable stimule toutefois le taux de clic (CTR) et les recherches directes sur votre marque, deux signaux précieux sur le long terme."
+      }
+    },
+    {
+      "anchor": "10-criteres-bon-domaine",
+      "heading": "2. 10 critères pour choisir un bon nom de domaine, brandable et optimisé SEO",
+      "paragraphs": [
+        "Plutôt que de trancher uniquement à l’instinct, passez chaque nom envisagé au crible de ces dix critères objectifs de branding et de performance numérique."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Court, percutant et facile à retenir",
+          "paragraphs": [
+            "Les noms concis réduisent la friction sur smartphone, à l’oral comme sur vos supports imprimés. Visez entre **6 et 14 caractères** pour le nom principal (*Second-Level Domain* ou SLD), en privilégiant un ou deux mots simples. Moins il y a de lettres à saisir, moins le visiteur risque de commettre une faute de frappe."
+          ]
+        },
+        {
+          "heading": "2.2 Facile à épeler et validé par le « Test Radio »",
+          "paragraphs": [
+            "Imaginez prononcer l’adresse de votre site une seule fois lors d’une interview radio, d’un podcast ou d’un échange téléphonique, sans envoyer de lien écrit. Votre interlocuteur parvient-il à la saisir sans faute dès le premier essai ? S’il faut préciser une orthographe inhabituelle ou une lettre muette, le nom échoue au *Test Radio*. Un nom clair comme `sourcebleue.fr` ou `quainord.com` passe ce test avec aisance."
+          ]
+        },
+        {
+          "heading": "2.3 Pertinent pour votre activité sans enfermer votre évolution",
+          "paragraphs": [
+            "Un bon domaine évoque votre univers ou votre promesse sans vous cantonner à un seul produit de départ. Si vous vendez aujourd’hui des carnets artisanaux et déposez `carnetsrecycleslyon.fr`, le nom deviendra vite étroit lorsque vous lancerez des stylos, des formations ou de la papeterie de bureau. Une appellation plus ouverte comme `plumenette.fr` ou `elancourt.com` soutient votre développement dans la durée."
+          ]
+        },
+        {
+          "heading": "2.4 Évitez les chiffres et l’excès de tirets (conformité RFC 1035)",
+          "paragraphs": [
+            "Comme l’explique notre documentation sur la [conformité RFC 1035](/fr/guides/rfc-1035-domain-compliance/), la syntaxe DNS autorise les chiffres `0–9` et les tirets internes `-`. Sur le plan commercial, ces deux éléments compliquent pourtant la mémorisation : à l’oral, un auditeur hésite entre le chiffre et le mot écrit en toutes lettres, tandis que les tirets multiples rappellent les sites opportunistes et font fuir une partie du trafic direct."
+          ]
+        },
+        {
+          "heading": "2.5 Disponible en .com ou sur l’extension principale adaptée",
+          "paragraphs": [
+            "Pour une ambition internationale, le `.com` reste la référence spontanée que la majorité des internautes tapent par automatisme. Si votre clientèle est majoritairement francophone et nationale, les extensions locales comme `.fr` en France, `.be` en Belgique, `.ch` en Suisse ou `.ca` au Canada inspirent une confiance immédiate et renforcent l’ancrage territorial. Les éditeurs SaaS et startups tech s’appuient également avec succès sur `.io`, `.ai` ou `.co`."
+          ]
+        },
+        {
+          "heading": "2.6 Brandable et distinctif face aux concurrents génériques",
+          "paragraphs": [
+            "Les adresses purement descriptives comme `achatvetementspascherenligne.fr` se fondent dans la masse et manquent de crédibilité. À l’opposé, un nom *brandable* tel que `horizonvert.fr` ou `filagile.io` affirme une identité propre. Sur une page de résultats Google, l’internaute clique plus volontiers sur une marque singulière que sur une suite mécanique de mots-clés."
+          ]
+        },
+        {
+          "heading": "2.7 Libre de tout droit de marque antérieur",
+          "paragraphs": [
+            "Voir la mention « disponible » chez un bureau d’enregistrement ne suffit jamais sur le plan juridique. Consultez impérativement la base de l’**INPI** en France, de l’**EUIPO** à l’échelle européenne, de l’**IPI** en Suisse ou de l’**OPIC** au Canada avant d’acheter. Déposer un nom proche d’une marque protégée vous expose à une mise en demeure, à une procédure de récupération de domaine et à la perte de votre capital SEO."
+          ]
+        },
+        {
+          "heading": "2.8 Fluidité phonétique et équilibre voyelles-consonnes",
+          "paragraphs": [
+            "Une succession lourde de consonnes complique la prononciation rapide et nuit à la mémorisation. En français, les noms associant syllabes ouvertes et environ 35 % à 50 % de voyelles se prononcent naturellement et sonnent juste à l’oreille. Portez une attention particulière à la jointure entre deux mots collés afin d’éviter toute rupture sonore désagréable."
+          ]
+        },
+        {
+          "heading": "2.9 Lisibilité visuelle sans ambiguïté involontaire",
+          "paragraphs": [
+            "Lorsque plusieurs mots sont accolés sans espace dans une barre d’adresse, la rencontre entre la fin d’un mot et le début du suivant peut parfois former un terme maladroit ou prêter à confusion. Relisez toujours vos finalistes en minuscules continues puis avec majuscules d’initiale avant de prendre votre décision."
+          ]
+        },
+        {
+          "heading": "2.10 Historique sain sans passif de spam",
+          "paragraphs": [
+            "De nombreux domaines libres aujourd’hui ont déjà appartenu à d’anciens propriétaires qui ne les ont pas renouvelés. Si l’adresse a jadis servi à des réseaux de liens artificiels ou à des redirections douteuses, des signaux négatifs peuvent subsister. Vérifier ce passé avant l’achat évite de démarrer votre projet avec un handicap caché."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "strategies-de-brainstorming",
+      "heading": "3. Stratégies efficaces de brainstorming pour trouver votre domaine",
+      "paragraphs": [
+        "La quasi-totalité des noms `.com` et `.fr` formés d’un mot unique du dictionnaire étant déjà réservée, trouver une pépite courte en 2027 demande une méthode combinatoire structurée."
+      ],
+      "subsections": [
+        {
+          "heading": "3.1 Associer mot-clé + marque (modificateurs, préfixes et suffixes)",
+          "paragraphs": [
+            "Marie un terme clair de votre domaine d’expertise à un mot court porteur d’identité. Vous pouvez placer un verbe d’action devant (`voirquai.fr`, `capplume.com`), greffer un suffixe d’atelier ou de labo (`voilelab.io`, `cimeatelier.fr`), ou assembler deux mots complémentaires (*Modifier Pair*) tels que `pontclair.ch` et `rivagelocal.be`. Cette approche communique immédiatement votre métier tout en protégeant votre singularité."
+          ]
+        },
+        {
+          "heading": "3.2 Exploiter un générateur par motifs et stratégies linguistiques",
+          "paragraphs": [
+            "Noter des idées sur un carnet conduit vite à une impasse après dix essais déjà pris. Accélérez votre recherche avec le [Générateur de Noms de Domaine](https://domainname.web.id), qui structure des motifs éprouvés en trois familles complémentaires et teste la disponibilité en direct :"
+          ],
+          "bullets": [
+            {
+              "label": "Pronounceable Styles",
+              "text": "Façonnez des marques inédites et harmonieuses grâce aux schémas [Smooth Ending](/fr/guide/any-cv/), [Short & Catchy](/fr/guide/cv-cv/) et [Vowel Bridge](/fr/guide/swap-vowel/), produisant des pistes fluides comme `voilou`, `quairo`, `plumia` ou `cimeo`."
+            },
+            {
+              "label": ".COM Availability Strategies",
+              "text": "Conçues pour contourner la rareté du `.com` via [Action Prefix](/fr/guide/action-prefix/), [Niche Suffix](/fr/guide/niche-suffix/), [Double-Letter Twist](/fr/guide/double-twist/) (`quaai.com`), [Portmanteau/Blend](/fr/guide/portmanteau-blend/) (`plumagile.com`), [Modifier Pair](/fr/guide/modifier-pair/) et [Vowel Drop](/fr/guide/vowel-drop/) (`plmhub.com`, `qlab.com`)."
+            },
+            {
+              "label": "Brand & Coinage Strategies",
+              "text": "Transformez une racine simple en nom statutaire grâce aux [Compound Suffixes](/fr/guide/compound-suffix/) (`plumeo.io`, `voilebase.com`), aux [Latin/Greek Roots](/fr/guide/latin-greek-roots/) (`cimeon.fr`, `luceum.ai`), à l’[Alliteration](/fr/guide/alliteration-match/) (`claircap.com`) et à la [Brand Metaphor](/fr/guide/brand-metaphor/) (`phareweb.fr`, `boussolenet.ca`)."
+            }
+          ]
+        },
+        {
+          "heading": "3.3 Contrôler les réseaux sociaux et bases de marques en parallèle",
+          "paragraphs": [
+            "Dès que deux ou trois candidats franchissent les contrôles techniques RDAP et DNS, vérifiez la disponibilité de l’identifiant `@votremarque` sur Instagram, TikTok, YouTube, X et LinkedIn. Cette cohérence entre site web et réseaux sociaux évite toute dispersion d’audience et simplifie la recherche directe. Terminez par une interrogation complète dans la base INPI ou EUIPO."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Contrôle RFC 1035 automatique et tri du plus court au plus long",
+        "body": "Chaque combinaison proposée sur [domainname.web.id](https://domainname.web.id) respecte automatiquement les règles RFC 1035 et s’affiche triée du plus petit nombre de caractères au plus grand afin de mettre en avant les noms les plus percutants."
+      }
+    },
+    {
+      "anchor": "exemples-bons-vs-mauvais",
+      "heading": "4. Exemples de bons vs mauvais noms de domaine",
+      "paragraphs": [
+        "Comparer des exemples réalistes côte à côte illustre concrètement comment quelques choix d’écriture influencent la mémorisation et la crédibilité."
+      ],
+      "table": {
+        "caption": "Comparaison de noms de domaine solides et fragiles selon le secteur",
+        "headers": ["Secteur d’activité", "Bon exemple", "Mauvais exemple", "Raison déterminante"],
+        "rows": [
+          ["Maison d’édition et papeterie", "`plumenette.fr` / `plumia.com`", "`achat-vetements-pas-cher-2027.com`", "Court, évocateur, fluide à l’oral et dépourvu de tirets ou d’année périssable."],
+          ["Plateforme de gestion B2B", "`voilebase.io` / `filagile.be`", "`meilleur-plombier-paris-75.net`", "Rassure les clients professionnels et offre une adresse e-mail claire (`bonjour@voilebase.io`)."],
+          ["Studio créatif et design", "`ateliervif.com` / `lueurpro.ch`", "`boutique-en-ligne-promo-99.org`", "Sonorité mémorable, image haut de gamme et capacité à accueillir de nouveaux services."],
+          ["Logistique et mobilité urbaine", "`pontclair.ca` / `quainord.com`", "`votre-solution-web-rapide-fr.com`", "Évite les chaînes interminables impossibles à dicter rapidement au téléphone."],
+          ["Conseil en transition écologique", "`horizonvert.fr` / `sourcebleue.ai`", "`super-affaires-du-jour-4u.biz`", "Construit une vraie marque durable là où les slogans promotionnels éveillent la méfiance."]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Tous les exemples gagnants ci-dessus restent sous le seuil de 14 caractères pour le nom principal, se passent de chiffres comme de tirets et laissent le champ libre à de futures gammes."
+      ]
+    },
+    {
+      "anchor": "checklist-final-avant-achat",
+      "heading": "5. Checklist finale avant d’acheter votre domaine",
+      "paragraphs": [
+        "Validez chacun de ces sept points de contrôle juste avant de finaliser votre commande :"
+      ],
+      "bullets": [
+        {
+          "label": "1. Longueur du SLD",
+          "text": "Le nom principal compte-t-il entre 5 et 14 caractères sans mots superflus ?"
+        },
+        {
+          "label": "2. Test oral et orthographique",
+          "text": "Prononcez le nom à haute voix à deux collègues et vérifiez qu’ils l’écrivent sans hésitation."
+        },
+        {
+          "label": "3. Hygiène syntaxique RFC 1035",
+          "text": "Vérifiez l’usage exclusif de lettres minuscules `a-z`, sans chiffres déroutants ni tirets inutiles."
+        },
+        {
+          "label": "4. Extension et tarif de renouvellement",
+          "text": "Assurez-vous que `.com`, `.fr`, `.be`, `.ch`, `.ca`, `.io` ou `.ai` correspond à votre cible et vérifiez le prix normal à partir de la deuxième année."
+        },
+        {
+          "label": "5. Recherche d’antériorité de marque",
+          "text": "Contrôlez l’INPI, l’EUIPO, l’IPI ou l’OPIC ainsi que Google pour écarter tout conflit dans votre classe d’activité."
+        },
+        {
+          "label": "6. Historique sur Wayback Machine",
+          "text": "Consultez `web.archive.org` afin de vous assurer que le domaine n’a pas hébergé de spam ni de redirections abusives."
+        },
+        {
+          "label": "7. Pseudos sociaux et lisibilité e-mail",
+          "text": "Vérifiez la disponibilité sur les réseaux majeurs et testez le rendu de `contact@voileclaire.fr`."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Surveillez le coût de renouvellement et la confidentialité WHOIS/RDAP",
+        "body": "Les promotions très agressives la première année masquent souvent des tarifs annuels nettement plus élevés ensuite. Vérifiez le tarif standard de renouvellement et l’inclusion gratuite de la protection WHOIS/RDAP."
+      }
+    },
+    {
+      "anchor": "erreurs-courantes-a-eviter",
+      "heading": "6. Erreurs courantes lors du choix d’un domaine",
+      "paragraphs": [
+        "Échapper aux faux pas les plus fréquents chez les créateurs de sites protège votre budget et votre référencement :"
+      ],
+      "bullets": [
+        {
+          "label": "Miser sur des Exact Match Domains (EMD) à rallonge",
+          "text": "Empiler les requêtes dans une adresse comme `mon-site-e-commerce-pro-12.fr` n’apporte aucun avantage durable en 2027 et réduit la confiance."
+        },
+        {
+          "label": "Choisir des orthographes altérées difficiles à transmettre",
+          "text": "Remplacer des syllabes par des chiffres ou tronquer des mots oblige à répéter sans cesse l’orthographe et fait perdre des visiteurs."
+        },
+        {
+          "label": "Sélectionner une extension marginale uniquement pour son prix d’appel",
+          "text": "Une économie minime la première année ne compense jamais le manque de repères d’un public habitué au `.com`, `.fr`, `.be`, `.ch` ou `.ca`."
+        },
+        {
+          "label": "Laisser un prestataire déposer le nom sur son propre compte",
+          "text": "Conservez toujours la propriété administrative du registraire et l’adresse e-mail de gestion sous votre contrôle exclusif."
+        },
+        {
+          "label": "Négliger la lecture continue entre deux mots collés",
+          "text": "Inspectez systématiquement l’enchaînement des lettres en minuscules pour éviter toute lecture équivoque."
+        },
+        {
+          "label": "Enfermer l’entreprise dans un seul quartier ou produit dès le départ",
+          "text": "Sauf commerce strictement local, choisissez une identité capable d’accompagner de nouvelles offres et régions."
+        }
+      ]
+    },
+    {
+      "anchor": "conclusion-et-prochaines-etapes",
+      "heading": "7. Conclusion et prochaines étapes",
+      "paragraphs": [
+        "En 2027, le meilleur nom de domaine n’est jamais une suite artificielle de mots-clés, mais une adresse **courte, évidente à l’oral, juridiquement sûre, évolutive pour la marque et irréprochable techniquement**.",
+        "Saisissez deux ou trois mots essentiels de votre projet dans **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)** et testez côte à côte *Pronounceable Styles*, *.COM Availability Strategies* et *Brand & Coinage Strategies*. En quelques secondes, vous filtrez les noms les plus brefs, vérifiez leur disponibilité réelle via RDAP et DNS et réservez votre adresse avant qu’un autre porteur de projet ne s’en empare."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quelle est la longueur idéale d’un nom de domaine ?",
+      "a": "Visez entre 6 et 14 caractères pour le nom principal (SLD), soit un ou deux mots courts. Plus un domaine est concis, plus il se retient vite, limite les erreurs sur mobile et s’intègre harmonieusement à votre identité visuelle."
+    },
+    {
+      "q": "Les mots-clés dans le nom de domaine aident-ils encore le SEO en 2027 ?",
+      "a": "Ils n’offrent plus qu’un léger signal contextuel. Google privilégie la qualité éditoriale, l’autorité thématique et les recherches sur votre marque, ce qui permet aux noms brandables de surclasser les URL surchargées."
+    },
+    {
+      "q": "Faut-il choisir un .com ou une extension nationale comme .fr, .be, .ch ou .ca ?",
+      "a": "Optez pour le .com si vous visez un marché international. Choisissez le .fr, .be, .ch ou .ca si votre activité cible un pays précis pour renforcer la confiance locale ; dans l’idéal, protégez les deux et redirigez l’extension secondaire en 301."
+    },
+    {
+      "q": "Le tiret (-) dans un nom de domaine nuit-il au référencement ?",
+      "a": "Un tiret interne reste conforme au standard DNS RFC 1035 et n’entraîne pas de pénalité directe. En revanche, il complique la transmission orale, favorise les erreurs de saisie et renvoie une image moins fluide qu’un nom d’un seul tenant."
+    },
+    {
+      "q": "Comment trouver rapidement des idées de domaines .com ou .fr disponibles ?",
+      "a": "Appuyez-vous sur un générateur structuré par motifs comme domainname.web.id. Entrez vos mots-clés et testez Action Prefix, Niche Suffix, Vowel Drop, Smooth Ending ou Brand Metaphor pour découvrir des options courtes vérifiées en direct."
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "id": "what-is-a-domain-name",
+  "lang": "fr",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "Qu'est-ce qu'un Domaine ?",
+  "keyTakeaways": [
+    "Un nom de domaine est l'adresse web unique et lisible (comme domainname.web.id ou atelierbleu.fr) qui remplace des adresses IP chiffrées pour faciliter l'accès à votre site.",
+    "Au-delà d'une simple adresse, un domaine dédié renforce la crédibilité de votre marque, débloque les e-mails professionnels (@votremarque.fr), facilite le bouche-à-oreille et protège votre SEO lors d'un changement d'hébergeur.",
+    "Domaine, hébergement et site web sont trois éléments distincts : le domaine est l'adresse postale, l'hébergement est le terrain et le bâtiment, et le site est l'aménagement intérieur.",
+    "Les tendances 2026 privilégient les noms courts et mémorisables (brandables) face aux suites rigides de mots-clés, la confidentialité WHOIS/RDAP intégrée, la sécurité DNSSEC et la recherche par motifs sur domainname.web.id."
+  ],
+  "sections": [
+    {
+      "anchor": "introduction-nom-de-domaine",
+      "heading": "1. Introduction : pourquoi comprendre les noms de domaine est essentiel pour débuter",
+      "paragraphs": [
+        "Vous avez souvent entendu parler d'acheter un « nom de domaine », sans savoir exactement ce qu'il recouvre ? La plupart des créateurs de leur premier site — étudiants publiant un portfolio, freelances lançant une page vitrine, jeunes commerçants ouvrant une boutique en ligne ou créateurs de contenu souhaitant un espace indépendant — confondent encore domaine, hébergement et site web.",
+        "Dépendre uniquement des réseaux sociaux ou des places de marché expose votre visibilité aux changements d'algorithme ou aux suspensions de compte. Posséder votre propre nom de domaine vous assure une adresse durable sur le web ouvert tant que vous renouvelez votre enregistrement. Comprendre **ce qu'est un nom de domaine** constitue donc la première étape indispensable avant toute mise en ligne.",
+        "Ce guide complet pour débutants présente la définition claire d'un domaine (*domain definition*), le fonctionnement du DNS en coulisses, cinq fonctions stratégiques pour votre activité, les types d'extensions et de niveaux, la distinction avec l'hébergement, des exemples concrets et les **8 tendances des noms de domaine en 2026**. Vous pouvez tester vos idées en direct à tout moment sur **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    },
+    {
+      "anchor": "definition-nom-de-domaine",
+      "heading": "2. Définition d'un nom de domaine et anatomie d'une adresse web",
+      "paragraphs": [
+        "Un **nom de domaine** (*domain name*) est une adresse textuelle unique et facile à mémoriser permettant d'accéder à un site web sur internet. Côté réseau, chaque serveur est identifié par une suite numérique appelée **adresse IP** (comme `192.0.2.44` en IPv4 ou une longue chaîne IPv6). Comme retenir des nombres complexes est difficile, internet associe des noms lisibles tels que `google.com`, `service-public.fr` ou `domainname.web.id` à ces adresses IP.",
+        "En termes simples, votre domaine est votre « enseigne » et votre adresse postale numérique unique. Aucun autre site public au monde ne peut utiliser exactement le même nom avec la même extension en même temps.",
+        "Selon le standard technique DNS (RFC 1035), un nom de domaine classique s'écrit en lettres minuscules `a–z`, chiffres `0–9` et traits d'union `-` uniquement à l'intérieur (jamais au début ni à la fin), sans espace."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Les deux parties principales d'un domaine",
+          "paragraphs": [
+            "Toute adresse web principale se compose de deux éléments séparés par un point :"
+          ],
+          "bullets": [
+            "**Second-Level Domain (SLD / Nom principal)** : Le nom distinctif choisi pour votre marque ou projet, par exemple `domainname` dans `domainname.web.id` ou `atelierbleu` dans `atelierbleu.fr`.",
+            "**Top-Level Domain (TLD / Extension)** : La terminaison tout à droite après le dernier point, comme `.com`, `.fr`, `.be`, `.ch`, `.ca`, `.org` ou `.shop`."
+          ]
+        },
+        {
+          "heading": "2.2 L'analogie de l'adresse postale",
+          "paragraphs": [
+            "Imaginez internet comme une immense métropole où chaque site web correspond à une boutique ou une maison. Pour orienter vos visiteurs sans erreur, une adresse claire est indispensable :",
+            "L'**adresse IP** joue le rôle des coordonnées GPS brutes (précises pour les machines, impossibles à retenir à l'oral), tandis que le **nom de domaine** correspond au nom de rue et au numéro de porte (`10 Rue de la Paix`), facile à retenir et à partager."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domaine vs URL complète : quelle différence ?",
+        "body": "Les débutants confondent souvent **domaine** et **URL** (*Uniform Resource Locator*). Dans `https://domainname.web.id/fr/guides/`, le domaine est uniquement `domainname.web.id`. Le préfixe `https://` indique la connexion chiffrée et `/fr/guides/` désigne le chemin d'une page précise."
+      }
+    },
+    {
+      "anchor": "fonctionnement-dns",
+      "heading": "3. Comment fonctionne un nom de domaine (le DNS expliqué simplement)",
+      "paragraphs": [
+        "Lorsque vous tapez une adresse dans votre navigateur, le **DNS (Domain Name System)** — l'annuaire mondial d'internet — traduit ce nom en adresse IP en quelques millisecondes.",
+        "Voici les étapes exactes lors d'une visite sur `https://domainname.web.id` :"
+      ],
+      "bullets": [
+        {
+          "label": "1. Cache local du navigateur",
+          "text": "Votre appareil vérifie d'abord s'il a récemment résolu l'adresse IP de ce domaine."
+        },
+        {
+          "label": "2. Requête vers le résolveur DNS",
+          "text": "En l'absence de cache, il interroge un résolveur récursif (celui de votre fournisseur d'accès ou un service public comme Cloudflare `1.1.1.1` / Google `8.8.8.8`)."
+        },
+        {
+          "label": "3. Serveurs racine et registres TLD",
+          "text": "Le résolveur identifie quel registre officiel gère l'extension demandée (`.com`, `.fr`, `.ch`, `.id`, etc.)."
+        },
+        {
+          "label": "4. Réponse du serveur autoritatif",
+          "text": "Le serveur DNS où vous gérez votre zone renvoie l'enregistrement `A`/`AAAA` contenant l'IP de votre hébergeur."
+        },
+        {
+          "label": "5. Connexion HTTPS et affichage",
+          "text": "Le navigateur se connecte au serveur d'hébergement via HTTPS et affiche le site web."
+        }
+      ]
+    },
+    {
+      "anchor": "fonctions-nom-de-domaine",
+      "heading": "4. Cinq fonctions essentielles du nom de domaine pour freelances, PME et créateurs",
+      "paragraphs": [
+        "Posséder votre propre nom de domaine influence directement la confiance des clients, la qualité de vos échanges par e-mail et votre référencement naturel à long terme."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Adresse durable et portabilité totale",
+          "paragraphs": [
+            "Votre domaine est une vitrine fixe. Si vous démarrez sur un outil simple et migrez deux ans plus tard vers un serveur cloud plus rapide, il suffit de mettre à jour vos DNS : vos liens et positions Google restent intacts."
+          ]
+        },
+        {
+          "heading": "4.2 Image de marque et crédibilité immédiate",
+          "paragraphs": [
+            "Comparez `boutique-pascher99.blogspot.com` à `atelierbleu.fr` ou `guidesavoir.com`. Un domaine dédié prouve à vos premiers clients ou recruteurs que votre activité est sérieuse et pérenne."
+          ]
+        },
+        {
+          "heading": "4.3 Messagerie professionnelle (@votremarque.fr)",
+          "paragraphs": [
+            "Avec un domaine personnel, vous créez des adresses sur mesure comme `bonjour@votremarque.fr` ou `contact@votreentreprise.com`, bien plus rassurantes qu'une messagerie grand public gratuite pour démarcher clients et partenaires."
+          ]
+        },
+        {
+          "heading": "4.4 Bouche-à-oreille et Test Radio",
+          "paragraphs": [
+            "Un nom bref qui réussit le *Radio Test* (facile à orthographier dès la première écoute en vidéo, podcast ou appel) multiplie les visites directes et s'affiche proprement sur vos QR codes et emballages."
+          ]
+        },
+        {
+          "heading": "4.5 Actif numérique et autorité SEO cumulative",
+          "paragraphs": [
+            "Les moteurs de recherche accumulent signaux de confiance et liens entrants autour de votre domaine. Chaque contenu publié bâtit un véritable patrimoine numérique."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "types-de-domaines",
+      "heading": "5. Les différents types de domaines selon l'extension et la hiérarchie",
+      "paragraphs": [
+        "Connaître les grandes familles d'extensions permet d'aligner votre choix sur votre budget, votre marché géographique et votre image."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Catégories selon le Top-Level Domain (TLD)",
+          "paragraphs": [
+            "Les extensions se répartissent en quatre groupes courants :"
+          ],
+          "bullets": [
+            "**gTLD historiques** : `.com` (référence commerciale mondiale), `.net` (historiquement dédié aux réseaux et infrastructures) et `.org` (standard reconnu pour associations, fondations et communautés).",
+            "**ccTLD (Extensions nationales)** : `.fr` (France), `.be` (Belgique), `.ch` (Suisse), `.ca` (Canada), `.id` ou `.web.id` (Indonésie, comme `domainname.web.id`). Ils envoient un signal fort de ciblage local à Google.",
+            "**ccTLD à usage mondial** : `.io`, `.ai` et `.co` sont massivement adoptés à l'international par les startups SaaS et d'intelligence artificielle.",
+            "**Nouveaux gTLD thématiques** : `.shop`, `.store`, `.online`, `.app`, `.dev` et `.blog` annoncent immédiatement la nature de votre projet."
+          ]
+        },
+        {
+          "heading": "5.2 Niveaux hiérarchiques d'un domaine",
+          "paragraphs": [
+            "Le DNS lit toute adresse de droite à gauche sur trois niveaux :"
+          ],
+          "bullets": [
+            "**Top-Level Domain (TLD)** : L'extension finale (`.com`, `.fr`, `.ch`, `.web.id`).",
+            "**Second-Level Domain (SLD)** : Le nom principal choisi (`atelierbleu`, `domainname`).",
+            "**Sous-domaine** : Préfixe gratuit permettant d'isoler un espace sans racheter de domaine, comme `blog.votremarque.fr` ou `boutique.votremarque.fr`."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Guide rapide de choix d'extension pour débutants (18–35 ans)",
+        "headers": [
+          "Profil",
+          "Extensions conseillées",
+          "Atout principal & SEO"
+        ],
+        "rows": [
+          [
+            "Étudiants & portfolios",
+            ".com, .fr, .dev, .me",
+            "Présentation soignée sur CV et LinkedIn pour un coût annuel modéré."
+          ],
+          [
+            "Freelances & consultants",
+            ".com, .fr, .be, .ch, .co",
+            "Renforce l'autorité des devis et active une adresse e-mail professionnelle."
+          ],
+          [
+            "PME & e-commerce local",
+            ".fr, .be, .ch, .com, .shop",
+            "Les extensions locales rassurent immédiatement l'acheteur national et soutiennent le SEO local."
+          ],
+          [
+            "Créateurs & médias",
+            ".com, .fr, .blog, .tv",
+            "Facile à prononcer en vidéo ou podcast et indépendant des algorithmes sociaux."
+          ],
+          [
+            "Startups tech & SaaS",
+            ".com, .ai, .io, .app",
+            "Identité claire pour développeurs, clients internationaux et investisseurs."
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "difference-domaine-hebergement-site",
+      "heading": "6. Différence entre nom de domaine, hébergement et site web",
+      "paragraphs": [
+        "Acheter un nom de domaine seul ne met aucune page en ligne : trois briques complémentaires sont nécessaires pour publier un site fonctionnel."
+      ],
+      "table": {
+        "caption": "Domaine vs Hébergement vs Site web en un coup d'œil",
+        "headers": [
+          "Élément",
+          "Rôle concret",
+          "Analogie de la maison",
+          "Exemples"
+        ],
+        "rows": [
+          [
+            "**Nom de domaine**",
+            "Adresse unique saisie dans le navigateur.",
+            "Rue et numéro postal",
+            "`domainname.web.id`, `atelierbleu.fr`"
+          ],
+          [
+            "**Hébergement**",
+            "Espace serveur connecté 24h/24 stockant fichiers, médias et bases de données.",
+            "Terrain et bâtiment",
+            "Cloud Hosting, VPS, Cloudflare Pages"
+          ],
+          [
+            "**Site web**",
+            "Pages, design, articles et produits affichés aux visiteurs.",
+            "Meubles et décoration",
+            "Site WordPress, boutique en ligne, portfolio"
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "tendances-domaines-2026",
+      "heading": "7. Tendances des noms de domaine en 2026 : 8 évolutions clés",
+      "paragraphs": [
+        "Les pratiques autour des noms de domaine en 2026 privilégient l'identité de marque, la protection des données et la sécurité DNS. Voici les 8 tendances majeures de l'année :"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Essor confirmé des extensions locales (.fr, .be, .ch, .ca, .id)",
+          "paragraphs": [
+            "Les entreprises locales choisissent de plus en plus leur ccTLD national comme adresse principale : les noms courts y restent plus disponibles et la proximité géographique rassure le public."
+          ]
+        },
+        {
+          "heading": "2. Les noms brandables devancent l'Exact Match Domain (EMD)",
+          "paragraphs": [
+            "Les adresses courtes et mémorisables s'imposent largement face aux domaines saturés de mots-clés comme `achat-chaussures-pas-cher-paris.com`, mieux perçus par les internautes et plus pérennes pour le SEO."
+          ]
+        },
+        {
+          "heading": "3. Montée des bureaux d'enregistrement transparents",
+          "paragraphs": [
+            "Depuis l'arrêt de Google Domains, de nombreux propriétaires préfèrent des registrars modernes sans hausse cachée au renouvellement, comme Cloudflare Registrar, Porkbun, Namecheap, Spaceship ou OVHcloud."
+          ]
+        },
+        {
+          "heading": "4. Confidentialité WHOIS/RDAP devenue la norme",
+          "paragraphs": [
+            "Le masquage des coordonnées personnelles dans les annuaires publics WHOIS/RDAP est désormais inclus gratuitement par défaut chez la plupart des registrars sérieux."
+          ]
+        },
+        {
+          "heading": "5. Générateurs par motifs et IA pour trouver des idées libres",
+          "paragraphs": [
+            "Face à la saturation des `.com` simples, les créateurs exploitent des moteurs de combinaison et de filtrage phonétique comme **[domainname.web.id](https://domainname.web.id)** pour trouver en quelques secondes des idées courtes et disponibles."
+          ]
+        },
+        {
+          "heading": "6. Les domaines courts et anciens restent des actifs recherchés",
+          "paragraphs": [
+            "Les noms brefs faciles à retenir conservent une forte valeur sur le marché secondaire. Si vous achetez un domaine expiré (*aged domain*), vérifiez toujours son historique via Wayback Machine et ses liens entrants."
+          ]
+        },
+        {
+          "heading": "7. Sécurité DNS et protection de compte renforcées",
+          "paragraphs": [
+            "L'authentification à deux facteurs (2FA), le verrouillage de transfert (`ClientTransferProhibited`), l'enregistrement pluriannuel et **DNSSEC** deviennent incontournables contre le détournement de domaine."
+          ]
+        },
+        {
+          "heading": "8. Adoption élargie des nouveaux gTLD thématiques",
+          "paragraphs": [
+            "Des extensions comme `.shop`, `.store`, `.app`, `.dev`, `.ai` et `.online` sont désormais bien comprises du grand public lorsqu'elles accompagnent un nom clair."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "À retenir pour 2026",
+        "body": "Choisir un domaine en 2026 consiste à réunir **un nom court et brandable**, l'extension adaptée à votre audience, une sécurité 2FA + confidentialité active et une vérification rapide via [domainname.web.id](https://domainname.web.id)."
+      }
+    },
+    {
+      "anchor": "bons-vs-mauvais-domaines",
+      "heading": "8. Bons vs mauvais exemples et 4 étapes pour trouver votre domaine",
+      "paragraphs": [
+        "Passez vos finalistes au crible avant de valider la commande chez un registrar."
+      ],
+      "subsections": [
+        {
+          "heading": "8.1 Reconnaître un bon domaine d'un choix risqué",
+          "paragraphs": [
+            "**Un bon nom de domaine** reste court (6 à 14 caractères avant le point), évident à épeler à l'oral, fidèle à votre marque, sans chiffres ni tirets superflus — par exemple `domainname.web.id`, `atelierbleu.fr` ou `studiovelo.ch`.",
+            "**Un mauvais nom de domaine** empile les tirets, accumule des adjectifs génériques ou ressemble à un site de spam — par exemple `meilleure-boutique-vetements-2024.com`."
+          ]
+        },
+        {
+          "heading": "8.2 Méthode en 4 étapes sur domainname.web.id",
+          "paragraphs": [
+            "Trouvez des idées exploitables en quelques minutes :"
+          ],
+          "bullets": [
+            "**Étape 1 — Choisissez 1 à 2 mots-clés clés** : Résumez votre activité (`cafe`, `atelier`, `studio`, `notes`).",
+            "**Étape 2 — Générez des variantes sur domainname.web.id** : Saisissez vos mots dans [domainname.web.id](https://domainname.web.id) et explorez préfixes, suffixes ou fusions fluides.",
+            "**Étape 3 — Gardez les noms les plus courts et audibles** : Triez par longueur minimale, testez la prononciation à voix haute et vérifiez la disponibilité en direct.",
+            "**Étape 4 — Contrôlez les marques déposées avant l'achat** : Consultez la base nationale des marques (INPI, EUIPO, etc.), enregistrez votre choix et activez aussitôt la 2FA."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "conclusion",
+      "heading": "9. Conclusion : lancez votre adresse web dès aujourd'hui",
+      "paragraphs": [
+        "Le nom de domaine est le socle de votre identité numérique : il remplace les adresses IP techniques par une marque mémorable, professionnalise vos e-mails, facilite le bouche-à-oreille et capitalise sur votre SEO dans la durée.",
+        "Retenez l'essentiel : le domaine est votre adresse (distincte de l'hébergement et du contenu), en 2026 la simplicité brandable l'emporte sur l'accumulation de mots-clés, et la sécurité 2FA reste vitale.",
+        "Prêt à trouver le nom idéal pour votre portfolio, entreprise ou chaîne ? Générez vos pistes et vérifiez leur disponibilité gratuitement sur **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    }
+  ],
+  "methodologyNote": "Ce guide s'appuie sur la norme technique DNS RFC 1035, la vérification en direct par RDAP et DNS-over-HTTPS (DoH) ainsi que les bonnes pratiques SEO on-page et de sécurité des domaines en 2026. Confirmez toujours la disponibilité finale et les droits de marque avant l'achat.",
+  "faqs": [
+    {
+      "q": "Achète-t-on un nom de domaine définitivement en une seule fois ?",
+      "a": "Non. Un domaine se loue par périodes renouvelables de 1 à 10 ans. Vous conservez le contrôle exclusif tant que vous renouvelez avant la date d'expiration."
+    },
+    {
+      "q": "Vaut-il mieux choisir .com ou une extension locale comme .fr ou .ch ?",
+      "a": "Privilégiez .com pour une portée internationale. Choisissez votre extension nationale (.fr, .be, .ch, .ca) si votre clientèle est d'abord locale et que les .com courts sont déjà pris."
+    },
+    {
+      "q": "Faut-il acheter le domaine et l'hébergement chez le même prestataire ?",
+      "a": "Ce n'est pas obligatoire. Beaucoup de créateurs gardent leur domaine chez un bureau d'enregistrement spécialisé et pointent les DNS vers l'hébergeur de leur choix."
+    },
+    {
+      "q": "Quelle est la longueur idéale d'un nom de domaine ?",
+      "a": "Entre 6 et 14 caractères avant l'extension constitue le meilleur compromis entre mémorisation, confort de saisie sur mobile et professionnalisme."
+    },
+    {
+      "q": "Que faire si le domaine .com souhaité est déjà réservé ?",
+      "a": "Évitez d'ajouter des chiffres ou plusieurs tirets. Utilisez domainname.web.id pour explorer des combinaisons brandables courtes ou envisagez une extension locale (.fr, .ch) ou thématique (.co, .io, .shop)."
+    }
+  ]
+}
