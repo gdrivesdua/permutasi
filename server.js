@@ -12,8 +12,12 @@ import {
   loadArticleManifest,
   findPublishedArticleByRoute,
   getHubPath,
+  loadPresetGuidesCatalog,
+  getGuideHubPath,
+  getPresetGuidePath,
   renderLocalizedPage,
   renderGuidePage,
+  renderPresetGuidePage,
   renderFaqPage,
   renderArticleHubPage,
   renderArticlePage,
@@ -98,11 +102,36 @@ for (const pageFile of STATIC_HTML_PAGES) {
   });
 }
 
-app.get(['/guide', '/guide.html'], (req, res) => {
+app.get(['/en/guide', '/en/guide/', '/en/guide.html', '/en/guide/index.html'], (_req, res) => res.redirect(301, '/guide/'));
+app.get(['/en/guide/:presetSlug', '/en/guide/:presetSlug/', '/en/guide/:presetSlug/index.html'], (req, res) => {
+  const slug = String(req.params.presetSlug || '').trim().toLowerCase().replace(/\.html$/i, '');
+  return res.redirect(301, `/guide/${encodeURIComponent(slug)}/`);
+});
+
+app.get(['/guide', '/guide/', '/guide.html', '/guide/index.html'], (req, res) => {
   const queryLang = String(req.query?.lang || '').toLowerCase();
-  const lang = SUPPORTED_LANGUAGES.includes(queryLang) ? queryLang : 'en';
+  if (SUPPORTED_LANGUAGES.includes(queryLang) && queryLang !== 'en') {
+    return res.redirect(301, getGuideHubPath(queryLang));
+  }
+  if (req.path !== '/guide/') {
+    return res.redirect(301, '/guide/');
+  }
   const config = loadSiteConfig(__dirname);
-  return res.type('html').send(renderGuidePage(__dirname, lang, config));
+  return res.type('html').send(renderGuidePage(__dirname, 'en', config));
+});
+
+app.get(['/guide/:presetSlug', '/guide/:presetSlug/', '/guide/:presetSlug/index.html'], (req, res) => {
+  const slug = String(req.params.presetSlug || '').trim().toLowerCase().replace(/\.html$/i, '');
+  const presetCatalog = loadPresetGuidesCatalog(__dirname);
+  if (!presetCatalog?.presets?.[slug]) {
+    return res.status(404).end();
+  }
+  const canonicalPath = getPresetGuidePath(slug, 'en');
+  if (req.path !== canonicalPath) {
+    return res.redirect(301, canonicalPath);
+  }
+  const config = loadSiteConfig(__dirname);
+  return res.type('html').send(renderPresetGuidePage(__dirname, slug, 'en', config, presetCatalog));
 });
 
 app.get(['/faq', '/faq.html'], (req, res) => {
@@ -113,7 +142,6 @@ app.get(['/faq', '/faq.html'], (req, res) => {
 });
 
 app.get(['/en', '/en/'], (_req, res) => res.redirect(301, '/'));
-app.get(['/en/guide', '/en/guide.html'], (_req, res) => res.redirect(301, '/guide.html'));
 app.get(['/en/faq', '/en/faq.html'], (_req, res) => res.redirect(301, '/faq.html'));
 for (const pageFile of STATIC_HTML_PAGES) {
   const cleanSlug = pageFile.replace(/\.html$/i, '');
@@ -124,9 +152,26 @@ for (const pageFile of STATIC_HTML_PAGES) {
 for (const lang of SUPPORTED_LANGUAGES) {
   if (lang === 'en') continue;
   app.get([`/${lang}`, `/${lang}/`], (_req, res) => sendRenderedPage(res, 'index.html', lang));
-  app.get([`/${lang}/guide`, `/${lang}/guide.html`], (_req, res) => {
+  app.get([`/${lang}/guide`, `/${lang}/guide/`, `/${lang}/guide.html`, `/${lang}/guide/index.html`], (req, res) => {
+    const canonicalPath = getGuideHubPath(lang);
+    if (req.path !== canonicalPath) {
+      return res.redirect(301, canonicalPath);
+    }
     const config = loadSiteConfig(__dirname);
     return res.type('html').send(renderGuidePage(__dirname, lang, config));
+  });
+  app.get([`/${lang}/guide/:presetSlug`, `/${lang}/guide/:presetSlug/`, `/${lang}/guide/:presetSlug/index.html`], (req, res) => {
+    const slug = String(req.params.presetSlug || '').trim().toLowerCase().replace(/\.html$/i, '');
+    const presetCatalog = loadPresetGuidesCatalog(__dirname);
+    if (!presetCatalog?.presets?.[slug]) {
+      return res.status(404).end();
+    }
+    const canonicalPath = getPresetGuidePath(slug, lang);
+    if (req.path !== canonicalPath) {
+      return res.redirect(301, canonicalPath);
+    }
+    const config = loadSiteConfig(__dirname);
+    return res.type('html').send(renderPresetGuidePage(__dirname, slug, lang, config, presetCatalog));
   });
   app.get([`/${lang}/faq`, `/${lang}/faq.html`], (_req, res) => {
     const config = loadSiteConfig(__dirname);

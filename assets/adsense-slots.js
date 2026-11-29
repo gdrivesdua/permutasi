@@ -13,7 +13,7 @@
   var PAGE_GROUPS = [
     { id: 'article', label: 'Artikel', desc: '5 slot artikel tunggal' },
     { id: 'home', label: 'Front Page', desc: 'Halaman utama (8 bahasa)' },
-    { id: 'guide', label: 'Guide', desc: 'Halaman /guide.html (8 bahasa)' },
+    { id: 'guide', label: 'Guide', desc: 'Halaman /guide/ & 24 panduan preset (8 bahasa)' },
     { id: 'faq', label: 'FAQ', desc: 'Halaman /faq.html (8 bahasa)' }
   ];
 
@@ -242,7 +242,7 @@
       pageGroup: 'guide',
       positionKey: 'guide-mid-content',
       name: 'Guide Slot 1 — Setelah Strategi Kata Kunci (Sebelum Strategi Ekstensi)',
-      placementHint: 'Di pertengahan halaman /guide.html (dan /<lang>/guide.html) sesudah Strategi Kata Kunci.',
+      placementHint: 'Di pertengahan halaman /guide/ dan halaman preset /guide/<preset>/ (8 bahasa).',
       unitType: 'Display Ad (Horizontal / Responsif)',
       enabled: true,
       mode: 'simulation',
@@ -258,7 +258,7 @@
       pageGroup: 'guide',
       positionKey: 'guide-post-content',
       name: 'Guide Slot 2 — Setelah Contoh Domain (Sebelum CTA Generator)',
-      placementHint: 'Di bawah perbandingan contoh domain buruk vs baik sebelum kotak CTA akhir pada /guide.html.',
+      placementHint: 'Di bawah perbandingan konten utama sebelum kotak CTA akhir pada /guide/ dan halaman preset.',
       unitType: 'Display Ad (Horizontal / Responsif)',
       enabled: true,
       mode: 'simulation',

@@ -276,22 +276,25 @@ Agar selaras dengan `scripts/site-builder.mjs`, redirect `_redirects` (`/en/*` -
 
 ## 9. Rancangan Arsitektur Direktori & Sumber Konten (`content/articles/`)
 
-Agar artikel pillar, riset data D1, kurasi, dan alat interaktif terkelola rapi tanpa mencampuri halaman inti (`index.html`, `about.html`, `privacy-policy.html`, `terms.html`, `disclaimer.html`, `contact.html`) maupun halaman edukasi (`/guide.html`, `/faq.html`), seluruh aset editorial dan template ditempatkan di folder terpisah:
+Agar artikel pillar, riset data D1, kurasi, dan alat interaktif terkelola rapi tanpa mencampuri halaman inti (`index.html`, `about.html`, `privacy-policy.html`, `terms.html`, `disclaimer.html`, `contact.html`) maupun halaman edukasi (`/guide/`, `/guide/<preset>/`, `/faq.html`), seluruh aset editorial dan template ditempatkan di folder terpisah:
 
 ```text
 /
 ├── content/
-│   └── articles/
-│       ├── manifest.json                         # Registry pusat semua artikel, section, slug, relasi, & status bahasa
-│       ├── hubs.json                             # Copywriting judul, deskripsi, & SEO per bahasa untuk hub /guides/, /research/, /tools/
-│       ├── data/                                 # (Opsional) Arsip snapshot JSON hasil query agregat D1
-│       ├── guides/
-│       │   ├── 40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi/ # Terbit (id, slugByLang)
-│       │   ├── rfc-1035-domain-compliance/       # Pillar terbit (8 bahasa)
-│       │   ├── no-tracking-privacy-architecture/ # Pillar terbit (8 bahasa)
-│       │   └── offline-browser-domain-generator/ # Pillar terbit (8 bahasa)
-│       ├── research/                             # Folder studi data & kurasi niche
-│       └── tools/                                # Folder halaman alat interaktif
+│   ├── articles/
+│   │   ├── manifest.json                         # Registry pusat semua artikel, section, slug, relasi, & status bahasa
+│   │   ├── hubs.json                             # Copywriting judul, deskripsi, & SEO per bahasa untuk hub /guides/, /research/, /tools/
+│   │   ├── data/                                 # (Opsional) Arsip snapshot JSON hasil query agregat D1
+│   │   ├── guides/
+│   │   │   ├── 40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi/ # Terbit (id, slugByLang)
+│   │   │   ├── rfc-1035-domain-compliance/       # Pillar terbit (8 bahasa)
+│   │   │   ├── no-tracking-privacy-architecture/ # Pillar terbit (8 bahasa)
+│   │   │   └── offline-browser-domain-generator/ # Pillar terbit (8 bahasa)
+│   │   ├── research/                             # Folder studi data & kurasi niche
+│   │   └── tools/                                # Folder halaman alat interaktif
+│   └── preset-guides/
+│       ├── catalog.json                          # Katalog 3 kelompok & 24 preset (formula, contoh SOP, brand nyata, comparePeers)
+│       └── {en,id,es,pt,fr,de,ru,ja}.json        # Narasi 7 bagian playbook preset × 8 bahasa (192 halaman)
 ├── public/
 │   ├── doku.writing.md                           # Panduan penulisan & publikasi artikel (live readable)
 │   ├── doku.article.md                           # Dokumen strategi konten & arsitektur ini (live readable)
@@ -300,12 +303,13 @@ Agar artikel pillar, riset data D1, kurasi, dan alat interaktif terkelola rapi t
 ├── templates/
 │   ├── article.html                              # Template HTML artikel (termasuk kontrol font A−/A+ & marker AdSense)
 │   ├── article-hub.html                          # Template HTML halaman indeks kategori (/guides/, /research/, /tools/)
-│   ├── guide.html                                # Template HTML /guide.html (8 bahasa)
+│   ├── guide.html                                # Template HTML hub /guide/index.html (8 bahasa + direktori 24 preset)
+│   ├── guide-preset.html                         # Template HTML playbook /guide/<preset>/index.html (24 preset × 8 bahasa)
 │   └── faq.html                                  # Template HTML /faq.html (8 bahasa)
 └── scripts/
-    ├── edu-faq-i18n.json                         # Paket teks 8 bahasa untuk /guide.html & /faq.html
-    ├── site-builder.mjs                          # Helper validasi manifest, render halaman/hub/artikel/guide/faq, _headers, & sitemap.xml
-    └── build-static.mjs                          # Loop render halaman statis, guide/faq, hub, artikel terbit, studio admin, & dist/public/
+    ├── edu-faq-i18n.json                         # Paket teks 8 bahasa untuk /guide/ & /faq.html
+    ├── site-builder.mjs                          # Helper validasi manifest, render halaman/hub/artikel/guide/preset/faq, _redirects, _headers, & sitemap.xml
+    └── build-static.mjs                          # Loop render halaman statis, /guide/ + 192 preset, faq, hub, artikel terbit, studio admin, & dist/public/
 ```
 
 **Aturan Isolasi Direktori:**
@@ -540,7 +544,7 @@ Setiap artikel menyertakan satu blok `<script type="application/ld+json">` beris
 
 ### A. Urutan Blok Wajib di Body Artikel (`templates/article.html`)
 1. **Top Navigation Bar, Mobile Hamburger Drawer, & Language Switcher**:
-   - Header desktop (`hidden md:flex`) dan menu hamburger mobile (`#mobileMenuBtn`, `#mobilePageBackdrop`, `#mobilePageDrawer` via `buildEditorialMobileNav` pada `templates/article.html`, `templates/article-hub.html`, `templates/guide.html`, dan `templates/faq.html`) menyediakan navigasi kembali ke Generator (`/` atau `/<lang>/`), Guide/FAQ, kartu sorotan Hub (`/guides/`, `/research/`, `/tools/` dengan subjudul deskriptif 8 bahasa dan status `aria-current="page"` pada bagian aktif), serta *Trust Pages* (`about.html`–`contact.html`).
+   - Header desktop (`hidden md:flex`) dan menu hamburger mobile (`#mobileMenuBtn`, `#mobilePageBackdrop`, `#mobilePageDrawer` via `buildEditorialMobileNav` pada `templates/article.html`, `templates/article-hub.html`, `templates/guide.html`, `templates/guide-preset.html`, dan `templates/faq.html`) menyediakan navigasi kembali ke Generator (`/` atau `/<lang>/`), Guide/FAQ, kartu sorotan Hub (`/guides/`, `/research/`, `/tools/` dengan subjudul deskriptif 8 bahasa dan status `aria-current="page"` pada bagian aktif), serta *Trust Pages* (`about.html`–`contact.html`).
    - **Aturan Fallback Language Switcher**: Saat pengguna memilih bahasa tujuan `targetLang`:
      1. Jika artikel aktif memiliki versi `published: true` pada `targetLang` -> arahkan ke URL artikel tersebut.
      2. Jika belum ada terjemahannya -> arahkan ke hub `/<targetLang>/<section>/` (jika hub tersedia), atau fallback aman ke `/<targetLang>/`. **Jangan pernah** mengarahkan ke URL `404`.
@@ -564,7 +568,7 @@ Selaras dengan konfigurasi `site.config.json` (`"enableAutoAdsScript": false`, `
 - **Tanpa Auto Ads Global**: Jangan menyuntikkan skrip `adsbygoogle` Auto Ads yang memecah struktur *above-the-fold* atau menempel di dalam tabel data.
 - **5 Titik Slot Terstruktur per Artikel + Slot Multi-Halaman**:
   - **Artikel (`slot1`–`slot5`)**: `slot1` di bawah Ringkasan Utama (sebelum Daftar Isi), `slot2` setelah Bagian 2 / Tabel Ringkasan Metrik, `slot3` rata tengah di antara Tabel Kurasi, `slot4` setelah Bagian 4 / sebelum Metodologi & FAQ, dan `slot5` Anchor Ad sticky bawah dengan tombol tutup (`×`). Setiap slot inline wajib menjaga jarak margin vertikal min. `20–24px`.
-  - **Halaman Lain**: `home-slot1`/`home-slot2` pada Front Page 8 bahasa, `guide-slot1`/`guide-slot2` pada `/guide.html`, dan `faq-slot1` pada `/faq.html`.
+  - **Halaman Lain**: `home-slot1`/`home-slot2` pada Front Page 8 bahasa, `guide-slot1`/`guide-slot2` pada hub `/guide/` & 24 halaman preset `/guide/<preset>/` (8 bahasa), dan `faq-slot1` pada `/faq.html`.
   - **Slot Bersih di Publik**: Slot yang kosong, berstatus simulasi, atau dinonaktifkan otomatis disembunyikan (`dn-ad-mount hidden`) agar tidak meninggalkan kotak kosong.
 - **Halaman Hub Indeks (`/guides/`, `/research/`, `/tools/`)**: **0 slot iklan** karena hanya berisi daftar kartu ringkasan artikel, guna menghindari pelanggaran *Valuable Inventory: Scraped/Thin Content*.
 - **Halaman Admin (`/admin-articles/`, `/adsense-studio/`, `/admin-lexicon`, `/admin-data/`) & `/api/*`**: Dilarang keras memuat skrip AdSense atau analytics publik.
@@ -603,14 +607,14 @@ Sebelum hasil build `dist/` di-push ke Cloudflare Pages, `validateArticleManifes
 1. **Struktur Konten & Template HTML**:
    - `content/articles/manifest.json` aktif mengelola **4 artikel terbit** di `content/articles/guides/`: 3 artikel pillar E-E-A-T dalam 8 bahasa (`rfc-1035-domain-compliance`, `no-tracking-privacy-architecture`, `offline-browser-domain-generator`) dan 1 studi data/kurasi toko online bahasa Indonesia dengan `slugByLang.id` (`40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi`).
    - `content/articles/hubs.json` berisi copywriting lokal 8 bahasa (`en`, `id`, `es`, `pt`, `fr`, `de`, `ru`, `ja`) untuk halaman hub `/guides/` (label nav **Articles**/**Artikel**), `/research/`, dan `/tools/`.
-   - Template (`templates/article.html`, `templates/article-hub.html`, `templates/guide.html`, `templates/faq.html`) mendukung `<head>` SEO lengkap (`canonical` trailing slash untuk artikel/hub, `hreflang`, Open Graph), JSON-LD `@graph`, bar metadata E-E-A-T, Key Takeaways, TOC otomatis, tabel/callout/kode, catatan metodologi, Hub-and-Spoke Related Articles, kontrol font pembaca `A− / A+` terpadu (`85%–130%`), menu hamburger mobile terstruktur 3 grup (`#mobileMenuBtn` + `#mobilePageDrawer` dengan `Escape` & backdrop dismiss), serta penempatan slot AdSense kondisional (`assets/adsense-slots.js` + `assets/article-reader.js`).
+    - Template (`templates/article.html`, `templates/article-hub.html`, `templates/guide.html`, `templates/guide-preset.html`, `templates/faq.html`) mendukung `<head>` SEO lengkap (`canonical` trailing slash untuk artikel/hub/guide/preset, `hreflang`, Open Graph), JSON-LD `@graph`, bar metadata E-E-A-T, Key Takeaways, TOC otomatis, tabel/callout/kode, catatan metodologi, Hub-and-Spoke Related Articles, kontrol font pembaca `A− / A+` terpadu (`85%–130%`), menu hamburger mobile terstruktur 3 grup (`#mobileMenuBtn` + `#mobilePageDrawer` dengan `Escape` & backdrop dismiss), serta penempatan slot AdSense kondisional (`assets/adsense-slots.js` + `assets/article-reader.js`).
 2. **Builder & Sitemap (`scripts/site-builder.mjs` & `scripts/build-static.mjs`)**:
-   - Menyediakan `loadArticleManifest`, `loadArticleHubs`, `validateArticleManifest`, `findPublishedArticleByRoute`, `getPublishedArticlesForHub`, `getActiveArticleHubs`, `buildEditorialMobileNav`, `renderGuidePage`, `renderFaqPage`, `renderArticlePage`, dan `renderArticleHubPage`.
-   - `buildSitemapXml` otomatis menyertakan halaman inti, `/guide.html` & `/faq.html` 8 bahasa, hub kategori aktif, dan artikel `published: true` dengan `<lastmod>` dari `dateModified`.
-   - `scripts/build-static.mjs` memvalidasi manifest sebelum merender halaman statis inti (48 file), `/guide.html` & `/faq.html` (16 file), 24 halaman hub kategori, seluruh artikel terbit, 4 halaman admin studio (`admin-articles`, `adsense-studio`, `admin-lexicon`, `admin-data`), serta menyalin `/public/*.md`, `doku.writer.html`, dan `doku.adsense.html` ke `dist/public/`.
+   - Menyediakan `loadArticleManifest`, `loadArticleHubs`, `loadPresetGuidesCatalog`, `loadPresetGuideLocale`, `validateArticleManifest`, `findPublishedArticleByRoute`, `getPublishedArticlesForHub`, `getActiveArticleHubs`, `buildEditorialMobileNav`, `renderGuidePage`, `renderPresetGuidePage`, `renderFaqPage`, `renderArticlePage`, dan `renderArticleHubPage`.
+   - `buildSitemapXml` otomatis menyertakan halaman inti, `/guide/` & `/faq.html` 8 bahasa, **192 halaman playbook preset** (`/guide/<preset>/` × 8 bahasa), hub kategori aktif, dan artikel `published: true` dengan `<lastmod>` dari `dateModified`.
+   - `scripts/build-static.mjs` memvalidasi manifest sebelum merender halaman statis inti (48 file), `/guide/index.html` (8 file), **192 halaman playbook preset**, `/faq.html` (8 file), 24 halaman hub kategori, seluruh artikel terbit, 4 halaman admin studio (`admin-articles`, `adsense-studio`, `admin-lexicon`, `admin-data`), serta menyalin `/public/*.md`, `doku.writer.html`, dan `doku.adsense.html` ke `dist/public/`.
 3. **Routing Express (`server.js`) & 4 Studio Terpadu**:
-   - Menyediakan route untuk halaman inti, `/guide.html`, `/faq.html`, hub, dan artikel pada bahasa default (`/<section>/`, `/<section>/<slug>/`) dan 7 bahasa lain (`/<lang>/<section>/`, `/<lang>/<section>/<slug>/`).
-   - Menegakkan redirect `301` untuk `/en/...` -> `/...`, normalisasi non-trailing slash -> trailing `/` pada artikel/hub, serta `/index.html` -> `/`.
+   - Menyediakan route untuk halaman inti, `/guide/`, `/guide/<preset>/`, `/faq.html`, hub, dan artikel pada bahasa default (`/<section>/`, `/<section>/<slug>/`) dan 7 bahasa lain (`/<lang>/<section>/`, `/<lang>/<section>/<slug>/`).
+   - Menegakkan redirect `301` untuk `/guide`, `/guide.html`, `/en/guide*`, `/<lang>/guide.html` -> `/guide/` (dan `/<lang>/guide/`), `/en/...` -> `/...`, normalisasi non-trailing slash -> trailing `/` pada artikel/hub/guide/preset, serta `/index.html` -> `/`.
    - Melayani 4 studio saling terhubung (`/admin-articles/`, `/adsense-studio/`, `/admin-lexicon`, `/admin-data/`) dengan sesi admin terpadu, serta adapter SQLite lokal (`lib/local-d1-adapter.js`) untuk `/api/admin-data/*`.
    - Memblokir akses publik langsung ke `/content/*`, `/templates/*`, `/lib/*`, `/functions/*`, `/migrations/*`, dan `/scripts/*` (`404`), serta menyajikan `/public/doku.writing.md`, `/public/doku.article.md`, `/public/doku.writer.html`, dan `/public/doku.adsense.html`.
 4. **Panduan Penulisan & Pengelolaan (`/public/doku.writing.md`, `doku.writer.html`, `doku.adsense.html`)**:

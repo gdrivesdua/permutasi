@@ -1,0 +1,944 @@
+{
+  "ui": {
+    "directoryEyebrow": "24 Detaillierte Preset-Leitfäden",
+    "directoryTitle": "Alle Domain-Naming-Strategien im Überblick",
+    "directoryIntro": "Jedes Preset im Generator wendet ein bewährtes sprachliches oder kommerzielles Muster an. Öffnen Sie ein Playbook, um Marken-Historie (offline & online), Psychologie, Markenschutz, Risiken und direkte Vergleiche kennenzulernen.",
+    "readPresetGuide": "Kompletten Leitfaden lesen →",
+    "formulaLabel": "Formel",
+    "guideHubLabel": "Namens-Guide",
+    "presetEyebrow": "Preset-Strategie-Playbook",
+    "tryPresetBtn": "Dieses Preset im Generator testen →",
+    "backToGuideBtn": "← Alle 24 Preset-Guides",
+    "secHistory": "1. Geschichte des Brandings (Offline & Online)",
+    "secPhilosophy": "2. Markenphilosophie & kognitive Wirkung",
+    "secWhyGood": "3. Warum diese Methode in der Praxis überzeugt",
+    "secRealWorld": "4. Praxisbeispiele & Live-Generator-Ausgabe",
+    "secRealWorldBrandsTitle": "Bekannte Marken mit diesem Namensmodell",
+    "secSampleTableTitle": "Beispiel-Ausgabe (SOP-Sortierung: Kürzeste CHARS zuerst, dann TLD-Priorität)",
+    "colDomain": "Domain-Beispiel",
+    "colChars": "CHARS",
+    "colExt": "EXT",
+    "colOrderNote": "SOP-Priorität",
+    "sopFootnote": "Strikt nach Standard-SOP sortiert: kleinste Gesamtzeichenzahl (CHARS) aufsteigend, danach TLD-Gewichtung (.com > .net > .org > 2-Zeichen-ccTLD > längere TLDs), anschließend alphabetisch A–Z.",
+    "secAdvantages": "5. Vorteile aus fünf Blickwinkeln",
+    "advMarketing": "Marketing & Wiedererkennung",
+    "advLegal": "Recht & Markenschutz",
+    "advBranding": "Branding & Markenwert",
+    "advUserMindset": "Nutzerpsychologie & Radiotest",
+    "advDomainProspects": "Domain-Perspektive & Wiederverkauf",
+    "secRisks": "6. Schwächen & Risiken im Blick behalten",
+    "riskMarketing": "Marketing-Risiken",
+    "riskUserMindset": "Wahrnehmungs- & Tippfehler-Risiken",
+    "riskLegalAvailability": "Rechts- & Verfügbarkeitsrisiken",
+    "secComparison": "7. Vergleich mit anderen Presets",
+    "compBestWhen": "Wann dieses Preset gewinnt",
+    "compAvoidWhen": "Wann Sie wechseln sollten",
+    "compPeersTitle": "Direkte Alternativen im Vergleich",
+    "prevPresetLabel": "← Vorheriges Preset",
+    "nextPresetLabel": "Nächstes Preset →"
+  },
+  "groups": {
+    "pronounceable": {
+      "title": "Pronounceable Styles (8 Phonetische Kernmuster)",
+      "desc": "Aufgebaut auf natürlichen Konsonant-Vokal-Rhythmen, damit erfundene Namen den gesprochenen Radiotest auf Anhieb bestehen."
+    },
+    "com-avail": {
+      "title": ".COM Availability Strategies (8 Struktur- & Wortbildungsstrategien)",
+      "desc": "Verwandelt umkämpfte Keywords durch Präfixe, Suffixe, Doppelbuchstaben, Mischwörter und PMD-Stämme in kurze, freie .com-Kandidaten."
+    },
+    "brand-coinage": {
+      "title": "Brand & Coinage Strategies (8 Moderne Startup- & Metapher-Engines)",
+      "desc": "Kombiniert SaaS-Endungen, lateinisch-griechische Wurzeln, Silbentausch, Alliteration, Geo-Fokus, Aktionsverben, Tech-Tokens und Markenmetaphern."
+    }
+  },
+  "presets": {
+    "any-cv": {
+      "title": "Smooth Ending",
+      "tagline": "Hängen Sie eine fließende Konsonant-Vokal-Silbe für offene, freundliche Markennamen an.",
+      "metaTitle": "Smooth Ending Preset-Guide ([any] + [Konsonant] + [Vokal]) — Domain Name",
+      "metaDesc": "Ausführliches Playbook zu Smooth Ending: Branding-Geschichte, Phonetik, Markenrecht, Risiken, SOP-Beispiele und Vergleiche.",
+      "badge": "★ Top-Wahl",
+      "history": "Schon lange vor dem Internet erkannten europäische und japanische Produktdesigner, dass offene Vokalendungen (Leica, Kodak, Sony, Honda) über Sprachgrenzen hinweg funktionieren und auf Geräten wie Plakaten hervorragend wirken. Mit dem Aufkommen des Webs nutzten junge Marken genau diese CV-Silbe, um aus Alltagswörtern schutzfähige Namen zu formen.\n\nIm Smartphone- und SaaS-Zeitalter bestätigten Canva, Figma, Hulu und Roku die weltweite Strahlkraft kurzer Namen mit offenem Vokalausklang.",
+      "philosophy": "Ein offener Vokal lässt das Wort weich nach vorn schwingen. Psychologisch signalisiert er Offenheit, Zugänglichkeit und Kreativität statt starrer Katalogsprache.",
+      "whyGood": [
+        "Verhindert automatisch sperrige Konsonantenhäufungen am Domain-Ende.",
+        "Erhöht die .com- und .io-Verfügbarkeit durch wohlklingende Wortschöpfungen rund um Ihr Keyword.",
+        "Respektiert den Weichbuchstaben-Filter (ohne k, q, x, z) für internationale Aussprache."
+      ],
+      "realWorldNote": "Canva, Roku und Hulu zeigen die Einprägsamkeit klarer CV-Endungen. Mit 'coffee' und 'shop' entstehen griffige Varianten wie shopba, shopbe und shopbo.",
+      "advantages": {
+        "marketing": "Hoher Sprachfluss steigert die Erinnerungswirkung in Podcasts, Spots und Empfehlungen.",
+        "legal": "Fantasievolle Endungen bieten deutlich stärkere Kennzeichnungskraft als rein beschreibende Wortpaare.",
+        "branding": "Harmoniert mühelos mit minimalistischen Wortmarken und internationaler Expansion.",
+        "userMindset": "Hörer erfassen zwei klare Silben und tippen den Namen ohne Zögern richtig.",
+        "domainProspects": "6- bis 8-stellige geprägte .com-Domains mit CV-Abschluss erzielen hohe Nachfrage bei Startups."
+      },
+      "risks": {
+        "marketing": "Bei reinen Kunstendungen sollte die Headline auf der Startseite sofort klarmachen, was Sie anbieten.",
+        "userMindset": "Ähnlich klingende Endvokale (-a vs. -o) verlangen klare visuelle Verankerung.",
+        "legalAvailability": "Kurze 5–6-stellige CV-Varianten bekannter englischer Wörter können regional geschützt sein—Markenrecherche bleibt Pflicht."
+      },
+      "comparison": {
+        "summary": "Smooth Ending ist der ausgewogenste Startpunkt, wenn Sie weichen Klang wünschen, ohne Ihr Keyword zu beschneiden.",
+        "bestWhen": "Sie eine nahbare, globale Marke unter 9 Zeichen suchen.",
+        "avoidWhen": "Sie direkte Funktionsbedeutung brauchen (Action Prefix oder Compound Suffixes) oder lange Wörter kürzen müssen (Short & Catchy).",
+        "peers": [
+          { "id": "any-vc", "note": "Modern Ending schließt mit einem Konsonanten und wirkt dadurch sachlicher und B2B-orientierter." },
+          { "id": "cv-cv", "note": "Short & Catchy kürzt lange Keywords vorab auf 4 Buchstaben." },
+          { "id": "genius-idea", "note": "Genius Idea nutzt statt freier CV-Paare bewährte SaaS-Morpheme (-ly, -ify, -io, -ia)." }
+        ]
+      }
+    },
+    "cv-cv": {
+      "title": "Short & Catchy",
+      "tagline": "Komprimieren Sie Ihr Keyword auf einen kurzen Stamm und fügen einen knackigen CVC- oder VCV-Takt an.",
+      "metaTitle": "Short & Catchy Preset-Guide ([short4] + [cvc|vcv]) — Domain Name",
+      "metaDesc": "So nutzen Sie Short & Catchy optimal: Geschichte von Radio-Jingles bis Mobile-Apps, Stärken, Risiken und Alternativen.",
+      "badge": "",
+      "history": "Radiowerbung bestrafte lange Firmennamen, weil Zuhörern oft nur drei Sekunden zum Merken blieben. Agenturen begannen, Wortstämme auf drei oder vier Buchstaben zu stutzen und eine rhythmische Zweit-Silbe anzuhängen.\n\nIn der App-Ära bestätigten kompakte Marken wie TikTok, Zomato, Monzo und Trello den Vorteil von 6–7 Buchstaben.",
+      "philosophy": "Kürze vermittelt Tempo und Entschlossenheit. Durch das 4-Zeichen-Limit mit wechselndem Konsonant-Vokal-Muster klingt der Name wie gezielt designt.",
+      "whyGood": [
+        "Verkürzt lange 7–12-stellige Keywords unter 8 Zeichen—dort, wo .com wieder realistisch wird.",
+        "Vermeidet holprige Konsonantenblöcke dank sauberem Silbenwechsel.",
+        "Liefert hunderte einheitliche Ideen für Mobile-Apps, Fintechs und Alltagstools."
+      ],
+      "realWorldNote": "Zomato und Monzo verkörpern diese kompakte Dynamik. Aus 'coffee' wird 'cof', woraus cofaba, cofabe und cofabi entstehen.",
+      "advantages": {
+        "marketing": "Steht sauber in Social Handles, App-Stores und mobilen Headern ohne Abschneiden.",
+        "legal": "Die Stammverkürzung schafft klaren rechtlichen Abstand zu allgemeinen Wörterbuchbegriffen.",
+        "branding": "Wirkt modern und produktfokussiert ohne überflüssige Zeichen.",
+        "userMindset": "Halbiert den Tippaufwand auf Smartphone-Tastaturen.",
+        "domainProspects": "Aussprechbare 6–7-stellige .com-Domains zählen zu den liquidesten Startup-Assets."
+      },
+      "risks": {
+        "marketing": "Die Kürzung auf 4 Zeichen kann die Branche verschleiern, wenn der Kontext fehlt.",
+        "userMindset": "Manche synthetischen Endungen wirken für konservative Kanzleien zu verspielt.",
+        "legalAvailability": "6-stellige CVCV-Muster werden stark geprüft—Wayback-Historie vor Registrierung checken."
+      },
+      "comparison": {
+        "summary": "Short & Catchy schlägt zusammengesetzte Presets immer dann, wenn Ihr Ausgangswort 6 oder mehr Buchstaben hat.",
+        "bestWhen": "Ihr Startbegriff lang ist und Sie eine griffige 6–8-Zeichen-Marke anstreben.",
+        "avoidWhen": "Das vollständige Keyword zur sofortigen Wiedererkennung sichtbar bleiben muss.",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Ending lässt Ihr gesamtes Keyword ungekürzt." },
+          { "id": "portmanteau-blend", "note": "Portmanteau verschmilzt zwei echte Keywords statt einer abstrakten Endsilbe." },
+          { "id": "vowel-drop", "note": "Vowel Drop bewahrt das Konsonantengerüst des ganzen Wortes." }
+        ]
+      }
+    },
+    "any-vc": {
+      "title": "Modern Ending",
+      "tagline": "Schließen Sie mit Vokal + Konsonant für präzise, verlässliche Markenautorität.",
+      "metaTitle": "Modern Ending Preset-Guide ([any] + [Vokal] + [Konsonant]) — Domain Name",
+      "metaDesc": "Das Modern Ending Konzept: Industrie- und B2B-Geschichte, Wirkung konsonantischer Endungen, Markenrecht und Risiken.",
+      "badge": "",
+      "history": "Von Technikklassikern wie Kodak und Compaq bis zu Cloud-Plattformen wie GitLab vermitteln Namen mit festem Konsonantenabschluss Präzision und Beständigkeit.\n\nIm modernen B2B-SaaS-Markt setzen Anbieter verstärkt auf VC-Endungen (-al, -ab, -en, -or), um sich seriös von verspielten Consumer-Apps abzuheben.",
+      "philosophy": "Wo ein Endvokal offen schwebt, setzt der Konsonant einen klaren Schlusspunkt—ein akustisches Zeichen für Verlässlichkeit und Struktur.",
+      "whyGood": [
+        "Balanciert vokalreiche Keywords (wie 'coffee') mit einem festen Abschluss aus.",
+        "Erschließt weniger überlaufene .com-Bestände als reine Vokalendungen.",
+        "Bleibt dank optionalem Weichbuchstaben-Filter angenehm sprechbar."
+      ],
+      "realWorldNote": "Kajabi und GitLab belegen, dass weiche Konsonantenenden den Radiotest souverän meistern. Aus 'shop' entstehen shopab, shopac und shopal.",
+      "advantages": {
+        "marketing": "Weckt sofort Vertrauen bei Einkäufern in SaaS, Finanzen und B2B.",
+        "legal": "Geprägte VC-Abschlüsse bieten starken Schutz gegen den Vorwurf rein beschreibender Namen.",
+        "branding": "Wirkt markant in Großbuchstaben auf Angeboten und Präsentationen.",
+        "userMindset": "Vertraute Silben (-al, -el, -or) knüpfen an technische Fachsprache an.",
+        "domainProspects": "Kurze VC-.coms erzielen solides B2B-Käuferinteresse."
+      },
+      "risks": {
+        "marketing": "Einzelne harte Paare klingen trockener als weiche Liquide (-al, -an, -or).",
+        "userMindset": "Achten Sie darauf, dass der Mittelvokal beim Diktieren klar unterscheidbar bleibt.",
+        "legalAvailability": "Klassische Endungen wie -al oder -or finden sich öfter in Chemie- oder Medizintiteln."
+      },
+      "comparison": {
+        "summary": "Wählen Sie Modern Ending statt Smooth Ending, wenn Ihre Marke analytisch, seriös oder B2B-geprägt auftreten soll.",
+        "bestWhen": "Ihr Wort auf einem Vokal endet oder Sie Unternehmenskunden ansprechen.",
+        "avoidWhen": "Ihr Stammwort bereits auf einer schweren Konsonantengruppe schließt.",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Ending klingt leichter und wärmer für Lifestyle- und Endkundenmarken." },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Roots veredelt die Endung zu klassischen Morphemen (-on, -um, -is)." },
+          { "id": "compound-suffix", "note": "Compound Suffixes setzt auf verständliche Funktionsendungen (-able, -base, -wise)." }
+        ]
+      }
+    },
+    "cv-any": {
+      "title": "With Prefix",
+      "tagline": "Setzen Sie eine kompakte Konsonant-Vokal-Silbe vor Ihr Kern-Keyword.",
+      "metaTitle": "With Prefix Preset-Guide ([Konsonant] + [Vokal] + [any]) — Domain Name",
+      "metaDesc": "Wie zweibuchstabige Vorsilben freie .com-Domains schaffen: Geschichte, SEO-Wiedererkennung, Risiken und Alternativen.",
+      "badge": "",
+      "history": "In Branchenbüchern bot eine markante Vorsilbe früher eine bessere alphabetische Sichtbarkeit, während das Branchenwort direkt erkennbar blieb.\n\nHeute zeigen Startups wie Revolut, Vimeo, Klaviyo und Deel, wie eine leichte CV-Vorsilbe kurze .com-Domains rund um hart umkämpfte Themen eröffnet.",
+      "philosophy": "Ein neuer Auftakt verändert die Perspektive vom ersten Laut an und hebt ein Alltagswort auf Markenebene.",
+      "whyGood": [
+        "Erhält Ihr Keyword am Wortende vollständig für sofortige Thementreue.",
+        "Steigert die .com-Trefferquote enorm, da Vorsilben weit seltener abgegrast sind als Standardsuffixe.",
+        "Harmoniert besonders mit einsilbigen Keywords wie shop, pay, fit oder dev."
+      ],
+      "realWorldNote": "Revolut und Klaviyo zeigen den Schwung eines CV-Starts. Mit 'shop' entstehen griffige Varianten wie bashop, beshop und boshop.",
+      "advantages": {
+        "marketing": "Sorgt ab der ersten Silbe für Aufmerksamkeit.",
+        "legal": "Eine erfundene Vorsilbe macht beschreibende Begriffe oft erst eintragungsfähig.",
+        "branding": "Hält die Länge bequem bei 6–7 Zeichen für Apps.",
+        "userMindset": "Rhythmische Vorsilben (be-, re-, co-, vi-) lesen sich flüssig.",
+        "domainProspects": "Kurze CV-Prefix-.coms auf starken Handelswörtern bleiben gefragt."
+      },
+      "risks": {
+        "marketing": "Manche Starts wirken beliebig, wenn kein passendes Markenkonzept dahintersteht.",
+        "userMindset": "Nutzer merken sich anfangs manchmal eher das Endwort als die Vorsilbe.",
+        "legalAvailability": "Beliebte Silben wie Re- oder Co- sind im Softwarebereich bereits dicht belegt."
+      },
+      "comparison": {
+        "summary": "With Prefix ist ideal, wenn Ihr Keyword komplett erhalten bleiben soll, übliche Endungen aber vergeben sind.",
+        "bestWhen": "Sie ein kurzes 3–5-Zeichen-Keyword frisch eröffnen möchten.",
+        "avoidWhen": "Sie ein klares englisches Verb oder Adjektiv voranstellen wollen (Get-, Pure-).",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Ending platziert die phonetische Ergänzung am Ende statt am Anfang." },
+          { "id": "action-prefix", "note": "Action Prefix verwendet echte Aktionswörter (get, try, go)." },
+          { "id": "alliteration-match", "note": "Alliteration Match erzwingt denselben Anfangsbuchstaben wie beim Keyword." }
+        ]
+      }
+    },
+    "cvc-v": {
+      "title": "Two Words Dash",
+      "tagline": "Verbinden Sie zwei Keywords mit einem klaren Bindestrich für höchste Lesbarkeit.",
+      "metaTitle": "Two Words Dash Preset-Guide ([words-dash]) — Domain Name",
+      "metaDesc": "Wann Bindestrich-Domains sinnvoll sind: historische Vorbilder, DACH-SEO, Radiotest-Nachteile und Alternativen.",
+      "badge": "",
+      "history": "In Printmedien sowie bei Weltmarken wie Coca-Cola, Mercedes-Benz oder Chick-fil-A trennte der Bindestrich zwei Begriffe sauber, um unschöne Buchstabenkollisionen zu vermeiden.\n\nGerade im deutschsprachigen SEO-Markt ermöglichten Bindestrich-Domains exakte Keyword-Treffer, wenn zusammengeschriebene Varianten längst vergeben waren.",
+      "philosophy": "Visuelle Klarheit vor Rätselraten: Der Bindestrich schafft eine bewusste Lesepause zwischen zwei vollwertigen Wörtern.",
+      "whyGood": [
+        "Verhindert missverständliche Buchstabenübergänge zwischen zwei Wörtern.",
+        "Schaltet sofort freie .com-, .net- und .org-Kombinationen frei.",
+        "Vollständig RFC-1035-konform, solange der Bindestrich in der Mitte steht."
+      ],
+      "realWorldNote": "Coca-Cola und T-Mobile belegen erfolgreichen Einsatz im Markenalltag. Aus 'coffee' und 'shop' entstehen coffee-shop und shop-coffee.",
+      "advantages": {
+        "marketing": "Transportiert die Nische sofort auf Visitenkarten, Links und in Suchergebnissen.",
+        "legal": "Praktisch für lokale Portale oder begleitende Kampagnendomains.",
+        "branding": "Schützt vor ungewollten Doppeldeutigkeiten beim Zusammenschreiben.",
+        "userMindset": "Beide Teilwörter werden auf den ersten Blick getrennt erfasst.",
+        "domainProspects": "Solide für regionale Portale und Weiterleitungen; geringerer Sammlerwert bei .com."
+      },
+      "risks": {
+        "marketing": "Schwächelt im Radiotest, da 'Bindestrich' mitgesprochen werden muss.",
+        "userMindset": "Tippverkehr landet häufig versehentlich auf der bindestrichlosen Version.",
+        "legalAvailability": "Ist die zusammengeschriebene .com bereits eine aktive Marke derselben Branche, droht Verwechslungsgefahr."
+      },
+      "comparison": {
+        "summary": "Two Words Dash maximiert direkte Lesbarkeit und Verfügbarkeit auf Kosten der mündlichen Weitergabe.",
+        "bestWhen": "Sie regionale Portale, Infoseiten oder klickbasierte Kampagnen betreiben.",
+        "avoidWhen": "Ihr Wachstum stark auf Mundpropaganda und Radiowerbung basiert.",
+        "peers": [
+          { "id": "natural-3", "note": "Natural 3-Part verbindet zwei Wörter über einen Brückenvokal ohne Bindestrich." },
+          { "id": "modifier-pair", "note": "Modifier Pair liefert flüssige Wortpaare ohne Bindestrich." },
+          { "id": "geo-vibe", "note": "Geo / Regional Vibe ergänzt regionale Reichweite als durchgehendes Wort." }
+        ]
+      }
+    },
+    "natural-3": {
+      "title": "Natural 3-Part",
+      "tagline": "Verknüpfen Sie zwei Wörter über einen Brückenvokal für fließenden Klang ohne Bindestrich.",
+      "metaTitle": "Natural 3-Part Preset-Guide ([any] + [Vokal] + [Zweitwort]) — Domain Name",
+      "metaDesc": "Wie ein Bindevokal zwei Keywords nahtlos zu einer Marke vereint: Geschichte, Vorteile und Vergleiche.",
+      "badge": "",
+      "history": "Seit klassischer Techniksprache bis zu digitalen Erfolgen wie Shopify, Dropbox, Squarespace und Mailchimp verhindert ein Verbindungsvokal harte Konsonantenstöße zwischen zwei Stämmen.\n\nIm Web verbindet diese Struktur thematische Klarheit mit eigener Markenmelodie.",
+      "philosophy": "Zwei vertraute Konzepte verschmelzen durch einen kurzen vokalischen Atemzug in der Mitte zu einem eigenständigen Namen.",
+      "whyGood": [
+        "Nutzt beide eingegebenen Keywords vollständig statt eines zu verwerfen.",
+        "Verzichtet auf Bindestriche bei gleichzeitig flüssigem Sprechrhythmus.",
+        "Kombiniert Suchrelevanz mit eigenständigem Klang."
+      ],
+      "realWorldNote": "Shopify und Pinterest nutzen das Prinzip fließender Komposita. Mit 'coffee' und 'shop' entstehen shopashop und shopeshop.",
+      "advantages": {
+        "marketing": "Erklärt den Nutzen schnell und klingt dabei weicher als eine harte Aneinanderreihung.",
+        "legal": "Die Brücke formt eine eigenständige Neubildung mit besseren Schutzchancen.",
+        "branding": "Lässt sich grafisch leicht zweifarbig im Logo gliedern.",
+        "userMindset": "Beide Bedeutungsbausteine bleiben sofort erkennbar.",
+        "domainProspects": "Gefragt für Nischen-E-Commerce, Fachportale und vertikale Tools."
+      },
+      "risks": {
+        "marketing": "Bei zwei langen Ausgangswörtern überschreitet das Ergebnis leicht 12 Zeichen.",
+        "userMindset": "Wählen Sie den intuitivsten Brückenvokal (-o- oder -a-), damit niemand rät.",
+        "legalAvailability": "Nahe Ähnlichkeit zu bekannten Branchenführern vorher juristisch prüfen."
+      },
+      "comparison": {
+        "summary": "Natural 3-Part bildet die goldene Mitte zwischen Two Words Dash und Portmanteau, wenn beide Wörter erhalten bleiben sollen.",
+        "bestWhen": "Sie zwei kurze Keywords (je 3–5 Buchstaben) sinnvoll koppeln möchten.",
+        "avoidWhen": "Beide Wörter zusammen über 11 Zeichen erreichen—dann ist Portmanteau überlegen.",
+        "peers": [
+          { "id": "cvc-v", "note": "Two Words Dash trennt per Bindestrich; Natural 3-Part verbindet fließend per Vokal." },
+          { "id": "portmanteau-blend", "note": "Portmanteau verschmilzt Anfang und Ende für deutlich kürzere Domains." },
+          { "id": "compound-suffix", "note": "Compound Suffixes ersetzt das zweite Wort durch ein SaaS-Suffix." }
+        ]
+      }
+    },
+    "swap-vowel": {
+      "title": "Vowel Swap",
+      "tagline": "Tauschen Sie den letzten Vokal eines bekannten Wortes für eine kurze, freie Variante.",
+      "metaTitle": "Vowel Swap Preset-Guide ([swap-last-vowel]) — Domain Name",
+      "metaDesc": "Wie ein einziger Vokalwechsel kurze Marken wie Lyft und Xero schafft: Chancen, Tipp-Risiken und Alternativen.",
+      "badge": "",
+      "history": "Handelsmarken wie auch Silicon-Valley-Gründer (Lyft, Xero) haben gezeigt, dass der gezielte Tausch eines Vokals den vertrauten Klang erhält und zugleich eine einzigartige, registrierbare Schreibweise schafft.\n\nSo bleiben begehrte 4- und 5-Buchstaben-.coms erreichbar.",
+      "philosophy": "Nutzt die kognitive Bekanntheit des Ursprungswortes bei gleichzeitiger visueller Eigenständigkeit.",
+      "whyGood": [
+        "Bewahrt die extreme Kürze des Basiswortes (4–6 Zeichen).",
+        "Erschließt .com und .io, wenn die Originalschreibweise unbezahlbar ist.",
+        "Behält den gewohnten Rhythmus mit moderner Optik."
+      ],
+      "realWorldNote": "Lyft und Xero beweisen die Schlagkraft kleiner Vokal-Twists. Aus 'shop' entstehen shap, shep, ship und shup.",
+      "advantages": {
+        "marketing": "Erregt in Anzeigen sofort visuelle Neugier.",
+        "legal": "Kann je nach Warenklasse grafische Abgrenzung schaffen (Markenprüfung erforderlich).",
+        "branding": "Liefert extrem knappe 4–5-Zeichen-Namen für App-Icons.",
+        "userMindset": "In Sekundenbruchteilen auf Mobilgeräten getippt.",
+        "domainProspects": "Kurze, sprechbare 4–5-stellige .coms sind selten und wertstabil."
+      },
+      "risks": {
+        "marketing": "Braucht klare Markenführung, damit Nutzer sich die abweichende Schreibweise einprägen.",
+        "userMindset": "Beim Hörensagen tippen manche zunächst die Standardschreibweise.",
+        "legalAvailability": "Wenden Sie keinen Vokalwechsel auf fremde Marken an—phonetische Ähnlichkeit verletzt Markenrechte."
+      },
+      "comparison": {
+        "summary": "Vowel Swap eignet sich besonders als Kurzname-Engine bei 4–5-stelligen Basiswörtern.",
+        "bestWhen": "Sie ein sehr kurzes Wort nahe an einem vertrauten Begriff suchen.",
+        "avoidWhen": "Durch den Tausch ungewollt ein anderes echtes Wort entsteht (shop -> ship).",
+        "peers": [
+          { "id": "swap-cons", "note": "Consonant Swap verändert den Endkonsonanten statt des Vokals." },
+          { "id": "vowel-drop", "note": "Vowel Drop streicht innere Vokale nach dem Vorbild von Flickr oder Tumblr." },
+          { "id": "double-twist", "note": "Double-Letter Twist verdoppelt einen Buchstaben (wie Fiverr)." }
+        ]
+      }
+    },
+    "swap-cons": {
+      "title": "Consonant Swap",
+      "tagline": "Variieren Sie den Schlusskonsonanten Ihres Keywords für kurze, eigenständige Wortprägungen.",
+      "metaTitle": "Consonant Swap Preset-Guide ([swap-last-cons]) — Domain Name",
+      "metaDesc": "Die Consonant Swap Methode für 4–6-stellige Kurzdomains: Phonetik, Markenstärke, Risiken und Alternativen.",
+      "badge": "",
+      "history": "Seit Jahrzehnten verändern Hersteller aus Elektronik und Pharma lediglich den Endkonsonanten eines weichen Stammes, um kurze, schutzfähige Produktnamen zu schaffen.\n\nOnline spiegeln Vierbuchstaben-Marken wie Nuro, Kiva, Velt und Coda diese klare Ästhetik wider.",
+      "philosophy": "Der Kernvokal trägt die Stimmung weiter, während der neue Endkonsonant eine völlig eigenständige Wortschöpfung formt.",
+      "whyGood": [
+        "Liefert dutzende 4–6-stellige Wörter unter Erhalt des Anfangsrhythmus.",
+        "Nutzt den Weichbuchstaben-Filter gegen harte Endlaute.",
+        "Ideal zum Finden sehr kurzer abstrakter App-Namen."
+      ],
+      "realWorldNote": "Velt und Coda verkörpern diese präzise Kürze. Aus 'shop' erzeugt das Preset shob, shoc, shod und shof.",
+      "advantages": {
+        "marketing": "Klingt neu und unverbraucht bei null Längenzuwachs.",
+        "legal": "Ein neuer Konsonant erschafft ein echtes Kunstwort mit starker Schutzfähigkeit.",
+        "branding": "Vierbuchstaben-Domains wirken ikonisch auf jedem Medium.",
+        "userMindset": "Setzt sich akustisch klarer vom Alltagswort ab als ein Vokalwechsel.",
+        "domainProspects": "Hohes Potenzial bei griffigen 4-Buchstaben-.coms."
+      },
+      "risks": {
+        "marketing": "Einzelne Ergebnisse entfernen sich weit vom ursprünglichen Sinn.",
+        "userMindset": "Weiche Lautpaare (b/p, d/t) erfordern deutliche Aussprache am Telefon.",
+        "legalAvailability": "Kurze 4-Zeichen-Folgen überschneiden sich oft mit Firmenkürzeln."
+      },
+      "comparison": {
+        "summary": "Consonant Swap erschließt deutlich mehr 4–5-Zeichen-Ideen als Vowel Swap, da wesentlich mehr Konsonanten existieren.",
+        "bestWhen": "Sie einen ultrakurzen abstrakten Markennamen rund um Ihr Keyword suchen.",
+        "avoidWhen": "Besucher Ihre Branche sofort aus der URL ablesen sollen.",
+        "peers": [
+          { "id": "swap-vowel", "note": "Vowel Swap hält den Endkonsonanten fest und wechselt Vokale." },
+          { "id": "double-twist", "note": "Double-Letter Twist verdoppelt vorhandene Buchstaben ohne Tausch." },
+          { "id": "syllable-chop", "note": "Syllable Chop kombiniert Silben über mehrere Keywords hinweg." }
+        ]
+      }
+    },
+    "action-prefix": {
+      "title": "Action Prefix",
+      "tagline": "Setzen Sie kurze Aktionswörter (get, try, use, go, my, hey) für maximale Conversion davor.",
+      "metaTitle": "Action Prefix Preset-Guide ([get|try|use|go|my|hey] + [any]) — Domain Name",
+      "metaDesc": "Warum GoPro, GetResponse und HeyGen auf Action Prefixes setzen: Conversion-Wirkung, Historie, Risiken und Vergleiche.",
+      "badge": "",
+      "history": "Direktmarketing in Magazinen und TV arbeitete schon immer mit klaren Handlungsaufforderungen am Anfang.\n\nIm SaaS-Zeitalter machten GoPro, GetResponse, MyFitnessPal, TryHackMe und HeyGen den Aufruf direkt zum Teil ihrer .com-Adresse.",
+      "philosophy": "Die Domain wirkt wie ein aktiver Button schon bevor die Webseite überhaupt geladen ist.",
+      "whyGood": [
+        "Bewahrt Ihr Keyword komplett für sofortige Klarheit.",
+        "Schaltet freie .com-Domains frei, wenn das Einzelwort unbezahlbar ist.",
+        "Fördert die Klickrate in Suchergebnissen und Kampagnen."
+      ],
+      "realWorldNote": "GoPro und HeyGen zeigen die Skalierbarkeit kurzer Vorsatzwörter. Mit 'shop' entstehen goshop und myshop.",
+      "advantages": {
+        "marketing": "Aktiviert Besucher unmittelbar und passt perfekt in Slogans.",
+        "legal": "Hilft bei der Abgrenzung gegenüber einem rein beschreibenden Einzelwort.",
+        "branding": "Leicht auf Produktfamilien übertragbar ('Go...', 'My...').",
+        "userMindset": "Sofort verständlich und fehlerfrei zu tippen.",
+        "domainProspects": "Konstant hohe Nachfrage in SaaS, Tools und E-Commerce."
+      },
+      "risks": {
+        "marketing": "Kann ohne starkes Design wie eine Ausweichlösung für ein belegtes Wort wirken.",
+        "userMindset": "Neukunden verwechseln anfangs manchmal 'get' und 'try'.",
+        "legalAvailability": "Kombinieren Sie 'get' niemals mit fremden geschützten Markennamen."
+      },
+      "comparison": {
+        "summary": "Action Prefix ist der schnellste Weg zu einer klaren, handlungsorientierten .com-Domain.",
+        "bestWhen": "Sie direkte Call-to-Action-Klarheit für SaaS oder Services brauchen.",
+        "avoidWhen": "Sie ein zeitloses, wörterbuchunabhängiges Kunstwort bevorzugen.",
+        "peers": [
+          { "id": "action-verb-suffix", "note": "Action Verb Suffix stellt das Aktionsverb ans Wortende (run, sync, works)." },
+          { "id": "modifier-pair", "note": "Modifier Pair nutzt Adjektive (fresh, pure, true) statt Verben." },
+          { "id": "niche-suffix", "note": "Niche Suffix verankert die Marke hinten als Studio, Lab oder HQ." }
+        ]
+      }
+    },
+    "niche-suffix": {
+      "title": "Niche Suffix",
+      "tagline": "Ergänzen Sie Ihr Keyword um Orts- und Studiobegriffe (hq, lab, spot, co, club, studio, craft, box).",
+      "metaTitle": "Niche Suffix Preset-Guide ([any] + [hq|lab|spot|co|club|studio|craft|box]) — Domain Name",
+      "metaDesc": "Wie Niche Suffix nach dem Vorbild von GitLab und Dropbox klare Markenheimat schafft: Vorteile, Risiken und Alternativen.",
+      "badge": "",
+      "history": "Handwerksbetriebe, Werkstätten und Clubs nutzten seit jeher Wörter wie Studio, Craft oder Club. Digital übertrugen GitLab, Dropbox, Dollar Shave Club und Minecraft dieses Prinzip auf weltweite Plattformen.\n\nIn der Domainpraxis schaffen diese kurzen Suffixe freie .com-Adressen mit klarer Aussage.",
+      "philosophy": "Verwandelt ein abstraktes Thema in eine greifbare Anlaufstelle: Labor, Zentrale, Studio oder Club.",
+      "whyGood": [
+        "Positioniert das Geschäftsmodell (Abo-Box, Labor, Agentur, Community) schon in der URL.",
+        "Hält Ihr Keyword vorn für maximale Relevanz.",
+        "Bietet zahlreiche kurze .com-Kombinationen."
+      ],
+      "realWorldNote": "GitLab und Dropbox beweisen die Kraft kurzer Struktursuffixe. Mit 'shop' entstehen kompakte Adressen wie shopco und shophq.",
+      "advantages": {
+        "marketing": "Definiert Ihre Haltung sofort: handwerklich (-craft), innovativ (-lab) oder gemeinschaftlich (-club).",
+        "legal": "Thematische Paarung steigert die Unterscheidungskraft gegenüber dem Einzelwort.",
+        "branding": "Stark auf Verpackungen, Mitgliedskarten und digitalen Plattformen.",
+        "userMindset": "Besucher spüren den Charakter Ihres Angebots vor dem Klick.",
+        "domainProspects": "Sehr beliebt bei D2C-Marken, Agenturen und SaaS-Produkten."
+      },
+      "risks": {
+        "marketing": "Sehr enge Suffixe (-box, -club) können bei späterer Sortimentserweiterung einengen.",
+        "userMindset": "Vermeiden Sie doppelte Bedeutungen wie 'shopspot'.",
+        "legalAvailability": "Kurze Suffixe wie -co und -lab sind international stark umworben."
+      },
+      "comparison": {
+        "summary": "Niche Suffix glänzt, wenn Sie Studio-Kultur, Werkstatt-Qualität oder Community-Gefühl vermitteln wollen.",
+        "bestWhen": "Sie eine Agentur, Abo-Marke, Community oder ein Produktlabor aufbauen.",
+        "avoidWhen": "Sie einen maximal neutralen, kurzen Namen benötigen.",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefix setzt den Impuls an den Wortanfang." },
+          { "id": "compound-suffix", "note": "Compound Suffixes nutzt kompakte SaaS-Endungen (-ly, -ify, -flow, -base)." },
+          { "id": "geo-vibe", "note": "Geo / Regional Vibe betont geografische Reichweite statt Raumformat." }
+        ]
+      }
+    },
+    "double-twist": {
+      "title": "Double-Letter Twist",
+      "tagline": "Verdoppeln Sie gezielt einen Vokal oder Konsonanten für eine markante, freie Signatur.",
+      "metaTitle": "Double-Letter Twist Preset-Guide — Domain Name",
+      "metaDesc": "Warum Fiverr, Reddit und Dribbble Buchstaben verdoppeln: visuelle Wirkung, Markenrecht, Hörtest-Risiken und Vergleiche.",
+      "badge": "",
+      "history": "Bekannte Web-Marken wie Reddit, Dribbble, Fiverr und Digg zeigten, dass ein verdoppelter Buchstabe den vertrauten Klang wahrt und gleichzeitig freie .com-Domains sowie visuellen Wiedererkennungswert schafft.",
+      "philosophy": "Das doppelte Schriftbild lässt das Auge einen Moment länger verweilen und vermittelt Eigenständigkeit ohne Verlust des Wortstamms.",
+      "whyGood": [
+        "Lässt Ihr Keyword fast unverändert mit nur einem Zusatzzeichen.",
+        "Schaltet .com- und .io-Varianten auf stark belegten Wörtern frei.",
+        "Erzeugt einprägsame Symmetrie für Logos."
+      ],
+      "realWorldNote": "Fiverr und Dribbble sind Paradebeispiele. Aus 'shop' entstehen direkte Optionen wie shoop und shopp.",
+      "advantages": {
+        "marketing": "Fällt in Feeds, Überschriften und Visitenkarten sofort ins Auge.",
+        "legal": "Liefert in kreativen Branchen oft die gewünschte Schreibweisen-Distanz (nach Vorabprüfung).",
+        "branding": "Doppelbuchstaben liefern eine natürliche Vorlage für Bildmarken.",
+        "userMindset": "Klingt im Alltag genauso wie das Ausgangswort.",
+        "domainProspects": "Gefragt bei Design-Plattformen, Medien und sozialen Apps."
+      },
+      "risks": {
+        "marketing": "Erfordert in reiner Audio-Werbung einen Hinweis auf den Doppelbuchstaben.",
+        "userMindset": "Muss im Gespräch manchmal buchstabiert werden ('mit Doppel-P').",
+        "legalAvailability": "Klanggleichheit mit bestehenden Marken derselben Branche birgt rechtliche Risiken."
+      },
+      "comparison": {
+        "summary": "Double-Letter Twist greift sanfter ein als Swap Vowel/Consonant, da kein Buchstabe durch einen fremden ersetzt wird.",
+        "bestWhen": "Ihr Keyword 4–6 Zeichen lang ist und Sie einen dezenten visuellen Twist suchen.",
+        "avoidWhen": "Sie stark auf Radio oder telefonische Weiterempfehlung setzen.",
+        "peers": [
+          { "id": "vowel-drop", "note": "Vowel Drop streicht einen Vokal statt einen Buchstaben zu verdoppeln." },
+          { "id": "swap-vowel", "note": "Vowel Swap tauscht den Endvokal durch einen anderen." },
+          { "id": "swap-cons", "note": "Consonant Swap ersetzt den Endkonsonanten." }
+        ]
+      }
+    },
+    "portmanteau-blend": {
+      "title": "Portmanteau / Blend",
+      "tagline": "Verschmelzen Sie den Anfang des ersten Wortes mit dem Ende des zweiten zu einem Kofferwort.",
+      "metaTitle": "Portmanteau / Blend Preset-Guide — Domain Name",
+      "metaDesc": "Die Kunst des Kofferworts nach FedEx, Instagram und Pinterest: Geschichte, Markenschutz, Risiken und SOP-Beispiele.",
+      "badge": "",
+      "history": "Literarisch von Lewis Carroll geprägt und wirtschaftlich von Größen wie FedEx (Federal Express) und Microsoft etabliert, verdichtet das Portmanteau zwei Konzepte zu einer eigenständigen Marke.\n\nInstagram, Pinterest und Airbnb machten diese Technik zum Goldstandard moderner Startups.",
+      "philosophy": "Statt Wortlängen zu addieren, werden zwei Bedeutungen verschweißt—kompakt, geistreich und unverwechselbar.",
+      "whyGood": [
+        "Komprimiert zwei Keywords in 4 bis 8 Zeichen bei Erhalt beider Sinnspuren.",
+        "Erzeugt originelle Wörter mit deutlich besserer .com-Verfügbarkeit.",
+        "Bietet exzellente Voraussetzungen für starken Markenschutz."
+      ],
+      "realWorldNote": "FedEx und Instagram beweisen die Strahlkraft von Kofferwörtern. Aus 'coffee' und 'shop' gewinnt das System kompakte Formen wie coop und shee.",
+      "advantages": {
+        "marketing": "Bündelt das gesamte Nutzenversprechen in einem cleveren Wort.",
+        "legal": "Gelungene Kofferwörter genießen sehr hohe markenrechtliche Kennzeichnungskraft.",
+        "branding": "Wirkt durchdacht, eigenständig und global skalierbar.",
+        "userMindset": "Wenn der Übergang sitzt, entsteht beim Entdecken der beiden Wurzeln ein Aha-Effekt.",
+        "domainProspects": "Zählt zu den begehrtesten Mustern auf Brandable-Marktplätzen."
+      },
+      "risks": {
+        "marketing": "Harte Schnitte wirken holprig—wählen Sie nur flüssig klingende Mischungen.",
+        "userMindset": "Zu starkes Kürzen macht die Ursprungswörter unkenntlich.",
+        "legalAvailability": "Sehr kurze 4-Buchstaben-Blends sollten auf Abkürzungen und Fremdsprachen-Bedeutungen geprüft werden."
+      },
+      "comparison": {
+        "summary": "Portmanteau schlägt Two Words Dash klar, sobald Sie aus zwei Keywords eine echte Dachmarke formen möchten.",
+        "bestWhen": "Zwei komplementäre Begriffe sollen zu einem kurzen eigenen Namen verschmelzen.",
+        "avoidWhen": "Sie nur ein Keyword haben oder exakte wörtliche Suche verlangen.",
+        "peers": [
+          { "id": "syllable-chop", "note": "Syllable Chop mischt und dreht Silben aus bis zu drei Keywords frei." },
+          { "id": "cv-cv", "note": "Short & Catchy nutzt eine synthetische CVC/VCV-Endung." },
+          { "id": "genius-idea", "note": "Genius Idea kombiniert einen SEO-Stamm mit bewährten SaaS-Morphemen." }
+        ]
+      }
+    },
+    "modifier-pair": {
+      "title": "Modifier Pair",
+      "tagline": "Setzen Sie klare Qualitätsadjektive (fresh, daily, pure, true, raw, urban) vor Ihr Keyword.",
+      "metaTitle": "Modifier Pair Preset-Guide — Domain Name",
+      "metaDesc": "Wie positive Adjektive sofort Vertrauen aufbauen—Vorbilder FreshBooks und PureGym: Geschichte, SEO, Risiken und Vergleiche.",
+      "badge": "",
+      "history": "Von Produktetiketten bis zu bekannten Marken wie FreshBooks, TrueCar, PureGym und Urban Outfitters definiert ein starkes Adjektiv vorne Qualität und Haltung noch vor dem eigentlichen Produkt.\n\nIm Online-Handel entstehen so verständliche .com-Adressen ohne Kunstwörter.",
+      "philosophy": "Das Adjektiv formuliert das Qualitätsversprechen, das Substantiv verankert sofort die Kategorie.",
+      "whyGood": [
+        "Ohne jede Erklärung in unter einer Sekunde verständlich.",
+        "Baut klares Profil (frisch, rein, täglich, urban) direkt in der URL auf.",
+        "Besteht den Radiotest mit normaler englischer Schreibweise."
+      ],
+      "realWorldNote": "FreshBooks und PureGym zeigen die natürliche Wirkung dieser Paarung. Mit 'shop' entstehen rawshop, pureshop und trueshop.",
+      "advantages": {
+        "marketing": "Transportiert Qualität oder Nutzungsfrequenz schon beim ersten Lesen.",
+        "legal": "Unterscheidungskräftiger als das bloße Hauptwort allein.",
+        "branding": "Ideal für Food, Wellness, Mode, tägliche Medien und Handel.",
+        "userMindset": "Vertraute Rechtschreibung ohne Tippbarrieren.",
+        "domainProspects": "Kurze Zwei-Wort-.coms sind bei Shops und KMU dauerhaft gefragt."
+      },
+      "risks": {
+        "marketing": "Allzu verbreitete Attribute können in vollen Branchen etwas beliebig wirken.",
+        "userMindset": "Nutzen Sie nur Adjektive, die wirklich zum Markencharakter passen.",
+        "legalAvailability": "Beliebte Kombinationen weisen häufig bereits bestehende Firmennamen auf."
+      },
+      "comparison": {
+        "summary": "Modifier Pair setzt auf sofortige Verständlichkeit und emotionale Qualität statt auf Abstraktion.",
+        "bestWhen": "Sie Lifestyle, Food, Handel oder tägliche Gebrauchstools anbieten.",
+        "avoidWhen": "Ihr Basiswort länger als 8 Buchstaben ist und die Domain zu lang wird.",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefix setzt Verben (get, try) statt Adjektive an den Anfang." },
+          { "id": "brand-metaphor", "note": "Brand Metaphor wählt poetische Bilder (nova, aura, mint) statt direkter Attribute." },
+          { "id": "alliteration-match", "note": "Alliteration Match verlangt denselben Anfangsbuchstaben wie Ihr Keyword." }
+        ]
+      }
+    },
+    "plural-singular": {
+      "title": "Plural / Singular Flip",
+      "tagline": "Wechseln Sie zwischen Singular und Plural für neue Verfügbarkeit und veränderte Markenwirkung.",
+      "metaTitle": "Plural / Singular Flip Preset-Guide — Domain Name",
+      "metaDesc": "Wann der Wechsel zwischen Einzahl und Mehrzahl lohnt: Vorbilder Cars.com, Hotels.com und Threads, Risiken und Vergleiche.",
+      "badge": "",
+      "history": "Große Branchenportale wie Cars.com und Hotels.com sowie Netzwerke wie Threads zeigen den Unterschied: Der Plural signalisiert Angebotsvielfalt und Community, der Singular fokussierte Autorität.\n\nDie Gegenform zu prüfen gehört zu den einfachsten Wegen, eine knappe Domain frei zu finden.",
+      "philosophy": "Einzahl betont Präzision; Mehrzahl vermittelt Vielfalt, Marktplatz und Bewegung.",
+      "whyGood": [
+        "Prüft blitzschnell freie Varianten durch Hinzufügen oder Entfernen von 's'/'es'.",
+        "Bewahrt minimale Länge und natürliche Schreibweise.",
+        "Dient auch als Warnhinweis, falls ein Wettbewerber die andere Form besitzt."
+      ],
+      "realWorldNote": "Cars.com und Hotels.com nutzen den Plural für Marktbreite. Mit 'coffee' und 'shop' entstehen shops und coffees.",
+      "advantages": {
+        "marketing": "Der Plural signalisiert Sortimentsbreite in Shops und Verzeichnissen.",
+        "legal": "Als Defensiv-Domain sinnvoll, bietet allein jedoch keinen Schutz gegen eine identische Singular-Marke.",
+        "branding": "Minimaler Eingriff gegenüber dem Wunschbegriff.",
+        "userMindset": "Leicht merkbar, wenn die Pluralform sprachlich natürlich klingt.",
+        "domainProspects": "Hoher Marktwert bei Handelsbegriffen mit gängigem englischem Plural."
+      },
+      "risks": {
+        "marketing": "Manche Wörter klingen im geschäftlichen Plural ungewohnt (z. B. 'coffees').",
+        "userMindset": "Nutzer vergessen manchmal das Schluss-s und landen auf der anderen Domain.",
+        "legalAvailability": "Ist der Singular im selben Markt geschützt, schützt der Plural rechtlich nicht vor Kollisionen."
+      },
+      "comparison": {
+        "summary": "Plural / Singular Flip ist die konservativste Anpassung und ideal, wenn die Gegenform sprachlich besser passt.",
+        "bestWhen": "Sie Marktplätze, Listen oder vielseitige Kataloge aufbauen.",
+        "avoidWhen": "Die andere Form bereits eine starke Marke ist und Tippfehler-Traffic abzieht.",
+        "peers": [
+          { "id": "double-twist", "note": "Double-Letter Twist variiert die Schreibweise intern statt im Numerus." },
+          { "id": "niche-suffix", "note": "Niche Suffix ergänzt ein klares Zusatzwort (-hq, -co) gegen Verwechslungen." },
+          { "id": "cvc-v", "note": "Two Words Dash trennt Begriffe mit Bindestrich." }
+        ]
+      }
+    },
+    "vowel-drop": {
+      "title": "Vowel Drop",
+      "tagline": "Streichen Sie entbehrliche Binnenvokale für kompakte Silhouetten im Web-2.0-Stil.",
+      "metaTitle": "Vowel Drop Preset-Guide — Domain Name",
+      "metaDesc": "Der Flickr-, Tumblr- und Scribd-Effekt im Detail: Geschichte der Vokalkürzung, Markenoptik, Hörtest-Risiken und Alternativen.",
+      "badge": "",
+      "history": "Von historischen Telegrafen-Abkürzungen bis zum Web-2.0-Boom (Flickr, Tumblr, Scribd, Grindr, Razer) erlaubte das Weglassen innerer Vokale kurze, markante .com-Domains auf Basis bekannter Wörter.\n\nIn modernen App-Icons wirkt diese verdichtete Form nach wie vor schnell und kreativ.",
+      "philosophy": "Das menschliche Auge liest primär anhand des Konsonantengerüsts; gestrichene Vokale verdichten das Wortbild zum prägnanten Zeichen.",
+      "whyGood": [
+        "Kürzt lange Begriffe sofort unter Erhalt der Erkennbarkeit.",
+        "Öffnet .com- und .io-Domains in völlig überlaufenen Themenfeldern.",
+        "Vermittelt schlanken, digital-nativen Stil."
+      ],
+      "realWorldNote": "Flickr und Tumblr prägten diese Ästhetik weltweit. Aus 'coffee' gewinnt das System kompakte Formen wie coff, cffee und coffe.",
+      "advantages": {
+        "marketing": "Hoher grafischer Wiedererkennungswert in modernen Logos.",
+        "legal": "Synkopierte Schreibweisen erhöhen teils die grafische Unterscheidbarkeit (Markenprüfung nötig).",
+        "branding": "Kompakte Startup-Silhouette mit wenigen Zeichen.",
+        "userMindset": "Beim Lesen auf Bildschirmen sofort entschlüsselbar.",
+        "domainProspects": "Beliebt bei Social Apps, Medien und Kreativstudios."
+      },
+      "risks": {
+        "marketing": "Kann ohne zeitgemäßes Design leicht nach frühem Web 2.0 wirken.",
+        "userMindset": "Muss bei mündlichen Nennungen fast immer buchstabiert werden.",
+        "legalAvailability": "Prüfen Sie, ob durch die Kürzung ein bereits belegtes kurzes Wort entsteht."
+      },
+      "comparison": {
+        "summary": "Vowel Drop erhält alle Konsonanten des ganzen Wortes, während Short & Catchy das Wortende abschneidet.",
+        "bestWhen": "Ihre Nutzer über visuelle Links, Social Media und App-Stores kommen.",
+        "avoidWhen": "Sie stark von Radiowerbung oder Kaltakquise am Telefon abhängen.",
+        "peers": [
+          { "id": "double-twist", "note": "Double-Letter Twist ergänzt einen Buchstaben statt Vokale zu entfernen." },
+          { "id": "cv-cv", "note": "Short & Catchy tauscht den Schluss gegen eine leicht sprechbare CVC/VCV-Silbe." },
+          { "id": "syllable-chop", "note": "Syllable Chop sortiert Silben neu bei voller Sprechbarkeit." }
+        ]
+      }
+    },
+    "genius-idea": {
+      "title": "Genius Idea",
+      "tagline": "Verbinden Sie einen klaren SEO-Stamm mit starken SaaS-Morphemen (-ly, -ify, -io, -ia, -eo) für maximale Kürze.",
+      "metaTitle": "Genius Idea Preset-Guide ([seo-stem] + [ly|ify|io|ia|eo]) — Domain Name",
+      "metaDesc": "Wie Genius Idea kompakte SaaS- und SEO-Namen nach dem Prinzip von Shopify, Grammarly und Bitly entwickelt.",
+      "badge": "★ SEO + Kurz",
+      "history": "In den letzten zwanzig Jahren zeigten Milliardenplattformen wie Shopify, Spotify, Grammarly, Bitly und Twilio, wie mächtig die Verbindung aus einem 3–5-stelligen Themenstamm und einem fließenden Morphem ist.\n\nStatt willkürlicher Endsilben isoliert dieses Preset den klarsten SEO-Stamm und koppelt ihn an bewährte Endungen.",
+      "philosophy": "Die ideale Balance aus Suchsignal und Markenschöpfung: sprechend genug für Suchmaschinen, knapp genug für ein globales Produktlogo.",
+      "whyGood": [
+        "Destilliert den erkennbaren Kern ohne Ballast.",
+        "Nutzt Morpheme aus tausenden erfolgreichen Startups (-ly, -ify, -io, -ia, -eo).",
+        "Liefert 5–8-stellige Namen, optimiert für .com und .io."
+      ],
+      "realWorldNote": "Shopify, Grammarly und Bitly verkörpern diese Erfolgsformel. Aus 'coffee' gewinnt Genius Idea 'coff' und erzeugt coffal, coffel, coffeo, coffia und coffio.",
+      "advantages": {
+        "marketing": "Klingt sofort wie ein etabliertes Technologieprodukt.",
+        "legal": "Morphem-Wortschöpfungen bieten starke markenrechtliche Eintragbarkeit.",
+        "branding": "Optimaler Mittelweg zwischen Themenbezug und Eigenständigkeit.",
+        "userMindset": "Nutzer sind an diese Endungen gewöhnt und tippen sie intuitiv.",
+        "domainProspects": "Gehört zu den liquidesten Mustern im gesamten .com-Markt."
+      },
+      "risks": {
+        "marketing": "Die Popularität von -ly oder -ify verlangt sauberes Branding zur Differenzierung.",
+        "userMindset": "Die Endung -io zusammen mit der TLD .io wirkt oft doppelt gemoppelt.",
+        "legalAvailability": "Stark umkämpft in Software-Klassen 9 und 42—Markenprüfung Pflicht."
+      },
+      "comparison": {
+        "summary": "Genius Idea ist die erste strategische Wahl für eine kurze, sprechbare und wachstumsstarke .com-Marke.",
+        "bestWhen": "Sie ein SaaS, KI-Tool, modernen Online-Shop oder skalierbares Digitalprodukt starten.",
+        "avoidWhen": "Sie ausdrücklich zwei vollständige Wörter nebeneinander bevorzugen (Modifier Pair oder Action Prefix).",
+        "peers": [
+          { "id": "compound-suffix", "note": "Compound Suffixes behält das ganze Wort und bietet breitere Funktionssuffixe." },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Roots setzt auf klassische Endungen (-um, -on, -ora, -ix)." },
+          { "id": "portmanteau-blend", "note": "Portmanteau verschmilzt zwei Ihrer eigenen Keywords." }
+        ]
+      }
+    },
+    "compound-suffix": {
+      "title": "Compound / Coined Suffixes",
+      "tagline": "Verknüpfen Sie Ihre Keywords mit funktionalen SaaS-Suffixen (-ly, -ify, -able, -flow, -base, -wise).",
+      "metaTitle": "Compound / Coined Suffixes Preset-Guide — Domain Name",
+      "metaDesc": "Funktionale Endungen im Stil von Cloudflare, Webflow und Coinbase: Produktklarheit, Markenschutz, Risiken und Vergleiche.",
+      "badge": "",
+      "history": "Von klassischen Industrieendungen bis zu modernen Cloud-Marktführern wie Cloudflare, Webflow, Airtable, Coinbase und TransferWise zeigen funktionale Suffixe auf einen Blick, was die Plattform leistet.\n\nEndungen wie -flow, -base und -wise signalisieren Produktivität und Struktur.",
+      "philosophy": "Wortstamm + Mechanik: Das Suffix liefert das konkrete Leistungsversprechen direkt zum Thema.",
+      "whyGood": [
+        "Erhält Ihr Keyword vollständig und ergänzt eine weltweit verständliche Funktion.",
+        "Generiert dutzende Kandidaten für SaaS, Automatisierung und Workflows.",
+        "Funktioniert mit einem oder mehreren kurzen Keywords gleichermaßen gut."
+      ],
+      "realWorldNote": "Webflow und Coinbase zeigen die globale Schlagkraft dieser Suffixe. Mit 'be', 'sim' und 'count' entstehen bely, beful, begen, beify und beish.",
+      "advantages": {
+        "marketing": "Kommuniziert den praktischen Nutzen (Fluss, Basis, Intelligenz) in einem Wort.",
+        "legal": "Suggestive Kombinationen lassen sich meist gut als Marke schützen.",
+        "branding": "Ideal für modulare Software-Suiten.",
+        "userMindset": "B2B-Einkäufer erfassen den Zweck sofort ohne Rätselraten.",
+        "domainProspects": "Starke Nachfrage bei SaaS-, Fintech- und B2B-Gründungen."
+      },
+      "risks": {
+        "marketing": "Verbreitete Endungen (-ly, -ify) brauchen ein klares visuelles Profil.",
+        "userMindset": "Wird bei Ausgangswörtern über 7 Zeichen rasch recht lang.",
+        "legalAvailability": "Prüfen Sie Software-Marken bei Nutzung von -base, -flow oder -wise."
+      },
+      "comparison": {
+        "summary": "Compound Suffixes erweitert Genius Idea, indem das ganze Wort erhalten bleibt und funktionale Plattform-Endungen dazukommen.",
+        "bestWhen": "Ihre Keywords kurz sind (2–5 Buchstaben) und direkte SaaS-Funktion zeigen sollen.",
+        "avoidWhen": "Ihr Basiswort lang ist und mit '-able' oder '-flow' über 12 Zeichen wächst.",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Idea stutzt zuerst den Stamm für maximale Kürze." },
+          { "id": "niche-suffix", "note": "Niche Suffix beschreibt Orte oder Teams (-hq, -lab, -club) statt Mechanismen." },
+          { "id": "action-verb-suffix", "note": "Action Verb Suffix betont aktive Verben (-go, -run, -sync, -works)." }
+        ]
+      }
+    },
+    "latin-greek-roots": {
+      "title": "Abstract / Latin & Greek Roots",
+      "tagline": "Veredeln Sie Ihre Stämme mit klassischen Endungen (-a, -ia, -um, -us, -on, -is, -ora, -ix).",
+      "metaTitle": "Abstract / Latin & Greek Roots Preset-Guide — Domain Name",
+      "metaDesc": "Wie lateinische und griechische Wurzeln Marken wie Lexus, Verizon und Novartis prägen: Geschichte, Recht und Alternativen.",
+      "badge": "",
+      "history": "Seit Jahrhunderten greifen Medizin, Wissenschaft und Automobilindustrie auf Latein und Altgriechisch zurück, um zeitlose Autorität zu schaffen (Lexus, Verizon, Novartis, Altria).\n\nIm Digitalzeitalter stehen Endungen wie -ix, -ora, -on und -ia weiterhin für Forschung, Präzision und globale Reichweite.",
+      "philosophy": "Klassische Morpheme verleihen jedem Begriff institutionelle Würde und Beständigkeit jenseits kurzlebiger Trends.",
+      "whyGood": [
+        "Glättet den Stammübergang automatisch für harmonischen Klang.",
+        "Klingt in Europa, Amerika und globalen Märkten seriös.",
+        "Liefert viele kompakte 3–7-Zeichen-Namen mit guter .com-Verfügbarkeit."
+      ],
+      "realWorldNote": "Lexus, Novartis und Netflix spiegeln diese klassische Klangfarbe wider. Mit 'be', 'sim' und 'count' entstehen bea, beis, beon, beum und beus.",
+      "advantages": {
+        "marketing": "Vermittelt Vertrauen, Forschungskompetenz und langfristige Stärke.",
+        "legal": "Sehr hohe Eigenständigkeit im Markenrecht durch Kunstwörter.",
+        "branding": "Alterungsbeständig über Jahrzehnte hinweg.",
+        "userMindset": "Klassische Endungen sprechen sich weltweit angenehm.",
+        "domainProspects": "Sehr beliebt in Biotech, KI, Finanzen und Beratung."
+      },
+      "risks": {
+        "marketing": "Kann für junge Lifestyle- oder Freizeitmarken zu förmlich wirken.",
+        "userMindset": "Prüfen Sie stets, ob im Deutschen oder Englischen unerwünschte Nebenbedeutungen entstehen.",
+        "legalAvailability": "Pharma und Medizin halten viele Schutzrechte auf -is, -um und -ora."
+      },
+      "comparison": {
+        "summary": "Latin & Greek Roots bietet mehr klassische Repräsentanz als lockere SaaS-Endungen.",
+        "bestWhen": "Sie in Gesundheit, Finanzen, Forschung, Luxus oder Deep Tech aufbauen.",
+        "avoidWhen": "Sie einen lockeren, alltagsnahen Ton wünschen.",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Idea fokussiert moderne Startup-Leichtigkeit statt klassischer Strenge." },
+          { "id": "brand-metaphor", "note": "Brand Metaphor nutzt poetische Natur- und Lichtbilder (nova, aura, pulse)." },
+          { "id": "any-vc", "note": "Modern Ending liefert sachliche Konsonantenabschlüsse ohne gelehrten Klang." }
+        ]
+      }
+    },
+    "syllable-chop": {
+      "title": "Syllable / Word Chop & Rearrange",
+      "tagline": "Zerschneiden und vertauschen Sie Silben mehrerer Keywords für völlig neue Wortschöpfungen.",
+      "metaTitle": "Syllable / Word Chop & Rearrange Preset-Guide — Domain Name",
+      "metaDesc": "Silbenkunst wie Skype, Wipro und Haribo: Generatorlogik, maximale Markenstärke, Risiken und Vergleiche.",
+      "badge": "",
+      "history": "Von Traditionsnamen wie Haribo (Hans Riegel Bonn) bis zu Tech-Giganten wie Skype (Sky Peer-to-Peer) und Wipro komprimiert das Neusortieren von Silben ganze Beschreibungen in ein knappes Wort.\n\nDurch Umstellen von Klangbausteinen treten völlig unerwartete, freie Namen zutage.",
+      "philosophy": "Löst starre Wortgrenzen auf und legt das klangliche Rohmaterial für überraschend kurze Marken frei.",
+      "whyGood": [
+        "Entfaltet volle Stärke bei 2 oder 3 eingegebenen kurzen Keywords.",
+        "Entdeckt 3–6-Zeichen-Schätze jenseits linearer Präfixe.",
+        "Schafft exklusive Namen abseits generischer Konkurrenz."
+      ],
+      "realWorldNote": "Skype und Haribo entstanden aus gezieltem Silbenschnitt. Mit 'be', 'sim' und 'count' entstehen kurze Formen wie ism, mis und smi.",
+      "advantages": {
+        "marketing": "Schenkt Ihnen eine authentische Entstehungsgeschichte.",
+        "legal": "Höchste Marken-Unterscheidungskraft durch echte Wortneuschöpfungen.",
+        "branding": "Ideal für ultrakurze globale App-Namen.",
+        "userMindset": "Gelingt die Mischung, klingt sie wie ein echtes Wörterbuchwort.",
+        "domainProspects": "Starkes Potenzial für freie 4–6-stellige .com-Domains."
+      },
+      "risks": {
+        "marketing": "Nicht jede Permutation zeigt noch offensichtlichen Bezug—wählen Sie die klangschönsten Treffer.",
+        "userMindset": "Vermeiden Sie schwer aussprechbare Buchstabenfolgen.",
+        "legalAvailability": "Kurze 3–4-stellige Ergebnisse decken sich teils mit bestehenden Kürzeln."
+      },
+      "comparison": {
+        "summary": "Syllable Chop geht weiter als Portmanteau, weil es Bausteine zwischen bis zu drei Keywords frei drehen und tauschen darf.",
+        "bestWhen": "Sie 2 oder 3 Kernbegriffe kombinieren und ein überraschendes Kunstwort suchen.",
+        "avoidWhen": "Sie nur ein Keyword haben und dessen Wortlaut wörtlich behalten wollen.",
+        "peers": [
+          { "id": "portmanteau-blend", "note": "Portmanteau behält die natürliche Reihenfolge Anfang-Wort1 + Ende-Wort2." },
+          { "id": "vowel-drop", "note": "Vowel Drop streicht Vokale bei unveränderter Lesefolge." },
+          { "id": "swap-cons", "note": "Consonant Swap bearbeitet genau ein Wort am Ende." }
+        ]
+      }
+    },
+    "alliteration-match": {
+      "title": "Alliteration",
+      "tagline": "Paaren Sie Ihr Keyword mit Startwörtern genau desselben Anfangsbuchstabens.",
+      "metaTitle": "Alliteration Preset-Guide ([gleicher Anfangsbuchstabe] + [kw]) — Domain Name",
+      "metaDesc": "Warum PayPal, Coca-Cola und Best Buy Alliteration nutzen: Klanggedächtnis, Monogramme, Risiken und Alternativen.",
+      "badge": "",
+      "history": "Lange vor dem Web erkannten Marken wie Coca-Cola, Best Buy und Dunkin' Donuts, dass derselbe Anlaut den Namen fast mühelos im Gedächtnis verankert.\n\nIm Digitalzeitalter bestätigen PayPal und Substack den dauerhaften Reiz dieses Klangmusters.",
+      "philosophy": "Der wiederholte Anfangslaut erzeugt akustischen Gleichklang, der zwei Wörter hörbar zusammenschweißt.",
+      "whyGood": [
+        "Wählt automatisch passende Vorsatzwörter mit exakt der Start-Initiale Ihrer Keywords.",
+        "Überzeugt in Konsummarken, Content und SaaS gleichermaßen.",
+        "Liefert rhythmische Namen mit hoher Sprachfreude."
+      ],
+      "realWorldNote": "PayPal und Best Buy zeigen die zeitlose Wirkung der Alliteration. Mit 'be', 'sim' und 'count' entstehen basebe, beambe, bebest und bebold.",
+      "advantages": {
+        "marketing": "Steigert die ungestützte Markenerinnerung in Audio und Video deutlich.",
+        "legal": "Ausdrucksstarke Alliterationen prägen schnell eigene Markenidentität.",
+        "branding": "Führt mühelos zu symmetrischen Monogrammen ('BB', 'PP').",
+        "userMindset": "Unser Gehirn speichert identische Anlaute spürbar leichter.",
+        "domainProspects": "Sehr gefragt bei Creator-Marken, Konsumgütern und Startups."
+      },
+      "risks": {
+        "marketing": "Ein erzwungenes Paar ohne Sinnbezug wirkt schnell wie ein Zungenbrecher.",
+        "userMindset": "Achten Sie an der Wortnaht auf doppelte Buchstaben.",
+        "legalAvailability": "Gängige Zwei-Wort-Paare benötigen stets eine Markenprüfung."
+      },
+      "comparison": {
+        "summary": "Alliteration Match übertrifft Modifier Pair bei Klangmelodie und Erinnerbarkeit dank geteiltem Anfangsbuchstaben.",
+        "bestWhen": "Ihre Marke im Podcast, Video und gesprochenen Empfehlungen glänzen soll.",
+        "avoidWhen": "Kein Adjektiv mit Ihrem Anfangsbuchstaben den gewünschten Ton trifft.",
+        "peers": [
+          { "id": "modifier-pair", "note": "Modifier Pair wählt passende Attribute ohne Buchstabenbindung." },
+          { "id": "brand-metaphor", "note": "Brand Metaphor setzt auf poetische Bilder statt Gleichklang." },
+          { "id": "action-prefix", "note": "Action Prefix verwendet kurze Aktionsverben unabhängig vom Anfangsbuchstaben." }
+        ]
+      }
+    },
+    "geo-vibe": {
+      "title": "Geo / Regional / Global Vibe",
+      "tagline": "Verorten Sie Ihre Marke lokal oder weltweit mit global, world, hub, zone, city, asia oder id.",
+      "metaTitle": "Geo / Regional / Global Vibe Preset-Guide — Domain Name",
+      "metaDesc": "Regionale oder globale Positionierung nach AirAsia, AutoZone und GitHub: Strategie, Rechtsgrenzen und Alternativen.",
+      "badge": "",
+      "history": "Fluglinien, Handelsketten und Dienste wie AirAsia, WorldRemit und AutoZone verankerten ihren Wirkungskreis direkt im Firmennamen.\n\nIn der Tech-Welt entwickelten sich Raumbegriffe wie 'hub' weiter zu universellen Plattformen wie GitHub.",
+      "philosophy": "Setzt den geografischen Rahmen sofort fest: vertraute lokale Nähe oder grenzenlose Weltmarke.",
+      "whyGood": [
+        "Zeigt Zielregion oder globalen Anspruch unmittelbar in der .com-URL.",
+        "Stärkt Vertrauen bei Nutzern mit Wunsch nach regionalem Bezug.",
+        "Erschließt klare Kombinationen um umkämpfte Fachbegriffe."
+      ],
+      "realWorldNote": "AirAsia und AutoZone verbinden Branche und Reichweite. Mit 'be', 'sim' und 'count' entstehen kurze Treffer wie beid und mybe.",
+      "advantages": {
+        "marketing": "Spricht die gewünschte Zielregion ohne Umschweife an.",
+        "legal": "Sinnvoll für lokale Märkte unter Beachtung der Vorgaben für Herkunftsangaben.",
+        "branding": "Schafft die Rolle als zentraler Branchentreffpunkt (-hub, -zone).",
+        "userMindset": "Besucher erkennen sofort, ob das Angebot für ihren Markt gedacht ist.",
+        "domainProspects": "Gefragt für Immobilien, Reisen, Logistik und Regionalportale."
+      },
+      "risks": {
+        "marketing": "Ein enger Landesbezug kann später internationale Expansion erschweren.",
+        "userMindset": "Verwenden Sie 'global' nur, wenn Angebot und Sprache dazu passen.",
+        "legalAvailability": "Geografischer Begriff + Gattungsname stößt bei Markenämtern oft auf Schutzhindernisse."
+      },
+      "comparison": {
+        "summary": "Geo Vibe ist erste Wahl, wenn Marktregion oder die Rolle als zentraler Knotenpunkt (-hub) Ihr Kernvorteil ist.",
+        "bestWhen": "Sie regionale Marktplätze, Reisen, Logistik oder Länder-Communities aufbauen.",
+        "avoidWhen": "Sie weltweite, ortsunabhängige Software entwickeln.",
+        "peers": [
+          { "id": "niche-suffix", "note": "Niche Suffix beschreibt das Format (-lab, -studio, -club) statt der Region." },
+          { "id": "modifier-pair", "note": "Modifier Pair betont Qualitätseigenschaften statt Geografie." },
+          { "id": "cvc-v", "note": "Two Words Dash bietet die Alternative mit Bindestrich." }
+        ]
+      }
+    },
+    "action-verb-suffix": {
+      "title": "Action Verb Suffix",
+      "tagline": "Schließen Sie Ihr Keyword mit dynamischen Verben ab (go, run, hit, pop, sync, link, craft, works).",
+      "metaTitle": "Action Verb Suffix Preset-Guide — Domain Name",
+      "metaDesc": "Wie Endverben Marken nach Freshworks, DreamWorks und Chainlink antreiben: Geschichte, Branding, Risiken und Alternativen.",
+      "badge": "",
+      "history": "Von Produktionsstudios wie DreamWorks über SaaS-Riesen wie Freshworks bis zu Tech-Marken wie Chainlink verwandelt ein aktives Endverb einen statischen Begriff in einen laufenden Motor.\n\nNutzer spüren sofort, dass das Produkt für sie arbeitet.",
+      "philosophy": "Gegenstand + Antrieb: Vorn steht Ihr Thema, hinten die spürbare Aktivität.",
+      "whyGood": [
+        "Vermittelt Tempo, Synchronisation, Umsetzung und Handwerkskunst.",
+        "Belässt das Keyword am Anfang für klare Lesbarkeit und SEO.",
+        "Passt zu kurzen Markennamen wie zu B2B-Tools."
+      ],
+      "realWorldNote": "Freshworks und DreamWorks belegen die weltweite Stärke dieses Musters. Mit 'be', 'sim' und 'count' entstehen bego, behit, bepop, berun und simgo.",
+      "advantages": {
+        "marketing": "Strahlt Energie und Ergebnisfokus ab dem ersten Eindruck aus.",
+        "legal": "Aktive Verben stärken die Unterscheidungskraft gegenüber dem Einzelwort.",
+        "branding": "Ideal für dynamische Logos mit Pfeilen oder Bewegungslinien.",
+        "userMindset": "Leicht merkbar für praxisnahe Produktivitäts-Tools.",
+        "domainProspects": "Hohe Beliebtheit in Automatisierung, Produktivität und Dev-Tools."
+      },
+      "risks": {
+        "marketing": "Verben wie -hit oder -pop wirken für konservative Branchen eventuell zu verspielt.",
+        "userMindset": "Prüfen Sie den Wortübergang auf ungewollte Buchstabenkombinationen.",
+        "legalAvailability": "-works und -sync sind im Softwaresektor häufig belegt."
+      },
+      "comparison": {
+        "summary": "Action Verb Suffix setzt den Tatendrang ans Ende (was Ihr Tool ausführt) statt als Befehl an den Anfang.",
+        "bestWhen": "Sie Automatisierung, Integrations- oder Produktivitätsplattformen starten.",
+        "avoidWhen": "Sie ruhige Besinnlichkeit oder puristische Abstraktion anstreben.",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefix setzt die Einladung an den Nutzer (get, try, go) an die Spitze." },
+          { "id": "compound-suffix", "note": "Compound Suffixes arbeitet mit Struktur-Suffixen (-base, -flow, -able)." },
+          { "id": "niche-suffix", "note": "Niche Suffix stellt den Ort (-studio, -lab) statt der Bewegung heraus." }
+        ]
+      }
+    },
+    "number-tech-token": {
+      "title": "Numbers & Short Tech Tokens",
+      "tagline": "Kombinieren Sie Ihr Keyword mit markanten Zahlen (24, 360, 101) oder Tech-Tokens (pro, plus, go, x).",
+      "metaTitle": "Numbers & Short Tech Tokens Preset-Guide — Domain Name",
+      "metaDesc": "Die Zugkraft von 3M, 7-Eleven, GoPro und Xbox bei Domains: Zahlenversprechen, Technik-Autorität, Tipp-Risiken und Vergleiche.",
+      "badge": "",
+      "history": "Von 3M und 7-Eleven im Einzelhandel bis zu GoPro, Xbox und Bitrix24 in der Technikwelt stehen Zahlen und Kurztokens unmittelbar für 24/7-Erreichbarkeit, 360°-Überblick oder Profi-Anspruch.\n\nBei Domains schaffen solche 1–3-Zeichen-Tokens kompakte, klare .com-Adressen.",
+      "philosophy": "Zahlen liefern messbare Orientierung (rund um die Uhr, Grundlagen 101, Rundumblick), während 'pro' oder 'x' die Leistungsklasse betonen.",
+      "whyGood": [
+        "Drückt Serviceversprechen (24/7, 360°, Pro) in nur zwei bis drei Zeichen aus.",
+        "Hält Domains trotz kompletter Wörter sehr kurz.",
+        "Stark für Support rund um die Uhr, Kurse, Analysen und Hardware."
+      ],
+      "realWorldNote": "7-Eleven, GoPro und Xbox zeigen die Durchschlagskraft solcher Tokens. Mit 'be', 'sim' und 'count' entstehen 24be, be24, bepro, beio und beos.",
+      "advantages": {
+        "marketing": "Signalisert Profi-Status oder Dauerverfügbarkeit ohne Zusatzwörter.",
+        "legal": "Schafft ein markantes visuelles Profil auf Abzeichen und Logos.",
+        "branding": "Klare, technische Anmutung.",
+        "userMindset": "Jeder versteht '24', '360', '101' oder 'pro' augenblicklich.",
+        "domainProspects": "Solides Interesse bei Supportdiensten, Lernplattformen und SaaS."
+      },
+      "risks": {
+        "marketing": "Bestimmte Zahlen können bei Modellwechseln starr wirken.",
+        "userMindset": "Beim Vorlesen schreiben manche Nutzer Zahlen als Wort ('vierundzwanzig') statt '24'.",
+        "legalAvailability": "Prüfen Sie Markenrechte beim Anhängen von 'pro' oder 'plus' an bekannte Wörter."
+      },
+      "comparison": {
+        "summary": "Numbers & Tech Tokens ist die direkteste Methode, Profiklasse, Kontinuität oder Rundumblick knapp auszudrücken.",
+        "bestWhen": "Sie 24/7-Service, Einsteigerkurse (101), 360°-Analysen oder Pro-Tools bieten.",
+        "avoidWhen": "Sie eine rein literarische, zahlenfreie Marke bevorzugen.",
+        "peers": [
+          { "id": "action-verb-suffix", "note": "Action Verb Suffix verzichtet auf Ziffern und nutzt reine Aktionsverben." },
+          { "id": "cv-cv", "note": "Short & Catchy erreicht ähnliche Kürze rein alphabetisch." },
+          { "id": "genius-idea", "note": "Genius Idea liefert moderne alphabetische SaaS-Eleganz." }
+        ]
+      }
+    },
+    "brand-metaphor": {
+      "title": "Brand Metaphor",
+      "tagline": "Verbinden Sie Ihr Keyword mit bildhaften Metaphern (nova, aura, mint, wave, nest, pulse, orbit, loom).",
+      "metaTitle": "Brand Metaphor Preset-Guide — Domain Name",
+      "metaDesc": "Unvergessliche Marken nach Nest, Mint, Orbitz und Loom aufbauen: Bildsprache, Markenschutz, Risiken und Vergleiche.",
+      "badge": "★ Kreativ-Idee",
+      "history": "Die beliebtesten Marken beschreiben nicht bloß Technik—sie wecken ein Bild. Unternehmen wie Nest, Mint, Orbitz, Loom und Wave bewiesen, wie starke Alltagsmetaphern Emotionen auslösen.\n\nEin knappes Themenwort gepaart mit einer leuchtenden Metapher verbindet Fachbezug mit Erzählkraft.",
+      "philosophy": "Schlägt eine poetische Brücke zwischen Nutzen und Gefühl: Frische (mint), Geborgenheit (nest), Rhythmus (pulse), Aufbruch (nova) oder Bewegung (wave).",
+      "whyGood": [
+        "Liefert ab dem ersten Tag reiches Material für Storytelling und Logo-Design.",
+        "Erreicht als suggestive Marke hohe rechtliche Schutzfähigkeit.",
+        "Eröffnet begehrte .com-Kandidaten mit echtem Top-Startup-Klang."
+      ],
+      "realWorldNote": "Nest, Mint, Loom und Wave zeigen den Reiz klarer Bildwörter. Mit 'be', 'sim' und 'count' entstehen aurabe, beloom, bemint und benova.",
+      "advantages": {
+        "marketing": "Starker Nährboden für emotionale Kampagnen und visuelles Branding.",
+        "legal": "Metaphorische Wortpaare lassen sich hervorragend gegen Nachahmer verteidigen.",
+        "branding": "Übersetzt sich fast von selbst in ein starkes Bildsymbol (Blatt, Welle, Umlaufbahn).",
+        "userMindset": "Echte Wörter, leicht auszusprechen, vorstellbar und merkbar.",
+        "domainProspects": "Sehr attraktiv für finanzierte Startups wie für eigenständige Marken."
+      },
+      "risks": {
+        "marketing": "Verlangt eine präzise Unterzeile auf der Startseite, um das konkrete Angebot zu erklären.",
+        "userMindset": "Wählen Sie nur eine Metapher, die emotional exakt zu Ihrem Nutzen passt.",
+        "legalAvailability": "Einzelmetaphern sind begehrt; kombiniert mit Ihrem Stammwort steigen die Chancen deutlich."
+      },
+      "comparison": {
+        "summary": "Brand Metaphor schlägt nüchterne Funktionssuffixe immer dann, wenn Emotion, Design und langfristige Strahlkraft im Vordergrund stehen.",
+        "bestWhen": "Sie sich über Identität, Storytelling und Design abheben möchten.",
+        "avoidWhen": "Ihr Traffic überwiegend von exakten beschreibenden Suchbegriffen lebt.",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Idea fokussiert maximale Kürze und SaaS-Signal statt Bildsprache." },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Roots setzt klassische Würde vor moderne Metaphern." },
+          { "id": "alliteration-match", "note": "Alliteration Match stellt den Stabreim über das metaphorische Bild." }
+        ]
+      }
+    }
+  }
+}

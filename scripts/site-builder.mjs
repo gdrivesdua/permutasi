@@ -625,8 +625,8 @@ function localizeTrustPageHtml(rawHtml, pageFile, lang, config) {
     html = setElementInnerTextById(html, id, text);
   }
 
-  // Localize internal header/footer navigation links (except data-trust-edition pills)
-  html = html.replace(/<a\s+([^>]*?)href="(\/|\/(?:index|about|privacy-policy|terms|disclaimer|contact)\.html)"([^>]*)>/gi, (full, pre, href, post) => {
+  // Localize internal header/footer/body navigation links (except data-trust-edition pills)
+  html = html.replace(/<a\s+([^>]*?)href="(\/|\/guide\/?|\/(?:index|guide|faq|about|privacy-policy|terms|disclaimer|contact)\.html)"([^>]*)>/gi, (full, pre, href, post) => {
     if (/data-trust-edition="/i.test(pre) || /data-trust-edition="/i.test(post)) {
       return full;
     }
@@ -1259,8 +1259,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
     (_m, slug, rest) => `<a href="${escapeHtmlAttr(getArticlePath('guides', slug, lang))}"${rest}>`
   );
   html = html.replace(
-    /href="\/(guide|faq)\.html"/gi,
-    (_m, page) => `href="${escapeHtmlAttr(trustI18n.localizeInternalHref(`${page}.html`, lang))}"`
+    /href="\/(guide\/?|(?:guide|faq)\.html)"/gi,
+    (_m, page) => `href="${escapeHtmlAttr(trustI18n.localizeInternalHref(page, lang))}"`
   );
 
   html = injectHomeAdSlotsIntoHtml(html, lang, config);
@@ -1278,12 +1278,26 @@ export function renderLocalizedPage(rawHtml, pageFile, lang, config) {
 }
 
 export function buildCloudflareRedirects() {
-  return [
+  const lines = [
+    '/guide /guide/ 301',
+    '/guide.html /guide/ 301',
+    '/guide/index.html /guide/ 301',
     '/en / 301',
     '/en/ / 301',
-    '/en/* /:splat 301',
-    ''
-  ].join('\n');
+    '/en/guide /guide/ 301',
+    '/en/guide/ /guide/ 301',
+    '/en/guide.html /guide/ 301',
+    '/en/guide/* /guide/:splat 301',
+    '/en/* /:splat 301'
+  ];
+  for (const lang of SUPPORTED_LANGUAGES) {
+    if (lang === 'en') continue;
+    lines.push(`/${lang}/guide /${lang}/guide/ 301`);
+    lines.push(`/${lang}/guide.html /${lang}/guide/ 301`);
+    lines.push(`/${lang}/guide/index.html /${lang}/guide/ 301`);
+  }
+  lines.push('');
+  return lines.join('\n');
 }
 
 export function buildCloudflareHeaders() {
@@ -1395,7 +1409,9 @@ export function buildSitemapXml(config, rootDir = DEFAULT_ROOT_DIR) {
         : `${baseUrl}${trustI18n.localizeInternalHref(pageFile, lang)}`;
       return `    <xhtml:link rel="alternate" hreflang="${escapeHtmlAttr(lang)}" href="${escapeHtmlAttr(href)}" />`;
     });
-    const xDefaultHref = pageFile === 'index.html' ? `${baseUrl}/` : `${baseUrl}/${pageFile}`;
+    const xDefaultHref = pageFile === 'index.html'
+      ? `${baseUrl}/`
+      : `${baseUrl}${trustI18n.localizeInternalHref(pageFile, 'en')}`;
     links.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(xDefaultHref)}" />`);
     return links.join('\n');
   };
@@ -1412,7 +1428,7 @@ export function buildSitemapXml(config, rootDir = DEFAULT_ROOT_DIR) {
     });
   }
 
-  for (const docPage of ['guide.html', 'faq.html']) {
+  for (const docPage of ['guide/', 'faq.html']) {
     const alternates = buildAlternates(docPage);
     for (const lang of langs) {
       urls.push({
@@ -1422,6 +1438,30 @@ export function buildSitemapXml(config, rootDir = DEFAULT_ROOT_DIR) {
         priority: lang === 'en' ? '0.8' : '0.7',
         alternates
       });
+    }
+  }
+
+  if (rootDir) {
+    const presetCatalog = loadPresetGuidesCatalog(rootDir);
+    const orderedPresetIds = getOrderedPresetIds(presetCatalog);
+    for (const presetId of orderedPresetIds) {
+      const altLinks = langs.map((altLang) => {
+        const href = `${baseUrl}${getPresetGuidePath(presetId, altLang)}`;
+        return `    <xhtml:link rel="alternate" hreflang="${escapeHtmlAttr(altLang)}" href="${escapeHtmlAttr(href)}" />`;
+      });
+      altLinks.push(
+        `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(`${baseUrl}${getPresetGuidePath(presetId, 'en')}`)}" />`
+      );
+      const alternatesXml = altLinks.join('\n');
+      for (const lang of langs) {
+        urls.push({
+          loc: `${baseUrl}${getPresetGuidePath(presetId, lang)}`,
+          lastmod: today,
+          changefreq: 'monthly',
+          priority: lang === 'en' ? '0.7' : '0.6',
+          alternates: alternatesXml
+        });
+      }
     }
   }
 
@@ -2632,33 +2672,189 @@ export function renderArticleHubPage(rootDir, section, lang = 'en', config = loa
   return renderStaticHtml(html, config);
 }
 
+export function loadPresetGuidesCatalog(rootDir = DEFAULT_ROOT_DIR) {
+  const catalogPath = path.join(rootDir, 'content', 'preset-guides', 'catalog.json');
+  if (!fs.existsSync(catalogPath)) {
+    return { version: 1, groups: [], presets: {} };
+  }
+  return JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
+}
+
+export function loadPresetGuideLocale(rootDir = DEFAULT_ROOT_DIR, lang = 'en') {
+  const targetLang = SUPPORTED_LANGUAGES.includes(lang) ? lang : 'en';
+  const localePath = path.join(rootDir, 'content', 'preset-guides', `${targetLang}.json`);
+  if (fs.existsSync(localePath)) {
+    return JSON.parse(fs.readFileSync(localePath, 'utf8'));
+  }
+  const fallbackPath = path.join(rootDir, 'content', 'preset-guides', 'en.json');
+  return JSON.parse(fs.readFileSync(fallbackPath, 'utf8'));
+}
+
+export function getOrderedPresetIds(catalog) {
+  const ordered = [];
+  const seen = new Set();
+  for (const group of (catalog?.groups || [])) {
+    for (const id of (group?.presetIds || [])) {
+      if (catalog?.presets?.[id] && !seen.has(id)) {
+        seen.add(id);
+        ordered.push(id);
+      }
+    }
+  }
+  for (const id of Object.keys(catalog?.presets || {})) {
+    if (!seen.has(id)) {
+      seen.add(id);
+      ordered.push(id);
+    }
+  }
+  return ordered;
+}
+
+export function getGuideHubPath(lang = 'en') {
+  return !lang || lang === 'en' ? '/guide/' : `/${lang}/guide/`;
+}
+
+export function getPresetGuidePath(presetId, lang = 'en') {
+  const slug = String(presetId || '').trim().toLowerCase();
+  return !lang || lang === 'en' ? `/guide/${slug}/` : `/${lang}/guide/${slug}/`;
+}
+
+function getDomainTldSortWeightNode(domain) {
+  const d = String(domain || '').trim().toLowerCase();
+  if (d.endsWith('.com')) return 1;
+  if (d.endsWith('.net')) return 2;
+  if (d.endsWith('.org')) return 3;
+  const lastDot = d.lastIndexOf('.');
+  if (lastDot > 0 && lastDot < d.length - 1) {
+    const tldBody = d.slice(lastDot + 1);
+    const chars = Array.from(tldBody);
+    if (chars.length === 2 && chars.every((ch) => /\p{L}/u.test(ch))) {
+      return 4;
+    }
+  }
+  return 5;
+}
+
+function compareDomainsDefaultSopNode(a, b) {
+  const strA = String(a || '').trim();
+  const strB = String(b || '').trim();
+  if (strA.length !== strB.length) {
+    return strA.length - strB.length;
+  }
+  const weightA = getDomainTldSortWeightNode(strA);
+  const weightB = getDomainTldSortWeightNode(strB);
+  if (weightA !== weightB) {
+    return weightA - weightB;
+  }
+  const lowerA = strA.toLowerCase();
+  const lowerB = strB.toLowerCase();
+  const alphaCmp = lowerA.localeCompare(lowerB);
+  if (alphaCmp !== 0) return alphaCmp;
+  if (lowerA !== lowerB) return lowerA < lowerB ? -1 : 1;
+  return strA < strB ? -1 : (strA > strB ? 1 : 0);
+}
+
+function buildPresetBadgeHtml(badgeText, badgeType) {
+  const label = String(badgeText || '').trim();
+  if (!label) return '';
+  if (badgeType === 'genius') {
+    return `<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-900/50 border border-amber-300 dark:border-amber-700 text-[11px] font-semibold text-amber-800 dark:text-amber-200">${escapeHtmlText(label)}</span>`;
+  }
+  if (badgeType === 'top-pick') {
+    return `<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-100 dark:bg-emerald-900/50 border border-emerald-200 dark:border-emerald-800 text-[11px] font-semibold text-emerald-800 dark:text-emerald-300">${escapeHtmlText(label)}</span>`;
+  }
+  return `<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-semibold text-slate-700 dark:text-slate-300">${escapeHtmlText(label)}</span>`;
+}
+
+function buildGuidePresetDirectoryHtml(lang, catalog, localePack) {
+  const ui = localePack?.ui || {};
+  const groupsMeta = localePack?.groups || {};
+  const presetsMeta = localePack?.presets || {};
+  const groups = Array.isArray(catalog?.groups) ? catalog.groups : [];
+  if (groups.length === 0) return '';
+
+  const groupBadgePalette = {
+    blue: 'bg-blue-50 dark:bg-blue-950/60 border-blue-200 dark:border-blue-800 text-blue-700 dark:text-blue-300',
+    emerald: 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300',
+    violet: 'bg-violet-50 dark:bg-violet-950/60 border-violet-200 dark:border-violet-800 text-violet-700 dark:text-violet-300'
+  };
+
+  const groupsHtml = groups.map((group) => {
+    const gLoc = groupsMeta[group.id] || {};
+    const gTitle = gLoc.title || group.id;
+    const gDesc = gLoc.desc || '';
+    const pillCls = groupBadgePalette[group.badgeColor] || groupBadgePalette.blue;
+    const cardsHtml = (group.presetIds || []).map((presetId) => {
+      const catPreset = catalog.presets?.[presetId];
+      const locPreset = presetsMeta[presetId];
+      if (!catPreset || !locPreset) return '';
+      const href = getPresetGuidePath(presetId, lang);
+      const badgeHtml = buildPresetBadgeHtml(locPreset.badge, catPreset.badgeType);
+      return `<a href="${escapeHtmlAttr(href)}" class="group p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 hover:border-blue-400 dark:hover:border-blue-500 hover:bg-blue-50/40 dark:hover:bg-blue-950/30 transition-colors flex flex-col justify-between gap-3">
+        <div class="space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-1.5">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors leading-snug">${escapeHtmlText(locPreset.title)}</h4>
+            ${badgeHtml}
+          </div>
+          <p class="text-[11px] font-mono text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700/80 rounded px-2 py-1 break-all">${escapeHtmlText(catPreset.formula)}</p>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed line-clamp-3">${escapeHtmlText(locPreset.tagline)}</p>
+        </div>
+        <span class="inline-flex items-center text-xs font-semibold text-blue-600 dark:text-blue-400 group-hover:underline">${escapeHtmlText(ui.readPresetGuide || 'Read Full Playbook →')}</span>
+      </a>`;
+    }).filter(Boolean).join('\n          ');
+
+    return `<div class="space-y-3 pt-2 border-t border-slate-100 dark:border-slate-800/80 first:pt-0 first:border-t-0">
+        <div class="space-y-1">
+          <span class="inline-flex items-center px-2.5 py-0.5 rounded-md border text-[11px] font-semibold ${pillCls}">${escapeHtmlText(gTitle)}</span>
+          ${gDesc ? `<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtmlText(gDesc)}</p>` : ''}
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          ${cardsHtml}
+        </div>
+      </div>`;
+  }).join('\n      ');
+
+  return `<section id="presetDirectorySection" aria-labelledby="presetDirectoryHeading" class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm p-6 sm:p-8 space-y-6">
+      <div class="space-y-1.5">
+        <p class="text-[11px] uppercase tracking-wider font-semibold text-blue-600 dark:text-blue-400">${escapeHtmlText(ui.directoryEyebrow || '24 Preset Deep-Dive Guides')}</p>
+        <h2 id="presetDirectoryHeading" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">${escapeHtmlText(ui.directoryTitle || 'Explore Every Domain Naming Preset Strategy')}</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">${escapeHtmlText(ui.directoryIntro || '')}</p>
+      </div>
+      <div class="space-y-6">
+        ${groupsHtml}
+      </div>
+    </section>`;
+}
+
 export function renderGuidePage(rootDir, lang = 'en', config = loadSiteConfig(rootDir)) {
   const targetLang = SUPPORTED_LANGUAGES.includes(lang) ? lang : 'en';
   const templatePath = path.join(rootDir, 'templates', 'guide.html');
   const rawTemplate = fs.readFileSync(templatePath, 'utf8');
   const hubsData = loadArticleHubs(rootDir);
   const manifest = loadArticleManifest(rootDir);
+  const presetCatalog = loadPresetGuidesCatalog(rootDir);
+  const presetLocalePack = loadPresetGuideLocale(rootDir, targetLang);
   const chrome = trustI18n.CHROME[targetLang] || trustI18n.CHROME.en;
   const pack = EDU_FAQ_BY_LANG[targetLang] || EDU_FAQ_BY_LANG.en;
   const extPack = EXT_STRATEGY_BY_LANG[targetLang] || EXT_STRATEGY_BY_LANG.en;
   const riskPack = DOMAIN_RISKS_BY_LANG[targetLang] || DOMAIN_RISKS_BY_LANG.en;
 
-  const pagePath = trustI18n.localizeInternalHref('guide.html', targetLang);
+  const pagePath = getGuideHubPath(targetLang);
   const canonicalUrl = `${config.siteUrl}${pagePath}`;
   const homeHref = targetLang === 'en' ? '/' : `/${targetLang}/`;
   const faqHref = trustI18n.localizeInternalHref('faq.html', targetLang);
 
   const hreflangLines = config.languages.map((l) => (
-    `<link rel="alternate" hreflang="${escapeHtmlAttr(l)}" href="${escapeHtmlAttr(`${config.siteUrl}${trustI18n.localizeInternalHref('guide.html', l)}`)}">`
+    `<link rel="alternate" hreflang="${escapeHtmlAttr(l)}" href="${escapeHtmlAttr(`${config.siteUrl}${getGuideHubPath(l)}`)}">`
   ));
   hreflangLines.push(
-    `<link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(`${config.siteUrl}/guide.html`)}">`
+    `<link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(`${config.siteUrl}/guide/`)}">`
   );
 
   const { selectOptions, footerLinks } = buildLanguageTargetsMarkup(
     targetLang,
     config,
-    (code) => trustI18n.localizeInternalHref('guide.html', code)
+    (code) => getGuideHubPath(code)
   );
 
   const trustClaims = [
@@ -2818,6 +3014,7 @@ export function renderGuidePage(rootDir, lang = 'en', config = loadSiteConfig(ro
     GUIDE_H1: escapeHtmlText(pack.guideH1),
     GUIDE_INTRO: escapeHtmlText(pack.guideIntro),
     TRUST_PROOF_SECTION_HTML: trustProofSectionHtml,
+    PRESET_DIRECTORY_HTML: buildGuidePresetDirectoryHtml(targetLang, presetCatalog, presetLocalePack),
     GUIDE_STEPS_TITLE: escapeHtmlText(pack.guideTitle),
     GUIDE_STEPS_HTML: guideStepsHtml,
     STRAT_TITLE: escapeHtmlText(pack.stratTitle),
@@ -2840,6 +3037,268 @@ export function renderGuidePage(rootDir, lang = 'en', config = loadSiteConfig(ro
     CTA_GEN_DESC: escapeHtmlText(pack.ctaGenDesc),
     CTA_GEN_BTN: escapeHtmlText(pack.ctaGenBtn),
     CTA_FAQ_LINK: escapeHtmlText(pack.ctaFaqLink),
+    FOOTER_SLOGAN: escapeHtmlText(chrome.footerSlogan),
+    SITE_HOST: escapeHtmlText(siteHost),
+    FOOTER_EDITIONS_TITLE: escapeHtmlText(chrome.footerEditions),
+    FOOTER_EDITIONS_LINKS: footerLinks,
+    FOOTER_LEGAL_TITLE: escapeHtmlText(chrome.footerLegal),
+    FOOTER_LEGAL_LINKS: buildEditorialFooterLinks(targetLang),
+    FOOTER_COPYRIGHT: escapeHtmlText(chrome.copyright)
+  });
+
+  return renderStaticHtml(html, config);
+}
+
+export function renderPresetGuidePage(
+  rootDir,
+  presetId,
+  lang = 'en',
+  config = loadSiteConfig(rootDir),
+  catalog = loadPresetGuidesCatalog(rootDir),
+  localePack = null
+) {
+  const targetLang = SUPPORTED_LANGUAGES.includes(lang) ? lang : 'en';
+  const catPreset = catalog?.presets?.[presetId];
+  if (!catPreset) {
+    throw new Error(`Unknown preset guide ID: ${presetId}`);
+  }
+  const activeLocalePack = localePack || loadPresetGuideLocale(rootDir, targetLang);
+  const enLocalePack = targetLang === 'en' ? activeLocalePack : loadPresetGuideLocale(rootDir, 'en');
+  const ui = { ...(enLocalePack?.ui || {}), ...(activeLocalePack?.ui || {}) };
+  const locPreset = activeLocalePack?.presets?.[presetId] || enLocalePack?.presets?.[presetId];
+  const groupLoc = activeLocalePack?.groups?.[catPreset.group] || enLocalePack?.groups?.[catPreset.group] || {};
+
+  const templatePath = path.join(rootDir, 'templates', 'guide-preset.html');
+  const rawTemplate = fs.readFileSync(templatePath, 'utf8');
+  const hubsData = loadArticleHubs(rootDir);
+  const chrome = trustI18n.CHROME[targetLang] || trustI18n.CHROME.en;
+
+  const pagePath = getPresetGuidePath(presetId, targetLang);
+  const canonicalUrl = `${config.siteUrl}${pagePath}`;
+  const homeHref = targetLang === 'en' ? '/' : `/${targetLang}/`;
+  const guideHubHref = getGuideHubPath(targetLang);
+  const tryPresetHref = `${homeHref}?preset=${encodeURIComponent(presetId)}`;
+
+  const hreflangLines = config.languages.map((l) => (
+    `<link rel="alternate" hreflang="${escapeHtmlAttr(l)}" href="${escapeHtmlAttr(`${config.siteUrl}${getPresetGuidePath(presetId, l)}`)}">`
+  ));
+  hreflangLines.push(
+    `<link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(`${config.siteUrl}${getPresetGuidePath(presetId, 'en')}`)}">`
+  );
+
+  const { selectOptions, footerLinks } = buildLanguageTargetsMarkup(
+    targetLang,
+    config,
+    (code) => getPresetGuidePath(presetId, code)
+  );
+
+  const historyParagraphsHtml = String(locPreset.history || '')
+    .split(/\n{2,}/)
+    .map((p) => p.trim())
+    .filter(Boolean)
+    .map((p) => `<p>${escapeHtmlText(p)}</p>`)
+    .join('\n                    ');
+
+  const whyGoodCardsHtml = (Array.isArray(locPreset.whyGood) ? locPreset.whyGood : []).map((reason, idx) => (
+    `<li class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 space-y-2">
+        <span class="inline-flex items-center justify-center w-6 h-6 rounded-md bg-blue-100 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 font-mono text-xs font-bold">${idx + 1}</span>
+        <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHtmlText(reason)}</p>
+    </li>`
+  )).join('\n                    ');
+
+  const realWorldBrandsHtml = (Array.isArray(catPreset.realWorldBrands) ? catPreset.realWorldBrands : []).map((b) => (
+    `<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+        <span class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">${escapeHtmlText(b.name)}</span>
+        <span class="text-xs font-mono text-blue-600 dark:text-blue-400">${escapeHtmlText(b.domain)}</span>
+    </div>`
+  )).join('\n                        ');
+
+  const demoKwParts = [catPreset.demoKeywords?.kw1, catPreset.demoKeywords?.kw2, catPreset.demoKeywords?.kw3]
+    .map((k) => String(k || '').trim())
+    .filter(Boolean);
+  const demoKeywordsLabel = demoKwParts.join(' + ');
+
+  const sortedSampleDomains = (Array.isArray(catPreset.sampleDomains) ? catPreset.sampleDomains : [])
+    .slice()
+    .sort(compareDomainsDefaultSopNode);
+
+  const sampleDomainRowsHtml = sortedSampleDomains.map((domain, idx) => {
+    const cleanDomain = String(domain || '').trim();
+    const lastDot = cleanDomain.lastIndexOf('.');
+    const ext = lastDot > 0 ? cleanDomain.slice(lastDot) : '';
+    const weight = getDomainTldSortWeightNode(cleanDomain);
+    const chars = cleanDomain.length;
+    return `<tr class="bg-white dark:bg-slate-900/60 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+        <td class="px-4 py-2.5 font-mono font-semibold text-slate-900 dark:text-white whitespace-nowrap">${escapeHtmlText(cleanDomain)}</td>
+        <td class="px-4 py-2.5 font-mono tabular-nums text-slate-700 dark:text-slate-300 whitespace-nowrap">${chars}</td>
+        <td class="px-4 py-2.5 font-mono text-blue-600 dark:text-blue-400 whitespace-nowrap">${escapeHtmlText(ext)}</td>
+        <td class="px-4 py-2.5 text-xs text-slate-500 dark:text-slate-400 whitespace-nowrap">#${idx + 1} &middot; ${chars} chars / TLD P${weight}</td>
+    </tr>`;
+  }).join('\n                                ');
+
+  const advEntries = [
+    { key: 'marketing', label: ui.advMarketing },
+    { key: 'legal', label: ui.advLegal },
+    { key: 'branding', label: ui.advBranding },
+    { key: 'userMindset', label: ui.advUserMindset },
+    { key: 'domainProspects', label: ui.advDomainProspects }
+  ];
+  const advantagesCardsHtml = advEntries.map((item, idx) => {
+    const val = locPreset?.advantages?.[item.key] || '';
+    const spanClass = idx === advEntries.length - 1 ? ' md:col-span-2' : '';
+    return `<article class="p-4 sm:p-5 rounded-xl bg-emerald-50/50 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-900/60 space-y-1.5${spanClass}">
+        <h3 class="text-sm font-bold text-emerald-900 dark:text-emerald-300">${escapeHtmlText(item.label)}</h3>
+        <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHtmlText(val)}</p>
+    </article>`;
+  }).join('\n                    ');
+
+  const riskEntries = [
+    { key: 'marketing', label: ui.riskMarketing },
+    { key: 'userMindset', label: ui.riskUserMindset },
+    { key: 'legalAvailability', label: ui.riskLegalAvailability }
+  ];
+  const risksCardsHtml = riskEntries.map((item) => {
+    const val = locPreset?.risks?.[item.key] || '';
+    return `<article class="p-4 sm:p-5 rounded-xl bg-rose-50/50 dark:bg-rose-950/20 border border-rose-200 dark:border-rose-900/60 space-y-1.5">
+        <h3 class="text-sm font-bold text-rose-900 dark:text-rose-300">${escapeHtmlText(item.label)}</h3>
+        <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${escapeHtmlText(val)}</p>
+    </article>`;
+  }).join('\n                    ');
+
+  const peers = Array.isArray(locPreset?.comparison?.peers) ? locPreset.comparison.peers : [];
+  const comparisonPeersHtml = peers.map((peer) => {
+    const peerId = peer.id;
+    const peerCat = catalog?.presets?.[peerId];
+    const peerLoc = activeLocalePack?.presets?.[peerId] || enLocalePack?.presets?.[peerId];
+    if (!peerCat || !peerLoc) return '';
+    const peerHref = getPresetGuidePath(peerId, targetLang);
+    return `<article class="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 flex flex-col justify-between gap-3">
+        <div class="space-y-1.5">
+          <div class="flex flex-wrap items-center justify-between gap-1.5">
+            <h4 class="text-sm font-bold text-slate-900 dark:text-white"><a href="${escapeHtmlAttr(peerHref)}" class="hover:text-blue-600 dark:hover:text-blue-400">${escapeHtmlText(peerLoc.title)}</a></h4>
+          </div>
+          <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400">${escapeHtmlText(peerCat.formula)}</p>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtmlText(peer.note)}</p>
+        </div>
+        <div>
+          <a href="${escapeHtmlAttr(peerHref)}" class="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline">${escapeHtmlText(ui.readPresetGuide || 'Read Full Playbook →')}</a>
+        </div>
+      </article>`;
+  }).filter(Boolean).join('\n                        ');
+
+  const orderedIds = getOrderedPresetIds(catalog);
+  const currentIdx = orderedIds.indexOf(presetId);
+  const prevId = currentIdx > 0 ? orderedIds[currentIdx - 1] : null;
+  const nextId = currentIdx >= 0 && currentIdx < orderedIds.length - 1 ? orderedIds[currentIdx + 1] : null;
+  const prevBlock = prevId
+    ? `<a href="${escapeHtmlAttr(getPresetGuidePath(prevId, targetLang))}" class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-500 transition-colors flex flex-col gap-1">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">${escapeHtmlText(ui.prevPresetLabel || '← Previous Preset')}</span>
+        <span class="text-sm font-bold text-slate-900 dark:text-white">${escapeHtmlText((activeLocalePack?.presets?.[prevId] || enLocalePack?.presets?.[prevId])?.title || prevId)}</span>
+      </a>`
+    : `<div class="hidden sm:block"></div>`;
+  const nextBlock = nextId
+    ? `<a href="${escapeHtmlAttr(getPresetGuidePath(nextId, targetLang))}" class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-500 transition-colors flex flex-col gap-1 sm:text-right">
+        <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">${escapeHtmlText(ui.nextPresetLabel || 'Next Preset →')}</span>
+        <span class="text-sm font-bold text-slate-900 dark:text-white">${escapeHtmlText((activeLocalePack?.presets?.[nextId] || enLocalePack?.presets?.[nextId])?.title || nextId)}</span>
+      </a>`
+    : `<div class="hidden sm:block"></div>`;
+
+  const adSlot1 = renderConfiguredPageSlot(config, 'guide-slot1', targetLang);
+  const adSlot2 = renderConfiguredPageSlot(config, 'guide-slot2', targetLang);
+
+  const schemaGraph = [
+    {
+      '@type': 'TechArticle',
+      '@id': `${canonicalUrl}#article`,
+      mainEntityOfPage: canonicalUrl,
+      headline: locPreset.title,
+      description: locPreset.metaDesc,
+      inLanguage: targetLang,
+      author: {
+        '@type': 'Organization',
+        name: 'Domain Name',
+        url: `${config.siteUrl}${homeHref}`
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Domain Name',
+        url: `${config.siteUrl}/`,
+        email: config.contactEmail
+      }
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: chrome.home, item: `${config.siteUrl}${homeHref}` },
+        { '@type': 'ListItem', position: 2, name: ui.guideHubLabel || 'Guide', item: `${config.siteUrl}${guideHubHref}` },
+        { '@type': 'ListItem', position: 3, name: locPreset.title, item: canonicalUrl }
+      ]
+    }
+  ];
+  const safeJsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': schemaGraph }, null, 2).replace(/</g, '\\u003c');
+  const siteHost = config.siteUrl.replace(/^https?:\/\//i, '');
+
+  const html = applyTemplateReplacements(rawTemplate, {
+    PAGE_LANG: escapeHtmlAttr(targetLang),
+    META_TITLE: escapeHtmlText(locPreset.metaTitle),
+    META_DESC: escapeHtmlAttr(locPreset.metaDesc),
+    CONTACT_EMAIL: escapeHtmlAttr(config.contactEmail),
+    CANONICAL_URL: escapeHtmlAttr(canonicalUrl),
+    HREFLANG_LINKS: hreflangLines.join('\n    '),
+    OG_LOCALE: escapeHtmlAttr(trustI18n.OG_LOCALE[targetLang] || 'en_US'),
+    OG_SITE_NAME: escapeHtmlAttr(INDEX_SEO_BY_LANG[targetLang]?.ogSiteName || 'Domain Name — domainname.web.id'),
+    JSON_LD: safeJsonLd,
+    PRESET_ID: escapeHtmlAttr(presetId),
+    HOME_HREF: escapeHtmlAttr(homeHref),
+    HEADER_NAV_LINKS: buildEditorialHeaderNav(targetLang, 'guide', hubsData),
+    LANG_SELECT_OPTIONS: selectOptions,
+    MOBILE_NAV_LINKS: buildEditorialMobileNav(targetLang, 'guide', hubsData),
+    HOME_LABEL: escapeHtmlText(chrome.home),
+    GUIDE_HUB_HREF: escapeHtmlAttr(guideHubHref),
+    GUIDE_HUB_LABEL: escapeHtmlText(ui.guideHubLabel || 'Guide'),
+    PRESET_TITLE: escapeHtmlText(locPreset.title),
+    PRESET_EYEBROW: escapeHtmlText(ui.presetEyebrow || 'Preset Strategy Playbook'),
+    GROUP_TITLE: escapeHtmlText(groupLoc.title || catPreset.group),
+    PRESET_BADGE_HTML: buildPresetBadgeHtml(locPreset.badge, catPreset.badgeType),
+    PRESET_FORMULA: escapeHtmlText(catPreset.formula),
+    PRESET_TAGLINE: escapeHtmlText(locPreset.tagline),
+    TRY_PRESET_HREF: escapeHtmlAttr(tryPresetHref),
+    TRY_PRESET_BTN: escapeHtmlText(ui.tryPresetBtn || 'Try This Preset in Generator →'),
+    BACK_TO_GUIDE_BTN: escapeHtmlText(ui.backToGuideBtn || '← All 24 Preset Guides'),
+    SEC_HISTORY_TITLE: escapeHtmlText(ui.secHistory),
+    HISTORY_PARAGRAPHS_HTML: historyParagraphsHtml,
+    SEC_PHILOSOPHY_TITLE: escapeHtmlText(ui.secPhilosophy),
+    PHILOSOPHY_TEXT: escapeHtmlText(locPreset.philosophy),
+    SEC_WHY_GOOD_TITLE: escapeHtmlText(ui.secWhyGood),
+    WHY_GOOD_CARDS_HTML: whyGoodCardsHtml,
+    ADSENSE_SLOT_1: adSlot1,
+    SEC_REAL_WORLD_TITLE: escapeHtmlText(ui.secRealWorld),
+    REAL_WORLD_NOTE: escapeHtmlText(locPreset.realWorldNote),
+    SEC_REAL_WORLD_BRANDS_TITLE: escapeHtmlText(ui.secRealWorldBrandsTitle),
+    REAL_WORLD_BRANDS_HTML: realWorldBrandsHtml,
+    SEC_SAMPLE_TABLE_TITLE: escapeHtmlText(ui.secSampleTableTitle),
+    DEMO_KEYWORDS_LABEL: escapeHtmlText(demoKeywordsLabel),
+    COL_DOMAIN: escapeHtmlText(ui.colDomain),
+    COL_CHARS: escapeHtmlText(ui.colChars),
+    COL_EXT: escapeHtmlText(ui.colExt),
+    COL_ORDER_NOTE: escapeHtmlText(ui.colOrderNote),
+    SAMPLE_DOMAIN_ROWS_HTML: sampleDomainRowsHtml,
+    SOP_FOOTNOTE: escapeHtmlText(ui.sopFootnote),
+    SEC_ADVANTAGES_TITLE: escapeHtmlText(ui.secAdvantages),
+    ADVANTAGES_CARDS_HTML: advantagesCardsHtml,
+    SEC_RISKS_TITLE: escapeHtmlText(ui.secRisks),
+    RISKS_CARDS_HTML: risksCardsHtml,
+    ADSENSE_SLOT_2: adSlot2,
+    SEC_COMPARISON_TITLE: escapeHtmlText(ui.secComparison),
+    COMPARISON_SUMMARY: escapeHtmlText(locPreset?.comparison?.summary || ''),
+    COMP_BEST_WHEN_TITLE: escapeHtmlText(ui.compBestWhen),
+    COMP_BEST_WHEN_TEXT: escapeHtmlText(locPreset?.comparison?.bestWhen || ''),
+    COMP_AVOID_WHEN_TITLE: escapeHtmlText(ui.compAvoidWhen),
+    COMP_AVOID_WHEN_TEXT: escapeHtmlText(locPreset?.comparison?.avoidWhen || ''),
+    COMP_PEERS_TITLE: escapeHtmlText(ui.compPeersTitle),
+    COMPARISON_PEERS_HTML: comparisonPeersHtml,
+    PREV_NEXT_PRESET_HTML: `${prevBlock}\n            ${nextBlock}`,
     FOOTER_SLOGAN: escapeHtmlText(chrome.footerSlogan),
     SITE_HOST: escapeHtmlText(siteHost),
     FOOTER_EDITIONS_TITLE: escapeHtmlText(chrome.footerEditions),

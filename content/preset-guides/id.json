@@ -1,0 +1,944 @@
+{
+  "ui": {
+    "directoryEyebrow": "24 Panduan Mendalam Preset",
+    "directoryTitle": "Pelajari Strategi di Balik Setiap Preset Nama Domain",
+    "directoryIntro": "Setiap preset di generator menerapkan pola linguistik atau komersial yang telah terbukti. Buka panduan mana saja di bawah ini untuk membedah sejarah branding offline-ke-online, filosofi merek, kekuatan hukum merek dagang, risiko, dan perbandingannya.",
+    "readPresetGuide": "Baca Panduan Lengkap →",
+    "formulaLabel": "Rumus",
+    "guideHubLabel": "Panduan Penamaan",
+    "presetEyebrow": "Playbook Strategi Preset",
+    "tryPresetBtn": "Coba Preset Ini di Generator →",
+    "backToGuideBtn": "← Semua 24 Panduan Preset",
+    "secHistory": "1. Latar Belakang Sejarah Branding (Offline & Online)",
+    "secPhilosophy": "2. Filosofi & Makna Hasil Ciptaan Brand",
+    "secWhyGood": "3. Mengapa Baik Menggunakan Metode Preset Ini",
+    "secRealWorld": "4. Contoh Nyata di Dunia & Output Live Generator",
+    "secRealWorldBrandsTitle": "Brand Nyata di Dunia dengan Model Penamaan Serupa",
+    "secSampleTableTitle": "Contoh Output Ilustratif (Urutan SOP: CHARS Paling Sedikit, Lalu Bobot TLD)",
+    "colDomain": "Contoh Domain",
+    "colChars": "CHARS",
+    "colExt": "EXT",
+    "colOrderNote": "Prioritas SOP",
+    "sopFootnote": "Diurutkan ketat sesuai SOP Default: total CHARS terkecil naik, lalu bobot prioritas TLD (.com > .net > .org > ccTLD 2 huruf > TLD lebih panjang), lalu A–Z.",
+    "secAdvantages": "5. Keunggulan Multi-Aspek",
+    "advMarketing": "Marketing & Daya Tarik",
+    "advLegal": "Hukum & Perlindungan Merek",
+    "advBranding": "Branding & Brand Equity",
+    "advUserMindset": "Mindset User & Uji Pelafalan",
+    "advDomainProspects": "Prospek & Nilai Domain",
+    "secRisks": "6. Kelemahan & Risiko yang Perlu Diwaspadai",
+    "riskMarketing": "Risiko Marketing",
+    "riskUserMindset": "Risiko Mindset User & Salah Ketik",
+    "riskLegalAvailability": "Risiko Hukum & Ketersediaan",
+    "secComparison": "7. Perbandingan Keunggulan Dibanding Preset Lain",
+    "compBestWhen": "Kapan Preset Ini Lebih Unggul",
+    "compAvoidWhen": "Kapan Sebaiknya Ganti Preset",
+    "compPeersTitle": "Perbandingan Langsung dengan Preset Sejenis",
+    "prevPresetLabel": "← Preset Sebelumnya",
+    "nextPresetLabel": "Preset Berikutnya →"
+  },
+  "groups": {
+    "pronounceable": {
+      "title": "Pronounceable Styles (8 Pola Fonetik Inti)",
+      "desc": "Dirancang dengan ritme konsonan-vokal alami dan transisi suku kata yang mulus agar nama ciptaan langsung lolos uji dengar radio sejak pertama kali diucapkan."
+    },
+    "com-avail": {
+      "title": ".COM Availability Strategies (8 Teknik Struktur & Morfologi)",
+      "desc": "Mengubah kata kunci yang sudah padat menjadi kandidat .com yang ringkas, bersih, dan siap didaftarkan melalui awalan, akhiran, twist huruf, peleburan kata, dan akar PMD alami."
+    },
+    "brand-coinage": {
+      "title": "Brand & Coinage Strategies (8 Mesin Koin Kata & Metafora Modern)",
+      "desc": "Memadukan akhiran SaaS, akar klasik Latin/Yunani, pemotongan suku kata, aliterasi, penanda geo, kata kerja aksi, token teknologi, dan metafora merek berdaya ingat tinggi."
+    }
+  },
+  "presets": {
+    "any-cv": {
+      "title": "Smooth Ending",
+      "tagline": "Menambahkan akhiran konsonan + vokal yang mengalir untuk membentuk kata merek yang ramah dan terbuka.",
+      "metaTitle": "Panduan Preset Smooth Ending ([any] + [consonant] + [vowel]) — Domain Name",
+      "metaDesc": "Pembahasan mendalam preset Smooth Ending: sejarah branding, psikologi fonetik, kekuatan hukum merek, risiko, contoh nyata, dan perbandingan preset.",
+      "badge": "★ Top Pick",
+      "history": "Jauh sebelum era internet, para perancang produk Eropa dan Jepang menemukan bahwa akhiran vokal terbuka (seperti Leica, Kodak, Sony, dan Honda) sangat mudah dilafalkan lintas bahasa serta terlihat rapi di papan reklame maupun kemasan fisik. Saat bisnis berpindah dari katalog cetak ke web pada dekade 1990-an, penambahan satu suku kata konsonan-vokal terbukti efektif mengubah kata kamus biasa menjadi merek tersendiri.\n\nPada gelombang Web 2.0 dan aplikasi seluler, merek seperti Canva, Figma, Hulu, dan Roku membuktikan bahwa kata pendek berakhiran vokal terbuka terasa bersahabat, modern, dan menonjol di hasil pencarian.",
+      "philosophy": "Akhiran vokal terbuka membuat pengucapan mengalir maju tanpa berhenti mendadak. Secara psikologis, pola ini memancarkan kesan ringan, mudah didekati, dan kreatif—mengubah kata kunci fungsional menjadi identitas merek yang hidup.",
+      "whyGood": [
+        "Mencegah penumpukan konsonan kaku di akhir label domain.",
+        "Membuka ketersediaan domain .com dan .io yang jauh lebih luas di sekitar kata kunci utama Anda.",
+        "Menghormati opsi softer letters (menghindari k, q, x, z) agar nama terasa halus diucapkan secara internasional."
+      ],
+      "realWorldNote": "Canva, Roku, dan Hulu mengandalkan akhiran CV yang ringkas agar langsung tertanam di iklan audio maupun ikon aplikasi. Dengan contoh 'coffee' dan 'shop', preset ini melahirkan variasi ringan seperti shopba, shopbe, dan shopbo.",
+      "advantages": {
+        "marketing": "Ritme pengucapan yang merdu mendongkrak daya ingat iklan suara dan membuat merek terasa lebih hangat dibanding singkatan kaku.",
+        "legal": "Akhiran rekaan bersifat fantastis atau sugestif sehingga jauh lebih mudah didaftarkan sebagai merek dagang dibanding frasa deskriptif.",
+        "branding": "Nama pendek bersuku kata terbuka mudah diadaptasi ke logo minimalis dan ekspansi pasar global.",
+        "userMindset": "Pendengar langsung menangkap dua suku kata yang jernih dan mampu mengejanya dengan benar saat mendengar dari podcast atau teman.",
+        "domainProspects": "Domain .com 6–8 huruf dengan akhiran CV alami sangat diminati oleh pembeli startup di pasar nama brandable."
+      },
+      "risks": {
+        "marketing": "Karena akhirannya bersifat rekaan, halaman landing tetap membutuhkan subjudul yang jelas untuk menjelaskan produk Anda.",
+        "userMindset": "Kemiripan bunyi vokal akhir (mis. -a vs -o) dapat memicu salah ketik ringan jika tidak didukung identitas visual yang konsisten.",
+        "legalAvailability": "Varian pendek 5–6 huruf dari kata umum bisa bersinggungan dengan merek regional; selalu periksa pangkalan data DJKI/USPTO/WIPO."
+      },
+      "comparison": {
+        "summary": "Smooth Ending adalah titik awal paling seimbang jika Anda menginginkan kelancaran fonetik tanpa memotong kata kunci utama.",
+        "bestWhen": "Anda membangun merek konsumen yang hangat, lintas bahasa, dan ringkas di bawah 9 karakter.",
+        "avoidWhen": "Anda butuh makna fungsional eksplisit (pilih Action Prefix atau Compound Suffixes) atau kata dasar Anda terlalu panjang (pilih Short & Catchy).",
+        "peers": [
+          { "id": "any-vc", "note": "Modern Ending menutup dengan konsonan yang lebih tegas (-ab, -al), cocok untuk nuansa B2B yang lebih serius." },
+          { "id": "cv-cv", "note": "Short & Catchy memangkas kata panjang menjadi 4 huruf terlebih dahulu agar panjang akhir tetap ringkas." },
+          { "id": "genius-idea", "note": "Genius Idea memakai morfem SaaS/SEO teruji (-ly, -ify, -io, -ia) alih-alih pasangan CV acak." }
+        ]
+      }
+    },
+    "cv-cv": {
+      "title": "Short & Catchy",
+      "tagline": "Memadatkan kata kunci menjadi akar pendek lalu menyambungnya dengan ritme CVC atau VCV yang lincah.",
+      "metaTitle": "Panduan Preset Short & Catchy ([short4] + [cvc|vcv]) — Domain Name",
+      "metaDesc": "Panduan lengkap strategi Short & Catchy: evolusi dari jingle radio ke aplikasi mobile, filosofi keringkasan, kekuatan hukum, risiko, dan perbandingannya.",
+      "badge": "",
+      "history": "Era iklan radio 1950–1980 menghukum nama perusahaan yang panjang karena pendengar hanya punya beberapa detik untuk mengingatnya. Biro iklan belajar memotong akar kata menjadi 3–4 huruf lalu menempelkan suku kata berirama.\n\nDi era ponsel pintar, label ikon layar utama memperkuat aturan tersebut: merek seperti TikTok, Zomato, Monzo, dan Trello mempopulerkan kata berirama 6–7 huruf yang padat energi di ruang visual sempit.",
+      "philosophy": "Keringkasan melambangkan kecepatan dan rasa percaya diri. Dengan membatasi akar maksimal 4 huruf dan menjaga pergantian vokal-konsonan, nama yang dihasilkan terasa sengaja dirancang sebagai produk modern.",
+      "whyGood": [
+        "Memaksa kata kunci panjang 7–12 huruf turun ke rentang di bawah 8 karakter agar peluang .com tetap terbuka.",
+        "Pola selang-seling CVC/VCV mencegah gugus konsonan yang sulit dilafalkan.",
+        "Menghasilkan kandidat seragam yang sangat ideal untuk aplikasi mobile, fintech, dan alat digital."
+      ],
+      "realWorldNote": "Zomato, Monzo, dan Rakuten membuktikan daya pukul kata berirama 6–7 huruf. Dari 'coffee' dan 'shop', mesin memotong 'coffee' menjadi 'cof' lalu menciptakan nama lincah seperti cofaba, cofabe, dan cofabi.",
+      "advantages": {
+        "marketing": "Tampil utuh tanpa terpotong di username media sosial, tajuk iklan, maupun judul aplikasi di App Store/Play Store.",
+        "legal": "Pemotongan akar menjauhkan nama dari kata kamus generik sehingga perlindungan merek dagang jauh lebih kokoh.",
+        "branding": "Membangun karakter produk teknologi yang ringkas, segar, dan tanpa beban kata tambahan.",
+        "userMindset": "Panjang singkat memangkas risiko salah ketik di papan ketik layar sentuh.",
+        "domainProspects": "Domain .com 6–7 huruf yang mudah diucapkan merupakan kelas aset paling likuid di industri domain."
+      },
+      "risks": {
+        "marketing": "Pemangkasan kata menjadi 4 huruf bisa mengaburkan arti kata asli jika potongan akarnya tidak langsung dikenali.",
+        "userMindset": "Akhiran seperti -aba atau -uci terkadang terdengar terlalu santai untuk firma hukum atau B2B konservatif.",
+        "legalAvailability": "Kombinasi CVCV 6 huruf banyak dibidik investor global; periksa riwayat Wayback Machine sebelum membeli."
+      },
+      "comparison": {
+        "summary": "Short & Catchy unggul atas preset gabungan panjang setiap kali kata kunci dasar Anda melebihi 6 huruf.",
+        "bestWhen": "Kata kunci awal Anda panjang (mis. 'photography', 'coffee', 'analytics') dan Anda mengejar merek 6–8 huruf.",
+        "avoidWhen": "Anda wajib mempertahankan kata deskriptif secara utuh demi kejelasan instan (gunakan Action Prefix atau Niche Suffix).",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Ending mempertahankan kata kunci penuh tanpa memotongnya." },
+          { "id": "portmanteau-blend", "note": "Portmanteau memadukan dua kata kunci asli milik Anda, bukan akhiran CVC/VCV rekaan." },
+          { "id": "vowel-drop", "note": "Vowel Drop mempertahankan kerangka konsonan seluruh kata dengan hanya membuang vokal tengah." }
+        ]
+      }
+    },
+    "any-vc": {
+      "title": "Modern Ending",
+      "tagline": "Menutup nama dengan pola vokal + konsonan yang seimbang untuk kesan tegas dan kredibel.",
+      "metaTitle": "Panduan Preset Modern Ending ([any] + [vowel] + [consonant]) — Domain Name",
+      "metaDesc": "Kupas tuntas strategi Modern Ending: sejarah penamaan teknik, psikologi kepercayaan B2B, perlindungan merek, risiko, dan perbandingannya.",
+      "badge": "",
+      "history": "Sejak era keemasan produsen elektronik dan rekayasa klasik (Kodak, Compaq, Polaroid), nama berakhiran konsonan memancarkan ketepatan teknik dan keandalan fisik. Papan nama logam dan katalog industri menyukai kata yang berakhir mantap.\n\nPada gelombang SaaS dan cloud B2B, nama seperti GitLab, HubSpot, dan berbagai platform analitik mengandalkan penutup VC (-ab, -al, -en, -or) agar terdengar profesional di telinga pengambil keputusan perusahaan.",
+      "philosophy": "Jika vokal terbuka terasa ringan dan ekspresif, akhiran konsonan terasa kokoh dan arsitektural. Pola ini menutup kata secara tegas—ideal saat pelanggan mencari ketelitian dan rasa aman.",
+      "whyGood": [
+        "Menyeimbangkan kata kunci yang berakhir dengan vokal (seperti 'coffee' atau 'media') lewat penutup VC yang rapi.",
+        "Membuka banyak peluang .com yang lolos dari kepadatan akhiran vokal populer.",
+        "Menghindari akhiran konsonan berat saat fitur softer letters aktif."
+      ],
+      "realWorldNote": "Kajabi dan GitLab memperlihatkan bagaimana penutup konsonan lembut (-al, -ab, -en) tetap nyaman diucapkan. Dari kata 'shop', preset ini menghasilkan opsi rapi seperti shopal, shopab, dan shopad.",
+      "advantages": {
+        "marketing": "Memproyeksikan kompetensi dan keandalan—sangat cocok untuk B2B SaaS, keuangan, analitik, dan alat developer.",
+        "legal": "Kombinasi VC unik membedakan merek dari istilah umum yang sulit dipatenkan di kelas perangkat lunak.",
+        "branding": "Terlihat tegas dalam huruf kapital maupun dokumen resmi, faktur, dan materi presentasi investor.",
+        "userMindset": "Akhiran seperti -al, -an, atau -or terasa akrab seperti struktur kata bahasa Inggris/Latin yang mapan.",
+        "domainProspects": "Domain .com pendek berakhiran VC banyak diburu perusahaan teknologi dan konsultan."
+      },
+      "risks": {
+        "marketing": "Pasangan VC tertentu (seperti -ug atau -ag) bisa terdengar kurang halus dibanding -al, -el, atau -or.",
+        "userMindset": "Pastikan vokal penghubung tidak ambigu saat diucapkan agar pengunjung tidak tertukar antara -ab dan -eb.",
+        "legalAvailability": "Akhiran klasik seperti -al atau -or kadang mirip dengan nama obat atau merek industri teknik—cek kelas merek dagang."
+      },
+      "comparison": {
+        "summary": "Pilih Modern Ending alih-alih Smooth Ending bila suara merek Anda ingin terdengar analitis, tegas, dan berorientasi enterprise.",
+        "bestWhen": "Kata kunci berakhir huruf vokal atau Anda menyasar pasar B2B dan teknologi profesional.",
+        "avoidWhen": "Kata kunci Anda sudah ditutup dua konsonan berat—gunakan Smooth Ending agar vokal memisahkan mereka.",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Ending berakhiran vokal terbuka sehingga lebih luwes untuk merek gaya hidup, makanan, atau konsumen." },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Roots mengangkat akhiran VC ke tingkat klasik (-on, -um, -is, -us) untuk wibawa ilmiah/premium." },
+          { "id": "compound-suffix", "note": "Compound Suffixes memakai akhiran fungsional nyata (-able, -wise, -base) dibanding pasangan fonetik." }
+        ]
+      }
+    },
+    "cv-any": {
+      "title": "With Prefix",
+      "tagline": "Menempatkan suku kata awal konsonan + vokal ringkas di depan kata kunci utama Anda.",
+      "metaTitle": "Panduan Preset With Prefix ([consonant] + [vowel] + [any]) — Domain Name",
+      "metaDesc": "Pelajari cara kerja With Prefix: sejarah direktori hingga startup fintech modern (Revolut, Deel, Vimeo), keunggulan hukum, risiko, dan perbandingannya.",
+      "badge": "",
+      "history": "Sebelum mesin pencari hadir, buku direktori telepon Yellow Pages dan katalog dagang menguntungkan merek yang memulai namanya dengan awalan vokal-konsonan khas (seperti Re-Max atau DeWalt).\n\nDi web modern, awalan dua huruf seperti Re-, Co-, De-, Be-, Vi-, dan Ze- (lihat Revolut, Deel, Vimeo, Klaviyo, dan Zelle) menjadi andalan startup fintech dan SaaS untuk mengamankan domain .com pendek di tengah kata kunci populer.",
+      "philosophy": "Awalan mengubah sudut pandang sejak ketukan pertama. Alih-alih menempelkan ekor di belakang, awalan CV membingkai kata kunci sebagai sesuatu yang diperbarui, lebih pintar, atau dikurasi ulang.",
+      "whyGood": [
+        "Menjaga kata kunci inti tetap utuh di belakang sehingga topik bisnis tetap terbaca jelas.",
+        "Memperbesar peluang ketersediaan .com secara drastis karena pencarian awalan rekaan jauh lebih jarang dibanding akhiran.",
+        "Sangat serasi dengan kata kunci bersuku kata tunggal seperti 'shop', 'pay', 'fit', atau 'dev'."
+      ],
+      "realWorldNote": "Revolut dan Klaviyo menunjukkan bagaimana dua huruf pembuka yang renyah mampu menciptakan merek ikonik. Dipasangkan dengan 'shop', preset ini menghasilkan kandidat seperti beshop, bashop, dan boshop.",
+      "advantages": {
+        "marketing": "Menciptakan ritme vokal yang enak didengar dan membedakan posisi alfabetis di daftar mitra atau direktori.",
+        "legal": "Mengubah huruf pembuka langsung memisahkan merek Anda dalam penelusuran kemiripan merek yang mengutamakan kata depan.",
+        "branding": "Awalan 2 huruf memudahkan pembuatan logo monogram satu huruf pada ikon aplikasi.",
+        "userMindset": "Setelah mendengar awalan + kata kunci yang akrab ('be-shop'), pengguna mudah mengingat keseluruhan nama.",
+        "domainProspects": "Kombinasi CV + kata kunci pendek (total 6–7 huruf) di `.com` bernilai tinggi bagi startup muda."
+      },
+      "risks": {
+        "marketing": "Jika suku kata awal terdengar acak (mis. 'fushop'), pengunjung baru mungkin bertanya apa arti awalan tersebut.",
+        "userMindset": "Pendengar kadang lupa mengetik awalan dua huruf saat terburu-buru mencari kata kunci utama saja.",
+        "legalAvailability": "Awalan umum seperti 'my-', 'go-', atau 'be-' pada kata populer sering sudah terdaftar—jelajahi variasi huruf lembut lain."
+      },
+      "comparison": {
+        "summary": "With Prefix paling ampuh ketika kata kunci inti Anda ringkas (3–5 huruf) dan membutuhkan pancingan unik di depan.",
+        "bestWhen": "Semua variasi akhiran dari kata kunci Anda sudah habis terambil.",
+        "avoidWhen": "Anda ingin kata pembuka memiliki arti kata kerja/sifat literal (pilih Action Prefix atau Modifier Pair).",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Ending meletakkan suku kata rekaan di belakang agar kata kunci utama selalu dibaca paling awal." },
+          { "id": "action-prefix", "note": "Action Prefix mengganti suku kata abstrak dengan kata kerja nyata seperti get, try, use, go, my, hey." },
+          { "id": "alliteration-match", "note": "Alliteration memilih kata depan yang huruf awalnya persis sama dengan kata kunci Anda." }
+        ]
+      }
+    },
+    "cvc-v": {
+      "title": "With Dash (-)",
+      "tagline": "Memisahkan kombinasi kata kunci dengan tanda hubung (-) demi keterbacaan visual maksimal.",
+      "metaTitle": "Panduan Preset With Dash (-) ([words-dash]) — Domain Name",
+      "metaDesc": "Analisis objektif domain bertanda hubung (-): sejarah papan nama hingga pasar .de, manfaat keterbacaan, risiko radio test, dan jebakan hukum.",
+      "badge": "",
+      "history": "Dalam sejarah percetakan koran, papan nama toko fisik, dan merek korporat klasik (Coca-Cola, Mercedes-Benz, Chick-fil-A, F-Secure, T-Mobile), tanda hubung berfungsi sebagai jeda napas visual yang memisahkan dua kata atau inisial secara tegas. Pasar web awal Eropa—terutama Jerman (`.de`)—memakai tanda hubung secara luas agar kata majemuk panjang tetap mudah dibaca.\n\nSaat pasar `.com` mengetat pada 2000-an, domain bertanda hubung mulai dihindari untuk trafik ketik-langsung di AS, namun tetap menjadi alat praktis untuk portal internal, kampanye regional, dan kata gabungan yang rawan salah baca jika digabung rapat.",
+      "philosophy": "Tanda hubung berprinsip 'kejelasan di atas segalanya.' Ia mematahkan ilusi batas kata yang memalukan dan memastikan manusia membaca setiap kata sesuai maksud aslinya.",
+      "whyGood": [
+        "Mencegah tabrakan huruf antar-kata yang secara tidak sengaja membentuk kata ketiga yang janggal.",
+        "Membuka ketersediaan pasangan kata kunci persis di `.com`, `.net`, maupun `.de` tanpa biaya akuisisi mahal.",
+        "Sepenuhnya memenuhi standar DNS RFC 1035 selama diletakkan di bagian tengah label."
+      ],
+      "realWorldNote": "Coca-Cola dan Mercedes-Benz membuktikan tanda hubung tetap sah secara komersial meski jarang menjadi pilihan utama startup digital modern. Dengan 'coffee' dan 'shop', preset ini membentuk coffee-shop.io dan shop-coffee.com.",
+      "advantages": {
+        "marketing": "Sangat mudah terbaca di spanduk fisik, brosur cetak, tautan QR, serta ramah bagi kebiasaan pengguna di pasar Jerman (`.de`).",
+        "legal": "Memisahkan kata secara jelas, meski catatan penting: menambah tanda hubung tidak otomatis melindungi Anda dari merek dagang identik tanpa tanda hubung.",
+        "branding": "Efektif untuk proyek kolaborasi dua nama atau portal dokumentasi B2B.",
+        "userMindset": "Tidak ada keraguan sedikit pun soal di mana kata pertama berakhir dan kata kedua dimulai secara visual.",
+        "domainProspects": "Nilai jual kembali investor `.com` lebih rendah, namun memiliki efisiensi biaya tinggi untuk peluncuran cepat atau situs informasi."
+      },
+      "risks": {
+        "marketing": "Sering dianggap kurang prestisius oleh investor startup global dan membebani iklan audio ('coffee pakai strip shop dot com').",
+        "userMindset": "Pengunjung yang mendengar merek secara lisan kerap lupa mengetik tanda hubung dan malah masuk ke domain kompetitor tanpa strip.",
+        "legalAvailability": "Jangan pernah mendaftarkan `merek-x.com` jika `merekx.com` sudah menjadi merek dagang aktif di kelas yang sama—panel sengketa UDRP menilai tanda hubung bukan pembeda hukum yang cukup."
+      },
+      "comparison": {
+        "summary": "Gunakan With Dash (-) secara selektif untuk kejelasan visual ekstrem atau target pasar regional tertentu; pilih mode tanpa strip untuk merek konsumen global.",
+        "bestWhen": "Penggabungan dua kata memicu benturan huruf yang membingungkan atau Anda menyasar pasar `.de` / portal B2B.",
+        "avoidWhen": "Strategi promosi Anda bertumpu pada siaran audio, podcast, dan rekomendasi lisan.",
+        "peers": [
+          { "id": "natural-3", "note": "2 Words + Vowel menyisipkan vokal jembatan lembut alih-alih tanda hubung agar aliran lisan tetap mulus." },
+          { "id": "modifier-pair", "note": "Modifier Pair memadukan kata sifat dengan rapi tanpa strip untuk daya jual .com yang lebih kuat." },
+          { "id": "geo-vibe", "note": "Geo / Regional Vibe menempelkan penanda wilayah tanpa tanda hubung demi SEO lokal yang bersih." }
+        ]
+      }
+    },
+    "natural-3": {
+      "title": "2 Words + Vowel",
+      "tagline": "Menjembatani dua kata kunci dengan satu huruf vokal pengikat agar pengucapannya menyatu mulus.",
+      "metaTitle": "Panduan Preset 2 Words + Vowel ([any] + [vowel] + [secondary]) — Domain Name",
+      "metaDesc": "Cara kerja vokal jembatan pada preset 2 Words + Vowel: sejarah linguistik kata majemuk, manfaat pelafalan, risiko panjang karakter, dan perbandingan.",
+      "badge": "",
+      "history": "Dalam pembentukan kata majemuk klasik (seperti penambahan vokal penghubung `-o-` atau `-i-` pada istilah teknis dan kuliner Italia), ahli bahasa menyadari bahwa menyelipkan satu vokal di antara dua akar kata berujung konsonan mengubah gabungan kaku menjadi kata tunggal yang musikal.\n\nPerusahaan web modern memanfaatkan irama serupa untuk menjembatani dua kata fungsional agar terdengar seperti satu kata utuh dalam satu tarikan napas.",
+      "philosophy": "Jika menumpuk dua kata keras terasa seperti mengadu dua batu bata, vokal penghubung bertindak sebagai semen perekat. Kedua arti kata kunci tetap hidup sambil menjelma menjadi satu merek yang menyatu.",
+      "whyGood": [
+        "Mengatasi tabrakan konsonan keras saat Kata Kunci 1 berakhir konsonan dan Kata Kunci 2 berawal konsonan.",
+        "Mempertahankan konteks Kata Kunci Primer dan Sekunder dalam satu domain tanpa tanda hubung.",
+        "Menciptakan kata majemuk baru yang jauh lebih mudah tersedia daripada pasangan kata baku."
+      ],
+      "realWorldNote": "Saat menggabungkan variasi 'coffee' dan 'shop', penyisipan vokal pengikat melahirkan struktur berirama seperti shopashop dan shopeshop yang lebih luwes daripada penggabungan paksa.",
+      "advantages": {
+        "marketing": "Menyampaikan dua gagasan sekaligus namun terdengar lebih artistik daripada sekadar menempelkan dua kata.",
+        "legal": "Sisipan vokal pembeda (-a-, -i-, -o-) membantu mengangkat gabungan kata deskriptif mendekati wilayah merek sugestif.",
+        "branding": "Terasa dirancang khusus seperti nama produk orisinal.",
+        "userMindset": "Mengalir mulus di lidah tanpa harus memberi jeda di tengah kata.",
+        "domainProspects": "Gabungan dua kata bersih dengan jembatan vokal di bawah 11 karakter tetap diminati oleh niche SaaS dan e-commerce."
+      },
+      "risks": {
+        "marketing": "Menggabungkan dua kata panjang (6+ huruf) ditambah vokal tengah mudah melewati batas nyaman 12–14 karakter.",
+        "userMindset": "Jika vokal jembatan tidak ditekankan jelas saat diucapkan, pengguna berisiko lupa mengetiknya.",
+        "legalAvailability": "Hindari menyisipkan vokal di antara dua kata yang bentuk polosnya sudah menjadi merek dagang raksasa."
+      },
+      "comparison": {
+        "summary": "Pilih 2 Words + Vowel ketika Anda ingin menjaga dua kata kunci tetap utuh tanpa memakai tanda hubung (-).",
+        "bestWhen": "Kata Kunci Primer dan Sekunder Anda terasa bertabrakan jika disambung langsung.",
+        "avoidWhen": "Kedua kata kunci berjumlah 7+ huruf—gunakan Portmanteau / Blend agar domain tetap pendek.",
+        "peers": [
+          { "id": "cvc-v", "note": "With Dash (-) memisahkan dua kata dengan tanda hubung visual alih-alih suara vokal." },
+          { "id": "portmanteau-blend", "note": "Portmanteau memotong ujung masing-masing kata sebelum menyambung sehingga jauh lebih singkat." },
+          { "id": "compound-suffix", "note": "Compound Suffixes memadukan akhiran SaaS (-ly, -ify, -flow) dibanding jembatan vokal tengah." }
+        ]
+      }
+    },
+    "swap-vowel": {
+      "title": "Change Last Vowel",
+      "tagline": "Mengubah vokal terakhir kata kunci untuk menciptakan pelintiran ejaan modern yang super singkat.",
+      "metaTitle": "Panduan Preset Change Last Vowel ([swap-last-vowel]) — Domain Name",
+      "metaDesc": "Strategi Change Last Vowel ala Lyft, Fiverr, dan Qonto: sejarah ejaan kreatif, keuntungan domain 4–5 huruf, risiko salah ketik, dan perbandingannya.",
+      "badge": "",
+      "history": "Modifikasi ejaan vokal sudah populer sejak papan iklan toko abad ke-20 (seperti 'Froot Loops' dan 'Kool') agar pedagang bisa mematenkan kata sehari-hari yang semula tidak bisa dimonopoli secara hukum.\n\nPada era dot-com ketika harga domain kata kamus `.com` melonjak ke jutaan dolar, pendiri startup modern mempopulerkan pertukaran vokal cerdas (`Lyft`, `Fiverr`, `Xero`, `Chime`, `Qonto`) demi memperoleh keunikan merek sekaligus ruang kosong merek dagang.",
+      "philosophy": "Menjaga kerangka kata tetap familiar sambil menggeser satu vokal menciptakan rasa penasaran instan. Pola ini memancarkan kesan disruptif, gesit, dan berjiwa muda.",
+      "whyGood": [
+        "Mempertahankan panjang ultra-ringkas 4–6 huruf tanpa menambah satu pun karakter baru.",
+        "Membuka peluang domain `.com` dan `.io` 4–5 huruf yang menyerupai kata bernilai tinggi.",
+        "Bekerja sangat efektif pada satu kata kunci pendek (mis. 'shop' -> shap, shep, ship, shup)."
+      ],
+      "realWorldNote": "Lyft ('lift') dan Qonto membuktikan satu perubahan vokal mampu membangun merek bernilai miliaran dolar. Dari 'shop', preset ini menghasilkan kandidat super pendek seperti shap, shep, ship, dan shup.",
+      "advantages": {
+        "marketing": "Ejaan unik langsung menarik perhatian mata di linimasa media sosial dan memudahkan eksplorasi desain tipografi logo.",
+        "legal": "Variasi ejaan kreatif pada kata umum yang dikombinasikan dengan identitas visual khas berpeluang besar lolos pendaftaran merek.",
+        "branding": "Jejak huruf yang sangat pendek tampak memukau pada ikon aplikasi, stiker, dan merchandise.",
+        "userMindset": "Tetap mempertahankan jangkar asosiasi kata asal sehingga pesan kategori cepat ditangkap.",
+        "domainProspects": "Domain pelintiran vokal 4–5 huruf yang mudah dibaca punya tingkat kelangkaan dan daya tarik investor tinggi."
+      },
+      "risks": {
+        "marketing": "Dalam promosi suara tanpa tampilan layar, pendengar cenderung mengira ejaan kamus standar.",
+        "userMindset": "Risiko kebocoran trafik typo cukup tinggi di fase awal jika pemilik domain ejaan asli juga aktif di pasar yang sama.",
+        "legalAvailability": "Jangan pernah mengubah vokal pada nama merek terkenal yang sudah ada—tindakan itu melanggar prinsip merek dagang dan UDRP."
+      },
+      "comparison": {
+        "summary": "Gunakan Change Last Vowel saat panjang ringkas 4–6 huruf menjadi prioritas tertinggi Anda.",
+        "bestWhen": "Kata kunci dasar pendek (3–5 huruf) dan ejaan standarnya sudah mahal atau terpakai.",
+        "avoidWhen": "Bisnis Anda sangat mengandalkan promosi radio/telepon tanpa teks visual (pilih Action Prefix atau Modifier Pair).",
+        "peers": [
+          { "id": "swap-cons", "note": "Change Last Consonant mengubah konsonan akhir untuk menciptakan akar kata baru yang lebih netral." },
+          { "id": "vowel-drop", "note": "Vowel Drop membuang huruf vokal di tengah kata (ala Flickr/Tumblr) daripada mengganti vokal akhir." },
+          { "id": "double-twist", "note": "Double-Letter Twist menggandakan huruf tanpa mengubah bunyi vokalnya." }
+        ]
+      }
+    },
+    "swap-cons": {
+      "title": "Change Last Consonant",
+      "tagline": "Menukar konsonan penutup agar akar kata akrab bertransformasi menjadi kata merek baru yang ritmis.",
+      "metaTitle": "Panduan Preset Change Last Consonant ([swap-last-cons]) — Domain Name",
+      "metaDesc": "Panduan lengkap preset Change Last Consonant (Coda, Kiva, Velt): sejarah inovasi nama pendek, kekuatan hukum merek, risiko, dan perbandingannya.",
+      "badge": "",
+      "history": "Dari merek kamera legendaris Kodak hingga platform digital modern seperti Coda, Kiva, Velt, dan Nuro, menukar konsonan akhir adalah teknik klasik copywriter: pertahankan bunyi pembuka yang nyaman di telinga, lalu ganti pendaratan konsonannya agar lahir kata baru yang bersih secara hukum.\n\nTeknik ini populer di inkubator startup Silicon Valley karena melahirkan kata 4–5 huruf yang terdengar akrab namun bebas dari beban pencarian lama.",
+      "philosophy": "Mengganti konsonan akhir mengubah karakter emosional kata—dari lembut (`shol`) hingga tajam (`shoc`) atau mantap (`shod`)—memungkinkan Anda menyetel kepribadian merek tanpa memperpanjang domain.",
+      "whyGood": [
+        "Menghasilkan kandidat 4–6 huruf yang sangat ringkas dari kata dasar biasa.",
+        "Menyingkirkan huruf berat k, q, x, z secara otomatis saat mode softer letters dicentang.",
+        "Menciptakan kata benda rekaan bersih yang tidak bertabrakan dengan pencarian kamus umum."
+      ],
+      "realWorldNote": "Coda, Kiva, dan Velt memaksimalkan pergeseran konsonan 4 huruf. Dari kata kunci 'shop', preset ini segera memunculkan bentuk bersih seperti shob, shoc, shod, shof, dan shol.",
+      "advantages": {
+        "marketing": "Memberikan kesan minimalis tajam yang disukai industri AI, SaaS, studio desain, dan teknologi finansial.",
+        "legal": "Menjauhkan arti kata lebih jauh dari istilah deskriptif dibanding sekadar mengganti vokal, sehingga lebih kuat secara hukum.",
+        "branding": "Domain 4–5 huruf terlihat sangat mapan di dek presentasi investor maupun perangkat keras.",
+        "userMindset": "Mempertahankan ritme awal kata asal sehingga mudah diingat polanya oleh pembaca.",
+        "domainProspects": "Pola pendek 4–5 huruf di `.com` dan `.io` selalu memiliki nilai likuiditas tinggi."
+      },
+      "risks": {
+        "marketing": "Sebagian hasil permutasi terdengar cukup abstrak; wajib periksa apakah kebetulan menjadi kata slang kurang baik di bahasa lain.",
+        "userMindset": "Perubahan konsonan mengubah pelafalan lebih terasa dibanding vokal sehingga butuh penguatan konteks produk.",
+        "legalAvailability": "Kombinasi 4 huruf sering kali sudah dipakai sebagai akronim korporasi atau merek di berbagai negara."
+      },
+      "comparison": {
+        "summary": "Pilih Change Last Consonant saat Change Last Vowel masih terlalu padat dan Anda menginginkan pergeseran fonetik yang lebih tegas.",
+        "bestWhen": "Anda mencari kata rekaan 4–6 huruf dengan ritme kata kunci asal.",
+        "avoidWhen": "Anda ingin kategori bisnis langsung terbaca dari URL (gunakan Niche Suffix atau Genius Idea).",
+        "peers": [
+          { "id": "swap-vowel", "note": "Change Last Vowel menjaga kedekatan bunyi yang lebih mirip dengan kata asli." },
+          { "id": "double-twist", "note": "Double-Letter Twist mempertahankan pelafalan asli lewat huruf ganda." },
+          { "id": "syllable-chop", "note": "Syllable Chop memecah dan membalik potongan lintas beberapa kata kunci sekaligus." }
+        ]
+      }
+    },
+    "action-prefix": {
+      "title": "Action Prefix",
+      "tagline": "Awali kata kunci dengan kata kerja ajakan singkat (get, try, use, go, my, hey) untuk konversi instan.",
+      "metaTitle": "Panduan Preset Action Prefix ([get|try|use|go|my|hey] + [any]) — Domain Name",
+      "metaDesc": "Mengapa domain Action Prefix (GoPro, GetResponse, HeyGen) sangat efektif: sejarah copywriting, psikologi CTR, risiko hukum, dan perbandingan preset.",
+      "badge": "",
+      "history": "Ilmu copywriting respons langsung pada era iklan surat dan TV membuktikan bahwa mengawali judul atau nomor telepon cantik dengan kata kerja aktif ('Get...', 'Try...', 'Go...') meningkatkan angka respons secara nyata. Saat startup menghadapi kelangkaan `.com` satu kata di akhir 2000-an, para pendiri membawa rumus ajakan itu langsung ke alamat web.\n\nMerek raksasa seperti `GoPro`, `GetResponse`, `MyFitnessPal`, `TryHackMe`, dan `HeyGen` membuktikan bahwa domain berawalan kata aksi mampu membangun otoritas kategori tanpa perlu membeli domain satu kata bernilai jutaan dolar.",
+      "philosophy": "Awalan aksi mengubah kata benda pasif menjadi undangan bertindak. 'Shop' bersifat statis; 'goshop' atau 'trycoffee' menggerakkan pengguna—memancarkan kecepatan, akses personal ('my...'), dan kemudahan uji coba.",
+      "whyGood": [
+        "Membuka peluang domain `.com` alami di sekitar kata kunci bernilai tinggi dengan biaya pendaftaran normal.",
+        "Meningkatkan rasio klik (CTR) iklan karena URL-nya sendiri berfungsi sebagai kalimat ajakan (call-to-action).",
+        "Lolos uji radio 100%: seluruh awalan (`get`, `try`, `use`, `go`, `my`, `hey`) dikenal luas dan bebas kesalahan ejaan."
+      ],
+      "realWorldNote": "GoPro, GetResponse, dan HeyGen memanfaatkan awalan 2–3 huruf untuk mengamankan rumah `.com` yang kuat. Dengan 'coffee' dan 'shop', Anda memperoleh opsi lugas seperti goshop, myshop, trycoffee, dan getcoffeeshop.",
+      "advantages": {
+        "marketing": "Membawa dorongan konversi bawaan yang langsung cocok menjadi slogan iklan maupun tagar kampanye.",
+        "legal": "Dapat membentuk merek tersendiri bila dikombinasikan dengan identitas kuat, meski kombinasi terlalu deskriptif tetap perlu elemen pembeda.",
+        "branding": "Terasa energik, modern, dan product-led—ideal bagi aplikasi, SaaS, dan layanan berlangganan.",
+        "userMindset": "Nol gesekan ejaan—pembeli sudah hafal cara mengeja kata ajakan maupun kata kunci Anda.",
+        "domainProspects": "Permintaan end-user dari startup berpendanaan awal sangat stabil untuk format `try/get/go + <keyword>.com`."
+      },
+      "risks": {
+        "marketing": "Awalan seperti `get-` kadang terasa seperti nama produk rintisan sebelum perusahaan naik kelas menjadi grup korporasi besar.",
+        "userMindset": "Pendengar yang hanya mengingat kata benda belakang berisiko mengetik kata benda tersebut saja di mesin pencari.",
+        "legalAvailability": "Pastikan kata kunci belakang Anda tidak identik dengan merek dagang dominan kompetitor (`getMerekLawan.com` sangat berisiko secara hukum)."
+      },
+      "comparison": {
+        "summary": "Action Prefix adalah jalur tercepat dan paling aman menuju domain `.com` yang ramah ucapan bagi peluncuran produk dan SaaS.",
+        "bestWhen": "Anda memprioritaskan kejelasan fungsi, daya klik tinggi, dan tanpa drama salah eja.",
+        "avoidWhen": "Anda membangun merek mewah atau lembaga riset abadi (coba Latin & Greek Roots atau Brand Metaphor).",
+        "peers": [
+          { "id": "action-verb-suffix", "note": "Action Verb Suffix menaruh kata kerja di belakang (mis. simgo, simcraft) agar kata kunci Anda tampil di posisi terdepan." },
+          { "id": "modifier-pair", "note": "Modifier Pair memakai kata sifat kualitas (fresh, pure, daily) ketimbang kata kerja perintah." },
+          { "id": "niche-suffix", "note": "Niche Suffix menambah kata benda tempat/komunitas (hq, lab, studio) di bagian akhir." }
+        ]
+      }
+    },
+    "niche-suffix": {
+      "title": "Niche Suffix",
+      "tagline": "Pasangkan kata kunci dengan penanda ruang & komunitas pilihan (hq, lab, spot, co, club, studio, craft, box).",
+      "metaTitle": "Panduan Preset Niche Suffix ([any] + [hq|lab|spot|co|club|studio|craft|box]) — Domain Name",
+      "metaDesc": "Panduan lengkap Niche Suffix (GitLab, Dropbox, Dollar Shave Club): sejarah penamaan bengkel/klub fisik, kejelasan posisi merek, risiko, dan perbandingan.",
+      "badge": "",
+      "history": "Sebelum era web, toko independen, rumah produksi, dan komunitas keahlian selalu menambatkan nama dagangnya pada penanda ruang nyata seperti 'Club', 'Studio', 'Works', atau 'Lab'. Akhiran itu langsung menjelaskan suasana dan layanan di dalamnya.\n\nDi ekonomi digital, `Dropbox`, `GitLab`, `Dollar Shave Club`, dan ribuan studio kreatif membawa kehangatan ruang fisik itu ke internet—mengubah perangkat lunak dan langganan menjadi 'tempat tujuan' yang akrab.",
+      "philosophy": "Kata benda konkret seperti `lab`, `studio`, `club`, atau `hq` memberi jangkar imajinasi bagi produk digital. Kata kunci mentah berubah menjadi markas, bengkel eksperimen, atau klub eksklusif.",
+      "whyGood": [
+        "Menjaga kata kunci inti Anda tepat di depan demi relevansi topik yang langsung terbaca manusia dan mesin pencari.",
+        "Melipatgandakan ketersediaan `.com` lewat 8 kepribadian ruang yang berbeda (inovasi 'lab', otoritas 'hq', keahlian 'craft').",
+        "Bebas salah ketik karena seluruh akhiran merupakan kata pendek sehari-hari."
+      ],
+      "realWorldNote": "GitLab, Dropbox, dan Dollar Shave Club membuktikan daya tahan akhiran berbasis ruang fisik. Dengan 'coffee' dan 'shop', Anda langsung mendapatkan nama mapan seperti shopco, shophq, coffeelab, dan coffeecraft.",
+      "advantages": {
+        "marketing": "Langsung memosisikan merek: 'club' menjual rasa memiliki, 'lab' menjual riset & inovasi, 'studio' menjual karya kurasi.",
+        "legal": "Kombinasi topik + penanda ruang khas sering menghasilkan merek sugestif yang lebih aman secara hukum dibanding kata generik polos.",
+        "branding": "Membuka arah visual logo yang langsung terbaca (ikon lab, lencana klub, kotak langganan).",
+        "userMindset": "Terasa nyata, kredibel, dan membumi dibanding kata rekaan yang terlalu abstrak.",
+        "domainProspects": "Permintaan konsisten dari agensi kreatif, merek e-commerce, SaaS, dan layanan kotak langganan."
+      },
+      "risks": {
+        "marketing": "Memberi bingkai persona tertentu—nama berakhiran `Box` bisa terasa membatasi bila suatu saat Anda berhenti menjual paket fisik.",
+        "userMindset": "Menempelkan akhiran `studio` (6 huruf) setelah kata kunci panjang membuat domain terasa agak panjang di layar ponsel.",
+        "legalAvailability": "Kombinasi populer seperti `<niche>lab` atau `<niche>hq` cukup ramai—lakukan audit merek sebelum mencetak kemasan."
+      },
+      "comparison": {
+        "summary": "Pilih Niche Suffix bila Anda ingin domain terasa seperti tujuan utama, markas, bengkel karya, atau klub komunitas.",
+        "bestWhen": "Membangun agensi, produk developer (`lab`), paket langganan (`box`), komunitas (`club`), atau platform utama (`hq`).",
+        "avoidWhen": "Kata kunci dasar sudah melebihi 9 huruf (gunakan Genius Idea atau Portmanteau agar total panjang tetap hemat).",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefix menaruh kata kerja di awal; Niche Suffix menaruh kata kunci utama di depan dan ruang di akhir." },
+          { "id": "geo-vibe", "note": "Geo / Regional Vibe mengganti kata ruang kerja dengan penanda skala dan wilayah (global, world, city, asia, id)." },
+          { "id": "compound-suffix", "note": "Compound Suffixes memakai akhiran SaaS ringkas (-ify, -flow, -base) untuk kesan satu kata utuh." }
+        ]
+      }
+    },
+    "double-twist": {
+      "title": "Double-Letter Twist",
+      "tagline": "Menggandakan satu vokal atau konsonan di dalam kata untuk sentuhan visual unik yang tetap akrab di telinga.",
+      "metaTitle": "Panduan Preset Double-Letter Twist ([double-vowel / double-cons]) — Domain Name",
+      "metaDesc": "Cara kerja Double-Letter Twist (Reddit, Dribbble, Fiverr, Google): sejarah tipografi, daya tarik visual, risiko salah ketik, dan perbandingan preset.",
+      "badge": "",
+      "history": "Dalam sejarah tipografi cetak dan papan iklan toko, huruf ganda sering digunakan untuk menciptakan tekstur grafis yang unik—mengubah ejaan standar menjadi siluet merek yang mencolok.\n\nPada era Web 2.0 tahun 2005–2015, penggandaan huruf menjadi ciri khas startup tersukses dunia: `Reddit`, `Fiverr`, `Dribbble` (tiga huruf b seperti pantulan bola basket), `Digg`, dan `Google` (pelintiran kata googol). Satu huruf ekstra memberi karakter khas sekaligus membuka domain `.com` yang bersih.",
+      "philosophy": "Huruf ganda bekerja seperti garis bawah visual. Cara pengucapan hampir tidak berubah, namun secara visual kata tersebut mendapat energi bermain, kelincahan, dan keunikan di layar.",
+      "whyGood": [
+        "Membuka peluang `.com` bersih pada kata pendek tanpa merusak cara pelafalan aslinya.",
+        "Mencegah terjadinya tiga huruf kembar berturut-turut secara otomatis dan menghormati opsi softer letters.",
+        "Hanya menambah 1 karakter sehingga domain tetap ringkas dan padat."
+      ],
+      "realWorldNote": "Dribbble, Reddit, dan Fiverr menjadikan konsonan ganda sebagai identitas visual tak tergantikan. Dari 'coffee' dan 'shop', Double-Letter Twist menghasilkan variasi lincah seperti shoop, shopp, dan coffeer.",
+      "advantages": {
+        "marketing": "Memicu rasa ingin tahu visual yang cocok bagi platform kreator, komunitas hobi, pasar freelance, dan aplikasi gaya hidup.",
+        "legal": "Keunikan visual membantu logo tampil berbeda, meski uji kemiripan bunyi tetap berlaku dalam sengketa merek.",
+        "branding": "Huruf ganda membuka ruang kreativitas ligatur dan animasi logo yang menyenangkan.",
+        "userMindset": "Mempertahankan kenyamanan bunyi dari kata yang sudah dikenal publik.",
+        "domainProspects": "Domain twist 5–7 huruf punya pasar kuat di kalangan kreator konten, Web3, dan studio produk."
+      },
+      "risks": {
+        "marketing": "Bisa terasa terlalu santai atau bergaya Web 2.0 bagi industri konservatif seperti perbankan korporasi atau firma hukum.",
+        "userMindset": "Ambiguitas ejaan lisan cukup tinggi—Anda harus sering menyebut 'shopp pakai P dua' saat promosi suara.",
+        "legalAvailability": "Hukum merek dagang juga menilai kemiripan bunyi; jangan menggandakan huruf dari nama merek kompetitor yang sudah terdaftar."
+      },
+      "comparison": {
+        "summary": "Double-Letter Twist cocok untuk merek kreator dan aplikasi konsumen yang tampil visual serta ingin menjaga panjang kata seminimal mungkin.",
+        "bestWhen": "Promosi utama Anda mengandalkan tautan visual, media sosial, dan aplikasi—bukan iklan radio.",
+        "avoidWhen": "Anda bergantung pada iklan audio/telepon di mana menjelaskan ejaan huruf ganda merepotkan calon pembeli.",
+        "peers": [
+          { "id": "vowel-drop", "note": "Vowel Drop memangkas huruf agar lebih ramping daripada menambah huruf ganda." },
+          { "id": "swap-vowel", "note": "Change Last Vowel mengubah bunyi hurufnya alih-alih menggandakannya." },
+          { "id": "plural-singular", "note": "Plural / Singular Flip memakai tata bahasa standar (-s/-es) tanpa perlu penjelasan ejaan ganda." }
+        ]
+      }
+    },
+    "portmanteau-blend": {
+      "title": "Portmanteau / Blend",
+      "tagline": "Meleburkan bagian awal Kata Kunci 1 dengan bagian akhir Kata Kunci 2 menjadi satu kata merek yang menyatu.",
+      "metaTitle": "Panduan Preset Portmanteau / Blend ([prefix-kw1] + [suffix-kw2]) — Domain Name",
+      "metaDesc": "Panduan lengkap teknik Portmanteau (FedEx, Instagram, Pinterest): sejarah linguistik, penyaringan transisi vokal, kekuatan hukum, risiko, dan perbandingan.",
+      "badge": "",
+      "history": "Istilah *portmanteau* dipopulerkan Lewis Carroll ('memasukkan dua makna ke dalam satu kata bagai koper lipat'), lalu mendominasi dunia korporasi abad ke-20 melalui nama seperti `FedEx` (Federal Express), `Microsoft` (Microcomputer + Software), `Amtrak`, dan `Comcast`.\n\nDi era internet, peleburan kata melahirkan merek-merek konsumen bernilai tertinggi di dunia: `Instagram` (Instant + Telegram), `Pinterest` (Pin + Interest), `Airbnb`, dan `Groupon`. Teknik ini menyatukan dua gagasan bisnis ke dalam satu domain pendek yang kuat secara hukum.",
+      "philosophy": "Portmanteau terbaik terasa seolah kata itu memang sudah lama ada di kamus. Alih-alih memaksa audiens menghafal dua kata terpisah, peleburan membuat manfaat A dan manfaat B menyatu tak terpisahkan.",
+      "whyGood": [
+        "Memampatkan dua kata panjang 6–8 huruf menjadi satu `.com` ringkas berukuran 6–8 huruf.",
+        "Penyaringan otomatis mencegah benturan konsonan kasar agar setiap leburan nyaman dilafalkan.",
+        "Menghasilkan nama yang sangat orisinal dan jauh dari persaingan iklan kata kunci generik."
+      ],
+      "realWorldNote": "Instagram dan FedEx menunjukkan skala global nama portmanteau. Meleburkan 'coffee' dan 'shop' menghasilkan konsep super pendek seperti coop, shee, cofshop, dan shoffee.",
+      "advantages": {
+        "marketing": "Merangkum proposisi nilai lengkap dalam satu kata menarik yang memancing momen 'aha!' saat audiens sadar asal katanya.",
+        "legal": "Salah satu profil hukum merek terkuat—terinspirasi akar nyata namun cukup unik untuk meraih perlindungan merek yang luas.",
+        "branding": "Ringkas, utuh, dan berkelas; tampak seimbang baik untuk korporasi besar maupun aplikasi indie.",
+        "userMindset": "Sekali pengguna mengerti asal dua potongannya, nama tersebut hampir mustahil dilupakan.",
+        "domainProspects": "Portmanteau `.com` 6–8 huruf yang lancar diucapkan menempati jajaran teratas aset domain brandable."
+      },
+      "risks": {
+        "marketing": "Jika pemotongan terlalu ekstrem, makna asli kedua kata bisa tersamar saat pertama kali dilihat orang awam.",
+        "userMindset": "Sambungan suku kata yang kurang pas dapat menimbulkan keraguan ejaan pada huruf tengah.",
+        "legalAvailability": "Selalu periksa apakah hasil leburan secara kebetulan bermakna kata lain atau nama merek aktif di bahasa asing."
+      },
+      "comparison": {
+        "summary": "Portmanteau / Blend adalah pilihan utama ketika Anda memiliki dua kata kunci kuat yang terlalu panjang jika dijajarkan utuh.",
+        "bestWhen": "Menggabungkan dua topik spesifik menjadi satu nama `.com` modern yang mudah dipatenkan.",
+        "avoidWhen": "Anda hanya punya satu kata kunci inti (gunakan Genius Idea, Compound Suffixes, atau Vowel Drop).",
+        "peers": [
+          { "id": "syllable-chop", "note": "Syllable Chop membalik dan mengacak urutan suku kata atau huruf untuk penemuan abstrak lintas 1–3 kata kunci." },
+          { "id": "natural-3", "note": "2 Words + Vowel mempertahankan kedua kata secara penuh lewat vokal jembatan." },
+          { "id": "genius-idea", "note": "Genius Idea menyambung satu akar kata kunci dengan akhiran morfem SaaS teruji (-ly, -ify, -io)." }
+        ]
+      }
+    },
+    "modifier-pair": {
+      "title": "Modifier Pair",
+      "tagline": "Menyandingkan kata sifat kualitas & kepercayaan (fresh, daily, pure, true, raw, urban) di depan kata kunci.",
+      "metaTitle": "Panduan Preset Modifier Pair ([fresh|daily|pure|true|raw|urban] + [any]) — Domain Name",
+      "metaDesc": "Kupas tuntas strategi Modifier Pair (FreshBooks, TrueCar, PureGym): sejarah branding ritel, psikologi kepercayaan, catatan hukum, dan perbandingannya.",
+      "badge": "",
+      "history": "Majalah cetak, toko bahan makanan keluarga, dan merek konsumen klasik selama lebih dari seabad memanfaatkan kata sifat kualitas ('Daily Mail', 'Pure Gold', 'Fresh Market') untuk menjanjikan mutu produk sebelum pelanggan mencicipinya.\n\nDi gelombang SaaS dan D2C modern, `FreshBooks`, `TrueCar`, `PureGym`, dan `Urban Outfitters` mengubah kombinasi kata sifat singkat + kata benda kategori menjadi pemimpin pasar bernilai miliaran dolar.",
+      "philosophy": "Kata sifat pembuka menetapkan janji emosional sebelum kata benda tiba: 'Pure' menjanjikan kemurnian, 'True' menjanjikan kejujuran data, 'Daily' menjanjikan rutinitas harian, dan 'Urban' membangun citra gaya hidup kota.",
+      "whyGood": [
+        "Setiap kata sifat merupakan kosakata sehari-hari yang pendek dan bebas salah ketik.",
+        "Mempertahankan kata kunci kategori tetap utuh demi relevansi pencarian alami (PMD Aman).",
+        "Memperluas opsi `.com` yang siap pakai tanpa mengorbankan kredibilitas."
+      ],
+      "realWorldNote": "FreshBooks dan TrueCar membuktikan kekuatan kata sifat positif di depan kata benda bisnis. Bersama 'coffee' dan 'shop', Anda memperoleh kandidat langsung jadi seperti rawshop, pureshop, trueshop, dan freshcoffee.",
+      "advantages": {
+        "marketing": "Langsung mengomunikasikan nilai jual utama (segar, jujur, modern, harian) langsung di URL.",
+        "legal": "Pasangan kata sifat sugestif dapat memperoleh perlindungan merek yang layak bila dipadukan dengan identitas visual yang konsisten.",
+        "branding": "Langsung menginspirasi arah foto editorial, gaya bahasa iklan, dan kemasan produk.",
+        "userMindset": "Lolos uji radio dengan mudah; kata positif seperti `True` atau `Pure` langsung menumbuhkan kepercayaan awal.",
+        "domainProspects": "Domain `.com` dua kata dengan awalan positif stabil diminati pelaku D2C, kesehatan, kuliner, dan SaaS."
+      },
+      "risks": {
+        "marketing": "Jika arah bisnis melebar keluar dari makna kata sifatnya (mis. `Daily...` berubah menjadi layanan proyek tahunan), bingkainya bisa terasa sempit.",
+        "userMindset": "Menambah kata sifat 5 huruf di depan kata kunci panjang memperpanjang jumlah karakter total domain.",
+        "legalAvailability": "Kata sifat deskriptif sulit dimonopoli sendirian; perkuat merek dagang Anda lewat desain logo dan ciri khas menyeluruh."
+      },
+      "comparison": {
+        "summary": "Pilih Modifier Pair saat nilai emosional dan kualitas (`fresh`, `true`, `pure`) lebih penting daripada kata ajakan (`get`, `try`).",
+        "bestWhen": "Membangun merek kesehatan, F&B, ritel D2C, media harian, atau platform yang mengedepankan transparansi.",
+        "avoidWhen": "Anda mengejar kata tunggal abstrak 5–6 huruf (coba Short & Catchy atau Brand Metaphor).",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefix memimpin dengan kata kerja aksi (get, try, go) alih-alih kata sifat deskriptif." },
+          { "id": "alliteration-match", "note": "Alliteration memilih kata pembuka berhuruf awal sama dengan kata kunci untuk irama bunyi." },
+          { "id": "brand-metaphor", "note": "Brand Metaphor memadukan kata benda metaforis (nova, aura, mint) dibanding kata sifat literal." }
+        ]
+      }
+    },
+    "plural-singular": {
+      "title": "Plural / Singular Flip",
+      "tagline": "Membalik bentuk tunggal ke jamak Inggris (-s, -es, -ies) maupun sebaliknya untuk menemukan kembaran yang terbuka.",
+      "metaTitle": "Panduan Preset Plural / Singular Flip ([singular <-> plural]) — Domain Name",
+      "metaDesc": "Strategi domain Tunggal vs Jamak (Cars.com, Hotels.com, Threads): makna katalog vs produk utama, jebakan merek dagang kembar, dan perbandingannya.",
+      "badge": "",
+      "history": "Sejak era toko fisik tradisional ('Book Store' vs 'Books', 'Hotel' vs 'Hotels'), perbedaan tunggal dan jamak membedakan antara satu toko unggulan dengan sebuah pusat koleksi yang lengkap.\n\nDi jagat internet, domain jamak seperti `Cars.com`, `Hotels.com`, dan `Threads.net` menguasai pasar direktori dan agregator, sedangkan banyak startup lincah mencari bentuk tunggal/jamak pasangannya ketika versi satunya sudah didaftarkan pemilik lain.",
+      "philosophy": "Bentuk jamak menyiratkan kelimpahan, komunitas, dan variasi katalog; bentuk tunggal menonjolkan fokus, otoritas, dan satu solusi utama. Mengganti bentuk gramatikal menyelaraskan tata bahasa dengan model bisnis Anda.",
+      "whyGood": [
+        "Menerapkan aturan tata bahasa Inggris yang tepat (-s, -es, -ies, serta bentuk tunggal baliknya) secara otomatis.",
+        "Hanya menambah 1–2 huruf sehingga kesederhanaan kata kunci tetap utuh.",
+        "Sangat cocok untuk direktori, marketplace, katalog produk, dan suite alat kerja."
+      ],
+      "realWorldNote": "Cars.com dan Hotels.com membangun imperium direktori lewat bentuk jamak. Pada kata 'coffee' dan 'shop', preset ini menghasilkan pembalikan persis seperti shops dan coffees.",
+      "advantages": {
+        "marketing": "Bentuk jamak langsung terasa lengkap dan terpercaya untuk marketplace maupun situs perbandingan harga.",
+        "legal": "Tata bahasa kamus terasa sahih dan rapi, meski kata benda umum jamak perlu elemen merek tambahan agar kuat didaftarkan.",
+        "branding": "Kesederhanaan total tanpa suku kata tambahan atau ejaan buatan.",
+        "userMindset": "Terasa 100% alami saat dibaca oleh pengguna global maupun penutur asli.",
+        "domainProspects": "Pasangan tunggal/jamak kata kunci tepat di `.com` tetap menjadi aset berharga di portofolio domain."
+      },
+      "risks": {
+        "marketing": "Untuk 1 kata tunggal populer di `.com`, versi tunggal maupun jamaknya hampir pasti sudah terdaftar—preset ini paling efektif untuk frasa 2 kata.",
+        "userMindset": "Risiko salah masuk tinggi bila ada bisnis aktif lain menggunakan bentuk tunggal sementara Anda memakai jamaknya.",
+        "legalAvailability": "DILARANG mendaftarkan bentuk jamak/tunggal dari merek dagang aktif milik kompetitor di kelas industri yang sama—huruf `-s` tidak melindungi Anda dari gugatan merek dagang."
+      },
+      "comparison": {
+        "summary": "Manfaatkan Plural / Singular Flip pada gabungan 2 kata atau untuk menguji nuansa katalog (jamak) vs produk tunggal (tunggal) selama bebas konflik merek.",
+        "bestWhen": "Anda membangun direktori, katalog e-commerce, atau marketplace yang bersih dari merek kembar kompetitor.",
+        "avoidWhen": "Kompetitor terkenal sudah memakai bentuk tunggal/jamaknya di `.com` (segera beralih ke Niche Suffix atau Genius Idea).",
+        "peers": [
+          { "id": "double-twist", "note": "Double-Letter Twist menggandakan huruf internal daripada mengubah jumlah gramatikal." },
+          { "id": "niche-suffix", "note": "Niche Suffix menambah penanda pembeda (-hq, -lab, -co) agar terhindar dari kemiripan hukum dengan merek tunggal/jamak." },
+          { "id": "cvc-v", "note": "With Dash (-) memisahkan dua kata memakai tanda hubung alih-alih menjamakannya." }
+        ]
+      }
+    },
+    "vowel-drop": {
+      "title": "Vowel Drop (Modern Short)",
+      "tagline": "Membuang vokal di bagian dalam kata untuk memadatkan kata kunci menjadi domain startup modern yang ramping.",
+      "metaTitle": "Panduan Preset Vowel Drop ([drop-inner-vowels]) — Domain Name",
+      "metaDesc": "Panduan lengkap Vowel Drop (Flickr, Tumblr, Scribd): cara otak membaca kerangka konsonan, penghematan huruf, risiko ejaan suara, dan perbandingan.",
+      "badge": "",
+      "history": "Ilmu psikologi baca membuktikan bahwa mata manusia mengenali kata terutama lewat huruf pertama, huruf terakhir, dan kerangka konsonannya—prinsip yang telah lama dipakai pelat nomor kustom, singkatan SMS, dan label mode urban.\n\nPada pertengahan dekade 2000-an, gelombang Web 2.0 mempopulerkan pemangkasan vokal lewat merek-merek raksasa: `Flickr` (flicker), `Tumblr` (tumbler), `Scribd` (scribed), dan `Grindr`. Menghapus satu atau dua vokal internal langsung membuka domain `.com` pendek tanpa menghilangkan identitas kata asalnya.",
+      "philosophy": "Konsonan membawa makna inti; vokal membawa napas panjang. Memangkas vokal tengah membuat merek terasa ramping, berkecepatan tinggi, teknis, dan lahir murni di dunia digital.",
+      "whyGood": [
+        "Menghemat panjang karakter sambil menjaga garis besar konsonan kata kunci tetap dikenali.",
+        "Algoritma kami menjaga minimal satu vokal suku kata awal agar hasil tetap terbaca dan tidak berubah menjadi tumpukan konsonan mati.",
+        "Menghasilkan kandidat 5–8 huruf yang jarang terpakai oleh bisnis konvensional."
+      ],
+      "realWorldNote": "Flickr dan Tumblr mengubah penghapusan satu vokal menjadi merek dagang mendunia. Pada 'coffee' dan 'shop', Vowel Drop memunculkan bentuk ramping seperti coff, cffee, coffe, dan coffeeshp.",
+      "advantages": {
+        "marketing": "Memancarkan kesan startup teknologi yang lincah dan modern di sektor kreator, media, dan perangkat lunak.",
+        "legal": "Ejaan terkompresi yang tidak lazim membantu membangun pembeda visual dari istilah umum biasa.",
+        "branding": "Terlihat tegas dan arsitektural dalam logotype huruf tebal.",
+        "userMindset": "Pembaca secara otomatis melengkapi bunyi vokal yang hilang di benak mereka saat melihat spanduk atau hasil pencarian.",
+        "domainProspects": "Domain `.com` hasil kompresi kata kategori bernilai tinggi tetap menarik minat pendiri aplikasi."
+      },
+      "risks": {
+        "marketing": "Bisa terasa agak bernuansa Web 2.0 dekade 2010-an jika terlalu banyak vokal dibuang sekaligus.",
+        "userMindset": "Membutuhkan penjelasan ejaan lisan ('Tumblr tanpa huruf E') dalam wawancara podcast maupun telepon.",
+        "legalAvailability": "Jangan pernah menghilangkan vokal dari merek dagang terkenal milik pihak lain; terapkan hanya pada kata umum netral."
+      },
+      "comparison": {
+        "summary": "Vowel Drop unggul bila Anda ingin memangkas panjang kata tanpa menghilangkan siluet konsonan kata kuncinya.",
+        "bestWhen": "Kata kunci berakhir dengan `-er`, `-ee`, `-le`, atau memiliki vokal berulang yang aman dirampingkan.",
+        "avoidWhen": "Pembuangan vokal menyisakan 4+ konsonan berderet (gunakan Short & Catchy atau Portmanteau / Blend).",
+        "peers": [
+          { "id": "double-twist", "note": "Double-Letter Twist menambah satu huruf demi gaya visual, sedangkan Vowel Drop membuang huruf demi kompresi." },
+          { "id": "cv-cv", "note": "Short & Catchy memotong separuh kata di belakang dan membangun ekor fonetik baru yang lebih seimbang." },
+          { "id": "syllable-chop", "note": "Syllable Chop membalik dan mengacak suku kata daripada sekadar menghilangkan vokal internal." }
+        ]
+      }
+    },
+    "genius-idea": {
+      "title": "Genius Idea",
+      "tagline": "Memadukan akar kata ramah SEO dengan morfem SaaS papan atas (-ly, -ify, -io, -ia, -eo) lewat elisi vokal cerdas.",
+      "metaTitle": "Panduan Preset Genius Idea ([seo-stem] + [ly|ify|io|ia|eo]) — Domain Name",
+      "metaDesc": "Strategi unggulan Genius Idea (Natural PMD): cara kerja stem SEO + elisi vokal cerdas ala Shopify/Spotify/Grammarly, keunggulan hukum, risiko, dan perbandingan.",
+      "badge": "★ SEO",
+      "history": "Setelah algoritma Google Search berevolusi melewati pembaruan Exact-Match Domain (EMD) tahun 2012, pakar SEO dan branding berlabuh pada titik ideal: **Natural Partial-Match Domain (PMD)**. Alih-alih menumpuk kata kunci kaku, merek terkuat mempertahankan satu akar kata bersih di depan demi kejelasan topik dan menempelkan morfem merek yang singkat.\n\nRaksasa global seperti `Shopify`, `Spotify`, `Grammarly`, `Bitly`, dan `Twilio` membuktikan efektivitas formula ini: wibawa merek modern berpadu mulus dengan relevansi kata kunci alami.",
+      "philosophy": "Genius Idea memangkas imbuhan tata bahasa yang tidak perlu (seperti `-ing`, `-ment`, `-tion`) lalu menerapkan elisi vokal cerdas sebelum morfem berawalan vokal (mengubah `coffee` + `io` menjadi `coffio`, bukan `coffeeio`), melahirkan merek satu kata yang siap mendominasi klik pencarian.",
+      "whyGood": [
+        "Menjaga akar topik utama tetap terbaca di depan untuk sinyal tokenisasi mesin pencari tanpa risiko *over-optimization*.",
+        "Menerapkan elisi vokal cerdas agar bebas dari benturan vokal rangkap yang janggal.",
+        "Menyaring gugus konsonan berat dan menghormati mode *softer letters* (`-ix`/`-ex` otomatis disembunyikan saat aktif)."
+      ],
+      "realWorldNote": "Shopify (`shop` + `-ify`) dan Grammarly (`grammar` + `-ly`) menjadi tolok ukur emas strategi ini. Dari 'coffee' dan 'shop', mesin menghasilkan kandidat PMD mulus seperti coffeo, coffia, coffio, coffal, dan shoply.",
+      "advantages": {
+        "marketing": "CTR hasil pencarian sangat kuat: pengunjung langsung melihat kata topik yang mereka cari dibalut akhiran aplikasi modern terpercaya.",
+        "legal": "Akhiran morfem ciptaan (`-ify`, `-eo`, `-io`, `-ora`) lebih mudah memperoleh perlindungan merek dagang sebagai kata sugestif/fantastis.",
+        "branding": "Langsung terdengar seperti merek startup berpendanaan seri-A sejak hari pertama peluncuran.",
+        "userMindset": "Lolos uji dengar radio dengan sangat baik berkat elisi vokal yang mulus dan penghilangan tabrakan konsonan.",
+        "domainProspects": "Domain PMD alami yang pendek di `.com` mencatat tingkat permintaan tertinggi baik dari pendiri startup maupun praktisi SEO."
+      },
+      "risks": {
+        "marketing": "Karena akhiran `-ly` dan `-ify` sangat populer di dunia SaaS, pastikan pasangan Anda terasa segar di tengah kompetitor sejenis.",
+        "userMindset": "Saat elisi vokal memotong ujung kata (mis. `coffia`), pastikan sisa akarnya tetap mudah dikenali sebagai kata topik asli.",
+        "legalAvailability": "Tingginya minat membuat akhiran Tier-1 banyak diburu; jelajahi pula morfem Tier-2 (`-eo`, `-ora`, `-al`, `-on`) untuk peluang bersih."
+      },
+      "comparison": {
+        "summary": "Genius Idea adalah pilihan utama ketika Anda menginginkan satu domain yang sekaligus memuaskan desainer brand, pengguna awam, dan algoritma search engine.",
+        "bestWhen": "Meluncurkan SaaS, media niche, atau toko digital yang butuh kombinasi relevansi SEO dan nilai jual merek tinggi.",
+        "avoidWhen": "Anda mencari kata puitis yang terlepas dari akar kata fungsionalnya (coba Brand Metaphor atau Latin & Greek Roots).",
+        "peers": [
+          { "id": "compound-suffix", "note": "Compound Suffixes memperluas akhiran ke kata fungsional nyata (-able, -wise, -flow, -base) dibanding morfem abstrak." },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Roots mendalami akhiran klasik (-um, -us, -is, -on) untuk wibawa ilmiah dan institusional." },
+          { "id": "portmanteau-blend", "note": "Portmanteau meleburkan dua kata kunci pengguna sekaligus, bukan satu akar kata + morfem baku." }
+        ]
+      }
+    },
+    "compound-suffix": {
+      "title": "Compound / Coined Suffixes",
+      "tagline": "Menggabungkan kata kunci dengan akhiran fungsional SaaS global (-ly, -ify, -able, -ful, -ish, -mate, -wise, -gen, -flow, -base).",
+      "metaTitle": "Panduan Preset Compound / Coined Suffixes — Domain Name",
+      "metaDesc": "Bagaimana Compound / Coined Suffixes (Cloudflare, Webflow, Airtable, Coinbase, Wise) membangun domain SaaS yang jelas dan mudah dijual.",
+      "badge": "",
+      "history": "Penemu produk era industri suka menyatukan kata benda produk dengan akhiran kemampuan kerja (`Waterproof`, `MasterCraft`). Ketika perangkat lunak beralih ke cloud pada dekade 2010-an, pendiri SaaS memperbarui tradisi tersebut dengan morfem utilitas berbahasa Inggris.\n\nPemimpin industri seperti `Webflow`, `Airtable`, `Coinbase`, dan `Wise` membuktikan bahwa akhiran fungsional langsung menjelaskan *apa kegunaan produk Anda* kepada calon pembeli tanpa kalimat bertele-tele.",
+      "philosophy": "Tiap akhiran membawa janji spesifik: `-flow` menjanjikan alur kerja lancar, `-base` menandakan fondasi data, `-wise` melambangkan kecerdasan, dan `-mate` memosisikan produk sebagai pendamping kerja yang ramah.",
+      "whyGood": [
+        "Mendukung kata kunci tunggal sekaligus kombinasi 2 dan 3 kata kunci secara fleksibel.",
+        "Menyampaikan kegunaan produk sejak dari URL sehingga meningkatkan konversi pengunjung baru.",
+        "Otomatis menyesuaikan saringan *softer letters* tanpa huruf berat yang tidak diinginkan."
+      ],
+      "realWorldNote": "Webflow, Airtable, dan Coinbase langsung dipahami fungsinya hanya dari nama domain. Dengan contoh kata kunci 'be', 'sim', dan 'count', preset ini menghasilkan kandidat rapi seperti bely, beify, begen, simflow, dan countbase.",
+      "advantages": {
+        "marketing": "Penjelasan fungsi bawaan mendongkrak rasio klik iklan B2B dan memangkas beban kalimat penjelasan.",
+        "legal": "Gabungan kata rekaan (`simflow`, `countwise`) lazim dinilai sugestif dan layak mendapat perlindungan merek.",
+        "branding": "Memudahkan penamaan fitur turunan di dalam produk agar serasi dengan akhiran domain utama.",
+        "userMindset": "Kosakata Inggris yang familier menyingkirkan keraguan cara membaca dan terkesan sangat praktis.",
+        "domainProspects": "Permintaan tinggi dari sektor SaaS B2B, alat produktivitas, alur kerja AI, dan platform developer."
+      },
+      "risks": {
+        "marketing": "Memiliki nuansa teknis/SaaS yang kental—kurang pas bila dipakai untuk butik fashion mewah, restoran, atau merek seni.",
+        "userMindset": "Menggabungkan 2 kata kunci ditambah akhiran 4 huruf (`besimflow`) dapat membuat domain agak panjang; jaga kata dasar tetap ringkas.",
+        "legalAvailability": "Akhiran `-base`, `-flow`, dan `-ify` cukup padat di kelas merek perangkat lunak—cek potensi benturan lebih dulu."
+      },
+      "comparison": {
+        "summary": "Compound / Coined Suffixes paling tajam untuk produk SaaS, otomasi, dan utilitas yang menuntut kejelasan fungsi.",
+        "bestWhen": "Produk Anda mengelola alur kerja (`-flow`), basis data (`-base`), pendamping pengguna (`-mate`), atau konversi (`-ify`).",
+        "avoidWhen": "Anda menginginkan nuansa puitis atau keanggunan klasik (coba Latin & Greek Roots atau Brand Metaphor).",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Idea memakai elisi vokal dan morfem super singkat (-io, -eo, -ia) yang lebih padat." },
+          { "id": "action-verb-suffix", "note": "Action Verb Suffix menggunakan kata kerja aksi langsung (-go, -run, -sync, -craft) dibanding akhiran deskriptif." },
+          { "id": "niche-suffix", "note": "Niche Suffix menambatkan merek pada ruang fisik/komunitas (lab, hq, studio) daripada fungsi perangkat lunak." }
+        ]
+      }
+    },
+    "latin-greek-roots": {
+      "title": "Abstract / Latin & Greek Roots",
+      "tagline": "Menghadirkan wibawa klasik dan kesan abadi melalui akhiran Latin & Yunani (-a, -ia, -um, -us, -on, -is, -ora, -ix).",
+      "metaTitle": "Panduan Preset Abstract / Latin & Greek Roots — Domain Name",
+      "metaDesc": "Kupas tuntas strategi Latin & Greek Roots (Lexus, Verizon, Novartis): sejarah otoritas ilmiah, keanggunan merek, risiko, dan perbandingannya.",
+      "badge": "",
+      "history": "Selama berabad-abad, dunia kedokteran, astronomi, arsitektur, dan universitas berpaling ke akar bahasa Latin dan Yunani Kuno untuk menamai penemuan penting lintas negara—hingga melahirkan merek modern seperti *Lexus* (lux/elegan), *Novartis* (novae artes), dan *Verizon* (veritas + horizon).\n\nDi industri keuangan digital, bioteknologi, riset AI, dan produk premium, akhiran klasik langsung memberi bobot keabadian—menunjukkan bahwa perusahaan dibangun untuk bertahan puluhan tahun.",
+      "philosophy": "Akhiran klasik mengangkat kata sederhana menjadi kata benda monumental. Pola ini membawa aura keahlian ilmiah, simetri, prestise, dan penerimaan lintas budaya Barat maupun global.",
+      "whyGood": [
+        "Logika transisi halus mencegah tabrakan dua vokal yang canggung saat menempelkan `-a`, `-ia`, `-ora`, atau `-on`.",
+        "Menghasilkan nama pendek berwibawa (3–7 huruf) dari akar kata ringkas.",
+        "Patuh penuh pada mode softer letters (`-ix` otomatis disaring saat `x` dinonaktifkan)."
+      ],
+      "realWorldNote": "Lexus, Novartis, dan Verizon membuktikan wibawa penamaan klasik di panggung dunia. Dengan 'be', 'sim', dan 'count', preset ini melahirkan kandidat elegan seperti bea, beon, beum, beis, simora, dan countix (saat huruf lengkap aktif).",
+      "advantages": {
+        "marketing": "Memancarkan otoritas tinggi yang mendukung harga premium di sektor fintech, kesehatan, AI perusahaan, dan barang mewah.",
+        "legal": "Kata ciptaan bergaya klasik kerap memperoleh perlindungan merek dagang yang luas dan kuat di berbagai negara.",
+        "branding": "Terlihat agung dan berkelas dalam tipografi serif maupun sans-serif modern.",
+        "userMindset": "Memicu asosiasi bawah sadar terhadap riset mendalam, kualitas teruji, dan keandalan institusi.",
+        "domainProspects": "Nama `.com` pendek bernuansa klasik (`-ora`, `-ia`, `-on`, `-is`) mempertahankan nilai jual tinggi dari waktu ke waktu."
+      },
+      "risks": {
+        "marketing": "Dapat terkesan terlalu kaku atau formal bagi komunitas anak muda, gim santai, atau merek kuliner jalanan.",
+        "userMindset": "Perbedaan akhiran bunyi mirip (`-um` vs `-on`, `-ia` vs `-ea`) butuh pelafalan jelas di pengenalan awal.",
+        "legalAvailability": "Sektor farmasi, bioteknologi, dan perusahaan Eropa banyak mendaftarkan kata berakhiran Latin—lakukan cek WIPO."
+      },
+      "comparison": {
+        "summary": "Latin & Greek Roots mengungguli akhiran SaaS kasual saat Anda memprioritaskan wibawa ilmiah, kepercayaan lembaga, atau kemewahan.",
+        "bestWhen": "Membangun perusahaan biotek, fintech mapan, laboratorium AI, konsultan hukum, atau merek premium.",
+        "avoidWhen": "Anda menginginkan energi santai yang lincah dan penuh aksi (pilih Action Prefix atau Action Verb Suffix).",
+        "peers": [
+          { "id": "brand-metaphor", "note": "Brand Metaphor meminjam imajinasi alam & teknologi modern (nova, aura, orbit) dibanding tata bahasa klasik." },
+          { "id": "genius-idea", "note": "Genius Idea menggabungkan morfem klasik dengan akhiran SaaS sambil fokus pada stem pencarian SEO." },
+          { "id": "any-vc", "note": "Modern Ending menghasilkan akhiran VC kasual sehari-hari tanpa struktur Latin/Yunani." }
+        ]
+      }
+    },
+    "syllable-chop": {
+      "title": "Syllable / Word Chop & Rearrange",
+      "tagline": "Memotong, menukar urutan suku kata, dan membalik huruf lintas kata kunci untuk menemukan nama pendek tersembunyi.",
+      "metaTitle": "Panduan Preset Syllable / Word Chop & Rearrange — Domain Name",
+      "metaDesc": "Cara kerja pemotongan & pengacakan suku kata (Skype, Wipro, Haribo): kreativitas lateral, peluang domain 3–5 huruf, risiko keterbacaan, dan perbandingan.",
+      "badge": "",
+      "history": "Jauh sebelum alat generator digital tersedia, banyak pendiri besar meracik nama dengan memotong suku kata di atas kertas: `Haribo` (Hans Riegel Bonn), `Wipro` (Western India Products), hingga `Skype` (dipangkas dari Sky Peer-to-Peer menjadi Skyper lalu Skype).\n\nMemotong, menukar urutan potongan, dan membalik huruf memecah kebuntuan pola pikir linear—sering kali menyingkap kata pendek 3–6 huruf yang mudah dilafalkan namun belum terpikirkan oleh kompetitor mana pun.",
+      "philosophy": "Setiap kumpulan kata kunci adalah teka-teki bunyi. Memotong dan menyusun ulang fragmen melepaskan beban makna kaku sehingga Anda bisa menemukan simetri akustik murni yang orisinal.",
+      "whyGood": [
+        "Memaksimalkan kombinasi silang antara Kata Kunci Primer, Sekunder, dan Tersier (`kw`, `kw2`, `kw3`).",
+        "Memastikan hasil permutasi balik/tukar tetap mengandung keseimbangan vokal terbaca dan patuh standar softer letters.",
+        "Sering kali menemukan permata domain sangat pendek (3–5 huruf) di balik kata dasar yang lebih panjang."
+      ],
+      "realWorldNote": "Skype dan Haribo lahir dari pemotongan suku kata yang berani. Dari kata kunci 'be', 'sim', dan 'count', mesin menyingkap hasil ringkas seperti ism, mis, smi, simbe, countbe, dan misbe.",
+      "advantages": {
+        "marketing": "Menghasilkan nama benar-benar tak terduga yang menonjol di pasar penuh merek yang terdengar seragam.",
+        "legal": "Hasil susunan ulang atau balik kata berdiri sebagai merek fantastis dengan tingkat keterdaftaran hukum paling tinggi.",
+        "branding": "Domain 3–6 huruf tampil luar biasa rapi sebagai ikon aplikasi dan merek global.",
+        "userMindset": "Saat potongan membentuk kata bervokal seimbang (mis. `simbe` atau `mis`), telinga langsung menerimanya dengan alami.",
+        "domainProspects": "Penemuan kata `.com` 3–5 huruf yang bisa diucapkan memiliki kelangkaan tinggi dan potensi nilai jangka panjang besar."
+      },
+      "risks": {
+        "marketing": "Potongan abstrak tidak langsung menjelaskan bisnis Anda secara harfiah—tagline dan desain web harus menjelaskan proposisi nilai.",
+        "userMindset": "Beberapa variasi balik huruf (seperti `tnuoc`) bisa sulit dieja lisan jika tidak dipilih yang memiliki aliran vokal terbaik.",
+        "legalAvailability": "Hasil 3–4 huruf kerap bersinggungan dengan akronim perusahaan yang sudah ada—cek arti kata di kamus internasional."
+      },
+      "comparison": {
+        "summary": "Anggap Syllable Chop sebagai pembuka kreativitas lateral saat seluruh rumus awalan/akhiran terasa terlalu penuh atau mudah ditebak.",
+        "bestWhen": "Anda memiliki 2–3 kata kunci dan ingin berburu nama `.com` abstrak super pendek.",
+        "avoidWhen": "Anda butuh makna bisnis terbaca jelas langsung dari URL (pilih Compound Suffixes atau Action Prefix).",
+        "peers": [
+          { "id": "portmanteau-blend", "note": "Portmanteau melebur secara berurutan dari kiri ke kanan (awal kw1 + akhir kw2) sehingga arti aslinya lebih kentara." },
+          { "id": "vowel-drop", "note": "Vowel Drop mempertahankan urutan huruf asli dengan hanya menghapus vokal tengah." },
+          { "id": "swap-cons", "note": "Change Last Consonant hanya mengganti satu huruf terakhir tanpa membalik potongan lintas kata." }
+        ]
+      }
+    },
+    "alliteration-match": {
+      "title": "Alliteration",
+      "tagline": "Menjodohkan kata kunci dengan kata pengubah berhuruf awal sama persis demi daya ingat suara maksimal.",
+      "metaTitle": "Panduan Preset Alliteration ([same-start-letter: prefix/modifier + kw]) — Domain Name",
+      "metaDesc": "Mengapa domain aliterasi (PayPal, Coca-Cola, Best Buy) melekat kuat di memori manusia: sejarah, psikologi suara, risiko hukum, dan perbandingannya.",
+      "badge": "",
+      "history": "Dari peribahasa rakyat dan karakter populer hingga raksasa ritel (`Coca-Cola`, `Best Buy`, `Dunkin' Donuts`, `Krispy Kreme`, `Bed Bath & Beyond`), aliterasi adalah trik memori tertua manusia. Pengulangan konsonan pembuka menciptakan gema ritmis yang menempel otomatis di ingatan jangka panjang.\n\nDi dunia internet, `PayPal` dan berbagai media modern membuktikan bahwa domain aliterasi bertahan jauh lebih baik dalam promosi lisan dan getok tular dibanding gabungan kata acak.",
+      "philosophy": "Keselarasan bunyi melahirkan rasa akrab dan percaya. Ketika dua bagian merek dimulai huruf yang sama, otak menangkap harmoni, kesengajaan, dan kematangan merek sejak pandangan pertama.",
+      "whyGood": [
+        "Mencocokkan huruf pembuka secara otomatis dari bank kata A–Z (termasuk vokal awal yang serasi) sambil menjaga aturan softer letters.",
+        "Mendukung kombinasi kata tunggal maupun dua kata kunci pengguna berhuruf awal sama di posisi depan maupun belakang.",
+        "Meningkatkan daya ingat iklan audio, podcast, dan referensi lisan secara drastis."
+      ],
+      "realWorldNote": "PayPal dan Best Buy meluncur mulus di lidah karena bunyi awalnya selaras. Dengan 'be', 'sim', dan 'count', preset ini menciptakan pasangan ritmis seperti bebold, bebest, bebright, simsync, dan simspot.",
+      "advantages": {
+        "marketing": "Daya lekat iklan mulut-ke-mulut sangat kuat; iramanya cocok dijadikan jingle maupun judul kampanye.",
+        "legal": "Pasangan aliterasi yang kreatif punya kepribadian merek jauh lebih kuat daripada kata benda deskriptif datar.",
+        "branding": "Memudahkan pembuatan logo monogram dua huruf kembar yang simetris dan langsung dikenali.",
+        "userMindset": "Huruf awal yang sama menjadi jangkar pengingat memori—begitu pengguna ingat awalan hurufnya, seluruh nama cepat terpulihkan.",
+        "domainProspects": "Domain `.com` aliterasi 2 kata singkat (`bebold`, `simsync`) selalu diminati oleh merek D2C dan SaaS."
+      },
+      "risks": {
+        "marketing": "Waspadai efek 'belit lidah' bila menumpuk terlalu banyak suku kata identik berturut-turut.",
+        "userMindset": "Hindari pertemuan huruf yang menghasilkan tiga huruf konsonan identik berdampingan.",
+        "legalAvailability": "Pasangan populer seperti `PayPal` atau `BestBuy` menunjukkan betapa cepatnya merek dagang terbentuk pada kombinasi ritmis terbaik—cek sektor Anda."
+      },
+      "comparison": {
+        "summary": "Alliteration tak tertandingi untuk kelekatan suara lisan dan kekuatan logo monogram huruf kembar.",
+        "bestWhen": "Strategi Anda bertumpu pada podcast, komunitas, iklan audio, atau produk konsumen yang mengandalkan rekomendasi teman.",
+        "avoidWhen": "Gabungan huruf awal sama membuat panjang total melebihi 13 huruf (pilih Portmanteau atau Brand Metaphor).",
+        "peers": [
+          { "id": "modifier-pair", "note": "Modifier Pair memilih kata sifat murni berdasar makna (fresh, pure, true) tanpa terikat kesamaan huruf awal." },
+          { "id": "brand-metaphor", "note": "Brand Metaphor memprioritaskan daya bayang metafora puitis tanpa membatasi huruf awalnya." },
+          { "id": "action-prefix", "note": "Action Prefix mendahulukan kata kerja perintah (get, try, go) dibanding keselarasan fonetik." }
+        ]
+      }
+    },
+    "geo-vibe": {
+      "title": "Geo / Regional / Global Vibe",
+      "tagline": "Menegaskan jangkauan pasar & pusat layanan lewat token skala/wilayah (global, world, hub, zone, city, local, asia, id).",
+      "metaTitle": "Panduan Preset Geo / Regional / Global Vibe — Domain Name",
+      "metaDesc": "Panduan strategis domain Geo & Skala (AirAsia, GitHub, AutoZone, Traveloka): sinyal kepercayaan lokal/global, SEO regional, risiko, dan perbandingan.",
+      "badge": "",
+      "history": "Maskapai regional (`AirAsia`), jaringan bengkel (`AutoZone`, `Circuit City`), dan pusat perdagangan berabad-abad membangun kepercayaan pelanggan dengan menambatkan keahlian mereka pada penanda wilayah atau skala jaringan.\n\nDi era platform digital, nama seperti `GitHub`, `WorldRemit`, dan pemain lokal terkemuka di `.com` maupun ccTLD memakai kata seperti `hub`, `global`, `local`, `asia`, dan `id` untuk langsung memberi tahu pengguna skala layanan mereka—apakah kurir dalam kota atau infrastruktur global.",
+      "philosophy": "Kejelasan cakupan membuang keraguan. `Global` dan `world` menegaskan jangkauan tanpa batas; `hub` dan `zone` menandakan pusat ekosistem; `local`, `city`, `asia`, dan `id` membangun kedekatan budaya serta relevansi wilayah.",
+      "whyGood": [
+        "Menyediakan penanda skala global (`global`, `world`, `hub`) sekaligus kedekatan regional (`local`, `city`, `asia`, `id`) dalam satu paket.",
+        "Patuh penuh pada mode softer letters (`zone` tersaring otomatis saat `z` dinonaktifkan) serta opsi dash/no-dash.",
+        "Meningkatkan rasa aman pelanggan bagi bisnis jasa lokal, logistik, komunitas, dan marketplace regional."
+      ],
+      "realWorldNote": "AirAsia, GitHub, dan AutoZone memaksimalkan kata skala dan tempat untuk mendefinisikan ekosistemnya. Dari 'be', 'sim', dan 'count', Anda memperoleh nama siap pakai seperti beid, mybe, simhub, countcity, dan beglobal.",
+      "advantages": {
+        "marketing": "Menyaring audiens yang tepat sejak di halaman pencarian—pembeli lokal percaya `id`/`local`, klien korporat menghargai `global`/`hub`.",
+        "legal": "Kata tempat bersifat deskriptif lemah jika berdiri sendiri, sehingga kombinasikan dengan kata kunci unik atau brandable.",
+        "branding": "Memberi ide visual peta, simpul jaringan, atau cabang komunitas regional.",
+        "userMindset": "Pengguna langsung tahu apakah dukungan bahasa, mata uang, dan pengiriman sesuai dengan wilayah mereka.",
+        "domainProspects": "Domain `.com` berakhiran `-hub`, `-asia`, atau `-global` diminati oleh direktori B2B, startup regional, dan perusahaan ekspor."
+      },
+      "risks": {
+        "marketing": "Penanda wilayah yang terlalu sempit (`City`, `ID`, `Asia`) bisa membatasi citra jika suatu saat bisnis berekspansi ke benua lain.",
+        "userMindset": "Hindari mencampur sinyal geo yang bertentangan (mis. nama berakhiran `asia` dipasangkan dengan ekstensi `.eu`).",
+        "legalAvailability": "Istilah populer seperti `hub` atau `zone` sering tumpang tindih dengan jaringan ritel atau portal mapan."
+      },
+      "comparison": {
+        "summary": "Pilih Geo / Regional Vibe ketika kepercayaan wilayah, komunitas lokal, atau status pusat ekosistem (`-hub`) menjadi keunggulan utama Anda.",
+        "bestWhen": "Meluncurkan marketplace regional, logistik, direktori kota, portal `-id`/`-asia`, atau hub industri.",
+        "avoidWhen": "Produk digital Anda tidak mengenal batas geografi dan ingin terasa universal murni (coba Brand Metaphor atau Genius Idea).",
+        "peers": [
+          { "id": "niche-suffix", "note": "Niche Suffix memakai kata ruang kerja/komunitas (lab, studio, hq, club) dibanding nama lokasi/skala." },
+          { "id": "modifier-pair", "note": "Modifier Pair menonjolkan kualitas produk (pure, fresh, true) daripada wilayah." },
+          { "id": "cvc-v", "note": "With Dash (-) membantu memisahkan nama geo majemuk panjang secara visual." }
+        ]
+      }
+    },
+    "action-verb-suffix": {
+      "title": "Action Verb Suffix",
+      "tagline": "Menempatkan kata kerja aksi pendek (go, run, hit, pop, sync, link, craft, works) tepat di belakang kata kunci.",
+      "metaTitle": "Panduan Preset Action Verb Suffix — Domain Name",
+      "metaDesc": "Bagaimana Action Verb Suffix (Freshworks, DreamWorks, Chainlink) memancarkan energi eksekusi dan keahlian: sejarah, hukum merek, risiko, dan perbandingan.",
+      "badge": "",
+      "history": "Mulai dari laboratorium rekayasa legendaris (`Skunk Works`, `DreamWorks`) hingga raksasa SaaS modern (`Freshworks`) dan ekosistem pengembang berakhiran `-sync`, `-link`, serta `-craft`, menempatkan kata kerja aksi di belakang topik utama menonjolkan keahlian dan hasil kerja nyata.\n\nBerbeda dengan awalan aksi di depan (`Get...`), menaruh kata kerja di bagian ekor menjaga kata kunci inti Anda tetap di posisi terdepan sambil mengakhirinya dengan hentakan energi dinamis.",
+      "philosophy": "Kata benda mendefinisikan *siapa* Anda; kata kerja di belakang membuktikan *apa yang Anda gerakkan*. Akhiran seperti `sync`, `run`, `go`, atau `craft` mengubah topik pasif menjadi mesin eksekusi.",
+      "whyGood": [
+        "Menempatkan Kata Kunci Primer/Sekunder di posisi awal demi branding dan keterbacaan niat pencarian.",
+        "Mengikuti saringan softer letters secara ketat (`link` dan `works` disaring saat `k` dimatikan, sementara `go`, `run`, `sync`, `craft`, `flow` tetap tersedia).",
+        "Kata kerja pendek 2–5 huruf menjaga total panjang domain tetap lincah."
+      ],
+      "realWorldNote": "Freshworks dan DreamWorks mengubah gabungan topik + kata kerja aksi menjadi merek kelas dunia. Memakai 'be', 'sim', dan 'count', Anda mendapat kandidat dinamis seperti bego, berun, simsync, simcraft, dan countrun.",
+      "advantages": {
+        "marketing": "Menonjolkan kecepatan, sinkronisasi, dan kualitas eksekusi—tepat untuk aplikasi produktivitas, agensi, dan alat otomasi.",
+        "legal": "Kombinasi kata benda + kata kerja aktif (`simcraft`, `berun`) menciptakan daya pembeda merek yang kuat.",
+        "branding": "Mengundang desain ikon dinamis seperti panah gerak, sinkronisasi, dan percikan bengkel karya.",
+        "userMindset": "Mudah dieja dan diucapkan; dua kata pendek akrab menyatu mulus tanpa tanda hubung.",
+        "domainProspects": "Pembeli SaaS dan agensi teknologi terus mengincar domain `.com` berakhiran `-sync`, `-craft`, `-works`, dan `-go`."
+      },
+      "risks": {
+        "marketing": "Pastikan kata kerja cocok dengan kategori Anda (`pop` untuk ritel/kuliner, `sync` untuk cloud/data, `craft` untuk desain).",
+        "userMindset": "Jika mode softer letters aktif, ingat bahwa `-works` dan `-link` sengaja dilewati (hapus centang bila ingin menampilkannya).",
+        "legalAvailability": "Akhiran `-works` dan `-sync` sangat ramai di kelas perangkat lunak enterprise—periksa pangkalan data merek sebelum meluncur."
+      },
+      "comparison": {
+        "summary": "Action Verb Suffix adalah pilihan ideal saat Anda menginginkan energi gerak tanpa menggeser kata kunci utama dari posisi depan.",
+        "bestWhen": "Membangun produk SaaS, agensi kreatif, platform integrasi (`-sync`), atau alat pengembang (`-craft`).",
+        "avoidWhen": "Merek Anda menonjolkan ketenangan, kemewahan, atau puisi visual (pindah ke Brand Metaphor atau Smooth Ending).",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefix menaruh kata kerja di depan (goshop) untuk gaya ajakan pemasaran langsung." },
+          { "id": "compound-suffix", "note": "Compound Suffixes memakai morfem SaaS (-ify, -able, -base) alih-alih kata kerja aksi mandiri." },
+          { "id": "number-tech-token", "note": "Number / Tech Token mengganti kata kerja dengan angka dan lencana layanan (24, 360, pro, plus)." }
+        ]
+      }
+    },
+    "number-tech-token": {
+      "title": "Number / Tech Token",
+      "tagline": "Menyusun kombinasi siap pakai dengan angka dan token startup populer (24, 360, 101, pro, plus, go, x).",
+      "metaTitle": "Panduan Preset Number / Tech Token ([any] + [24|360|101|pro|plus|go|x]) — Domain Name",
+      "metaDesc": "Panduan lengkap domain Angka & Token Teknologi (3M, 7-Eleven, Xbox, Bitrix24, GoPro): sejarah komersial, posisi layanan, risiko ejaan, dan perbandingan.",
+      "badge": "",
+      "history": "Angka dan kode teknis telah menopang merek ikonik selama satu abad—mulai dari `3M` dan `7-Eleven` (jam buka toko) hingga `Boeing 747` dan `Porsche 911`. Tiap angka merangkum janji konkret: ketersediaan, presisi, atau seri unggulan.\n\nDi era perangkat lunak dan layanan digital, `24` (layanan nonstop), `360` (solusi menyeluruh), `101` (panduan pemula), `Pro`, `Plus`, dan `X` (`Xbox`, `Bitrix24`, `GoPro`) langsung dikenal secara universal dan membuka jutaan domain `.com` yang masih tersedia.",
+      "philosophy": "Angka dan token teknologi memberi bukti terukur: `24` berarti selalu siap kapan saja, `360` berarti cakupan penuh tanpa celah, `101` menjanjikan panduan ramah pemula, dan `Pro`/`Plus` menegaskan performa tingkat lanjut.",
+      "whyGood": [
+        "Token angka (`24`, `360`, `101`) langsung melompati kelangkaan kombinasi huruf dan tetap 100% patuh RFC 1035.",
+        "Menegakkan filter softer letters dengan akurat (`x` disaring saat mode aktif, sedangkan angka tetap muncul).",
+        "Menempatkan token di belakang maupun di depan kata kunci untuk variasi pendek paling kaya."
+      ],
+      "realWorldNote": "Bitrix24, GoPro, dan 7-Eleven membuktikan kekuatan angka pendek dalam daya ingat publik. Pada 'be', 'sim', dan 'count', preset ini menghasilkan opsi praktis seperti 24be, be24, bepro, count360, dan simplus.",
+      "advantages": {
+        "marketing": "Mengomunikasikan keunggulan produk terukur (layanan 24 jam, cakupan 360°, versi Pro, panduan 101) bahkan sebelum tautan diklik.",
+        "legal": "Kombinasi huruf-angka membantu membedakan portal utilitas secara visual bila dipadukan dengan akar kata dan logo khas.",
+        "branding": "Angka mencolok secara visual di daftar tab browser dan barisan hasil pencarian yang penuh huruf.",
+        "userMindset": "Dipahami lintas semua negara dan bahasa tanpa perlu diterjemahkan—`24`, `360`, `101`, dan `Pro` bersifat global.",
+        "domainProspects": "Domain ringkas berakhiran `pro`, `360`, dan `24` laris di kalangan portal layanan, CRM, SaaS, dan media edukasi."
+      },
+      "risks": {
+        "marketing": "Token angka membawa nuansa fungsional/promosi—kurang cocok bagi merek gaya hidup hangat, busana mewah, atau sastra.",
+        "userMindset": "Potensi keraguan antara angka dan ejaan huruf ('24' vs 'duaempat') saat promosi suara; tampilkan angka besar pada materi visual.",
+        "legalAvailability": "Jangan menempelkan `Pro`, `Plus`, atau `X` pada nama merek dagang pihak lain karena sangat rentan tuntutan pelanggaran merek."
+      },
+      "comparison": {
+        "summary": "Pilih Number / Tech Token saat layanan 24 jam, cakupan `360`, edukasi `101`, atau citra `Pro` adalah daya tarik utama Anda.",
+        "bestWhen": "Membangun portal layanan, akademi pemula (`101`), dasbor bisnis (`24`, `360`), atau utilitas profesional (`pro`).",
+        "avoidWhen": "Anda mengejar kehangatan puitis atau merek konsumen bergaya mewah (coba Brand Metaphor atau Alliteration).",
+        "peers": [
+          { "id": "action-verb-suffix", "note": "Action Verb Suffix memakai kata kerja huruf murni (run, sync, craft) tanpa angka." },
+          { "id": "genius-idea", "note": "Genius Idea menjaga estetika murni huruf dengan morfem -ly, -ify, dan -io." },
+          { "id": "cv-cv", "note": "Short & Catchy meracik kata berirama 100% alfabet tanpa angka sama sekali." }
+        ]
+      }
+    },
+    "brand-metaphor": {
+      "title": "Brand Metaphor",
+      "tagline": "Menyandingkan kata kunci dengan kata benda arketipe merek (nova, aura, mint, wave, nest, pulse, orbit, loom) berdaya bayang tinggi.",
+      "metaTitle": "Panduan Preset Brand Metaphor ([any] + [nova|aura|mint|wave|nest|pulse|orbit|loom]) — Domain Name",
+      "metaDesc": "Bedah ide baru #8 Brand Metaphor (Nest, Mint, Loom, Orbitz, Wave): kekuatan cerita visual, nilai merek dagang tertinggi, risiko, dan perbandingannya.",
+      "badge": "★ Idea",
+      "history": "Merek-merek terbesar dalam sejarah perdagangan hampir tidak pernah menamai dirinya secara kaku sesuai barang dagangannya. Mereka meminjam metafora hidup dari alam, astronomi, dan seni kerajinan: `Apple`, `Amazon`, `Nike`, lalu di era digital diteruskan oleh `Nest` (kehangatan rumah), `Mint` (kesegaran finansial), `Orbitz` (perjalanan), `Wave`, dan `Loom` (menjalin video kolaborasi).\n\nKarena kata benda harfiah kian habis di `.com`, menyandingkan kata kunci Anda dengan metafora 4–5 huruf membuka domain puitis yang sangat mudah dipatenkan dan melekat kuat di emosi pelanggan.",
+      "philosophy": "Metafora membuat perangkat lunak abstrak terasa hidup. `Nova` memancarkan terobosan; `Nest` menghadirkan rasa aman; `Pulse` menyiratkan denyut waktu nyata; `Loom` melukiskan keteraturan benang. Satu citra visual nyata bekerja sepuluh kali lebih kuat daripada akhiran korporat dingin.",
+      "whyGood": [
+        "Menguji posisi kata kunci di depan (`simnova`) maupun di belakang (`novasim`) agar ritme terbaik muncul di urutan atas.",
+        "Seluruh 8 kata metafora inti (`nova`, `aura`, `mint`, `wave`, `nest`, `pulse`, `orbit`, `loom`) pendek (4–5 huruf), bebas huruf berat k/q/x/z, dan bernuansa positif universal.",
+        "Menambahkan kata `peak`, `spark`, dan `zenith` secara otomatis saat filter softer letters dimatikan."
+      ],
+      "realWorldNote": "Nest, Mint, Orbitz, dan Loom membangun parit emosional bernilai miliaran dolar di sekitar kata metafora singkat. Memadukan 'be', 'sim', dan 'count' melahirkan nama memikat seperti aurabe, bemint, beloom, benova, dan simpulse.",
+      "advantages": {
+        "marketing": "Daya ingat dan diferensiasi emosional amat tinggi—langsung mencuri perhatian di tengah lautan kompetitor berakhiran `-ify` atau `-hub` yang seragam.",
+        "legal": "Kombinasi metafora menempati posisi unggul pada spektrum hukum merek dagang (sugestif/arbitrer), sehingga perlindungan merek sangat kuat.",
+        "branding": "Langsung menginspirasi identitas visual kelas satu: orbit, gelombang, nyala bintang, sarang, atau tenunan benang bisa menjadi logo ikonik seketika.",
+        "userMindset": "Kata benda konkret memicu gambaran mental di otak pembeli sehingga sangat mudah dieja dan diingat setelah sekali mendengar.",
+        "domainProspects": "Domain `.com` berunsur metafora merupakan bintang di pasar nama brandable karena pendiri startup mudah jatuh cinta pada ceritanya."
+      },
+      "risks": {
+        "marketing": "Karena metafora bersifat kiasan, dampingi logo Anda dengan tagline 3–5 kata yang tegas di bagian atas beranda situs.",
+        "userMindset": "Pastikan kecocokan nuansa metafora dengan bidang Anda (`mint` brilian untuk fintech/bersih, sedangkan `nest` mungkin kurang pas bagi alat berat industri).",
+        "legalAvailability": "Kata metafora populer seperti `nova`, `aura`, dan `pulse` banyak dipakai lintas teknologi—verifikasi kelas merek dagang target sebelum meluncur."
+      },
+      "comparison": {
+        "summary": "Brand Metaphor adalah rekomendasi unggulan kami saat Anda menginginkan keunikan puitis dan ekuitas merek abadi, bukan sekadar formula SaaS biasa.",
+        "bestWhen": "Membangun merek startup unggulan yang butuh kekuatan cerita visual, perlindungan merek dagang kokoh, dan kehangatan berkarakter.",
+        "avoidWhen": "Anda mutlak membutuhkan penjelas literal atau kata kerja fungsional di URL (pilih Compound Suffixes atau Action Prefix).",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Idea memakai morfem SaaS/SEO (-ly, -ify, -io) untuk domain satu kata pendek daripada metafora dua konsep." },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Roots membangun wibawa lewat tata bahasa klasik (-ora, -um, -is) dibanding imajinasi kata benda hidup." },
+          { "id": "alliteration-match", "note": "Alliteration memilih kata pendamping semata berdasar huruf awal sama, sedangkan Brand Metaphor mengoptimalkan citra emosional." }
+        ]
+      }
+    }
+  }
+}

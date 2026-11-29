@@ -413,7 +413,7 @@
             <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-slate-300">
                 <a href="#generatorSection" id="uiNavGen" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 whitespace-nowrap shrink-0 transition-colors">Generator</a>
                 <a href="#domainAnalysisPanel" id="uiNavResults" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 whitespace-nowrap shrink-0 transition-colors">Results</a>
-                <a href="/guide.html" id="uiNavGuide" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 whitespace-nowrap shrink-0 transition-colors">Guide</a>
+                <a href="/guide/" id="uiNavGuide" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 whitespace-nowrap shrink-0 transition-colors">Guide</a>
                 <a href="/faq.html" id="uiNavFaq" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 whitespace-nowrap shrink-0 transition-colors">FAQ</a>
                 <span aria-hidden="true" class="h-4 w-px bg-slate-200 dark:bg-slate-800 shrink-0"></span>
                 <a href="/guides/" id="uiNavHubGuides" data-hub-section="guides" class="hover:text-slate-900 dark:hover:text-white hover:underline underline-offset-4 whitespace-nowrap shrink-0 transition-colors">Articles</a>
@@ -482,7 +482,7 @@
                             <svg aria-hidden="true" class="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
                             <span id="uiMobileNavResults" class="truncate">Results</span>
                         </a>
-                        <a href="/guide.html" onclick="closeMobileMenu()" id="uiMobileNavGuideLink" class="min-h-[44px] flex items-center gap-2.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/90 dark:bg-slate-900/80 text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                        <a href="/guide/" onclick="closeMobileMenu()" id="uiMobileNavGuideLink" class="min-h-[44px] flex items-center gap-2.5 px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/90 dark:bg-slate-900/80 text-slate-800 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
                             <svg aria-hidden="true" class="w-4 h-4 text-slate-600 dark:text-slate-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
                             <span id="uiMobileNavGuide" class="truncate">Guide</span>
                         </a>
@@ -724,228 +724,324 @@
                             </div>
                         </div>
 
-                        <!-- Box 3: Add Your Own Patterns (Bright Light Cheerful Surface Matching Site Palette) -->
-                        <div id="patternOptionsBlock" onclick="setActiveGenerateSlot('pattern')" onfocusin="setActiveGenerateSlot('pattern')" class="bg-gradient-to-br from-[#F7FAFC] via-[#FFFFFF] to-[#ECF2F2] text-[#0F172A] rounded-xl p-4 sm:p-5 md:p-6 border border-[#C3D6D6] shadow-sm flex flex-col gap-4">
+                        <!-- Box 3: Add Your Own Patterns (Dopely 5-Color Light Palette: #5A57B2, #97BDE2, #CEE3F6, #EEEEEE, #F6CDEB) -->
+                        <div id="patternOptionsBlock" onclick="setActiveGenerateSlot('pattern')" onfocusin="setActiveGenerateSlot('pattern')" class="bg-gradient-to-br from-[#FFFFFF] via-[#F7FAFE] to-[#EEEEEE] text-[#1E1D47] rounded-xl p-4 sm:p-5 md:p-6 border border-[#97BDE2] shadow-sm flex flex-col gap-4">
                             <div class="flex items-center justify-between gap-2">
-                                <label for="formulaInput" id="uiFormulaLabel" class="block text-[15px] font-semibold text-[#0F172A] leading-[1.45]">Add Your Own Patterns:</label>
-                                <button type="button" onclick="clearFormula()" id="uiClearBtn" class="min-h-[36px] px-3 py-1.5 text-[13px] font-semibold text-rose-700 bg-[#FFFFFF] hover:bg-rose-50 border border-rose-200 shadow-sm rounded-md transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                <label for="formulaInput" id="uiFormulaLabel" class="block text-[15px] font-semibold text-[#1E1D47] leading-[1.45]">Add Your Own Patterns:</label>
+                                <button type="button" onclick="clearFormula()" id="uiClearBtn" class="min-h-[36px] px-3 py-1.5 text-[13px] font-semibold text-[#5A214B] bg-[#F6CDEB]/45 hover:bg-[#F6CDEB]/80 border border-[#DFABD0] shadow-sm rounded-md transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                     Clear Pattern
                                 </button>
                             </div>
                             <div class="relative w-full min-w-0">
-                                <textarea id="formulaInput" rows="2" onfocus="setActiveGenerateSlot('pattern')" onclick="recordFormulaSelection(this)" onkeyup="recordFormulaSelection(this)" onselect="recordFormulaSelection(this)" oninput="setActiveGenerateSlot('pattern'); recordFormulaSelection(this); syncActivePresetUi(); generateDomains()" class="block w-full min-w-0 max-w-full pl-3 sm:pl-4 pr-10 py-2.5 bg-[#FFFFFF] text-[#1E293B] placeholder:text-slate-400 border border-[#C7D7D7] rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-[#2165b3] focus:border-[#2165b3] font-mono text-[14px] leading-[1.5] resize-y break-words" placeholder="e.g. [primary] + [number]">[any] + [vowel] + [consonant]</textarea>
-                                <button type="button" id="clearFormulaInputBtn" data-clear-for="formulaInput" onclick="clearInputFieldById('formulaInput')" aria-label="Clear Pattern" title="Clear Pattern" class="inline-flex items-center justify-center absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-md text-red-600 hover:text-red-700 hover:bg-red-50 active:bg-red-100 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500">
+                                <textarea id="formulaInput" rows="2" onfocus="setActiveGenerateSlot('pattern')" onclick="recordFormulaSelection(this)" onkeyup="recordFormulaSelection(this)" onselect="recordFormulaSelection(this)" oninput="setActiveGenerateSlot('pattern'); recordFormulaSelection(this); syncActivePresetUi(); generateDomains()" class="block w-full min-w-0 max-w-full pl-3 sm:pl-4 pr-10 py-2.5 bg-[#FFFFFF] text-[#1E1D47] placeholder:text-[#5A57B2]/55 border border-[#97BDE2] rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-[#5A57B2] focus:border-[#5A57B2] font-mono text-[14px] leading-[1.5] resize-y break-words" placeholder="e.g. [primary] + [number]">[any] + [vowel] + [consonant]</textarea>
+                                <button type="button" id="clearFormulaInputBtn" data-clear-for="formulaInput" onclick="clearInputFieldById('formulaInput')" aria-label="Clear Pattern" title="Clear Pattern" class="inline-flex items-center justify-center absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-md text-[#6D2856] hover:text-[#4A173A] hover:bg-[#F6CDEB]/60 active:bg-[#F6CDEB]/90 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                     <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
                                 </button>
                             </div>
 
                             <div class="flex flex-wrap gap-2 items-center">
-                                <span id="uiClickToAdd" class="text-[11px] uppercase tracking-wider text-slate-600 font-semibold mr-1 leading-[1.4]">Click to insert:</span>
-                                <button type="button" onclick="addPlaceholderToken('primary')" id="btnKw1" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-blue-50 hover:bg-blue-100 text-blue-800 text-[12px] font-mono font-semibold rounded-md border border-blue-200 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [primary]</button>
-                                <button type="button" onclick="addPlaceholderToken('secondary')" id="btnKw2" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-[12px] font-mono font-semibold rounded-md border border-emerald-200 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [secondary]</button>
-                                <button type="button" onclick="addPlaceholderToken('tertiary')" id="btnKw3" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-violet-50 hover:bg-violet-100 text-violet-800 text-[12px] font-mono font-semibold rounded-md border border-violet-200 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [tertiary]</button>
-                                <button type="button" onclick="addPlaceholderToken('any')" id="btnKwAny" title="Use all filled keywords (primary, secondary, tertiary) one by one" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-indigo-50 hover:bg-indigo-100 text-indigo-800 text-[12px] font-mono font-semibold rounded-md border border-indigo-200 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [any]</button>
-                                <button type="button" onclick="addPlaceholder('[dash]')" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-slate-100 hover:bg-slate-200 text-slate-800 text-[12px] font-mono font-semibold rounded-md border border-slate-300 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [dash]</button>
-                                <button type="button" onclick="addPlaceholderToken('number')" id="btnNum" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-amber-50 hover:bg-amber-100 text-amber-900 text-[12px] font-mono font-semibold rounded-md border border-amber-200 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [number]</button>
-                                <button type="button" onclick="addPlaceholderToken('vowel')" id="btnVowel" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-rose-50 hover:bg-rose-100 text-rose-800 text-[12px] font-mono font-semibold rounded-md border border-rose-200 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [vowel]</button>
-                                <button type="button" onclick="addPlaceholderToken('consonant')" id="btnCons" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-cyan-50 hover:bg-cyan-100 text-cyan-900 text-[12px] font-mono font-semibold rounded-md border border-cyan-200 shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">+ [consonant]</button>
+                                <span id="uiClickToAdd" class="text-[11px] uppercase tracking-wider text-[#434180] font-semibold mr-1 leading-[1.4]">Click to insert:</span>
+                                <button type="button" onclick="addPlaceholderToken('primary')" id="btnKw1" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#CEE3F6] hover:bg-[#97BDE2]/75 text-[#171942] text-[12px] font-mono font-semibold rounded-md border border-[#97BDE2] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [primary]</button>
+                                <button type="button" onclick="addPlaceholderToken('secondary')" id="btnKw2" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#97BDE2]/55 hover:bg-[#97BDE2]/85 text-[#14193B] text-[12px] font-mono font-semibold rounded-md border border-[#77A5D2] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [secondary]</button>
+                                <button type="button" onclick="addPlaceholderToken('tertiary')" id="btnKw3" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#F6CDEB]/70 hover:bg-[#F6CDEB] text-[#3B1842] text-[12px] font-mono font-semibold rounded-md border border-[#DFABD0] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [tertiary]</button>
+                                <button type="button" onclick="addPlaceholderToken('any')" id="btnKwAny" title="Use all filled keywords (primary, secondary, tertiary) one by one" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#5A57B2] hover:bg-[#49469A] text-[#FFFFFF] text-[12px] font-mono font-semibold rounded-md border border-[#454292] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [any]</button>
+                                <button type="button" onclick="addPlaceholder('[dash]')" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#EEEEEE] hover:bg-[#E1E3EC] text-[#1E1D47] text-[12px] font-mono font-semibold rounded-md border border-[#CBD0DF] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [dash]</button>
+                                <button type="button" onclick="addPlaceholderToken('number')" id="btnNum" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#CEE3F6]/70 hover:bg-[#CEE3F6] text-[#171942] text-[12px] font-mono font-semibold rounded-md border border-[#97BDE2] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [number]</button>
+                                <button type="button" onclick="addPlaceholderToken('vowel')" id="btnVowel" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#F6CDEB]/55 hover:bg-[#F6CDEB]/90 text-[#3B1842] text-[12px] font-mono font-semibold rounded-md border border-[#DFABD0] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [vowel]</button>
+                                <button type="button" onclick="addPlaceholderToken('consonant')" id="btnCons" class="min-h-[38px] sm:min-h-[36px] px-2.5 py-1 bg-[#97BDE2]/40 hover:bg-[#97BDE2]/70 text-[#14193B] text-[12px] font-mono font-semibold rounded-md border border-[#97BDE2] shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">+ [consonant]</button>
                             </div>
 
                             <!-- Pronounceable Styles -->
-                            <div id="pronouncePresetsSection" class="pt-4 border-t border-[#D7E4E4] flex flex-col gap-3">
+                            <div id="pronouncePresetsSection" class="pt-4 border-t border-[#97BDE2]/55 flex flex-col gap-3">
                                 <div class="flex flex-col gap-0.5 min-w-0">
                                     <div class="flex flex-wrap items-center gap-2 min-w-0">
-                                        <span id="uiPresetsLabel" class="text-[12px] uppercase tracking-wider text-[#131354] font-bold leading-[1.4]">Pronounceable Styles</span>
-                                        <span id="presetAppliedBadge" role="status" aria-live="polite" class="hidden inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-100 border border-emerald-300 text-[11px] font-semibold text-emerald-800 whitespace-nowrap">✓ Style applied</span>
+                                        <span id="uiPresetsLabel" class="text-[12px] uppercase tracking-wider text-[#5A57B2] font-bold leading-[1.4]">Pronounceable Styles</span>
+                                        <span id="presetAppliedBadge" role="status" aria-live="polite" class="hidden inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#5A57B2] border border-[#454292] text-[11px] font-semibold text-[#FFFFFF] whitespace-nowrap">✓ Style applied</span>
                                     </div>
-                                    <p id="uiPresetsHelper" class="text-[12.5px] text-slate-600 leading-[1.4]">Click any style to apply it and jump to the results table below</p>
+                                    <p id="uiPresetsHelper" class="text-[12.5px] text-[#3E4166] leading-[1.4]">Click any style to apply it and jump to the results table below</p>
                                 </div>
 
                                 <div id="presetCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
-                                    <!-- 1: Smooth Ending -->
-                                    <button type="button" data-preset-id="any-cv" onclick="applyPatternPreset('any-cv')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-emerald-50 hover:bg-emerald-100/90 border-2 border-emerald-200 hover:border-emerald-400 text-emerald-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                    <!-- 1: Smooth Ending (Blue Violet #5A57B2) -->
+                                    <button type="button" data-preset-id="any-cv" onclick="applyPatternPreset('any-cv')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#5A57B2] hover:bg-[#4E4BA3] border-2 border-[#434091] hover:border-[#2E2B75] text-[#FFFFFF] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                         <span class="flex items-start justify-between gap-2 w-full">
-                                            <span id="uiPresetAnyCvTitle" class="text-[15.5px] sm:text-[16px] font-bold text-emerald-950 leading-[1.25]">Smooth Ending</span>
-                                            <span id="uiPresetRecBadge" class="shrink-0 text-[10px] font-bold uppercase tracking-wide text-emerald-700 whitespace-nowrap pt-0.5">★ Top Pick</span>
+                                            <span id="uiPresetAnyCvTitle" class="text-[15.5px] sm:text-[16px] font-bold text-[#FFFFFF] leading-[1.25]">Smooth Ending</span>
+                                            <span id="uiPresetRecBadge" class="shrink-0 text-[9.5px] font-bold uppercase tracking-wide text-[#2E1436] bg-[#F6CDEB] border border-[#F6CDEB] rounded px-1.5 py-0.5 whitespace-nowrap">★ Top Pick</span>
                                         </span>
-                                        <span class="font-mono text-[11px] lowercase text-emerald-700/90 leading-snug break-words">[any] + [consonant] + [vowel]</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#CEE3F6] leading-snug break-words">[any] + [consonant] + [vowel]</span>
                                     </button>
 
-                                    <!-- 2: Short & Catchy -->
-                                    <button type="button" data-preset-id="cv-cv" onclick="applyPatternPreset('cv-cv')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-cyan-50 hover:bg-cyan-100/90 border-2 border-cyan-200 hover:border-cyan-400 text-cyan-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
-                                        <span id="uiPresetCvCvTitle" class="text-[15.5px] sm:text-[16px] font-bold text-cyan-950 leading-[1.25]">Short &amp; Catchy</span>
-                                        <span class="font-mono text-[11px] lowercase text-cyan-700/90 leading-snug break-words">[&le;4 letters] + [cvc / vcv]</span>
+                                    <!-- 2: Short & Catchy (Cornflower #97BDE2) -->
+                                    <button type="button" data-preset-id="cv-cv" onclick="applyPatternPreset('cv-cv')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                        <span id="uiPresetCvCvTitle" class="text-[15.5px] sm:text-[16px] font-bold text-[#14193B] leading-[1.25]">Short &amp; Catchy</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#23295E] leading-snug break-words">[&le;4 letters] + [cvc / vcv]</span>
                                     </button>
 
-                                    <!-- 3: Modern Ending -->
-                                    <button type="button" data-preset-id="any-vc" onclick="applyPatternPreset('any-vc')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-rose-50 hover:bg-rose-100/90 border-2 border-rose-200 hover:border-rose-400 text-rose-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
-                                        <span id="uiPresetAnyVcTitle" class="text-[15.5px] sm:text-[16px] font-bold text-rose-950 leading-[1.25]">Modern Ending</span>
-                                        <span class="font-mono text-[11px] lowercase text-rose-700/90 leading-snug break-words">[any] + [vowel] + [consonant]</span>
+                                    <!-- 3: Modern Ending (Link Water #CEE3F6) -->
+                                    <button type="button" data-preset-id="any-vc" onclick="applyPatternPreset('any-vc')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                        <span id="uiPresetAnyVcTitle" class="text-[15.5px] sm:text-[16px] font-bold text-[#171942] leading-[1.25]">Modern Ending</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#35377A] leading-snug break-words">[any] + [vowel] + [consonant]</span>
                                     </button>
 
-                                    <!-- 4: With Prefix -->
-                                    <button type="button" data-preset-id="cv-any" onclick="applyPatternPreset('cv-any')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-violet-50 hover:bg-violet-100/90 border-2 border-violet-200 hover:border-violet-400 text-violet-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
-                                        <span id="uiPresetCvAnyTitle" class="text-[15.5px] sm:text-[16px] font-bold text-violet-950 leading-[1.25]">With Prefix</span>
-                                        <span class="font-mono text-[11px] lowercase text-violet-700/90 leading-snug break-words">[consonant] + [vowel] + [any]</span>
+                                    <!-- 4: With Prefix (Cherub #F6CDEB) -->
+                                    <button type="button" data-preset-id="cv-any" onclick="applyPatternPreset('cv-any')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                        <span id="uiPresetCvAnyTitle" class="text-[15.5px] sm:text-[16px] font-bold text-[#2F1639] leading-[1.25]">With Prefix</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#5A2D66] leading-snug break-words">[consonant] + [vowel] + [any]</span>
                                     </button>
 
-                                    <!-- 5: With Dash -->
-                                    <button type="button" data-preset-id="cvc-v" onclick="applyPatternPreset('cvc-v')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100/90 border-2 border-amber-200 hover:border-amber-400 text-amber-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
-                                        <span id="uiPresetCvcVTitle" class="text-[15.5px] sm:text-[16px] font-bold text-amber-950 leading-[1.25]">With Dash (-)</span>
-                                        <span class="font-mono text-[11px] lowercase text-amber-800/90 leading-snug break-words">[words-dash] | [syllable-dash]</span>
+                                    <!-- 5: With Dash (Gallery #EEEEEE) -->
+                                    <button type="button" data-preset-id="cvc-v" onclick="applyPatternPreset('cvc-v')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                        <span id="uiPresetCvcVTitle" class="text-[15.5px] sm:text-[16px] font-bold text-[#1E1D47] leading-[1.25]">With Dash (-)</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#4A488C] leading-snug break-words">[words-dash] | [syllable-dash]</span>
                                     </button>
 
-                                    <!-- 6: 2 Words + Vowel Bridge -->
-                                    <button type="button" data-preset-id="natural-3" onclick="applyPatternPreset('natural-3')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-sky-50 hover:bg-sky-100/90 border-2 border-sky-200 hover:border-sky-400 text-sky-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
-                                        <span id="uiPresetNatural3Title" class="text-[15.5px] sm:text-[16px] font-bold text-sky-950 leading-[1.25]">2 Words + Vowel</span>
-                                        <span class="font-mono text-[11px] lowercase text-sky-700/90 leading-snug break-words">[any] + [vowel] + [secondary]</span>
+                                    <!-- 6: 2 Words + Vowel Bridge (Link Water #CEE3F6) -->
+                                    <button type="button" data-preset-id="natural-3" onclick="applyPatternPreset('natural-3')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                        <span id="uiPresetNatural3Title" class="text-[15.5px] sm:text-[16px] font-bold text-[#171942] leading-[1.25]">2 Words + Vowel</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#35377A] leading-snug break-words">[any] + [vowel] + [secondary]</span>
                                     </button>
 
-                                    <!-- 7: Change Last Vowel -->
-                                    <button type="button" data-preset-id="swap-vowel" onclick="applyPatternPreset('swap-vowel')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-pink-50 hover:bg-pink-100/90 border-2 border-pink-200 hover:border-pink-400 text-pink-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
-                                        <span id="uiPresetSwapVowelTitle" class="text-[15.5px] sm:text-[16px] font-bold text-pink-950 leading-[1.25]">Change Last Vowel</span>
-                                        <span class="font-mono text-[11px] lowercase text-pink-700/90 leading-snug break-words">[swap-last-vowel]</span>
+                                    <!-- 7: Change Last Vowel (Cherub #F6CDEB) -->
+                                    <button type="button" data-preset-id="swap-vowel" onclick="applyPatternPreset('swap-vowel')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                        <span id="uiPresetSwapVowelTitle" class="text-[15.5px] sm:text-[16px] font-bold text-[#2F1639] leading-[1.25]">Change Last Vowel</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#5A2D66] leading-snug break-words">[swap-last-vowel]</span>
                                     </button>
 
-                                    <!-- 8: Change Last Consonant -->
-                                    <button type="button" data-preset-id="swap-cons" onclick="applyPatternPreset('swap-cons')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-indigo-50 hover:bg-indigo-100/90 border-2 border-indigo-200 hover:border-indigo-400 text-indigo-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
-                                        <span id="uiPresetSwapConsTitle" class="text-[15.5px] sm:text-[16px] font-bold text-indigo-950 leading-[1.25]">Change Last Consonant</span>
-                                        <span class="font-mono text-[11px] lowercase text-indigo-700/90 leading-snug break-words">[swap-last-cons]</span>
+                                    <!-- 8: Change Last Consonant (Cornflower #97BDE2) -->
+                                    <button type="button" data-preset-id="swap-cons" onclick="applyPatternPreset('swap-cons')" class="preset-pattern-btn min-h-[78px] text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                        <span id="uiPresetSwapConsTitle" class="text-[15.5px] sm:text-[16px] font-bold text-[#14193B] leading-[1.25]">Change Last Consonant</span>
+                                        <span class="font-mono text-[11px] lowercase text-[#23295E] leading-snug break-words">[swap-last-cons]</span>
                                     </button>
                                 </div>
 
                                 <!-- .COM AVAILABILITY STRATEGIES -->
-                                <div id="comAvailStrategiesSection" class="pt-4 mt-1 border-t border-[#D7E4E4] flex flex-col gap-3">
+                                <div id="comAvailStrategiesSection" class="pt-4 mt-1 border-t border-[#97BDE2]/55 flex flex-col gap-3">
                                     <div class="flex flex-col gap-0.5 min-w-0">
                                         <div class="flex flex-wrap items-center gap-2 min-w-0">
-                                            <span id="uiComPresetsLabel" class="text-[12px] uppercase tracking-wider text-[#0F5132] font-bold leading-[1.4]">.COM AVAILABILITY STRATEGIES</span>
-                                            <span id="uiComPresetsBadge" class="inline-flex items-center px-2 py-0.5 rounded-md bg-emerald-100 border border-emerald-300 text-[10.5px] font-bold uppercase tracking-wide text-emerald-900 whitespace-nowrap">.COM Finder</span>
+                                            <span id="uiComPresetsLabel" class="text-[12px] uppercase tracking-wider text-[#1F3A68] font-bold leading-[1.4]">.COM AVAILABILITY STRATEGIES</span>
+                                            <span id="uiComPresetsBadge" class="inline-flex items-center px-2 py-0.5 rounded-md bg-[#CEE3F6] border border-[#97BDE2] text-[10.5px] font-bold uppercase tracking-wide text-[#171942] whitespace-nowrap">.COM Finder</span>
                                         </div>
-                                        <p id="uiComPresetsHelper" class="text-[12.5px] text-slate-600 leading-[1.4]">Strategies for finding available .com domains — click any card to generate and jump to results</p>
+                                        <p id="uiComPresetsHelper" class="text-[12.5px] text-[#3E4166] leading-[1.4]">Strategies for finding available .com domains — click any card to generate and jump to results</p>
                                     </div>
 
                                     <div id="comAvailCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
-                                        <!-- 1: Action Prefix -->
-                                        <button type="button" id="presetCardActionPrefix" data-preset-id="action-prefix" onclick="applyPatternPreset('action-prefix')" title="Prepend short action/greeting verbs before your keyword (e.g. trycoffeeshop.com, getcoffee.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-teal-50 hover:bg-teal-100/90 border-2 border-teal-200 hover:border-teal-400 text-teal-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 1: Action Prefix (Link Water #CEE3F6) -->
+                                        <button type="button" id="presetCardActionPrefix" data-preset-id="action-prefix" onclick="applyPatternPreset('action-prefix')" title="Prepend short action/greeting verbs before your keyword (e.g. trycoffeeshop.com, getcoffee.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
-                                                <span id="uiPresetActionPrefixTitle" class="text-[15px] sm:text-[15.5px] font-bold text-teal-950 leading-[1.25]">Action Prefix</span>
-                                                <span class="font-mono text-[11px] lowercase text-teal-800/90 leading-snug break-words">[get|try|use|go|my|hey] + [any]</span>
-                                                <span id="uiPresetActionPrefixDesc" class="text-[11.5px] text-teal-900/85 leading-[1.35]">Short verb or greeting before your keyword</span>
+                                                <span id="uiPresetActionPrefixTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#171942] leading-[1.25]">Action Prefix</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#35377A] leading-snug break-words">[get|try|use|go|my|hey] + [any]</span>
+                                                <span id="uiPresetActionPrefixDesc" class="text-[11.5px] text-[#252A56] leading-[1.35]">Short verb or greeting before your keyword</span>
                                             </div>
-                                            <span id="uiPresetActionPrefixLive" class="font-mono text-[10.5px] font-semibold text-teal-900 bg-white/80 border border-teal-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. trycoffeeshop.com, getcoffee.com</span>
+                                            <span id="uiPresetActionPrefixLive" class="font-mono text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. trycoffeeshop.com, getcoffee.com</span>
                                         </button>
 
-                                        <!-- 2: Niche Suffix -->
-                                        <button type="button" id="presetCardNicheSuffix" data-preset-id="niche-suffix" onclick="applyPatternPreset('niche-suffix')" title="Append a business or community suffix after your keyword (e.g. coffeelab.com, coffeeshopco.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-orange-50 hover:bg-orange-100/90 border-2 border-orange-200 hover:border-orange-400 text-orange-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 2: Niche Suffix (Gallery #EEEEEE) -->
+                                        <button type="button" id="presetCardNicheSuffix" data-preset-id="niche-suffix" onclick="applyPatternPreset('niche-suffix')" title="Append a business or community suffix after your keyword (e.g. coffeelab.com, coffeeshopco.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
-                                                <span id="uiPresetNicheSuffixTitle" class="text-[15px] sm:text-[15.5px] font-bold text-orange-950 leading-[1.25]">Niche Suffix</span>
-                                                <span class="font-mono text-[11px] lowercase text-orange-800/90 leading-snug break-words">[any] + [hq|lab|spot|co|club|studio|craft|box]</span>
-                                                <span id="uiPresetNicheSuffixDesc" class="text-[11.5px] text-orange-900/85 leading-[1.35]">Business or studio suffix after your keyword</span>
+                                                <span id="uiPresetNicheSuffixTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#1E1D47] leading-[1.25]">Niche Suffix</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#4A488C] leading-snug break-words">[any] + [hq|lab|spot|co|club|studio|craft|box]</span>
+                                                <span id="uiPresetNicheSuffixDesc" class="text-[11.5px] text-[#353755] leading-[1.35]">Business or studio suffix after your keyword</span>
                                             </div>
-                                            <span id="uiPresetNicheSuffixLive" class="font-mono text-[10.5px] font-semibold text-orange-900 bg-white/80 border border-orange-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeelab.com, coffeeshopco.com</span>
+                                            <span id="uiPresetNicheSuffixLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeelab.com, coffeeshopco.com</span>
                                         </button>
 
-                                        <!-- 3: Double-Letter Twist -->
-                                        <button type="button" id="presetCardDoubleTwist" data-preset-id="double-twist" onclick="applyPatternPreset('double-twist')" title="Double a vowel or soft consonant for a memorable brandable twist (e.g. coffeer.com, shoppy.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-fuchsia-50 hover:bg-fuchsia-100/90 border-2 border-fuchsia-200 hover:border-fuchsia-400 text-fuchsia-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 3: Double-Letter Twist (Cherub #F6CDEB) -->
+                                        <button type="button" id="presetCardDoubleTwist" data-preset-id="double-twist" onclick="applyPatternPreset('double-twist')" title="Double a vowel or soft consonant for a memorable brandable twist (e.g. coffeer.com, shoppy.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
-                                                <span id="uiPresetDoubleTwistTitle" class="text-[15px] sm:text-[15.5px] font-bold text-fuchsia-950 leading-[1.25]">Double-Letter Twist</span>
-                                                <span class="font-mono text-[11px] lowercase text-fuchsia-800/90 leading-snug break-words">[double-vowel / double-cons]</span>
-                                                <span id="uiPresetDoubleTwistDesc" class="text-[11.5px] text-fuchsia-900/85 leading-[1.35]">Double a vowel or consonant for brandable flair</span>
+                                                <span id="uiPresetDoubleTwistTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#2F1639] leading-[1.25]">Double-Letter Twist</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#5A2D66] leading-snug break-words">[double-vowel / double-cons]</span>
+                                                <span id="uiPresetDoubleTwistDesc" class="text-[11.5px] text-[#42204D] leading-[1.35]">Double a vowel or consonant for brandable flair</span>
                                             </div>
-                                            <span id="uiPresetDoubleTwistLive" class="font-mono text-[10.5px] font-semibold text-fuchsia-900 bg-white/80 border border-fuchsia-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeer.com, shoppy.com</span>
+                                            <span id="uiPresetDoubleTwistLive" class="font-mono text-[10.5px] font-semibold text-[#2F1639] bg-[#FFFFFF]/90 border border-[#DFABD0] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeer.com, shoppy.com</span>
                                         </button>
 
-                                        <!-- 4: Portmanteau / Blend -->
-                                        <button type="button" id="presetCardPortmanteau" data-preset-id="portmanteau-blend" onclick="applyPatternPreset('portmanteau-blend')" title="Blend the start of Primary Keyword with the end of Secondary Keyword and vice versa (e.g. cofshop.com, shoffee.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-lime-50 hover:bg-lime-100/90 border-2 border-lime-200 hover:border-lime-400 text-lime-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 4: Portmanteau / Blend (Cornflower #97BDE2) -->
+                                        <button type="button" id="presetCardPortmanteau" data-preset-id="portmanteau-blend" onclick="applyPatternPreset('portmanteau-blend')" title="Blend the start of Primary Keyword with the end of Secondary Keyword and vice versa (e.g. cofshop.com, shoffee.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
-                                                <span id="uiPresetPortmanteauTitle" class="text-[15px] sm:text-[15.5px] font-bold text-lime-950 leading-[1.25]">Portmanteau / Blend</span>
-                                                <span class="font-mono text-[11px] lowercase text-lime-800/90 leading-snug break-words">[prefix-kw1] + [suffix-kw2]</span>
-                                                <span id="uiPresetPortmanteauDesc" class="text-[11.5px] text-lime-900/85 leading-[1.35]">Smooth 3–4 letter merge of two keywords</span>
+                                                <span id="uiPresetPortmanteauTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#14193B] leading-[1.25]">Portmanteau / Blend</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#23295E] leading-snug break-words">[prefix-kw1] + [suffix-kw2]</span>
+                                                <span id="uiPresetPortmanteauDesc" class="text-[11.5px] text-[#1C234F] leading-[1.35]">Smooth 3–4 letter merge of two keywords</span>
                                             </div>
-                                            <span id="uiPresetPortmanteauLive" class="font-mono text-[10.5px] font-semibold text-lime-900 bg-white/80 border border-lime-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. cofshop.com, shoffee.com</span>
+                                            <span id="uiPresetPortmanteauLive" class="font-mono text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. cofshop.com, shoffee.com</span>
                                         </button>
 
-                                        <!-- 5: Modifier Pair -->
-                                        <button type="button" id="presetCardModifierPair" data-preset-id="modifier-pair" onclick="applyPatternPreset('modifier-pair')" title="Pair crisp lifestyle adjectives before your keyword (e.g. dailycoffee.com, urbanshop.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-blue-50 hover:bg-blue-100/90 border-2 border-blue-200 hover:border-blue-400 text-blue-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 5: Modifier Pair (Cornflower #97BDE2) -->
+                                        <button type="button" id="presetCardModifierPair" data-preset-id="modifier-pair" onclick="applyPatternPreset('modifier-pair')" title="Pair crisp lifestyle adjectives before your keyword (e.g. dailycoffee.com, urbanshop.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
-                                                <span id="uiPresetModifierPairTitle" class="text-[15px] sm:text-[15.5px] font-bold text-blue-950 leading-[1.25]">Modifier Pair</span>
-                                                <span class="font-mono text-[11px] lowercase text-blue-800/90 leading-snug break-words">[fresh|daily|pure|true|raw|urban] + [any]</span>
-                                                <span id="uiPresetModifierPairDesc" class="text-[11.5px] text-blue-900/85 leading-[1.35]">Crisp adjective paired before your keyword</span>
+                                                <span id="uiPresetModifierPairTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#14193B] leading-[1.25]">Modifier Pair</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#23295E] leading-snug break-words">[fresh|daily|pure|true|raw|urban] + [any]</span>
+                                                <span id="uiPresetModifierPairDesc" class="text-[11.5px] text-[#1C234F] leading-[1.35]">Crisp adjective paired before your keyword</span>
                                             </div>
-                                            <span id="uiPresetModifierPairLive" class="font-mono text-[10.5px] font-semibold text-blue-900 bg-white/80 border border-blue-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. dailycoffee.com, urbanshop.com</span>
+                                            <span id="uiPresetModifierPairLive" class="font-mono text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. dailycoffee.com, urbanshop.com</span>
                                         </button>
 
-                                        <!-- 6: Plural / Singular Flip -->
-                                        <button type="button" id="presetCardPluralSingular" data-preset-id="plural-singular" onclick="applyPatternPreset('plural-singular')" title="Generate singular and English plural flips (-s / -es / -ies) of your keywords" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-purple-50 hover:bg-purple-100/90 border-2 border-purple-200 hover:border-purple-400 text-purple-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 6: Plural / Singular Flip (Link Water #CEE3F6) -->
+                                        <button type="button" id="presetCardPluralSingular" data-preset-id="plural-singular" onclick="applyPatternPreset('plural-singular')" title="Generate singular and English plural flips (-s / -es / -ies) of your keywords" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
-                                                <span id="uiPresetPluralSingularTitle" class="text-[15px] sm:text-[15.5px] font-bold text-purple-950 leading-[1.25]">Plural / Singular Flip</span>
-                                                <span class="font-mono text-[11px] lowercase text-purple-800/90 leading-snug break-words">[singular &lt;-&gt; plural]</span>
-                                                <span id="uiPresetPluralSingularDesc" class="text-[11.5px] text-purple-900/85 leading-[1.35]">Auto flip between singular &amp; plural forms</span>
+                                                <span id="uiPresetPluralSingularTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#171942] leading-[1.25]">Plural / Singular Flip</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#35377A] leading-snug break-words">[singular &lt;-&gt; plural]</span>
+                                                <span id="uiPresetPluralSingularDesc" class="text-[11.5px] text-[#252A56] leading-[1.35]">Auto flip between singular &amp; plural forms</span>
                                             </div>
-                                            <span id="uiPresetPluralSingularLive" class="font-mono text-[10.5px] font-semibold text-purple-900 bg-white/80 border border-purple-200/90 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffees.com, shops.com</span>
+                                            <span id="uiPresetPluralSingularLive" class="font-mono text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffees.com, shops.com</span>
                                         </button>
 
-                                        <!-- 7: Vowel Drop (Modern Short) -->
-                                        <button type="button" id="presetCardVowelDrop" data-preset-id="vowel-drop" onclick="applyPatternPreset('vowel-drop')" title="Drop inner vowels while keeping an opening syllable vowel for modern short names (e.g. coffeeshp.com, cffeeshop.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200/80 border-2 border-slate-300 hover:border-slate-500 text-slate-900 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 7: Vowel Drop (Gallery #EEEEEE) -->
+                                        <button type="button" id="presetCardVowelDrop" data-preset-id="vowel-drop" onclick="applyPatternPreset('vowel-drop')" title="Drop inner vowels while keeping an opening syllable vowel for modern short names (e.g. coffeeshp.com, cffeeshop.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
-                                                <span id="uiPresetVowelDropTitle" class="text-[15px] sm:text-[15.5px] font-bold text-slate-900 leading-[1.25]">Vowel Drop (Modern Short)</span>
-                                                <span class="font-mono text-[11px] lowercase text-slate-700 leading-snug break-words">[drop-inner-vowels]</span>
-                                                <span id="uiPresetVowelDropDesc" class="text-[11.5px] text-slate-700 leading-[1.35]">Trim inner vowels for sleek modern names</span>
+                                                <span id="uiPresetVowelDropTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#1E1D47] leading-[1.25]">Vowel Drop (Modern Short)</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#4A488C] leading-snug break-words">[drop-inner-vowels]</span>
+                                                <span id="uiPresetVowelDropDesc" class="text-[11.5px] text-[#353755] leading-[1.35]">Trim inner vowels for sleek modern names</span>
                                             </div>
-                                            <span id="uiPresetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-slate-900 bg-white/90 border border-slate-300 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeeshp.com, cffeeshop.com</span>
+                                            <span id="uiPresetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeeshp.com, cffeeshop.com</span>
                                         </button>
 
-                                        <!-- 8: Genius Idea -->
-                                        <button type="button" id="presetCardGeniusIdea" data-preset-id="genius-idea" onclick="applyPatternPreset('genius-idea')" title="Smart root stemming + smooth brand morphemes built for short .com availability and Google PMD SEO (e.g. coffeely.com, shoply.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-amber-50 hover:bg-amber-100/90 border-2 border-amber-300 hover:border-amber-500 text-amber-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                        <!-- 8: Genius Idea (Blue Violet #5A57B2) -->
+                                        <button type="button" id="presetCardGeniusIdea" data-preset-id="genius-idea" onclick="applyPatternPreset('genius-idea')" title="Smart root stemming + smooth brand morphemes built for short .com availability and Google PMD SEO (e.g. coffeely.com, shoply.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-[#5A57B2] hover:bg-[#4E4BA3] border-2 border-[#434091] hover:border-[#2E2B75] text-[#FFFFFF] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                                             <div class="flex flex-col gap-1 min-w-0">
                                                 <span class="flex items-start justify-between gap-1.5 w-full">
-                                                    <span id="uiPresetGeniusIdeaTitle" class="text-[15px] sm:text-[15.5px] font-bold text-amber-950 leading-[1.25]">Genius Idea</span>
-                                                    <span id="uiPresetGeniusBadge" class="shrink-0 text-[9.5px] font-bold uppercase tracking-wide text-amber-800 bg-amber-200/70 border border-amber-300 rounded px-1.5 py-0.5 whitespace-nowrap">★ SEO</span>
+                                                    <span id="uiPresetGeniusIdeaTitle" class="text-[15px] sm:text-[15.5px] font-bold text-[#FFFFFF] leading-[1.25]">Genius Idea</span>
+                                                    <span id="uiPresetGeniusBadge" class="shrink-0 text-[9.5px] font-bold uppercase tracking-wide text-[#2E1436] bg-[#F6CDEB] border border-[#F6CDEB] rounded px-1.5 py-0.5 whitespace-nowrap">★ SEO</span>
                                                 </span>
-                                                <span class="font-mono text-[11px] lowercase text-amber-900/90 leading-snug break-words">[seo-stem] + [ly|ify|io|ia|eo]</span>
-                                                <span id="uiPresetGeniusIdeaDesc" class="text-[11.5px] text-amber-900/85 leading-[1.35]">Short coined .com brandables for Google PMD &amp; recall</span>
+                                                <span class="font-mono text-[11px] lowercase text-[#CEE3F6] leading-snug break-words">[seo-stem] + [ly|ify|io|ia|eo]</span>
+                                                <span id="uiPresetGeniusIdeaDesc" class="text-[11.5px] text-[#EEF4FC] leading-[1.35]">Short coined .com brandables for Google PMD &amp; recall</span>
                                             </div>
-                                            <span id="uiPresetGeniusIdeaLive" class="font-mono text-[10.5px] font-semibold text-amber-950 bg-white/90 border border-amber-300 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeely.com, shoply.com</span>
+                                            <span id="uiPresetGeniusIdeaLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF]/95 border border-[#CEE3F6] rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeely.com, shoply.com</span>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- BRAND & COINAGE STRATEGIES (8 Cards: 2 cols mobile, 2 cols tablet, 4x2 desktop) -->
+                                <div id="brandCoinageStrategiesSection" class="pt-4 mt-1 border-t border-[#97BDE2]/55 flex flex-col gap-3">
+                                    <div class="flex flex-col gap-0.5 min-w-0">
+                                        <div class="flex flex-wrap items-center gap-2 min-w-0">
+                                            <span id="uiBrandPresetsLabel" class="text-[12px] uppercase tracking-wider text-[#5A214B] font-bold leading-[1.4]">BRAND &amp; COINAGE STRATEGIES</span>
+                                            <span id="uiBrandPresetsBadge" class="inline-flex items-center px-2 py-0.5 rounded-md bg-[#F6CDEB] border border-[#DFABD0] text-[10.5px] font-bold uppercase tracking-wide text-[#3B1842] whitespace-nowrap">Brand Lab</span>
+                                        </div>
+                                        <p id="uiBrandPresetsHelper" class="text-[12.5px] text-[#3E4166] leading-[1.4]">Creative suffixes, classical roots, alliteration, geo &amp; tech brand formulas — click any card to generate</p>
+                                    </div>
+
+                                    <div id="brandCoinageCardsGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3">
+                                        <!-- 1: Compound / Coined Suffixes (Cornflower #97BDE2) -->
+                                        <button type="button" id="presetCardCompoundSuffix" data-preset-id="compound-suffix" onclick="applyPatternPreset('compound-suffix')" title="Attach functional SaaS and descriptive suffixes to your keywords (e.g. simly.com, beify.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetCompoundSuffixTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#14193B] leading-[1.2]">Compound / Coined Suffixes</span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#23295E] leading-snug break-words">[any] + [ly|ify|able|ful|ish|mate|wise|gen|flow|base]</span>
+                                                <span id="uiPresetCompoundSuffixDesc" class="text-[11px] sm:text-[11.5px] text-[#1C234F] leading-[1.3]">Global SaaS &amp; functional endings for instant clarity</span>
+                                            </div>
+                                            <span id="uiPresetCompoundSuffixLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. beify.com, simly.com</span>
+                                        </button>
+
+                                        <!-- 2: Abstract / Latin & Greek Roots (Cherub #F6CDEB) -->
+                                        <button type="button" id="presetCardLatinGreek" data-preset-id="latin-greek-roots" onclick="applyPatternPreset('latin-greek-roots')" title="Blend word stems with Latin or Greek suffixes for tech, research, and premium brands (e.g. beon.com, simora.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetLatinGreekTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#2F1639] leading-[1.2]">Abstract / Latin &amp; Greek Roots</span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#5A2D66] leading-snug break-words">[stem/any] + [a|ia|um|us|on|is|ora|ix]</span>
+                                                <span id="uiPresetLatinGreekDesc" class="text-[11px] sm:text-[11.5px] text-[#42204D] leading-[1.3]">Classical &amp; abstract endings for tech &amp; biotech</span>
+                                            </div>
+                                            <span id="uiPresetLatinGreekLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#2F1639] bg-[#FFFFFF]/90 border border-[#DFABD0] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. beon.com, simis.com</span>
+                                        </button>
+
+                                        <!-- 3: Syllable / Word Chop & Rearrange (Link Water #CEE3F6) -->
+                                        <button type="button" id="presetCardSyllableChop" data-preset-id="syllable-chop" onclick="applyPatternPreset('syllable-chop')" title="Chop, flip, and rearrange syllables or short letter swaps across keywords (e.g. simbe.com, countbe.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetSyllableChopTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#171942] leading-[1.2]">Syllable / Word Chop &amp; Rearrange</span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#35377A] leading-snug break-words">[syllable-flip | anagram / letter-swap]</span>
+                                                <span id="uiPresetSyllableChopDesc" class="text-[11px] sm:text-[11.5px] text-[#252A56] leading-[1.3]">Split &amp; flip syllables or crisp letter swaps</span>
+                                            </div>
+                                            <span id="uiPresetSyllableChopLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. simbe.com, misbe.com</span>
+                                        </button>
+
+                                        <!-- 4: Alliteration (Gallery #EEEEEE) -->
+                                        <button type="button" id="presetCardAlliteration" data-preset-id="alliteration-match" onclick="applyPatternPreset('alliteration-match')" title="Match prefixes and modifiers sharing your keyword's starting letter for rhythmic recall (e.g. bebold.com, simsync.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetAlliterationTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#1E1D47] leading-[1.2]">Alliteration</span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#4A488C] leading-snug break-words">[same-start-letter: prefix/modifier + kw]</span>
+                                                <span id="uiPresetAlliterationDesc" class="text-[11px] sm:text-[11.5px] text-[#353755] leading-[1.3]">Matching initial-letter pairs for phonetic recall</span>
+                                            </div>
+                                            <span id="uiPresetAlliterationLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. bebold.com, simsync.com</span>
+                                        </button>
+
+                                        <!-- 5: Geo / Regional / Global Vibe (Gallery #EEEEEE) -->
+                                        <button type="button" id="presetCardGeoVibe" data-preset-id="geo-vibe" onclick="applyPatternPreset('geo-vibe')" title="Pair keywords with global, regional, or local hub signals for service and marketplace brands (e.g. simhub.com, simid.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetGeoVibeTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#1E1D47] leading-[1.2]">Geo / Regional / Global Vibe</span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#4A488C] leading-snug break-words">[any] + [global|world|hub|zone|city|local|asia|id]</span>
+                                                <span id="uiPresetGeoVibeDesc" class="text-[11px] sm:text-[11.5px] text-[#353755] leading-[1.3]">Scale, regional &amp; hub signals for marketplaces</span>
+                                            </div>
+                                            <span id="uiPresetGeoVibeLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. simid.com, simhub.com</span>
+                                        </button>
+
+                                        <!-- 6: Action Verb Suffix (Link Water #CEE3F6) -->
+                                        <button type="button" id="presetCardActionVerb" data-preset-id="action-verb-suffix" onclick="applyPatternPreset('action-verb-suffix')" title="Place crisp action verbs at the end of your keyword to signal motion and utility (e.g. simgo.com, besync.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetActionVerbTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#171942] leading-[1.2]">Action Verb Suffix</span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#35377A] leading-snug break-words">[any] + [go|run|hit|pop|sync|link|craft|works]</span>
+                                                <span id="uiPresetActionVerbDesc" class="text-[11px] sm:text-[11.5px] text-[#252A56] leading-[1.3]">Short action verbs appended for active execution</span>
+                                            </div>
+                                            <span id="uiPresetActionVerbLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. bego.com, simgo.com</span>
+                                        </button>
+
+                                        <!-- 7: Number / Tech Token (Cornflower #97BDE2) -->
+                                        <button type="button" id="presetCardNumberTech" data-preset-id="number-tech-token" onclick="applyPatternPreset('number-tech-token')" title="Combine keywords with iconic tech numbers and startup tokens (e.g. sim24.com, bepro.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span id="uiPresetNumberTechTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#14193B] leading-[1.2]">Number / Tech Token</span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#23295E] leading-snug break-words">[any] + [24|360|101|pro|plus|go|x]</span>
+                                                <span id="uiPresetNumberTechDesc" class="text-[11px] sm:text-[11.5px] text-[#1C234F] leading-[1.3]">Startup-ready numeric &amp; tech modifiers</span>
+                                            </div>
+                                            <span id="uiPresetNumberTechLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. be24.com, sim24.com</span>
+                                        </button>
+
+                                        <!-- 8: Brand Metaphor (Blue Violet #5A57B2) -->
+                                        <button type="button" id="presetCardBrandMetaphor" data-preset-id="brand-metaphor" onclick="applyPatternPreset('brand-metaphor')" title="Pair keywords with evocative archetype nouns for high-recall, soft-letter-clean brandables (e.g. benova.com, simaura.com)" class="preset-pattern-btn min-h-[112px] sm:min-h-[120px] text-left px-2.5 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-[#5A57B2] hover:bg-[#4E4BA3] border-2 border-[#434091] hover:border-[#2E2B75] text-[#FFFFFF] shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 min-w-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span class="flex items-start justify-between gap-1.5 w-full">
+                                                    <span id="uiPresetBrandMetaphorTitle" class="text-[13.5px] sm:text-[15px] font-bold text-[#FFFFFF] leading-[1.2]">Brand Metaphor</span>
+                                                    <span id="uiPresetBrandMetaphorBadge" class="shrink-0 text-[9.5px] font-bold uppercase tracking-wide text-[#2E1436] bg-[#F6CDEB] border border-[#F6CDEB] rounded px-1.5 py-0.5 whitespace-nowrap">★ Idea</span>
+                                                </span>
+                                                <span class="font-mono text-[10px] sm:text-[11px] lowercase text-[#CEE3F6] leading-snug break-words">[any] + [nova|aura|mint|wave|nest|pulse|orbit|loom]</span>
+                                                <span id="uiPresetBrandMetaphorDesc" class="text-[11px] sm:text-[11.5px] text-[#EEF4FC] leading-[1.3]">Evocative brand archetypes built for instant recall</span>
+                                            </div>
+                                            <span id="uiPresetBrandMetaphorLive" class="font-mono text-[10px] sm:text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF]/95 border border-[#CEE3F6] rounded-md px-1.5 sm:px-2 py-1 leading-tight truncate w-full">e.g. benova.com, simnova.com</span>
                                         </button>
                                     </div>
                                 </div>
 
                                 <!-- Style Controls Row (Soft Letters Toggle) -->
                                 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-end gap-2.5 pt-0.5">
-                                    <label for="softConsonantsCheckbox" id="uiSoftConsTooltip" title="Exclude heavy letters (k, q, x, z) for smoother startup-style domain names" class="inline-flex items-center gap-2 min-h-[38px] px-3 py-1.5 rounded-lg bg-white hover:bg-slate-50 border border-slate-300 text-[12px] font-medium text-slate-800 cursor-pointer select-none shadow-sm transition-colors w-full sm:w-auto justify-start">
-                                        <input type="checkbox" id="softConsonantsCheckbox" checked onchange="syncSoftConsonantsCheckboxes(this.checked); setActiveGenerateSlot('pattern'); generateDomains()" class="h-3.5 w-3.5 rounded border-slate-400 bg-white text-[#2165b3] focus:ring-[#2165b3] cursor-pointer shrink-0">
+                                    <label for="softConsonantsCheckbox" id="uiSoftConsTooltip" title="Exclude heavy letters (k, q, x, z) for smoother startup-style domain names" class="inline-flex items-center gap-2 min-h-[38px] px-3 py-1.5 rounded-lg bg-[#FFFFFF] hover:bg-[#CEE3F6]/45 border border-[#97BDE2] text-[12px] font-medium text-[#1E1D47] cursor-pointer select-none shadow-sm transition-colors w-full sm:w-auto justify-start">
+                                        <input type="checkbox" id="softConsonantsCheckbox" checked onchange="syncSoftConsonantsCheckboxes(this.checked); setActiveGenerateSlot('pattern'); generateDomains()" class="h-3.5 w-3.5 rounded border-[#97BDE2] bg-[#FFFFFF] text-[#5A57B2] focus:ring-[#5A57B2] cursor-pointer shrink-0">
                                         <span id="uiSoftConsLabel">Use softer letters (no k, q, x, z)</span>
                                     </label>
                                 </div>
 
                                 <!-- Pronunciation Micro-Tips (Collapsed by Default) -->
-                                <details id="pronounceTipsDetails" class="group rounded-lg bg-white/90 border border-[#CFE0E0] text-[#0F172A]">
-                                    <summary class="flex items-center justify-between gap-2 px-3 py-2.5 min-h-[40px] cursor-pointer select-none list-none [&amp;::-webkit-details-marker]:hidden text-[12px] sm:text-[13px] font-semibold text-[#0F172A] hover:text-[#2165b3] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3] rounded-lg">
+                                <details id="pronounceTipsDetails" class="group rounded-lg bg-[#FFFFFF]/95 border border-[#97BDE2] text-[#1E1D47]">
+                                    <summary class="flex items-center justify-between gap-2 px-3 py-2.5 min-h-[40px] cursor-pointer select-none list-none [&amp;::-webkit-details-marker]:hidden text-[12px] sm:text-[13px] font-semibold text-[#1E1D47] hover:text-[#5A57B2] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2] rounded-lg">
                                         <span class="inline-flex items-center gap-2 min-w-0">
-                                            <svg aria-hidden="true" class="w-4 h-4 text-[#2165b3] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                                            <svg aria-hidden="true" class="w-4 h-4 text-[#5A57B2] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
                                             <span id="uiPronounceTipsTitle">Pronunciation Micro-Tips</span>
                                         </span>
-                                        <svg aria-hidden="true" class="w-4 h-4 text-slate-500 shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                        <svg aria-hidden="true" class="w-4 h-4 text-[#5A57B2] shrink-0 transition-transform duration-200 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
                                     </summary>
-                                    <div class="px-3 pb-3 pt-2 border-t border-slate-200 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[12px] leading-[1.5] text-slate-700">
-                                        <div class="rounded-md bg-[#F4F8FA] border border-slate-200 p-2.5">
-                                            <p id="uiTipRuleTitle" class="font-semibold text-slate-900 mb-0.5">Basic Rule</p>
-                                            <p id="uiTipRuleDesc" class="text-slate-600">Alternating [consonant] and [vowel] creates open syllables that are easy to read and remember.</p>
+                                    <div class="px-3 pb-3 pt-2 border-t border-[#97BDE2]/50 grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-[12px] leading-[1.5] text-[#252A56]">
+                                        <div class="rounded-md bg-[#CEE3F6]/45 border border-[#97BDE2]/75 p-2.5">
+                                            <p id="uiTipRuleTitle" class="font-semibold text-[#171942] mb-0.5">Basic Rule</p>
+                                            <p id="uiTipRuleDesc" class="text-[#252A56]">Alternating [consonant] and [vowel] creates open syllables that are easy to read and remember.</p>
                                         </div>
-                                        <div class="rounded-md bg-[#F4F8FA] border border-slate-200 p-2.5">
-                                            <p id="uiTipBridgeTitle" class="font-semibold text-slate-900 mb-0.5">Vowel Bridge</p>
-                                            <p id="uiTipBridgeDesc" class="text-slate-600">Insert [vowel] between two keywords or consonants so the tongue never stumbles when spoken.</p>
+                                        <div class="rounded-md bg-[#EEEEEE] border border-[#D2D4E0] p-2.5">
+                                            <p id="uiTipBridgeTitle" class="font-semibold text-[#1E1D47] mb-0.5">Vowel Bridge</p>
+                                            <p id="uiTipBridgeDesc" class="text-[#353755]">Insert [vowel] between two keywords or consonants so the tongue never stumbles when spoken.</p>
                                         </div>
-                                        <div class="rounded-md bg-[#F4F8FA] border border-slate-200 p-2.5">
-                                            <p id="uiTipClusterTitle" class="font-semibold text-slate-900 mb-0.5">Avoid Heavy Clusters</p>
-                                            <p id="uiTipClusterDesc" class="text-slate-600">Limit letters like q, x, or stacked consonants when targeting global brandable names.</p>
+                                        <div class="rounded-md bg-[#F6CDEB]/45 border border-[#DFABD0]/75 p-2.5">
+                                            <p id="uiTipClusterTitle" class="font-semibold text-[#2F1639] mb-0.5">Avoid Heavy Clusters</p>
+                                            <p id="uiTipClusterDesc" class="text-[#42204D]">Limit letters like q, x, or stacked consonants when targeting global brandable names.</p>
                                         </div>
                                     </div>
                                 </details>
                             </div>
 
                             <!-- Bottom-of-Options Generate Action (Mutually Exclusive with Top Button) -->
-                            <div id="genBtnPatternWrap" class="hidden pt-3 border-t border-[#D7E4E4]">
+                            <div id="genBtnPatternWrap" class="hidden pt-3 border-t border-[#97BDE2]/55">
                                 <div class="flex justify-center">
                                     <button type="button" onclick="generateDomains({ scrollToResults: true, resetStatusFilter: true, showSkeleton: true })" id="uiAdvGenBtn" class="inline-flex items-center justify-center w-auto min-h-[48px] px-6 py-2.5 bg-[#c83e0c] hover:bg-[#a93308] text-[#FFFFFF] text-[15px] font-bold rounded-lg shadow-md transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3] focus-visible:ring-offset-2 focus-visible:ring-offset-white">
                                         Generate Domain Names
@@ -1247,7 +1343,7 @@
             </div>
 
             <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-2.5 sm:gap-3 pt-1">
-                <a href="/guide.html" id="uiCtaBestPractices" class="min-h-[48px] sm:min-h-[42px] inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#2165b3] hover:bg-[#1a5293] text-white text-[13px] md:text-[14px] font-semibold shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3] focus-visible:ring-offset-2">
+                <a href="/guide/" id="uiCtaBestPractices" class="min-h-[48px] sm:min-h-[42px] inline-flex items-center justify-center px-4 py-2 rounded-lg bg-[#2165b3] hover:bg-[#1a5293] text-white text-[13px] md:text-[14px] font-semibold shadow-sm transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3] focus-visible:ring-offset-2">
                     Domain Naming Best Practices →
                 </a>
                 <a href="/faq.html" id="uiCtaViewFaq" class="min-h-[48px] sm:min-h-[42px] inline-flex items-center justify-center px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-[13px] md:text-[14px] font-semibold transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600">
@@ -1339,124 +1435,179 @@
         </div>
     </div>
 
-    <!-- Modal Bottom Sheet: All Pronounceable Styles (Bright Light Palette) -->
+    <!-- Modal Bottom Sheet: All Pronounceable Styles (Dopely 5-Color Light Palette) -->
     <div id="stylesBottomSheet" role="dialog" aria-modal="true" aria-labelledby="uiSheetStylesTitle" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/60 backdrop-blur-sm">
-        <div class="w-full max-w-lg max-h-[86vh] rounded-t-2xl sm:rounded-2xl bg-gradient-to-br from-[#F7FAFC] via-[#FFFFFF] to-[#ECF2F2] border-t sm:border border-[#C3D6D6] shadow-2xl flex flex-col overflow-hidden text-[#0F172A]">
-            <div class="pt-2.5 px-4 pb-3 border-b border-[#D7E4E4] flex flex-col gap-2">
-                <div aria-hidden="true" class="w-10 h-1 rounded-full bg-slate-300 mx-auto sm:hidden"></div>
+        <div class="w-full max-w-lg max-h-[86vh] rounded-t-2xl sm:rounded-2xl bg-gradient-to-br from-[#FFFFFF] via-[#F7FAFE] to-[#EEEEEE] border-t sm:border border-[#97BDE2] shadow-2xl flex flex-col overflow-hidden text-[#1E1D47]">
+            <div class="pt-2.5 px-4 pb-3 border-b border-[#97BDE2]/55 flex flex-col gap-2">
+                <div aria-hidden="true" class="w-10 h-1 rounded-full bg-[#97BDE2] mx-auto sm:hidden"></div>
                 <div class="flex items-center justify-between gap-3">
                     <div class="min-w-0">
-                        <h3 id="uiSheetStylesTitle" class="text-[16px] font-bold text-[#0F172A] leading-tight">Choose a Name Style</h3>
-                        <p id="uiSheetStylesSub" class="text-[12px] text-slate-600 leading-snug mt-0.5">Tap a style to apply it and view generated domains</p>
+                        <h3 id="uiSheetStylesTitle" class="text-[16px] font-bold text-[#1E1D47] leading-tight">Choose a Name Style</h3>
+                        <p id="uiSheetStylesSub" class="text-[12px] text-[#3E4166] leading-snug mt-0.5">Tap a style to apply it and view generated domains</p>
                     </div>
-                    <button type="button" onclick="closeStylesBottomSheet()" aria-label="Close styles sheet" class="min-h-[38px] min-w-[38px] inline-flex items-center justify-center rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors shrink-0">
+                    <button type="button" onclick="closeStylesBottomSheet()" aria-label="Close styles sheet" class="min-h-[38px] min-w-[38px] inline-flex items-center justify-center rounded-lg text-[#3E4166] hover:text-[#1E1D47] hover:bg-[#CEE3F6]/60 transition-colors shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5A57B2]">
                         <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
                     </button>
                 </div>
             </div>
 
             <div class="overflow-y-auto px-4 py-3.5 flex flex-col gap-2.5">
-                <label for="mobileSheetSoftConsCheckbox" class="inline-flex items-center gap-2.5 min-h-[42px] px-3 py-2 rounded-xl bg-white border border-slate-300 text-[12.5px] font-medium text-slate-800 cursor-pointer select-none shadow-sm">
-                    <input type="checkbox" id="mobileSheetSoftConsCheckbox" checked onchange="syncSoftConsonantsCheckboxes(this.checked); setActiveGenerateSlot('pattern'); generateDomains()" class="h-4 w-4 rounded border-slate-400 bg-white text-[#2165b3] focus:ring-[#2165b3] cursor-pointer shrink-0">
+                <label for="mobileSheetSoftConsCheckbox" class="inline-flex items-center gap-2.5 min-h-[42px] px-3 py-2 rounded-xl bg-[#FFFFFF] hover:bg-[#CEE3F6]/45 border border-[#97BDE2] text-[12.5px] font-medium text-[#1E1D47] cursor-pointer select-none shadow-sm transition-colors">
+                    <input type="checkbox" id="mobileSheetSoftConsCheckbox" checked onchange="syncSoftConsonantsCheckboxes(this.checked); setActiveGenerateSlot('pattern'); generateDomains()" class="h-4 w-4 rounded border-[#97BDE2] bg-[#FFFFFF] text-[#5A57B2] focus:ring-[#5A57B2] cursor-pointer shrink-0">
                     <span id="uiMobileSheetSoftConsLabel">Use softer letters (no k, q, x, z)</span>
                 </label>
 
-                <button type="button" data-preset-id="any-cv" onclick="applyPatternPreset('any-cv', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-emerald-50 hover:bg-emerald-100 border-2 border-emerald-200 text-emerald-950 transition-all flex flex-col justify-between gap-1">
+                <button type="button" data-preset-id="any-cv" onclick="applyPatternPreset('any-cv', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#5A57B2] hover:bg-[#4E4BA3] border-2 border-[#434091] hover:border-[#2E2B75] text-[#FFFFFF] transition-all flex flex-col justify-between gap-1">
                     <span class="flex items-center justify-between gap-2 w-full">
-                        <span id="uiSheetAnyCvTitle" class="text-[15.5px] font-bold text-emerald-950 leading-tight">Smooth Ending</span>
-                        <span id="uiSheetRecBadge" class="text-[10px] font-bold uppercase tracking-wide text-emerald-700 whitespace-nowrap">★ Top Pick</span>
+                        <span id="uiSheetAnyCvTitle" class="text-[15.5px] font-bold text-[#FFFFFF] leading-tight">Smooth Ending</span>
+                        <span id="uiSheetRecBadge" class="text-[9.5px] font-bold uppercase tracking-wide text-[#2E1436] bg-[#F6CDEB] border border-[#F6CDEB] rounded px-1.5 py-0.5 whitespace-nowrap">★ Top Pick</span>
                     </span>
-                    <span class="font-mono text-[11px] lowercase text-emerald-700/90">[any] + [consonant] + [vowel]</span>
+                    <span class="font-mono text-[11px] lowercase text-[#CEE3F6]">[any] + [consonant] + [vowel]</span>
                 </button>
 
-                <button type="button" data-preset-id="cv-cv" onclick="applyPatternPreset('cv-cv', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-cyan-50 hover:bg-cyan-100 border-2 border-cyan-200 text-cyan-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetCvCvTitle" class="text-[15.5px] font-bold text-cyan-950 leading-tight">Short &amp; Catchy</span>
-                    <span class="font-mono text-[11px] lowercase text-cyan-700/90">[&le;4 letters] + [cvc / vcv]</span>
+                <button type="button" data-preset-id="cv-cv" onclick="applyPatternPreset('cv-cv', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetCvCvTitle" class="text-[15.5px] font-bold text-[#14193B] leading-tight">Short &amp; Catchy</span>
+                    <span class="font-mono text-[11px] lowercase text-[#23295E]">[&le;4 letters] + [cvc / vcv]</span>
                 </button>
 
-                <button type="button" data-preset-id="any-vc" onclick="applyPatternPreset('any-vc', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-rose-50 hover:bg-rose-100 border-2 border-rose-200 text-rose-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetAnyVcTitle" class="text-[15.5px] font-bold text-rose-950 leading-tight">Modern Ending</span>
-                    <span class="font-mono text-[11px] lowercase text-rose-700/90">[any] + [vowel] + [consonant]</span>
+                <button type="button" data-preset-id="any-vc" onclick="applyPatternPreset('any-vc', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetAnyVcTitle" class="text-[15.5px] font-bold text-[#171942] leading-tight">Modern Ending</span>
+                    <span class="font-mono text-[11px] lowercase text-[#35377A]">[any] + [vowel] + [consonant]</span>
                 </button>
 
-                <button type="button" data-preset-id="cv-any" onclick="applyPatternPreset('cv-any', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-violet-50 hover:bg-violet-100 border-2 border-violet-200 text-violet-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetCvAnyTitle" class="text-[15.5px] font-bold text-violet-950 leading-tight">With Prefix</span>
-                    <span class="font-mono text-[11px] lowercase text-violet-700/90">[consonant] + [vowel] + [any]</span>
+                <button type="button" data-preset-id="cv-any" onclick="applyPatternPreset('cv-any', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetCvAnyTitle" class="text-[15.5px] font-bold text-[#2F1639] leading-tight">With Prefix</span>
+                    <span class="font-mono text-[11px] lowercase text-[#5A2D66]">[consonant] + [vowel] + [any]</span>
                 </button>
 
-                <button type="button" data-preset-id="cvc-v" onclick="applyPatternPreset('cvc-v', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100 border-2 border-amber-200 text-amber-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetCvcVTitle" class="text-[15.5px] font-bold text-amber-950 leading-tight">With Dash (-)</span>
-                    <span class="font-mono text-[11px] lowercase text-amber-800/90">[words-dash] | [syllable-dash]</span>
+                <button type="button" data-preset-id="cvc-v" onclick="applyPatternPreset('cvc-v', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetCvcVTitle" class="text-[15.5px] font-bold text-[#1E1D47] leading-tight">With Dash (-)</span>
+                    <span class="font-mono text-[11px] lowercase text-[#4A488C]">[words-dash] | [syllable-dash]</span>
                 </button>
 
-                <button type="button" data-preset-id="natural-3" onclick="applyPatternPreset('natural-3', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-sky-50 hover:bg-sky-100 border-2 border-sky-200 text-sky-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetNatural3Title" class="text-[15.5px] font-bold text-sky-950 leading-tight">2 Words + Vowel</span>
-                    <span class="font-mono text-[11px] lowercase text-sky-700/90">[any] + [vowel] + [secondary]</span>
+                <button type="button" data-preset-id="natural-3" onclick="applyPatternPreset('natural-3', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetNatural3Title" class="text-[15.5px] font-bold text-[#171942] leading-tight">2 Words + Vowel</span>
+                    <span class="font-mono text-[11px] lowercase text-[#35377A]">[any] + [vowel] + [secondary]</span>
                 </button>
 
-                <button type="button" data-preset-id="swap-vowel" onclick="applyPatternPreset('swap-vowel', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-pink-50 hover:bg-pink-100 border-2 border-pink-200 text-pink-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetSwapVowelTitle" class="text-[15.5px] font-bold text-pink-950 leading-tight">Change Last Vowel</span>
-                    <span class="font-mono text-[11px] lowercase text-pink-700/90">[swap-last-vowel]</span>
+                <button type="button" data-preset-id="swap-vowel" onclick="applyPatternPreset('swap-vowel', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetSwapVowelTitle" class="text-[15.5px] font-bold text-[#2F1639] leading-tight">Change Last Vowel</span>
+                    <span class="font-mono text-[11px] lowercase text-[#5A2D66]">[swap-last-vowel]</span>
                 </button>
 
-                <button type="button" data-preset-id="swap-cons" onclick="applyPatternPreset('swap-cons', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-indigo-50 hover:bg-indigo-100 border-2 border-indigo-200 text-indigo-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetSwapConsTitle" class="text-[15.5px] font-bold text-indigo-950 leading-tight">Change Last Consonant</span>
-                    <span class="font-mono text-[11px] lowercase text-indigo-700/90">[swap-last-cons]</span>
+                <button type="button" data-preset-id="swap-cons" onclick="applyPatternPreset('swap-cons', { closeSheet: true })" class="preset-pattern-btn min-h-[68px] w-full text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetSwapConsTitle" class="text-[15.5px] font-bold text-[#14193B] leading-tight">Change Last Consonant</span>
+                    <span class="font-mono text-[11px] lowercase text-[#23295E]">[swap-last-cons]</span>
                 </button>
 
-                <div class="pt-2 mt-1 border-t border-[#D7E4E4] flex items-center justify-between gap-2">
-                    <span id="uiSheetComPresetsLabel" class="text-[11.5px] font-bold uppercase tracking-wider text-[#0F5132]">.COM AVAILABILITY STRATEGIES</span>
+                <div class="pt-2 mt-1 border-t border-[#97BDE2]/55 flex items-center justify-between gap-2">
+                    <span id="uiSheetComPresetsLabel" class="text-[11.5px] font-bold uppercase tracking-wider text-[#1F3A68]">.COM AVAILABILITY STRATEGIES</span>
                 </div>
 
-                <button type="button" data-preset-id="action-prefix" onclick="applyPatternPreset('action-prefix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-teal-50 hover:bg-teal-100 border-2 border-teal-200 text-teal-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetActionPrefixTitle" class="text-[15px] font-bold text-teal-950 leading-tight">Action Prefix</span>
-                    <span class="font-mono text-[11px] lowercase text-teal-800/90">[get|try|use|go|my|hey] + [any]</span>
-                    <span id="uiSheetActionPrefixLive" class="font-mono text-[10.5px] font-semibold text-teal-900 truncate">e.g. trycoffeeshop.com, getcoffee.com</span>
+                <button type="button" data-preset-id="action-prefix" onclick="applyPatternPreset('action-prefix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetActionPrefixTitle" class="text-[15px] font-bold text-[#171942] leading-tight">Action Prefix</span>
+                    <span class="font-mono text-[11px] lowercase text-[#35377A]">[get|try|use|go|my|hey] + [any]</span>
+                    <span id="uiSheetActionPrefixLive" class="font-mono text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-2 py-0.5 truncate">e.g. trycoffeeshop.com, getcoffee.com</span>
                 </button>
 
-                <button type="button" data-preset-id="niche-suffix" onclick="applyPatternPreset('niche-suffix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-orange-50 hover:bg-orange-100 border-2 border-orange-200 text-orange-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetNicheSuffixTitle" class="text-[15px] font-bold text-orange-950 leading-tight">Niche Suffix</span>
-                    <span class="font-mono text-[11px] lowercase text-orange-800/90">[any] + [hq|lab|spot|co|club|studio|craft|box]</span>
-                    <span id="uiSheetNicheSuffixLive" class="font-mono text-[10.5px] font-semibold text-orange-900 truncate">e.g. coffeelab.com, coffeeshopco.com</span>
+                <button type="button" data-preset-id="niche-suffix" onclick="applyPatternPreset('niche-suffix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetNicheSuffixTitle" class="text-[15px] font-bold text-[#1E1D47] leading-tight">Niche Suffix</span>
+                    <span class="font-mono text-[11px] lowercase text-[#4A488C]">[any] + [hq|lab|spot|co|club|studio|craft|box]</span>
+                    <span id="uiSheetNicheSuffixLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-2 py-0.5 truncate">e.g. coffeelab.com, coffeeshopco.com</span>
                 </button>
 
-                <button type="button" data-preset-id="double-twist" onclick="applyPatternPreset('double-twist', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-fuchsia-50 hover:bg-fuchsia-100 border-2 border-fuchsia-200 text-fuchsia-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetDoubleTwistTitle" class="text-[15px] font-bold text-fuchsia-950 leading-tight">Double-Letter Twist</span>
-                    <span class="font-mono text-[11px] lowercase text-fuchsia-800/90">[double-vowel / double-cons]</span>
-                    <span id="uiSheetDoubleTwistLive" class="font-mono text-[10.5px] font-semibold text-fuchsia-900 truncate">e.g. coffeer.com, shoppy.com</span>
+                <button type="button" data-preset-id="double-twist" onclick="applyPatternPreset('double-twist', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetDoubleTwistTitle" class="text-[15px] font-bold text-[#2F1639] leading-tight">Double-Letter Twist</span>
+                    <span class="font-mono text-[11px] lowercase text-[#5A2D66]">[double-vowel / double-cons]</span>
+                    <span id="uiSheetDoubleTwistLive" class="font-mono text-[10.5px] font-semibold text-[#2F1639] bg-[#FFFFFF]/90 border border-[#DFABD0] rounded-md px-2 py-0.5 truncate">e.g. coffeer.com, shoppy.com</span>
                 </button>
 
-                <button type="button" data-preset-id="portmanteau-blend" onclick="applyPatternPreset('portmanteau-blend', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-lime-50 hover:bg-lime-100 border-2 border-lime-200 text-lime-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetPortmanteauTitle" class="text-[15px] font-bold text-lime-950 leading-tight">Portmanteau / Blend</span>
-                    <span class="font-mono text-[11px] lowercase text-lime-800/90">[prefix-kw1] + [suffix-kw2]</span>
-                    <span id="uiSheetPortmanteauLive" class="font-mono text-[10.5px] font-semibold text-lime-900 truncate">e.g. cofshop.com, shoffee.com</span>
+                <button type="button" data-preset-id="portmanteau-blend" onclick="applyPatternPreset('portmanteau-blend', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetPortmanteauTitle" class="text-[15px] font-bold text-[#14193B] leading-tight">Portmanteau / Blend</span>
+                    <span class="font-mono text-[11px] lowercase text-[#23295E]">[prefix-kw1] + [suffix-kw2]</span>
+                    <span id="uiSheetPortmanteauLive" class="font-mono text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-2 py-0.5 truncate">e.g. cofshop.com, shoffee.com</span>
                 </button>
 
-                <button type="button" data-preset-id="modifier-pair" onclick="applyPatternPreset('modifier-pair', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-blue-50 hover:bg-blue-100 border-2 border-blue-200 text-blue-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetModifierPairTitle" class="text-[15px] font-bold text-blue-950 leading-tight">Modifier Pair</span>
-                    <span class="font-mono text-[11px] lowercase text-blue-800/90">[fresh|daily|pure|true|raw|urban] + [any]</span>
-                    <span id="uiSheetModifierPairLive" class="font-mono text-[10.5px] font-semibold text-blue-900 truncate">e.g. dailycoffee.com, urbanshop.com</span>
+                <button type="button" data-preset-id="modifier-pair" onclick="applyPatternPreset('modifier-pair', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetModifierPairTitle" class="text-[15px] font-bold text-[#14193B] leading-tight">Modifier Pair</span>
+                    <span class="font-mono text-[11px] lowercase text-[#23295E]">[fresh|daily|pure|true|raw|urban] + [any]</span>
+                    <span id="uiSheetModifierPairLive" class="font-mono text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-2 py-0.5 truncate">e.g. dailycoffee.com, urbanshop.com</span>
                 </button>
 
-                <button type="button" data-preset-id="plural-singular" onclick="applyPatternPreset('plural-singular', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-purple-50 hover:bg-purple-100 border-2 border-purple-200 text-purple-950 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetPluralSingularTitle" class="text-[15px] font-bold text-purple-950 leading-tight">Plural / Singular Flip</span>
-                    <span class="font-mono text-[11px] lowercase text-purple-800/90">[singular &lt;-&gt; plural]</span>
-                    <span id="uiSheetPluralSingularLive" class="font-mono text-[10.5px] font-semibold text-purple-900 truncate">e.g. coffees.com, shops.com</span>
+                <button type="button" data-preset-id="plural-singular" onclick="applyPatternPreset('plural-singular', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetPluralSingularTitle" class="text-[15px] font-bold text-[#171942] leading-tight">Plural / Singular Flip</span>
+                    <span class="font-mono text-[11px] lowercase text-[#35377A]">[singular &lt;-&gt; plural]</span>
+                    <span id="uiSheetPluralSingularLive" class="font-mono text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-2 py-0.5 truncate">e.g. coffees.com, shops.com</span>
                 </button>
 
-                <button type="button" data-preset-id="vowel-drop" onclick="applyPatternPreset('vowel-drop', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 border-2 border-slate-300 text-slate-900 transition-all flex flex-col justify-between gap-1">
-                    <span id="uiSheetVowelDropTitle" class="text-[15px] font-bold text-slate-900 leading-tight">Vowel Drop (Modern Short)</span>
-                    <span class="font-mono text-[11px] lowercase text-slate-700">[drop-inner-vowels]</span>
-                    <span id="uiSheetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-slate-900 truncate">e.g. coffeeshp.com, cffeeshop.com</span>
+                <button type="button" data-preset-id="vowel-drop" onclick="applyPatternPreset('vowel-drop', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetVowelDropTitle" class="text-[15px] font-bold text-[#1E1D47] leading-tight">Vowel Drop (Modern Short)</span>
+                    <span class="font-mono text-[11px] lowercase text-[#4A488C]">[drop-inner-vowels]</span>
+                    <span id="uiSheetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-2 py-0.5 truncate">e.g. coffeeshp.com, cffeeshop.com</span>
                 </button>
 
-                <button type="button" data-preset-id="genius-idea" onclick="applyPatternPreset('genius-idea', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100 border-2 border-amber-300 text-amber-950 transition-all flex flex-col justify-between gap-1">
+                <button type="button" data-preset-id="genius-idea" onclick="applyPatternPreset('genius-idea', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#5A57B2] hover:bg-[#4E4BA3] border-2 border-[#434091] hover:border-[#2E2B75] text-[#FFFFFF] transition-all flex flex-col justify-between gap-1">
                     <span class="flex items-center justify-between gap-2 w-full">
-                        <span id="uiSheetGeniusIdeaTitle" class="text-[15px] font-bold text-amber-950 leading-tight">Genius Idea</span>
-                        <span id="uiSheetGeniusBadge" class="text-[10px] font-bold uppercase tracking-wide text-amber-800 whitespace-nowrap">★ SEO</span>
+                        <span id="uiSheetGeniusIdeaTitle" class="text-[15px] font-bold text-[#FFFFFF] leading-tight">Genius Idea</span>
+                        <span id="uiSheetGeniusBadge" class="text-[9.5px] font-bold uppercase tracking-wide text-[#2E1436] bg-[#F6CDEB] border border-[#F6CDEB] rounded px-1.5 py-0.5 whitespace-nowrap">★ SEO</span>
                     </span>
-                    <span class="font-mono text-[11px] lowercase text-amber-900/90">[seo-stem] + [ly|ify|io|ia|eo]</span>
-                    <span id="uiSheetGeniusIdeaLive" class="font-mono text-[10.5px] font-semibold text-amber-950 truncate">e.g. coffeely.com, shoply.com</span>
+                    <span class="font-mono text-[11px] lowercase text-[#CEE3F6]">[seo-stem] + [ly|ify|io|ia|eo]</span>
+                    <span id="uiSheetGeniusIdeaLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF]/95 border border-[#CEE3F6] rounded-md px-2 py-0.5 truncate">e.g. coffeely.com, shoply.com</span>
+                </button>
+
+                <div class="pt-2 mt-1 border-t border-[#97BDE2]/55 flex items-center justify-between gap-2">
+                    <span id="uiSheetBrandPresetsLabel" class="text-[11.5px] font-bold uppercase tracking-wider text-[#5A214B]">BRAND &amp; COINAGE STRATEGIES</span>
+                </div>
+
+                <button type="button" data-preset-id="compound-suffix" onclick="applyPatternPreset('compound-suffix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetCompoundSuffixTitle" class="text-[15px] font-bold text-[#14193B] leading-tight">Compound / Coined Suffixes</span>
+                    <span class="font-mono text-[11px] lowercase text-[#23295E]">[any] + [ly|ify|able|ful|ish|mate|wise|gen|flow|base]</span>
+                    <span id="uiSheetCompoundSuffixLive" class="font-mono text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-2 py-0.5 truncate">e.g. beify.com, simly.com</span>
+                </button>
+
+                <button type="button" data-preset-id="latin-greek-roots" onclick="applyPatternPreset('latin-greek-roots', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#F6CDEB] hover:bg-[#F0BEE2] border-2 border-[#DFABD0] hover:border-[#5A57B2] text-[#2F1639] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetLatinGreekTitle" class="text-[15px] font-bold text-[#2F1639] leading-tight">Abstract / Latin &amp; Greek Roots</span>
+                    <span class="font-mono text-[11px] lowercase text-[#5A2D66]">[stem/any] + [a|ia|um|us|on|is|ora|ix]</span>
+                    <span id="uiSheetLatinGreekLive" class="font-mono text-[10.5px] font-semibold text-[#2F1639] bg-[#FFFFFF]/90 border border-[#DFABD0] rounded-md px-2 py-0.5 truncate">e.g. beon.com, simis.com</span>
+                </button>
+
+                <button type="button" data-preset-id="syllable-chop" onclick="applyPatternPreset('syllable-chop', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetSyllableChopTitle" class="text-[15px] font-bold text-[#171942] leading-tight">Syllable / Word Chop &amp; Rearrange</span>
+                    <span class="font-mono text-[11px] lowercase text-[#35377A]">[syllable-flip | anagram / letter-swap]</span>
+                    <span id="uiSheetSyllableChopLive" class="font-mono text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-2 py-0.5 truncate">e.g. simbe.com, misbe.com</span>
+                </button>
+
+                <button type="button" data-preset-id="alliteration-match" onclick="applyPatternPreset('alliteration-match', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetAlliterationTitle" class="text-[15px] font-bold text-[#1E1D47] leading-tight">Alliteration</span>
+                    <span class="font-mono text-[11px] lowercase text-[#4A488C]">[same-start-letter: prefix/modifier + kw]</span>
+                    <span id="uiSheetAlliterationLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-2 py-0.5 truncate">e.g. bebold.com, simsync.com</span>
+                </button>
+
+                <button type="button" data-preset-id="geo-vibe" onclick="applyPatternPreset('geo-vibe', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#EEEEEE] hover:bg-[#E2E4EC] border-2 border-[#D2D4E0] hover:border-[#5A57B2] text-[#1E1D47] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetGeoVibeTitle" class="text-[15px] font-bold text-[#1E1D47] leading-tight">Geo / Regional / Global Vibe</span>
+                    <span class="font-mono text-[11px] lowercase text-[#4A488C]">[any] + [global|world|hub|zone|city|local|asia|id]</span>
+                    <span id="uiSheetGeoVibeLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF] border border-[#CBD0DF] rounded-md px-2 py-0.5 truncate">e.g. simid.com, simhub.com</span>
+                </button>
+
+                <button type="button" data-preset-id="action-verb-suffix" onclick="applyPatternPreset('action-verb-suffix', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#CEE3F6] hover:bg-[#BDD8F2] border-2 border-[#97BDE2] hover:border-[#5A57B2] text-[#171942] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetActionVerbTitle" class="text-[15px] font-bold text-[#171942] leading-tight">Action Verb Suffix</span>
+                    <span class="font-mono text-[11px] lowercase text-[#35377A]">[any] + [go|run|hit|pop|sync|link|craft|works]</span>
+                    <span id="uiSheetActionVerbLive" class="font-mono text-[10.5px] font-semibold text-[#171942] bg-[#FFFFFF]/90 border border-[#97BDE2] rounded-md px-2 py-0.5 truncate">e.g. bego.com, simgo.com</span>
+                </button>
+
+                <button type="button" data-preset-id="number-tech-token" onclick="applyPatternPreset('number-tech-token', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#97BDE2] hover:bg-[#85B0DC] border-2 border-[#75A3D1] hover:border-[#5A57B2] text-[#14193B] transition-all flex flex-col justify-between gap-1">
+                    <span id="uiSheetNumberTechTitle" class="text-[15px] font-bold text-[#14193B] leading-tight">Number / Tech Token</span>
+                    <span class="font-mono text-[11px] lowercase text-[#23295E]">[any] + [24|360|101|pro|plus|go|x]</span>
+                    <span id="uiSheetNumberTechLive" class="font-mono text-[10.5px] font-semibold text-[#14193B] bg-[#FFFFFF]/90 border border-[#6E9BC9] rounded-md px-2 py-0.5 truncate">e.g. be24.com, sim24.com</span>
+                </button>
+
+                <button type="button" data-preset-id="brand-metaphor" onclick="applyPatternPreset('brand-metaphor', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-[#5A57B2] hover:bg-[#4E4BA3] border-2 border-[#434091] hover:border-[#2E2B75] text-[#FFFFFF] transition-all flex flex-col justify-between gap-1">
+                    <span class="flex items-center justify-between gap-2 w-full">
+                        <span id="uiSheetBrandMetaphorTitle" class="text-[15px] font-bold text-[#FFFFFF] leading-tight">Brand Metaphor</span>
+                        <span id="uiSheetBrandMetaphorBadge" class="text-[9.5px] font-bold uppercase tracking-wide text-[#2E1436] bg-[#F6CDEB] border border-[#F6CDEB] rounded px-1.5 py-0.5 whitespace-nowrap">★ Idea</span>
+                    </span>
+                    <span class="font-mono text-[11px] lowercase text-[#CEE3F6]">[any] + [nova|aura|mint|wave|nest|pulse|orbit|loom]</span>
+                    <span id="uiSheetBrandMetaphorLive" class="font-mono text-[10.5px] font-semibold text-[#1E1D47] bg-[#FFFFFF]/95 border border-[#CEE3F6] rounded-md px-2 py-0.5 truncate">e.g. benova.com, simnova.com</span>
                 </button>
             </div>
         </div>
@@ -3617,7 +3768,7 @@
                 softConsTitle: 'Exclude heavy letters (k, q, x, z) for smoother startup-style domain names',
                 moreStylesLabel: 'More styles',
                 lessStylesLabel: 'Fewer styles',
-                viewAllStylesLabel: 'View all styles (16)',
+                viewAllStylesLabel: 'View all styles (24)',
                 sheetStylesTitle: 'Choose a Name Style',
                 sheetStylesSub: 'Tap a style to apply it and view generated domains',
                 presetAnyCvTitle: 'Smooth Ending',
@@ -3649,6 +3800,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'Short coined .com brandables for Google PMD & recall',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'Creative suffixes, classical roots, alliteration, geo & tech brand formulas — click any card to generate',
+                presetCompoundSuffixTitle: 'Compound / Coined Suffixes',
+                presetCompoundSuffixDesc: 'Global SaaS & functional endings for instant clarity',
+                presetLatinGreekTitle: 'Abstract / Latin & Greek Roots',
+                presetLatinGreekDesc: 'Classical & abstract endings for tech & biotech',
+                presetSyllableChopTitle: 'Syllable / Word Chop & Rearrange',
+                presetSyllableChopDesc: 'Split & flip syllables or crisp letter swaps',
+                presetAlliterationTitle: 'Alliteration',
+                presetAlliterationDesc: 'Matching initial-letter pairs for phonetic recall',
+                presetGeoVibeTitle: 'Geo / Regional / Global Vibe',
+                presetGeoVibeDesc: 'Scale, regional & hub signals for marketplaces',
+                presetActionVerbTitle: 'Action Verb Suffix',
+                presetActionVerbDesc: 'Short action verbs appended for active execution',
+                presetNumberTechTitle: 'Number / Tech Token',
+                presetNumberTechDesc: 'Startup-ready numeric & tech modifiers',
+                presetBrandMetaphorTitle: 'Brand Metaphor',
+                presetBrandMetaphorDesc: 'Evocative brand archetypes built for instant recall',
+                presetBrandMetaphorBadge: '★ Idea',
                 pronounceTipsTitle: 'Pronunciation Micro-Tips',
                 tipRuleTitle: 'Basic Rule',
                 tipRuleDesc: 'Alternating [consonant] and [vowel] creates open syllables that are easy to read and remember.',
@@ -3674,7 +3845,7 @@
                 softConsTitle: 'Kecualikan huruf berat (q, x, z) agar hasil tetap natural dan mendukung akhiran huruf k',
                 moreStylesLabel: 'Gaya lainnya',
                 lessStylesLabel: 'Tampilkan lebih sedikit',
-                viewAllStylesLabel: 'Lihat semua gaya (16)',
+                viewAllStylesLabel: 'Lihat semua gaya (24)',
                 sheetStylesTitle: 'Pilih Gaya Nama',
                 sheetStylesSub: 'Ketuk gaya untuk langsung melihat hasil domain di bawah',
                 presetAnyCvTitle: 'Akhiran Halus',
@@ -3706,6 +3877,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'Morpheme brandable singkat berdaya SEO PMD tinggi di Google',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'Akhiran fungsional, akar klasik Latin/Yunani, aliterasi, geo & token teknologi — klik kartu untuk generate',
+                presetCompoundSuffixTitle: 'Compound / Coined Suffixes',
+                presetCompoundSuffixDesc: 'Akhiran SaaS & deskriptif populer agar fungsi langsung jelas',
+                presetLatinGreekTitle: 'Abstract / Latin & Greek Roots',
+                presetLatinGreekDesc: 'Akhiran klasik bernuansa teknologi, riset & premium',
+                presetSyllableChopTitle: 'Syllable / Word Chop & Rearrange',
+                presetSyllableChopDesc: 'Potong & balik suku kata atau tukar huruf singkat',
+                presetAlliterationTitle: 'Alliteration',
+                presetAlliterationDesc: 'Pasangan huruf awal seragam agar ritmis & mudah diingat',
+                presetGeoVibeTitle: 'Geo / Regional / Global Vibe',
+                presetGeoVibeDesc: 'Nuansa skala, wilayah & hub untuk jasa atau marketplace',
+                presetActionVerbTitle: 'Action Verb Suffix',
+                presetActionVerbDesc: 'Kata kerja aksi pendek di akhir kata kunci',
+                presetNumberTechTitle: 'Number / Tech Token',
+                presetNumberTechDesc: 'Kombinasi angka & token populer startup dan teknologi',
+                presetBrandMetaphorTitle: 'Brand Metaphor',
+                presetBrandMetaphorDesc: 'Padanan metafora merek ikonik yang lembut & mudah diingat',
+                presetBrandMetaphorBadge: '★ Ide',
                 pronounceTipsTitle: 'Panduan Singkat Pelafalan',
                 tipRuleTitle: 'Aturan Dasar',
                 tipRuleDesc: 'Selang-seling [consonant] dan [vowel] menciptakan suku kata terbuka yang mudah dibaca dan diingat.',
@@ -3731,7 +3922,7 @@
                 softConsTitle: 'Excluye letras pesadas (k, q, x, z) para lograr nombres más fluidos',
                 moreStylesLabel: 'Más estilos',
                 lessStylesLabel: 'Menos estilos',
-                viewAllStylesLabel: 'Ver todos los estilos (16)',
+                viewAllStylesLabel: 'Ver todos los estilos (24)',
                 sheetStylesTitle: 'Elige un Estilo de Nombre',
                 sheetStylesSub: 'Toca un estilo para aplicarlo y ver los dominios',
                 presetAnyCvTitle: 'Cierre Suave',
@@ -3763,6 +3954,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'Morfemas de marca cortos ideales para SEO PMD en Google',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'Sufijos SaaS, raíces clásicas, aliteración, geo y tokens tech — haz clic para generar',
+                presetCompoundSuffixTitle: 'Sufijos Compuestos / SaaS',
+                presetCompoundSuffixDesc: 'Terminaciones funcionales globales de uso claro',
+                presetLatinGreekTitle: 'Raíces Latinas y Griegas',
+                presetLatinGreekDesc: 'Sufijos clásicos y abstractos para tecnología y salud',
+                presetSyllableChopTitle: 'Corte y Reorden de Sílabas',
+                presetSyllableChopDesc: 'Divide, invierte sílabas o intercambia letras',
+                presetAlliterationTitle: 'Aliteración',
+                presetAlliterationDesc: 'Pares con la misma letra inicial para máxima recordación',
+                presetGeoVibeTitle: 'Enfoque Geo / Regional / Global',
+                presetGeoVibeDesc: 'Señales de escala, región o hub para mercados',
+                presetActionVerbTitle: 'Sufijo de Verbo de Acción',
+                presetActionVerbDesc: 'Verbos cortos al final que transmiten acción',
+                presetNumberTechTitle: 'Número / Token Tech',
+                presetNumberTechDesc: 'Números icónicos y modificadores estilo startup',
+                presetBrandMetaphorTitle: 'Metáfora de Marca',
+                presetBrandMetaphorDesc: 'Arquetipos evocadores suaves de alta recordación',
+                presetBrandMetaphorBadge: '★ Idea',
                 pronounceTipsTitle: 'Micro-Guía de Pronunciación',
                 tipRuleTitle: 'Regla Básica',
                 tipRuleDesc: 'Alternar [consonant] y [vowel] crea sílabas abiertas fáciles de leer y recordar.',
@@ -3788,7 +3999,7 @@
                 softConsTitle: 'Exclui letras pesadas (k, q, x, z) para nomes mais naturais',
                 moreStylesLabel: 'Mais estilos',
                 lessStylesLabel: 'Menos estilos',
-                viewAllStylesLabel: 'Ver todos os estilos (16)',
+                viewAllStylesLabel: 'Ver todos os estilos (24)',
                 sheetStylesTitle: 'Escolha um Estilo de Nome',
                 sheetStylesSub: 'Toque em um estilo para ver os domínios gerados',
                 presetAnyCvTitle: 'Final Suave',
@@ -3820,6 +4031,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'Morfemas curtos de marca criados para SEO PMD no Google',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'Sufixos SaaS, raízes clássicas, aliteração, geo e tokens tech — clique para gerar',
+                presetCompoundSuffixTitle: 'Sufixos Compostos / SaaS',
+                presetCompoundSuffixDesc: 'Terminações funcionais globais para clareza imediata',
+                presetLatinGreekTitle: 'Raízes Latinas e Gregas',
+                presetLatinGreekDesc: 'Finais clássicos e abstratos para tecnologia e saúde',
+                presetSyllableChopTitle: 'Corte e Reorganização Silábica',
+                presetSyllableChopDesc: 'Divide, inverte sílabas ou cria trocas curtas de letras',
+                presetAlliterationTitle: 'Aliteração',
+                presetAlliterationDesc: 'Pares com a mesma letra inicial para forte memorização',
+                presetGeoVibeTitle: 'Estilo Geo / Regional / Global',
+                presetGeoVibeDesc: 'Termos de escala, região e hub para marketplaces',
+                presetActionVerbTitle: 'Sufixo de Verbo de Ação',
+                presetActionVerbDesc: 'Verbos curtos no final indicando ação direta',
+                presetNumberTechTitle: 'Número / Token Tech',
+                presetNumberTechDesc: 'Combinações numéricas e tokens modernos de startup',
+                presetBrandMetaphorTitle: 'Metáfora de Marca',
+                presetBrandMetaphorDesc: 'Arquétipos evocativos e suaves de fácil memorização',
+                presetBrandMetaphorBadge: '★ Ideia',
                 pronounceTipsTitle: 'Micro-Dicas de Pronúncia',
                 tipRuleTitle: 'Regra Básica',
                 tipRuleDesc: 'Alternar [consonant] e [vowel] cria sílabas abertas fáceis de ler e memorizar.',
@@ -3845,7 +4076,7 @@
                 softConsTitle: 'Exclut les lettres lourdes (k, q, x, z) pour des noms plus fluides',
                 moreStylesLabel: 'Plus de styles',
                 lessStylesLabel: 'Moins de styles',
-                viewAllStylesLabel: 'Voir tous les styles (16)',
+                viewAllStylesLabel: 'Voir tous les styles (24)',
                 sheetStylesTitle: 'Choisir un Style de Nom',
                 sheetStylesSub: 'Touchez un style pour afficher les domaines générés',
                 presetAnyCvTitle: 'Finale Douce',
@@ -3877,6 +4108,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'Morphèmes courts de marque conçus pour le SEO Google PMD',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'Suffixes SaaS, racines classiques, allitération, géo et tokens tech — cliquez pour générer',
+                presetCompoundSuffixTitle: 'Suffixes Composés / SaaS',
+                presetCompoundSuffixDesc: 'Terminaisons fonctionnelles claires pour produits SaaS',
+                presetLatinGreekTitle: 'Racines Latines & Grecques',
+                presetLatinGreekDesc: 'Terminaisons classiques et abstraites tech ou santé',
+                presetSyllableChopTitle: 'Découpe & Inversion Syllabique',
+                presetSyllableChopDesc: 'Scinde, inverse les syllabes ou permute les lettres',
+                presetAlliterationTitle: 'Allitération',
+                presetAlliterationDesc: 'Paires partageant la même initiale pour mémoriser vite',
+                presetGeoVibeTitle: 'Esprit Géo / Régional / Global',
+                presetGeoVibeDesc: 'Indicateurs d’échelle, région ou hub pour places de marché',
+                presetActionVerbTitle: 'Suffixe Verbe d’Action',
+                presetActionVerbDesc: 'Verbes d’action courts en fin de mot-clé',
+                presetNumberTechTitle: 'Nombre / Jeton Tech',
+                presetNumberTechDesc: 'Chiffres et modificateurs tech orientés startup',
+                presetBrandMetaphorTitle: 'Métaphore de Marque',
+                presetBrandMetaphorDesc: 'Archétypes évocateurs doux faciles à mémoriser',
+                presetBrandMetaphorBadge: '★ Idée',
                 pronounceTipsTitle: 'Micro-Conseils de Prononciation',
                 tipRuleTitle: 'Règle de Base',
                 tipRuleDesc: 'Alterner [consonant] et [vowel] crée des syllabes ouvertes faciles à lire et retenir.',
@@ -3902,7 +4153,7 @@
                 softConsTitle: 'Schließt harte Buchstaben (k, q, x, z) für flüssigere Namen aus',
                 moreStylesLabel: 'Weitere Stile',
                 lessStylesLabel: 'Weniger Stile',
-                viewAllStylesLabel: 'Alle Stile ansehen (16)',
+                viewAllStylesLabel: 'Alle Stile ansehen (24)',
                 sheetStylesTitle: 'Namensstil wählen',
                 sheetStylesSub: 'Tippen Sie auf einen Stil für sofortige Ergebnisse',
                 presetAnyCvTitle: 'Weiche Endung',
@@ -3934,6 +4185,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'Kurze Marken-Morpheme für starke Google-PMD-Relevanz',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'SaaS-Endungen, klassische Wurzeln, Alliteration, Geo & Tech-Tokens — zum Generieren klicken',
+                presetCompoundSuffixTitle: 'Zusammengesetzte Suffixe',
+                presetCompoundSuffixDesc: 'Globale SaaS- & Funktionsendungen mit klarem Nutzen',
+                presetLatinGreekTitle: 'Lateinische & Griechische Wurzeln',
+                presetLatinGreekDesc: 'Klassische & abstrakte Endungen für Tech & Forschung',
+                presetSyllableChopTitle: 'Silben-Mix & Umbau',
+                presetSyllableChopDesc: 'Silben teilen, tauschen oder Buchstaben kurz drehen',
+                presetAlliterationTitle: 'Alliteration',
+                presetAlliterationDesc: 'Gleiche Anfangsbuchstaben für klangstarke Marken',
+                presetGeoVibeTitle: 'Geo / Regional / Global Vibe',
+                presetGeoVibeDesc: 'Skalen-, Regional- & Hub-Begriffe für Marktplätze',
+                presetActionVerbTitle: 'Aktionsverb-Suffix',
+                presetActionVerbDesc: 'Kurze Aktionsverben am Wortende für Dynamik',
+                presetNumberTechTitle: 'Zahlen- / Tech-Token',
+                presetNumberTechDesc: 'Beliebte Startup-Zahlen und Tech-Kürzel',
+                presetBrandMetaphorTitle: 'Marken-Metapher',
+                presetBrandMetaphorDesc: 'Klangvolle Marken-Archetypen mit hoher Merkfähigkeit',
+                presetBrandMetaphorBadge: '★ Idee',
                 pronounceTipsTitle: 'Aussprache-Kurztipps',
                 tipRuleTitle: 'Grundregel',
                 tipRuleDesc: 'Der Wechsel von [consonant] und [vowel] erzeugt offene, leicht merkbare Silben.',
@@ -3959,7 +4230,7 @@
                 softConsTitle: 'Исключает резкие и редкие буквы (k, q, x, z) для более плавного звучания',
                 moreStylesLabel: 'Другие стили',
                 lessStylesLabel: 'Скрыть лишние',
-                viewAllStylesLabel: 'Показать все стили (16)',
+                viewAllStylesLabel: 'Показать все стили (24)',
                 sheetStylesTitle: 'Выберите стиль имени',
                 sheetStylesSub: 'Нажмите на стиль, чтобы сразу увидеть результаты',
                 presetAnyCvTitle: 'Плавное окончание',
@@ -3991,6 +4262,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'Короткие бренд-морфемы для сильного PMD-ранжирования в Google',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'SaaS-суффиксы, латинские корни, аллитерация, гео и tech-токены — нажмите для генерации',
+                presetCompoundSuffixTitle: 'Составные / SaaS-суффиксы',
+                presetCompoundSuffixDesc: 'Глобальные функциональные окончания для ясности продукта',
+                presetLatinGreekTitle: 'Латинские и греческие корни',
+                presetLatinGreekDesc: 'Классические и абстрактные окончания для tech-брендов',
+                presetSyllableChopTitle: 'Нарезка и перестановка слогов',
+                presetSyllableChopDesc: 'Деление и перестановка слогов или короткие перестановки букв',
+                presetAlliterationTitle: 'Аллитерация',
+                presetAlliterationDesc: 'Совпадение первой буквы слов для лёгкого запоминания',
+                presetGeoVibeTitle: 'Гео / Регион / Глобал',
+                presetGeoVibeDesc: 'Маркеры масштаба, региона и хаба для сервисов',
+                presetActionVerbTitle: 'Глагол действия в суффиксе',
+                presetActionVerbDesc: 'Короткий глагол действия в конце ключевого слова',
+                presetNumberTechTitle: 'Число / Tech-токен',
+                presetNumberTechDesc: 'Популярные числа и стартап-модификаторы',
+                presetBrandMetaphorTitle: 'Бренд-метафора',
+                presetBrandMetaphorDesc: 'Выразительные архетипы с мягким звучанием и запоминаемостью',
+                presetBrandMetaphorBadge: '★ Идея',
                 pronounceTipsTitle: 'Краткие советы по звучанию',
                 tipRuleTitle: 'Базовое правило',
                 tipRuleDesc: 'Чередование [consonant] и [vowel] создает открытые слоги, которые легко читать и запоминать.',
@@ -4016,7 +4307,7 @@
                 softConsTitle: 'k, q, x, z を除外して自然で呼びやすい名前を生成します',
                 moreStylesLabel: 'その他のスタイル',
                 lessStylesLabel: '閉じる',
-                viewAllStylesLabel: 'すべてのスタイルを見る (16)',
+                viewAllStylesLabel: 'すべてのスタイルを見る (24)',
                 sheetStylesTitle: 'ネーミングスタイルを選択',
                 sheetStylesSub: 'タップして下の生成結果を確認します',
                 presetAnyCvTitle: 'なめらかな語尾',
@@ -4048,6 +4339,26 @@
                 presetGeniusIdeaTitle: 'Genius Idea',
                 presetGeniusIdeaDesc: 'GoogleのPMD評価と覚えやすさを両立する短い造語',
                 presetGeniusBadge: '★ SEO',
+                brandPresetsLabel: 'BRAND & COINAGE STRATEGIES',
+                brandPresetsBadge: 'Brand Lab',
+                brandPresetsHelper: 'SaaS語尾、ラテン/ギリシャ語根、頭韻、地域・テック語など — クリックで即生成',
+                presetCompoundSuffixTitle: '複合・機能的サフィックス',
+                presetCompoundSuffixDesc: '製品やSaaSの役割がすぐ伝わる汎用接尾語',
+                presetLatinGreekTitle: 'ラテン語・ギリシャ語系語尾',
+                presetLatinGreekDesc: 'テック・研究・プレミアム感のある抽象語尾',
+                presetSyllableChopTitle: '音節カット＆並べ替え',
+                presetSyllableChopDesc: '音節の分解・反転や短い文字入替を生成',
+                presetAlliterationTitle: '頭韻（アリタレーション）',
+                presetAlliterationDesc: '同じ頭文字の語を組み合わせて語呂を良くする',
+                presetGeoVibeTitle: '地域・グローバル語尾',
+                presetGeoVibeDesc: 'グローバル・地域・ハブ感を加えるマーケット向け',
+                presetActionVerbTitle: 'アクション動詞サフィックス',
+                presetActionVerbDesc: 'キーワードの後ろに短い動詞を配置して動きを表現',
+                presetNumberTechTitle: '数字 / テックトークン',
+                presetNumberTechDesc: 'スタートアップ定番の数字やテック語と結合',
+                presetBrandMetaphorTitle: 'ブランド・メタファー',
+                presetBrandMetaphorDesc: '記憶に残る象徴的名詞を組み合わせた柔らかい造語',
+                presetBrandMetaphorBadge: '★ アイデア',
                 pronounceTipsTitle: '発音しやすいネーミングのヒント',
                 tipRuleTitle: '基本ルール',
                 tipRuleDesc: '[consonant] と [vowel] を交互に並べると、読みやすく覚えやすい開音節になります。',
@@ -5758,6 +6069,36 @@
                 uiPresetGeniusIdeaDesc: t.presetGeniusIdeaDesc,
                 uiPresetGeniusBadge: t.presetGeniusBadge,
                 uiSheetGeniusBadge: t.presetGeniusBadge,
+                uiBrandPresetsLabel: t.brandPresetsLabel,
+                uiSheetBrandPresetsLabel: t.brandPresetsLabel,
+                uiBrandPresetsBadge: t.brandPresetsBadge,
+                uiBrandPresetsHelper: t.brandPresetsHelper,
+                uiPresetCompoundSuffixTitle: t.presetCompoundSuffixTitle,
+                uiSheetCompoundSuffixTitle: t.presetCompoundSuffixTitle,
+                uiPresetCompoundSuffixDesc: t.presetCompoundSuffixDesc,
+                uiPresetLatinGreekTitle: t.presetLatinGreekTitle,
+                uiSheetLatinGreekTitle: t.presetLatinGreekTitle,
+                uiPresetLatinGreekDesc: t.presetLatinGreekDesc,
+                uiPresetSyllableChopTitle: t.presetSyllableChopTitle,
+                uiSheetSyllableChopTitle: t.presetSyllableChopTitle,
+                uiPresetSyllableChopDesc: t.presetSyllableChopDesc,
+                uiPresetAlliterationTitle: t.presetAlliterationTitle,
+                uiSheetAlliterationTitle: t.presetAlliterationTitle,
+                uiPresetAlliterationDesc: t.presetAlliterationDesc,
+                uiPresetGeoVibeTitle: t.presetGeoVibeTitle,
+                uiSheetGeoVibeTitle: t.presetGeoVibeTitle,
+                uiPresetGeoVibeDesc: t.presetGeoVibeDesc,
+                uiPresetActionVerbTitle: t.presetActionVerbTitle,
+                uiSheetActionVerbTitle: t.presetActionVerbTitle,
+                uiPresetActionVerbDesc: t.presetActionVerbDesc,
+                uiPresetNumberTechTitle: t.presetNumberTechTitle,
+                uiSheetNumberTechTitle: t.presetNumberTechTitle,
+                uiPresetNumberTechDesc: t.presetNumberTechDesc,
+                uiPresetBrandMetaphorTitle: t.presetBrandMetaphorTitle,
+                uiSheetBrandMetaphorTitle: t.presetBrandMetaphorTitle,
+                uiPresetBrandMetaphorDesc: t.presetBrandMetaphorDesc,
+                uiPresetBrandMetaphorBadge: t.presetBrandMetaphorBadge,
+                uiSheetBrandMetaphorBadge: t.presetBrandMetaphorBadge,
                 uiPronounceTipsTitle: t.pronounceTipsTitle,
                 uiTipRuleTitle: t.tipRuleTitle,
                 uiTipRuleDesc: t.tipRuleDesc,
@@ -5935,11 +6276,11 @@
             const trustPrefix = useCleanRoutes ? (lang && lang !== 'en' ? `/${lang}/` : '/') : '';
             const trustSuffix = !useCleanRoutes && lang && lang !== 'en' ? `?lang=${encodeURIComponent(lang)}` : '';
             const trustLinkTargets = [
-                ['uiNavGuide', 'guide.html'],
+                ['uiNavGuide', 'guide/'],
                 ['uiNavFaq', 'faq.html'],
-                ['uiMobileNavGuideLink', 'guide.html'],
+                ['uiMobileNavGuideLink', 'guide/'],
                 ['uiMobileNavFaqLink', 'faq.html'],
-                ['uiCtaBestPractices', 'guide.html'],
+                ['uiCtaBestPractices', 'guide/'],
                 ['uiCtaViewFaq', 'faq.html'],
                 ['uiMobileAboutBtn', 'about.html'],
                 ['uiMobilePrivacyBtn', 'privacy-policy.html'],
@@ -7324,6 +7665,503 @@
             return out;
         }
 
+        function filterAffixPoolBySoftLetters(pool, activeConsonants) {
+            const consPool = (activeConsonants && activeConsonants.length > 0) ? activeConsonants : consonants;
+            const activeConsSet = new Set(consPool);
+            return (pool || []).filter(token => {
+                const chars = Array.from(String(token || '').toLowerCase());
+                return chars.every(ch => !/[a-z]/.test(ch) || vowels.includes(ch) || activeConsSet.has(ch));
+            });
+        }
+
+        function filterCandidatesBySoftLetters(candidates, activeConsonants, sourceKeywords) {
+            const consPool = (activeConsonants && activeConsonants.length > 0) ? activeConsonants : consonants;
+            const activeConsSet = new Set(consPool);
+            const forbiddenHeavy = ['k', 'q', 'x', 'z'].filter(ch => !activeConsSet.has(ch));
+            if (forbiddenHeavy.length === 0) return candidates;
+            const cleanSources = (sourceKeywords || []).map(toAsciiStem).filter(Boolean);
+            const allowedBudget = {};
+            forbiddenHeavy.forEach(ch => {
+                let total = 0;
+                cleanSources.forEach(w => {
+                    for (let i = 0; i < w.length; i++) {
+                        if (w[i] === ch) total++;
+                    }
+                });
+                allowedBudget[ch] = total;
+            });
+            return (candidates || []).filter(cand => {
+                const clean = String(cand || '').toLowerCase();
+                for (let i = 0; i < forbiddenHeavy.length; i++) {
+                    const ch = forbiddenHeavy[i];
+                    let count = 0;
+                    for (let j = 0; j < clean.length; j++) {
+                        if (clean[j] === ch) count++;
+                    }
+                    if (count > allowedBudget[ch]) return false;
+                }
+                return true;
+            });
+        }
+
+        const COMPOUND_SUFFIX_WORDS = ['ly', 'ify', 'able', 'ful', 'ish', 'mate', 'wise', 'gen', 'flow', 'base'];
+        const LATIN_GREEK_SUFFIXES = ['a', 'ia', 'um', 'us', 'on', 'is', 'ora', 'ix'];
+        const GEO_VIBE_SUFFIXES = ['global', 'world', 'hub', 'zone', 'city', 'local', 'asia', 'id', 'land', 'spot'];
+        const GEO_VIBE_PREFIXES = ['global', 'local', 'asia', 'world', 'city', 'indo', 'euro', 'my'];
+        const ACTION_VERB_SUFFIXES = ['go', 'run', 'hit', 'pop', 'sync', 'link', 'craft', 'works', 'flow', 'cast', 'rise', 'made'];
+        const TECH_NUMBER_TOKENS = ['24', '360', '101', 'pro', 'plus', 'go', 'x', 'hq', 'io', 'os'];
+        const BRAND_METAPHOR_WORDS = ['nova', 'aura', 'mint', 'wave', 'nest', 'pulse', 'orbit', 'loom', 'beam', 'path', 'bloom', 'rise', 'peak', 'spark', 'zenith'];
+        const ALLITERATION_BANK = {
+            a: ['ace', 'aura', 'all', 'arc', 'auto', 'able', 'alpha', 'amber'],
+            b: ['bright', 'bold', 'best', 'base', 'boost', 'bloom', 'brand', 'beam'],
+            c: ['core', 'clear', 'craft', 'cloud', 'crisp', 'crest', 'code', 'civic'],
+            d: ['daily', 'deep', 'dash', 'direct', 'dual', 'drift', 'dawn', 'dome'],
+            e: ['easy', 'echo', 'edge', 'ever', 'epic', 'era', 'elite', 'ember'],
+            f: ['fast', 'fresh', 'flow', 'fine', 'first', 'focal', 'forge', 'fair'],
+            g: ['go', 'good', 'glow', 'gold', 'grid', 'grand', 'grow', 'guide'],
+            h: ['hero', 'high', 'hub', 'halo', 'home', 'hyper', 'hive', 'host'],
+            i: ['idea', 'icon', 'in', 'info', 'instant', 'inner', 'iron', 'isle'],
+            j: ['join', 'joy', 'jump', 'just', 'jade', 'jet', 'jam', 'jolt'],
+            k: ['keen', 'key', 'kind', 'kite', 'kit', 'kinetic'],
+            l: ['live', 'light', 'lead', 'lush', 'loop', 'line', 'leap', 'loft'],
+            m: ['my', 'mint', 'meta', 'main', 'mode', 'more', 'mega', 'mild'],
+            n: ['new', 'now', 'neat', 'nova', 'node', 'nest', 'north', 'next'],
+            o: ['one', 'open', 'omni', 'opt', 'orbit', 'our', 'only', 'opal'],
+            p: ['pro', 'pure', 'plus', 'prime', 'pulse', 'path', 'pop', 'pilot'],
+            q: ['quick', 'quest', 'quote', 'quorum'],
+            r: ['real', 'rapid', 'rise', 'raw', 'ready', 'root', 'rich', 'run'],
+            s: ['sync', 'spot', 'smart', 'super', 'swift', 'star', 'solid', 'snap', 'studio', 'soft', 'sky'],
+            t: ['true', 'top', 'team', 'tiny', 'tone', 'tech', 'tide', 'trail'],
+            u: ['up', 'urban', 'ultra', 'uni', 'use', 'unit', 'unity', 'utmost'],
+            v: ['vital', 'vivid', 'vera', 'vast', 'vibe', 'vault', 'view', 'verge'],
+            w: ['web', 'wise', 'wave', 'wide', 'well', 'warm', 'wing', 'win'],
+            x: ['xpress', 'xtra', 'xact'],
+            y: ['yes', 'you', 'your', 'young', 'yield', 'yard'],
+            z: ['zen', 'zero', 'zone', 'zest', 'zoom', 'zip']
+        };
+
+        function buildCompoundSuffixVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const targets = buildCombinedKeywordTargets(words, wordPermOptions);
+            const suffixes = filterAffixPoolBySoftLetters(COMPOUND_SUFFIX_WORDS, activeConsonants);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include1Word = wordPermOptions ? wordPermOptions.include1Word !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length >= 3 && clean.length <= 63 && !/(.)\1\1/.test(clean) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const attach = (target, suf) => {
+                const noDash = target.replace(/-/g, '');
+                if (includeNoDash || !includeDash) {
+                    add(noDash + suf);
+                    if (/^[aeiou]/.test(suf) && noDash.length >= 4 && /e$/.test(noDash) && !/(?:ee|be|we|me)$/.test(noDash)) {
+                        add(noDash.slice(0, -1) + suf);
+                    }
+                }
+                if (includeDash) {
+                    add(target + '-' + suf);
+                }
+            };
+
+            const primaryTargets = include1Word ? words : targets;
+            suffixes.forEach(suf => {
+                primaryTargets.forEach(w => attach(w, suf));
+                targets.forEach(t => attach(t, suf));
+            });
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
+        function buildLatinGreekVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const suffixes = filterAffixPoolBySoftLetters(LATIN_GREEK_SUFFIXES, activeConsonants);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include2Words = wordPermOptions ? wordPermOptions.include2Words !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (!clean || seen.has(clean)) return;
+                const parts = clean.split('-');
+                if (parts.every(isSmoothGeniusCandidate) && clean.length <= 63) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const buildStemsForRoot = (w) => {
+                const stems = extractGeniusStems(w);
+                if (stems.length === 0) return [{ stem: w, isIntact: true, isVowelElided: false }];
+                return stems;
+            };
+
+            const perWordLists = words.map(word => {
+                const stems = buildStemsForRoot(word);
+                const list = [];
+                suffixes.forEach(suf => {
+                    const sufStartsVowel = /^[aeiou]/.test(suf);
+                    const sufFirst = suf[0];
+                    stems.forEach(entry => {
+                        const s = entry.stem;
+                        const sEndsVowel = /[aeiou]$/.test(s);
+                        if (sufStartsVowel) {
+                            if (entry.isSingleVowelTrim) return;
+                            if (sEndsVowel && s.length >= 3 && (entry.isIntact || s.endsWith(sufFirst))) return;
+                            if (sEndsVowel && s.endsWith(sufFirst)) return;
+                        } else {
+                            if (entry.isVowelElided) return;
+                            if (s.endsWith(sufFirst) && s.endsWith(sufFirst + sufFirst)) return;
+                        }
+                        if (includeNoDash || !includeDash) {
+                            list.push(s + suf);
+                        }
+                        if (includeDash && entry.isIntact) {
+                            list.push(s + '-' + suf);
+                        }
+                    });
+                });
+                return list;
+            });
+
+            const maxLen = perWordLists.reduce((m, arr) => Math.max(m, arr.length), 0);
+            for (let i = 0; i < maxLen; i++) {
+                perWordLists.forEach(arr => {
+                    if (i < arr.length) add(arr[i]);
+                });
+            }
+
+            if (words.length >= 2 && include2Words) {
+                permuteWords([words[0], words[1]]).forEach(([w1, w2]) => {
+                    const core = w1 + w2;
+                    if (core.length <= 14) {
+                        suffixes.slice(0, 6).forEach(suf => {
+                            if (includeNoDash || !includeDash) add(core + suf);
+                            if (includeDash) add(w1 + '-' + w2 + suf);
+                        });
+                    }
+                });
+            }
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
+        function splitSyllablesForChop(word) {
+            const w = toAsciiStem(word);
+            if (!w) return [];
+            if (w.length <= 3) return [w];
+            const matches = w.match(/[^aeiouy]*[aeiouy]+(?:[^aeiouy](?![aeiouy]))?/gi);
+            if (!matches || matches.length <= 1) {
+                const mid = Math.ceil(w.length / 2);
+                return [w.slice(0, mid), w.slice(mid)].filter(Boolean);
+            }
+            const joinedLen = matches.join('').length;
+            if (joinedLen < w.length) {
+                matches[matches.length - 1] += w.slice(joinedLen);
+            }
+            return matches.filter(Boolean);
+        }
+
+        function buildSyllableChopVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include2Words = wordPermOptions ? wordPermOptions.include2Words !== false : true;
+            const out = [];
+            const seen = new Set();
+            const isCleanChop = (cand) => {
+                if (!cand || cand.length < 3 || cand.length > 63) return false;
+                if (/(.)\1\1/.test(cand)) return false;
+                if (/[bcdfghjklmnpqrstvwxyz]{5,}/.test(cand)) return false;
+                return /[aeiouy]/.test(cand);
+            };
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (!clean || seen.has(clean)) return;
+                const parts = clean.split('-');
+                if (parts.every(p => p.length >= 1) && isCleanChop(clean.replace(/-/g, ''))) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const reverseAndSwaps = {};
+            words.forEach(w => {
+                const list = [];
+                const rev = w.split('').reverse().join('');
+                if (rev !== w) list.push(rev);
+                for (let i = 0; i < w.length - 1; i++) {
+                    if (w[i] !== w[i + 1]) {
+                        list.push(w.slice(0, i) + w[i + 1] + w[i] + w.slice(i + 2));
+                    }
+                }
+                const sylls = splitSyllablesForChop(w);
+                if (sylls.length >= 2) {
+                    list.push(sylls.slice(1).concat(sylls[0]).join(''));
+                    list.push(sylls.slice().reverse().join(''));
+                }
+                reverseAndSwaps[w] = [...new Set(list)];
+            });
+
+            if (words.length >= 2 && include2Words) {
+                const pairList = [];
+                for (let i = 0; i < words.length; i++) {
+                    for (let j = 0; j < words.length; j++) {
+                        if (i !== j) pairList.push([words[i], words[j]]);
+                    }
+                }
+                // Direct word-level flips (e.g. simbe, countbe, besim)
+                pairList.forEach(([w1, w2]) => {
+                    if (includeNoDash || !includeDash) add(w1 + w2);
+                    if (includeDash) add(w1 + '-' + w2);
+                });
+                // Anagram/reversed-syllable + partner word (e.g. misbe, bemis)
+                pairList.forEach(([w1, w2]) => {
+                    (reverseAndSwaps[w1] || []).slice(0, 4).forEach(mut1 => {
+                        if (includeNoDash || !includeDash) add(mut1 + w2);
+                        if (includeDash) add(mut1 + '-' + w2);
+                    });
+                });
+                // Cross-keyword syllable chops
+                pairList.forEach(([w1, w2]) => {
+                    const s1 = splitSyllablesForChop(w1);
+                    const s2 = splitSyllablesForChop(w2);
+                    if (s1[0] && s2[s2.length - 1]) {
+                        if (includeNoDash || !includeDash) add(s1[0] + s2[s2.length - 1]);
+                        if (includeDash) add(s1[0] + '-' + s2[s2.length - 1]);
+                    }
+                    if (s1.length >= 2 && s2[0]) {
+                        if (includeNoDash || !includeDash) add(s1[s1.length - 1] + s2[0]);
+                    }
+                });
+            }
+
+            // Single-word flips, reversals & letter-swaps (e.g. tnuoc, ocunt, feecof)
+            words.forEach(w => {
+                (reverseAndSwaps[w] || []).forEach(v => {
+                    if (v.length >= 3) add(v);
+                });
+            });
+
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
+        function buildAlliterationVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include2Words = wordPermOptions ? wordPermOptions.include2Words !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length >= 3 && clean.length <= 63 && !/(.)\1\1/.test(clean) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const perWordLists = words.map(w => {
+                const first = w[0];
+                const rawBank = ALLITERATION_BANK[first] || [];
+                const mods = filterAffixPoolBySoftLetters(rawBank, activeConsonants).filter(m => m !== w);
+                const list = [];
+                mods.forEach(mod => {
+                    if (includeNoDash || !includeDash) {
+                        list.push(mod + w);
+                        list.push(w + mod);
+                    }
+                    if (includeDash) {
+                        list.push(mod + '-' + w);
+                        list.push(w + '-' + mod);
+                    }
+                });
+                return list;
+            });
+
+            const maxLen = perWordLists.reduce((m, arr) => Math.max(m, arr.length), 0);
+            for (let i = 0; i < maxLen; i++) {
+                perWordLists.forEach(arr => {
+                    if (i < arr.length) add(arr[i]);
+                });
+            }
+
+            if (words.length >= 2 && include2Words) {
+                words.forEach((w1, idx) => {
+                    const mods = filterAffixPoolBySoftLetters(ALLITERATION_BANK[w1[0]] || [], activeConsonants).slice(0, 4);
+                    words.forEach((w2, jdx) => {
+                        if (idx === jdx) return;
+                        mods.forEach(mod => {
+                            if (includeNoDash || !includeDash) add(mod + w1 + w2);
+                            if (includeDash) add(mod + '-' + w1 + '-' + w2);
+                        });
+                    });
+                });
+            }
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
+        function buildGeoVibeVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const targets = buildCombinedKeywordTargets(words, wordPermOptions);
+            const sufPool = filterAffixPoolBySoftLetters(GEO_VIBE_SUFFIXES, activeConsonants);
+            const prePool = filterAffixPoolBySoftLetters(GEO_VIBE_PREFIXES, activeConsonants);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include1Word = wordPermOptions ? wordPermOptions.include1Word !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length >= 3 && clean.length <= 63 && !/(.)\1\1/.test(clean) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const primaryTargets = include1Word ? words : targets;
+            sufPool.forEach(suf => {
+                primaryTargets.forEach(w => {
+                    if (includeNoDash || !includeDash) add(w + suf);
+                    if (includeDash) add(w + '-' + suf);
+                });
+                targets.forEach(t => {
+                    const noDash = t.replace(/-/g, '');
+                    if (includeNoDash || !includeDash) add(noDash + suf);
+                    if (includeDash) add(t + '-' + suf);
+                });
+            });
+            prePool.forEach(pre => {
+                primaryTargets.forEach(w => {
+                    if (includeNoDash || !includeDash) add(pre + w);
+                    if (includeDash) add(pre + '-' + w);
+                });
+            });
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
+        function buildActionVerbSuffixVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const targets = buildCombinedKeywordTargets(words, wordPermOptions);
+            const verbs = filterAffixPoolBySoftLetters(ACTION_VERB_SUFFIXES, activeConsonants);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include1Word = wordPermOptions ? wordPermOptions.include1Word !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length >= 3 && clean.length <= 63 && !/(.)\1\1/.test(clean) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const primaryTargets = include1Word ? words : targets;
+            verbs.forEach(verb => {
+                primaryTargets.forEach(w => {
+                    if (includeNoDash || !includeDash) add(w + verb);
+                    if (includeDash) add(w + '-' + verb);
+                });
+                targets.forEach(t => {
+                    const noDash = t.replace(/-/g, '');
+                    if (includeNoDash || !includeDash) add(noDash + verb);
+                    if (includeDash) add(t + '-' + verb);
+                });
+            });
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
+        function buildNumberTechTokenVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const targets = buildCombinedKeywordTargets(words, wordPermOptions);
+            const tokens = filterAffixPoolBySoftLetters(TECH_NUMBER_TOKENS, activeConsonants);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include1Word = wordPermOptions ? wordPermOptions.include1Word !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length >= 3 && clean.length <= 63 && !/(.)\1\1/.test(clean) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const primaryTargets = include1Word ? words : targets;
+            tokens.forEach(tok => {
+                primaryTargets.forEach(w => {
+                    if (includeNoDash || !includeDash) add(w + tok);
+                    if (includeDash) add(w + '-' + tok);
+                });
+                targets.forEach(t => {
+                    const noDash = t.replace(/-/g, '');
+                    if (includeNoDash || !includeDash) add(noDash + tok);
+                    if (includeDash) add(t + '-' + tok);
+                });
+            });
+            // Also generate [token] + [any] for alpha-leading or short numeric tokens
+            tokens.forEach(tok => {
+                primaryTargets.forEach(w => {
+                    if (includeNoDash || !includeDash) add(tok + w);
+                    if (includeDash) add(tok + '-' + w);
+                });
+            });
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
+        function buildBrandMetaphorVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const targets = buildCombinedKeywordTargets(words, wordPermOptions);
+            const metaphors = filterAffixPoolBySoftLetters(BRAND_METAPHOR_WORDS, activeConsonants);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include1Word = wordPermOptions ? wordPermOptions.include1Word !== false : true;
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (clean && clean.length >= 4 && clean.length <= 63 && !/(.)\1\1/.test(clean) && !seen.has(clean)) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const primaryTargets = include1Word ? words : targets;
+            metaphors.forEach(meta => {
+                primaryTargets.forEach(w => {
+                    if (includeNoDash || !includeDash) {
+                        add(w + meta);
+                        add(meta + w);
+                    }
+                    if (includeDash) {
+                        add(w + '-' + meta);
+                        add(meta + '-' + w);
+                    }
+                });
+                targets.forEach(t => {
+                    const noDash = t.replace(/-/g, '');
+                    if (includeNoDash || !includeDash) add(noDash + meta);
+                    if (includeDash) add(t + '-' + meta);
+                });
+            });
+            return filterCandidatesBySoftLetters(out, activeConsonants, words);
+        }
+
         function generateDomains(options) {
             syncAllInputClearButtons();
             if (analysisSkeletonTimer) {
@@ -7373,7 +8211,7 @@
             const keyword2 = sanitizeKeywordToken(rawKeyword2, { spaceReplacement: keywordSpaceReplacement, stripDash: keywordStripDash });
             const keyword3 = sanitizeKeywordToken(rawKeyword3, { spaceReplacement: keywordSpaceReplacement, stripDash: keywordStripDash });
             const activeKeywords = [keyword, keyword2, keyword3].filter(Boolean);
-            updatePresetLiveExamples(keyword, keyword2);
+            updatePresetLiveExamples(keyword, keyword2, keyword3);
 
             const activeUiLang = getSelectedHeaderLanguageCode();
             const softConsEl = document.getElementById('softConsonantsCheckbox');
@@ -7394,6 +8232,14 @@
             const vowelDropVariants = buildVowelDropVariants(activeKeywords, wordPermOptions);
             const geniusIdeaVariants = buildGeniusIdeaVariants(activeKeywords, activeConsonants, wordPermOptions);
             const geniusStemsPool = buildGeniusStemPool(activeKeywords);
+            const compoundSuffixVariants = buildCompoundSuffixVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const latinGreekVariants = buildLatinGreekVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const syllableChopVariants = buildSyllableChopVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const alliterationVariants = buildAlliterationVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const geoVibeVariants = buildGeoVibeVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const actionVerbVariants = buildActionVerbSuffixVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const numberTechVariants = buildNumberTechTokenVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const brandMetaphorVariants = buildBrandMetaphorVariants(activeKeywords, activeConsonants, wordPermOptions);
             const prefixKw1Pool = keyword ? [toAsciiStem(keyword).slice(0, 3), toAsciiStem(keyword).slice(0, 4)].filter(Boolean) : [''];
             const suffixKw2Pool = keyword2 ? [toAsciiStem(keyword2).slice(-4), toAsciiStem(keyword2).slice(-3)].filter(Boolean) : [''];
 
@@ -7442,6 +8288,15 @@
                 '[seo-stem]': geniusStemsPool.length > 0 ? geniusStemsPool : [''],
                 '[ly|ify|io|ia|eo]': ['ly', 'ify', 'io', 'ia', 'eo'],
                 '[genius-idea]': geniusIdeaVariants.length > 0 ? geniusIdeaVariants : [''],
+                '[ly|ify|able|ful|ish|mate|wise|gen|flow|base]': filterAffixPoolBySoftLetters(COMPOUND_SUFFIX_WORDS, activeConsonants),
+                '[stem/any]': geniusStemsPool.length > 0 ? geniusStemsPool : [''],
+                '[a|ia|um|us|on|is|ora|ix]': filterAffixPoolBySoftLetters(LATIN_GREEK_SUFFIXES, activeConsonants),
+                '[syllable-flip | anagram / letter-swap]': syllableChopVariants.length > 0 ? syllableChopVariants : [''],
+                '[same-start-letter: prefix/modifier + kw]': alliterationVariants.length > 0 ? alliterationVariants : [''],
+                '[global|world|hub|zone|city|local|asia|id]': filterAffixPoolBySoftLetters(GEO_VIBE_SUFFIXES, activeConsonants),
+                '[go|run|hit|pop|sync|link|craft|works]': filterAffixPoolBySoftLetters(ACTION_VERB_SUFFIXES, activeConsonants),
+                '[24|360|101|pro|plus|go|x]': filterAffixPoolBySoftLetters(TECH_NUMBER_TOKENS, activeConsonants),
+                '[nova|aura|mint|wave|nest|pulse|orbit|loom]': filterAffixPoolBySoftLetters(BRAND_METAPHOR_WORDS, activeConsonants),
                 '[vokal]': vowels,
                 '[vowel]': vowels,
                 '[vocal]': vowels,
@@ -7503,7 +8358,7 @@
                 wordOrderResult.variants.forEach(variant => rawPatternSet.add(variant));
             }
 
-            const FORMULA_USES_KEYWORD_RE = /\[(?:any|primary|keyword|palabra_clave|palavra_chave|mot_cle|schlüsselwort|ключевое_слово|キーワード|secondary|keyword2|palabra_clave2|palavra_chave2|mot_cle2|schlüsselwort2|ключевое_слово2|キーワード2|tertiary|keyword3|palabra_clave3|palavra_chave3|mot_cle3|schlüsselwort3|ключевое_слово3|キーワード3|short4|words-dash|swap-last-vowel|swap-last-cons|double-vowel|double-cons|prefix-kw1|suffix-kw2|portmanteau|singular\s*<->\s*plural|drop-inner-vowels|seo-stem|genius-idea)\]/i;
+            const FORMULA_USES_KEYWORD_RE = /\[(?:any|primary|keyword|palabra_clave|palavra_chave|mot_cle|schlüsselwort|ключевое_слово|キーワード|secondary|keyword2|palabra_clave2|palavra_chave2|mot_cle2|schlüsselwort2|ключевое_слово2|キーワード2|tertiary|keyword3|palabra_clave3|palavra_chave3|mot_cle3|schlüsselwort3|ключевое_слово3|キーワード3|short4|words-dash|swap-last-vowel|swap-last-cons|double-vowel|double-cons|prefix-kw1|suffix-kw2|portmanteau|singular\s*<->\s*plural|drop-inner-vowels|seo-stem|genius-idea|stem\/any|syllable-flip\s*\|\s*anagram\s*\/\s*letter-swap|same-start-letter:\s*prefix\/modifier\s*\+\s*kw)\]/i;
             if (formula && (activeKeywords.length > 0 || !FORMULA_USES_KEYWORD_RE.test(formula))) {
                 let formulaPatterns;
                 if (/^\s*\[short4\]\s*\+\s*\[cvc\|vcv\]\s*$/i.test(formula)) {
@@ -7518,6 +8373,22 @@
                     formulaPatterns = portmanteauVariants;
                 } else if (/^\s*\[seo-stem\]\s*\+\s*\[ly\|ify\|io\|ia\|eo\]\s*$/i.test(formula)) {
                     formulaPatterns = geniusIdeaVariants;
+                } else if (/^\s*\[any\]\s*\+\s*\[ly\|ify\|able\|ful\|ish\|mate\|wise\|gen\|flow\|base\]\s*$/i.test(formula)) {
+                    formulaPatterns = compoundSuffixVariants;
+                } else if (/^\s*\[stem\/any\]\s*\+\s*\[a\|ia\|um\|us\|on\|is\|ora\|ix\]\s*$/i.test(formula)) {
+                    formulaPatterns = latinGreekVariants;
+                } else if (/^\s*\[syllable-flip\s*\|\s*anagram\s*\/\s*letter-swap\]\s*$/i.test(formula)) {
+                    formulaPatterns = syllableChopVariants;
+                } else if (/^\s*\[same-start-letter:\s*prefix\/modifier\s*\+\s*kw\]\s*$/i.test(formula)) {
+                    formulaPatterns = alliterationVariants;
+                } else if (/^\s*\[any\]\s*\+\s*\[global\|world\|hub\|zone\|city\|local\|asia\|id\]\s*$/i.test(formula)) {
+                    formulaPatterns = geoVibeVariants;
+                } else if (/^\s*\[any\]\s*\+\s*\[go\|run\|hit\|pop\|sync\|link\|craft\|works\]\s*$/i.test(formula)) {
+                    formulaPatterns = actionVerbVariants;
+                } else if (/^\s*\[any\]\s*\+\s*\[24\|360\|101\|pro\|plus\|go\|x\]\s*$/i.test(formula)) {
+                    formulaPatterns = numberTechVariants;
+                } else if (/^\s*\[any\]\s*\+\s*\[nova\|aura\|mint\|wave\|nest\|pulse\|orbit\|loom\]\s*$/i.test(formula)) {
+                    formulaPatterns = brandMetaphorVariants;
                 } else {
                     formulaPatterns = expand(formula);
                 }
@@ -10938,7 +11809,15 @@
             'modifier-pair': '[fresh|daily|pure|true|raw|urban] + [any]',
             'plural-singular': '[singular <-> plural]',
             'vowel-drop': '[drop-inner-vowels]',
-            'genius-idea': '[seo-stem] + [ly|ify|io|ia|eo]'
+            'genius-idea': '[seo-stem] + [ly|ify|io|ia|eo]',
+            'compound-suffix': '[any] + [ly|ify|able|ful|ish|mate|wise|gen|flow|base]',
+            'latin-greek-roots': '[stem/any] + [a|ia|um|us|on|is|ora|ix]',
+            'syllable-chop': '[syllable-flip | anagram / letter-swap]',
+            'alliteration-match': '[same-start-letter: prefix/modifier + kw]',
+            'geo-vibe': '[any] + [global|world|hub|zone|city|local|asia|id]',
+            'action-verb-suffix': '[any] + [go|run|hit|pop|sync|link|craft|works]',
+            'number-tech-token': '[any] + [24|360|101|pro|plus|go|x]',
+            'brand-metaphor': '[any] + [nova|aura|mint|wave|nest|pulse|orbit|loom]'
         };
 
         const COM_AVAIL_PRESETS = [
@@ -11029,6 +11908,97 @@
                 cardId: 'presetCardGeniusIdea',
                 liveIds: ['uiPresetGeniusIdeaLive', 'uiSheetGeniusIdeaLive'],
                 generate: (kws, activeCons, opts) => buildGeniusIdeaVariants(kws, activeCons, opts)
+            }
+        ];
+
+        const BRAND_COINAGE_PRESETS = [
+            {
+                id: 'compound-suffix',
+                category: 'brand-coinage',
+                titleKey: 'presetCompoundSuffixTitle',
+                descKey: 'presetCompoundSuffixDesc',
+                patternPreview: '[any] + [ly|ify|able|ful|ish|mate|wise|gen|flow|base]',
+                formula: '[any] + [ly|ify|able|ful|ish|mate|wise|gen|flow|base]',
+                cardId: 'presetCardCompoundSuffix',
+                liveIds: ['uiPresetCompoundSuffixLive', 'uiSheetCompoundSuffixLive'],
+                generate: (kws, activeCons, opts) => buildCompoundSuffixVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'latin-greek-roots',
+                category: 'brand-coinage',
+                titleKey: 'presetLatinGreekTitle',
+                descKey: 'presetLatinGreekDesc',
+                patternPreview: '[stem/any] + [a|ia|um|us|on|is|ora|ix]',
+                formula: '[stem/any] + [a|ia|um|us|on|is|ora|ix]',
+                cardId: 'presetCardLatinGreek',
+                liveIds: ['uiPresetLatinGreekLive', 'uiSheetLatinGreekLive'],
+                generate: (kws, activeCons, opts) => buildLatinGreekVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'syllable-chop',
+                category: 'brand-coinage',
+                titleKey: 'presetSyllableChopTitle',
+                descKey: 'presetSyllableChopDesc',
+                patternPreview: '[syllable-flip | anagram / letter-swap]',
+                formula: '[syllable-flip | anagram / letter-swap]',
+                cardId: 'presetCardSyllableChop',
+                liveIds: ['uiPresetSyllableChopLive', 'uiSheetSyllableChopLive'],
+                generate: (kws, activeCons, opts) => buildSyllableChopVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'alliteration-match',
+                category: 'brand-coinage',
+                titleKey: 'presetAlliterationTitle',
+                descKey: 'presetAlliterationDesc',
+                patternPreview: '[same-start-letter: prefix/modifier + kw]',
+                formula: '[same-start-letter: prefix/modifier + kw]',
+                cardId: 'presetCardAlliteration',
+                liveIds: ['uiPresetAlliterationLive', 'uiSheetAlliterationLive'],
+                generate: (kws, activeCons, opts) => buildAlliterationVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'geo-vibe',
+                category: 'brand-coinage',
+                titleKey: 'presetGeoVibeTitle',
+                descKey: 'presetGeoVibeDesc',
+                patternPreview: '[any] + [global|world|hub|zone|city|local|asia|id]',
+                formula: '[any] + [global|world|hub|zone|city|local|asia|id]',
+                cardId: 'presetCardGeoVibe',
+                liveIds: ['uiPresetGeoVibeLive', 'uiSheetGeoVibeLive'],
+                generate: (kws, activeCons, opts) => buildGeoVibeVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'action-verb-suffix',
+                category: 'brand-coinage',
+                titleKey: 'presetActionVerbTitle',
+                descKey: 'presetActionVerbDesc',
+                patternPreview: '[any] + [go|run|hit|pop|sync|link|craft|works]',
+                formula: '[any] + [go|run|hit|pop|sync|link|craft|works]',
+                cardId: 'presetCardActionVerb',
+                liveIds: ['uiPresetActionVerbLive', 'uiSheetActionVerbLive'],
+                generate: (kws, activeCons, opts) => buildActionVerbSuffixVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'number-tech-token',
+                category: 'brand-coinage',
+                titleKey: 'presetNumberTechTitle',
+                descKey: 'presetNumberTechDesc',
+                patternPreview: '[any] + [24|360|101|pro|plus|go|x]',
+                formula: '[any] + [24|360|101|pro|plus|go|x]',
+                cardId: 'presetCardNumberTech',
+                liveIds: ['uiPresetNumberTechLive', 'uiSheetNumberTechLive'],
+                generate: (kws, activeCons, opts) => buildNumberTechTokenVariants(kws, activeCons, opts)
+            },
+            {
+                id: 'brand-metaphor',
+                category: 'brand-coinage',
+                titleKey: 'presetBrandMetaphorTitle',
+                descKey: 'presetBrandMetaphorDesc',
+                patternPreview: '[any] + [nova|aura|mint|wave|nest|pulse|orbit|loom]',
+                formula: '[any] + [nova|aura|mint|wave|nest|pulse|orbit|loom]',
+                cardId: 'presetCardBrandMetaphor',
+                liveIds: ['uiPresetBrandMetaphorLive', 'uiSheetBrandMetaphorLive'],
+                generate: (kws, activeCons, opts) => buildBrandMetaphorVariants(kws, activeCons, opts)
             }
         ];
         let presetBadgeTimer = null;
@@ -11155,7 +12125,7 @@
             document.body.classList.remove('overflow-hidden');
         }
 
-        function updatePresetLiveExamples(kw1InputVal, kw2InputVal) {
+        function updatePresetLiveExamples(kw1InputVal, kw2InputVal, kw3InputVal) {
             const t = dict[currentLang] || dict.en;
             const rawKw1 = typeof kw1InputVal === 'string'
                 ? kw1InputVal
@@ -11163,12 +12133,16 @@
             const rawKw2 = typeof kw2InputVal === 'string'
                 ? kw2InputVal
                 : (document.getElementById('keyword2Input')?.value || '');
+            const rawKw3 = typeof kw3InputVal === 'string'
+                ? kw3InputVal
+                : (document.getElementById('keyword3Input')?.value || '');
 
             const cleanKw1 = toAsciiStem(rawKw1);
             const cleanKw2 = toAsciiStem(rawKw2);
-            const demoKws = cleanKw1
-                ? (cleanKw2 ? [cleanKw1, cleanKw2] : [cleanKw1])
-                : ['coffee', 'shop'];
+            const cleanKw3 = toAsciiStem(rawKw3);
+            const activeUserKws = [cleanKw1, cleanKw2, cleanKw3].filter(Boolean);
+            const demoComKws = activeUserKws.length > 0 ? activeUserKws : ['coffee', 'shop'];
+            const demoBrandKws = activeUserKws.length > 0 ? activeUserKws : ['be', 'sim', 'count'];
 
             const activeUiLang = getSelectedHeaderLanguageCode();
             const softConsEl = document.getElementById('softConsonantsCheckbox');
@@ -11183,30 +12157,35 @@
             };
             const prefix = t.presetLivePrefix || 'e.g.';
 
-            COM_AVAIL_PRESETS.forEach((preset) => {
-                const rawCandidates = preset.generate(demoKws, activeConsonants, previewOpts);
-                const validSamples = [];
-                const seenSamples = new Set();
-                for (let i = 0; i < rawCandidates.length && validSamples.length < 2; i++) {
-                    const dom = validateRfc1035Domain(rawCandidates[i], '.com');
-                    if (dom && !seenSamples.has(dom)) {
-                        seenSamples.add(dom);
-                        validSamples.push(dom);
+            const renderPresetGroupLive = (presetList, kwsForGroup) => {
+                presetList.forEach((preset) => {
+                    const rawCandidates = preset.generate(kwsForGroup, activeConsonants, previewOpts);
+                    const validSamples = [];
+                    const seenSamples = new Set();
+                    for (let i = 0; i < rawCandidates.length && validSamples.length < 2; i++) {
+                        const dom = validateRfc1035Domain(rawCandidates[i], '.com');
+                        if (dom && !seenSamples.has(dom)) {
+                            seenSamples.add(dom);
+                            validSamples.push(dom);
+                        }
                     }
-                }
-                const sampleText = validSamples.length > 0 ? `${prefix} ${validSamples.join(', ')}` : '';
-                preset.liveIds.forEach((elId) => {
-                    const el = document.getElementById(elId);
-                    if (el && sampleText) {
-                        el.textContent = sampleText;
+                    const sampleText = validSamples.length > 0 ? `${prefix} ${validSamples.join(', ')}` : '';
+                    preset.liveIds.forEach((elId) => {
+                        const el = document.getElementById(elId);
+                        if (el && sampleText) {
+                            el.textContent = sampleText;
+                        }
+                    });
+                    const cardEl = document.getElementById(preset.cardId);
+                    if (cardEl) {
+                        const desc = t[preset.descKey] || '';
+                        cardEl.setAttribute('title', sampleText ? `${desc} (${sampleText})` : desc);
                     }
                 });
-                const cardEl = document.getElementById(preset.cardId);
-                if (cardEl) {
-                    const desc = t[preset.descKey] || '';
-                    cardEl.setAttribute('title', sampleText ? `${desc} (${sampleText})` : desc);
-                }
-            });
+            };
+
+            renderPresetGroupLive(COM_AVAIL_PRESETS, demoComKws);
+            renderPresetGroupLive(BRAND_COINAGE_PRESETS, demoBrandKws);
         }
 
         function syncActivePresetUi(explicitPresetId) {
@@ -11219,7 +12198,7 @@
                 const isActive = explicitPresetId ? pid === explicitPresetId : (Boolean(currentFormula) && currentFormula === targetFormula);
                 btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
                 btn.classList.toggle('ring-2', isActive);
-                btn.classList.toggle('ring-[#2165b3]', isActive);
+                btn.classList.toggle('ring-[#5A57B2]', isActive);
                 btn.classList.toggle('ring-offset-2', isActive);
                 btn.classList.toggle('ring-offset-white', isActive);
                 btn.classList.toggle('shadow-md', isActive);
@@ -11253,7 +12232,8 @@
                 }, 1800);
             }
 
-            generateDomains({ scrollToResults: true, resetStatusFilter: true, showSkeleton: true });
+            const shouldScroll = !options || options.scrollToResults !== false;
+            generateDomains({ scrollToResults: shouldScroll, resetStatusFilter: true, showSkeleton: true });
         }
 
         function addPlaceholder(token) {
@@ -11381,6 +12361,13 @@
             advanceOrResolveQuickExamplesOnLoad(currentLang);
             changeLanguage(currentLang, { explicit: Boolean(explicitLang) });
             initClearableInputs();
+
+            const presetParam = String(urlParams.get('preset') || gasParams.preset || '').trim().toLowerCase();
+            if (presetParam && typeof PATTERN_PRESETS !== 'undefined' && PATTERN_PRESETS[presetParam]) {
+                const advEl = document.getElementById('advancedOptionsDetails');
+                if (advEl) advEl.open = true;
+                applyPatternPreset(presetParam, { scrollToResults: false });
+            }
 
             const infoModal = document.getElementById('infoModal');
             if (infoModal) {

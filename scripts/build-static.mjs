@@ -8,8 +8,12 @@ import {
   loadArticleManifest,
   validateArticleManifest,
   resolveArticleSlug,
+  loadPresetGuidesCatalog,
+  loadPresetGuideLocale,
+  getOrderedPresetIds,
   renderLocalizedPage,
   renderGuidePage,
+  renderPresetGuidePage,
   renderFaqPage,
   renderArticleHubPage,
   renderArticlePage,
@@ -27,6 +31,8 @@ const distDir = path.join(rootDir, 'dist');
 
 const config = loadSiteConfig(rootDir);
 const articleManifest = loadArticleManifest(rootDir);
+const presetCatalog = loadPresetGuidesCatalog(rootDir);
+const orderedPresetIds = getOrderedPresetIds(presetCatalog);
 const manifestValidation = validateArticleManifest(rootDir, articleManifest, config);
 if (!manifestValidation.ok) {
   console.error('Article manifest validation failed:');
@@ -58,11 +64,22 @@ for (const pageFile of STATIC_HTML_PAGES) {
 for (const lang of config.languages) {
   const guideHtml = renderGuidePage(rootDir, lang, config);
   const guideOut = lang === 'en'
-    ? path.join(distDir, 'guide.html')
-    : path.join(distDir, lang, 'guide.html');
+    ? path.join(distDir, 'guide', 'index.html')
+    : path.join(distDir, lang, 'guide', 'index.html');
   fs.mkdirSync(path.dirname(guideOut), { recursive: true });
   fs.writeFileSync(guideOut, guideHtml, 'utf8');
-  console.log(`Generated ${lang === 'en' ? 'dist/guide.html' : `dist/${lang}/guide.html`}`);
+  console.log(`Generated ${lang === 'en' ? 'dist/guide/index.html' : `dist/${lang}/guide/index.html`}`);
+
+  const presetLocalePack = loadPresetGuideLocale(rootDir, lang);
+  for (const presetId of orderedPresetIds) {
+    const presetHtml = renderPresetGuidePage(rootDir, presetId, lang, config, presetCatalog, presetLocalePack);
+    const presetOut = lang === 'en'
+      ? path.join(distDir, 'guide', presetId, 'index.html')
+      : path.join(distDir, lang, 'guide', presetId, 'index.html');
+    fs.mkdirSync(path.dirname(presetOut), { recursive: true });
+    fs.writeFileSync(presetOut, presetHtml, 'utf8');
+  }
+  console.log(`Generated ${orderedPresetIds.length} preset guides for ${lang}`);
 
   const faqHtml = renderFaqPage(rootDir, lang, config);
   const faqOut = lang === 'en'
