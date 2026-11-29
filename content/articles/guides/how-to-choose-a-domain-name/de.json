@@ -1,0 +1,285 @@
+{
+  "id": "how-to-choose-a-domain-name",
+  "lang": "de",
+  "readingTimeMinutes": 12,
+  "breadcrumbLabel": "Guten Domainnamen wählen",
+  "keyTakeaways": [
+    "Ein starker Domainname vereint Kürze (6 bis 14 Zeichen), fehlerfreie Schreibweise beim ersten Hören (Radio-Test) und genügend Spielraum für zukünftiges Markenwachstum.",
+    "Verzichten Sie auf mehrdeutige Ziffern, Bindestrich-Ketten und gekünstelte Schreibweisen; prüfen Sie neben RFC-1035-Konformität unbedingt Markenrechte beim DPMA, ÖPA oder IGE.",
+    "Wenn einwortige .com- oder .de-Domains belegt sind, liefern strukturierte Muster auf domainname.web.id — wie Action Prefix, Niche Suffix, Vowel Drop oder Brand Metaphor — prägnante, freie Alternativen.",
+    "Führen Sie vor dem Kauf einen kompletten Check durch: Wayback-Machine-Historie, sauberes Backlink-Profil, freie Social-Media-Handles sowie reguläre Verlängerungspreise für .de, .at, .ch, .com, .io oder .ai."
+  ],
+  "sections": [
+    {
+      "anchor": "warum-die-richtige-domain-zaehlt",
+      "heading": "1. Warum die Wahl des richtigen Domainnamens so entscheidend ist",
+      "paragraphs": [
+        "Wer sein erstes Webprojekt startet — ob Studierende für ein Bewerbungsportfolio, Selbstständige mit einer Leistungsseite, ein lokales Unternehmen beim Online-Einstieg oder Content-Creator —, trifft die Domainwahl oft im Vorbeigehen. Dabei ist genau diese Webadresse der erste Berührungspunkt in den Google-Suchergebnissen, auf der Visitenkarte, in Social-Media-Profilen und in geschäftlichen E-Mails, noch bevor Besucher ein einziges Wort Ihrer Startseite lesen.",
+        "Im Jahr 2027 entscheiden Nutzerinnen und Nutzer in Sekundenbruchteilen über Vertrauen oder Skepsis. Eine klare Adresse wie `klangwerk.de` oder `bergpfad.com` vermittelt sofort Beständigkeit, Qualität und Professionalität. Eine überlange URL mit Bindestrichen, Zahlen oder Jahresangaben wirkt dagegen schnell wie ein Wegwerfprojekt und senkt die Klickrate spürbar.",
+        "Jede Marketingmaßnahme, jede Podcast-Erwähnung und jede Weiterempfehlung unter Bekannten zahlt langfristig auf genau diesen Namen ein. Muss Ihre Zielgruppe erst nachfragen, ob ein Wort mit Bindestrich oder Ziffer geschrieben wird, wandert ein Teil des direkten Traffics unbemerkt zur Konkurrenz ab.",
+        "Besonders bei mobilen Nutzerinnen und Nutzern entscheidet die einfache Schreibweise innerhalb von Sekunden über einen Besuch oder einen Abbruch. Wer seinen Markennamen klar strukturiert, reduziert Tippfehler in der Browserzeile, stärkt die Glaubwürdigkeit von E-Mail-Adressen unter derselben Domain und legt ein verlässliches Fundament für alle kommenden Kampagnen.",
+        "Zudem kostet ein späterer Domainwechsel deutlich mehr Mühe und Budget als eine gründliche Stunde Recherche vor dem Start. Eine Umstellung erfordert lückenlose `301`-Weiterleitungen, die Anpassung tausender Verweise auf Visitenkarten sowie Social-Media-Kanälen, neue E-Mail-Postfächer und eine Übergangsphase in der Suchmaschinenbewertung. Falls Sie vorab die technischen Grundlagen rund um DNS auffrischen möchten, lesen Sie unseren Einsteiger-Guide [Was ist eine Domain?](/de/guides/what-is-a-domain-name/)."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Zusammenspiel von Marke und SEO im Jahr 2027",
+        "body": "Moderne Suchmaschinen belohnen thematische Tiefe, hilfreiche Inhalte und echtes Nutzervertrauen deutlich stärker als aneinandergereihte Keywords in der URL. Dennoch steigert ein prägnanter Domainname die Klickrate (CTR) sowie direkte Markensuchen — beides starke Signale für nachhaltige Sichtbarkeit."
+      }
+    },
+    {
+      "anchor": "10-kriterien-gute-domain",
+      "heading": "2. 10 Kriterien für einen guten, markenstarken und SEO-freundlichen Domainnamen",
+      "paragraphs": [
+        "Verlassen Sie sich nicht allein auf ein Bauchgefühl, sondern prüfen Sie jeden Favoriten systematisch anhand dieser zehn bewährten Qualitätskriterien."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Kurz, einprägsam und schnell tippbar",
+          "paragraphs": [
+            "Kurze Namen senken die Einstiegshürde auf Smartphone-Tastaturen, in Gesprächen und im gedruckten Layout. Streben Sie für den eigentlichen Domainnamen (*Second-Level-Domain*, SLD) idealerweise **6 bis 14 Zeichen** und maximal ein bis zwei klare Wörter an. Je weniger Anschläge nötig sind, desto seltener vertippen sich Wiederkehrer und desto besser passt der Name in ein kompaktes Logo."
+          ]
+        },
+        {
+          "heading": "2.2 Leicht zu buchstabieren & besteht den „Radio-Test“",
+          "paragraphs": [
+            "Stellen Sie sich vor, Sie nennen Ihre Website einmalig in einem Podcast-Interview oder Telefonat, ohne die Schreibweise vorzulesen. Tippt Ihr Gegenüber den Namen im ersten Anlauf fehlerfrei ein? Sobald Sie stumme Buchstaben, Umlaute wie `ä/ö/ü` versus `ae/oe/ue` oder Doppelungen erklären müssen, fällt der Name beim *Radio-Test* durch. Klare Beispiele wie `blickfeld.de` oder `uferlicht.com` bestehen ihn mühelos."
+          ]
+        },
+        {
+          "heading": "2.3 Relevant für das Geschäft ohne starre Einengung",
+          "paragraphs": [
+            "Eine gelungene Domain gibt eine stimmige Richtung vor, ohne Ihr Angebot für alle Zeiten auf ein einzelnes Produkt festzulegen. Wer heute handgefertigte Fahrradtaschen verkauft und `ledersatteltaschenmuenchen.de` wählt, wirkt in zwei Jahren bei Bekleidung oder E-Bike-Zubehör sofort unpassend. Ein breiterer Markenname wie `wegbau.de` oder `taktgeber.com` wächst flexibel mit neuen Produktlinien."
+          ]
+        },
+        {
+          "heading": "2.4 Zahlen und übermäßige Bindestriche vermeiden (RFC-1035-Hygiene)",
+          "paragraphs": [
+            "Wie in unserem Beitrag zur [RFC-1035-Konformität](/de/guides/rfc-1035-domain-compliance/) beschrieben, sind Ziffern `0–9` und einzelne Bindestriche `-` im Inneren eines Labels technisch zulässig. Für die Markenführung schaffen beide jedoch Unklarheit: Gesprochene Zahlen lassen offen, ob `24` als Ziffer oder Wort getippt wird, und gehäufte Bindestriche erinnern an Spam-Portale und leiten Besucher leicht zur bindestrichfreien Konkurrenz um."
+          ]
+        },
+        {
+          "heading": "2.5 Unter .com oder der passenden Haupt-Endung verfügbar",
+          "paragraphs": [
+            "Für internationale Geschäftsmodelle bleibt `.com` weltweit der gelernte Standard im Browser. Richtet sich Ihr Angebot gezielt an den DACH-Raum, schaffen Länderendungen wie `.de` (Deutschland), `.at` (Österreich) oder `.ch` (Schweiz) sofortige Nähe und hohes Vertrauen. Für Software-Startups, Entwickler-Tools und KI-Angebote sind zudem `.io`, `.ai` und `.co` hervorragend etabliert."
+          ]
+        },
+        {
+          "heading": "2.6 Brandable und klar von generischen Mitbewerbern abgegrenzt",
+          "paragraphs": [
+            "Rein beschreibende Wortketten wie `guenstigekuechenonlinevergleichen.de` wirken austauschbar und beliebig. Eine *brandable* Domain wie `kernpunkt.de` oder `flutklar.io` dagegen besitzt Profil und Wiedererkennungswert. In den Suchergebnissen erhalten prägnante Markennamen spürbar mehr Vertrauen als starre Keyword-Konstrukte und bauen schneller direkte Wiederkehrer auf."
+          ]
+        },
+        {
+          "heading": "2.7 Frei von fremden Markenrechten",
+          "paragraphs": [
+            "Die Meldung „frei“ beim Registrar bedeutet lediglich technische Verfügbarkeit, keinen Rechtsschutz. Recherchieren Sie jeden Favoriten vor der Registrierung beim **DPMA** (Deutsches Patent- und Markenamt), dem **ÖPA** in Österreich oder dem **IGE** in der Schweiz sowie in europäischen Registern. Verstöße gegen bestehende Marken drohen mit kostspieligen Abmahnungen, Domainverlust und dem Verlust jahrelanger SEO-Arbeit."
+          ]
+        },
+        {
+          "heading": "2.8 Angenehmer Klang & ausgewogenes Verhältnis von Vokalen und Konsonanten",
+          "paragraphs": [
+            "Schwere Konsonantenhäufungen bremsen den Lesefluss und bleiben schlechter im Gedächtnis. Besonders eingängig klingen Namen mit einem ausgewogenen Vokalanteil von rund 35 bis 50 Prozent und sauberen Silbenübergängen. Prüfen Sie gerade bei zusammengesetzten Wörtern, ob an der Nahtstelle keine holprigen Lautkollisionen entstehen, die den Sprachfluss unnötig unterbrechen."
+          ]
+        },
+        {
+          "heading": "2.9 Sauberes Schriftbild ohne ungewollte Doppelbedeutungen",
+          "paragraphs": [
+            "Ohne Leerzeichen aneinandergereihte Wörter können an der Wortgrenze versehentlich ungewollte, komische oder zweideutige Begriffe ergeben. Prüfen Sie Ihre engere Auswahl daher immer komplett in Kleinbuchstaben (`beispielpaar.de`) sowie in Binnenmajuskeln und testen Sie das Erscheinungsbild auf Visitenkarten und Smartphone-Bildschirmen, bevor Sie sich endgültig festlegen."
+          ]
+        },
+        {
+          "heading": "2.10 Unbelastete Domain-Historie ohne Spam-Vergangenheit",
+          "paragraphs": [
+            "Viele heute wieder frei registrierbare Domains waren früher bereits aktiv und wurden irgendwann aufgegeben. Wurde eine Adresse in der Vergangenheit für Linknetzwerke, Brückenseiten oder irreführende Weiterleitungen genutzt, können Altlasten den Neustart bei Suchmaschinen spürbar bremsen. Ein kurzer Blick ins Webarchiv sowie ein einfacher Backlink-Check schützen vor bösen Überraschungen."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "brainstorming-strategien-domain",
+      "heading": "3. Bewährte Brainstorming-Strategien für Ihre Wunsch-Domain",
+      "paragraphs": [
+        "Da fast alle kurzen Einzelwörter aus dem Wörterbuch unter `.com` und `.de` längst vergeben sind, braucht erfolgreiches Brainstorming im Jahr 2027 klare Kombinationsmuster und schnelle Live-Prüfungen."
+      ],
+      "subsections": [
+        {
+          "heading": "3.1 Kombination aus Keyword + Marke (Modifier, Präfixe & Suffixe)",
+          "paragraphs": [
+            "Verknüpfen Sie ein klares Themenwort mit einem kurzen Markenimpuls. Setzen Sie ein aktives Wort voran (`mitklang.de`, `zumpfad.com`), ergänzen Sie ein prägnantes Fach-Suffix (`uferwerk.de`, `taktschmiede.ch`) oder verbinden Sie zwei treffende Wörter (*Modifier Pair*) wie `feinschliff.de` und `nordstern.at`. So vermitteln Sie sofort Kompetenz und bleiben unverwechselbar.",
+            "Gerade im deutschsprachigen Mittelstand funktioniert diese zweigliedrige Struktur hervorragend, weil sie Fachbezug mit echter Markenqualität verbindet. Achten Sie darauf, das Wortpaar so knapp zu halten, dass es in einem Atemzug gesprochen werden kann und auf Briefpapier ebenso sauber wirkt wie in einer mobilen App."
+          ]
+        },
+        {
+          "heading": "3.2 Musterbasierte Generatoren und gezielte Namensformeln nutzen",
+          "paragraphs": [
+            "Freies Brainstorming auf Papier stockt oft nach zehn naheliegenden Ideen, die meist schon registriert sind. Mit dem [Domain Name Generator](https://domainname.web.id) greifen Sie auf drei strukturierte Methoden-Gruppen zurück und prüfen freie Namen in Echtzeit:"
+          ],
+          "bullets": [
+            {
+              "label": "Pronounceable Styles",
+              "text": "Entwickeln Sie wohlklingende Kunst- und Markennamen über [Smooth Ending](/de/guide/any-cv/), [Short & Catchy](/de/guide/cv-cv/) und [Vowel Bridge](/de/guide/swap-vowel/) — etwa leichte Varianten wie `klango`, `pfadi`, `ufera` oder `takti`."
+            },
+            {
+              "label": ".COM Availability Strategies",
+              "text": "Speziell für knappe `.com`-Domains über [Action Prefix](/de/guide/action-prefix/), [Niche Suffix](/de/guide/niche-suffix/), [Double-Letter Twist](/de/guide/double-twist/) (`klanng.com`), [Portmanteau/Blend](/de/guide/portmanteau-blend/) (`pfadtakt.com`), [Modifier Pair](/de/guide/modifier-pair/) und [Vowel Drop](/de/guide/vowel-drop/) (`klnghub.com`, `pfdlab.com`)."
+            },
+            {
+              "label": "Brand & Coinage Strategies",
+              "text": "Formen Sie aus Kernwörtern moderne Marken mittels [Compound Suffixes](/de/guide/compound-suffix/) (`taktflow.io`, `uferbase.com`), [Latin/Greek Roots](/de/guide/latin-greek-roots/) (`klangis.de`, `nordora.ai`), [Alliteration](/de/guide/alliteration-match/) (`feinfaden.de`) sowie [Brand Metaphor](/de/guide/brand-metaphor/) (`kompassbau.de`, `leuchtturm.at`)."
+            }
+          ]
+        },
+        {
+          "heading": "3.3 Social-Media-Handles und Markenregister gemeinsam prüfen",
+          "paragraphs": [
+            "Sobald zwei bis drei Favoriten die Live-Prüfung per RDAP und DNS bestehen, testen Sie direkt die Verfügbarkeit passender Benutzernamen (`@ihremarke`) auf Instagram, TikTok, YouTube, X und LinkedIn. Einheitliche Handles verhindern Verwechslungen und stärken den Wiedererkennungswert. Schließen Sie die Prüfung mit einer Markenrecherche beim DPMA, ÖPA oder IGE ab."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Automatischer RFC-1035-Filter & Sortierung nach Kürze",
+        "body": "Jeder Vorschlag in [domainname.web.id](https://domainname.web.id) wird automatisch nach RFC-1035-Regeln bereinigt und von der kürzesten Zeichenzahl aufsteigend sortiert, damit die kompaktesten Treffer sofort ganz oben erscheinen."
+      }
+    },
+    {
+      "anchor": "beispiele-gute-vs-schlechte-domains",
+      "heading": "4. Beispiele: Gute vs. schlechte Domainnamen im direkten Vergleich",
+      "paragraphs": [
+        "Der direkte Vergleich zeigt auf einen Blick, warum klare Strukturen bei Kunden wie Suchmaschinen dauerhaft besser abschneiden."
+      ],
+      "table": {
+        "caption": "Gegenüberstellung starker und schwacher Domain-Beispiele aus der Praxis",
+        "headers": ["Branche", "Gutes Beispiel", "Schlechtes Beispiel", "Entscheidender Unterschied"],
+        "rows": [
+          ["Schuh- & Handwerksmarke", "`feinfaden.de` / `heimatgut.com`", "`guenstige-schuhe-kaufen-2027.com`", "Markencharakter, kurz, ohne Bindestriche und nicht an ein Ablaufjahr gebunden."],
+          ["Haustechnik & Handwerk", "`kompassbau.de` / `kernpunkt.at`", "`bester-klempner-berlin-99.de`", "Seriös auf Fahrzeugen wie Rechnungen und ohne einschränkende Zahl."],
+          ["Finanz- & SaaS-Plattform", "`taktflow.io` / `uferbase.com`", "`schnelle-kredite-sofort-24.net`", "Vertrauenswürdig im B2B-Einsatz mit professioneller E-Mail (`team@taktflow.io`)."],
+          ["Kreativ- & Medienagentur", "`lichtblick.ch` / `blickfeld.de`", "`mein-online-shop-fuer-alle.org`", "Einprägsam im Gespräch und offen für zukünftige Leistungsbereiche."],
+          ["Audio- & Produktmanufaktur", "`klangwerk.de` / `klango.ai`", "`preiswert-bestellen-jetzt-77.biz`", "Vermeidet billige Werbefloskeln und schafft eigenständige Markenidentität."]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Alle überzeugenden Beispiele bleiben im Hauptnamen unter 14 Zeichen, kommen ohne Ziffern oder Bindestriche aus und behalten auch bei wachsendem Sortiment ihre Stimmigkeit. Gleichzeitig lässt sich jede dieser Domains problemlos auf Verpackungen, Fahrzeugbeschriftungen, Rechnungen und sozialen Netzwerken einheitlich darstellen, ohne jemals gekürzt oder erklärt werden zu müssen."
+      ]
+    },
+    {
+      "anchor": "finale-checkliste-vor-kauf",
+      "heading": "5. Finale Checkliste vor dem Domainkauf",
+      "paragraphs": [
+        "Gehen Sie diese sieben Prüfpunkte Schritt für Schritt durch, bevor Sie die Registrierung abschließen und die erste Jahresgebühr bezahlen — so vermeiden Sie teure Fehlkäufe aus dem Bauch heraus:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Länge der SLD prüfen",
+          "text": "Liegt der Hauptname zwischen 5 und 14 Zeichen ohne überflüssige Füllwörter?"
+        },
+        {
+          "label": "2. Sprech- und Schreibtest",
+          "text": "Sprechen Sie den Namen zwei Bekannten laut vor und prüfen Sie, ob beide ihn direkt richtig aufschreiben."
+        },
+        {
+          "label": "3. RFC-1035-Zeichenhygiene",
+          "text": "Besteht der Name ausschließlich aus sauberen Kleinbuchstaben `a–z` ohne missverständliche Zahlen oder Bindestriche?"
+        },
+        {
+          "label": "4. Passende Endung & Verlängerungspreis",
+          "text": "Passt `.de`, `.at`, `.ch`, `.com`, `.io` oder `.ai` zu Ihrer Zielgruppe — und kennen Sie den regulären Jahrespreis ab Jahr zwei?"
+        },
+        {
+          "label": "5. Markenrechtliche Prüfung",
+          "text": "Haben Sie identische und klangähnliche Marken beim DPMA, ÖPA oder IGE sowie in der Websuche ausgeschlossen?"
+        },
+        {
+          "label": "6. Blick in die Wayback Machine",
+          "text": "Zeigt `web.archive.org` eine saubere Vorgeschichte ohne Spam, Glücksspiel-Weiterleitungen oder zwielichtige Inhalte?"
+        },
+        {
+          "label": "7. Social Handles & E-Mail-Wirkung",
+          "text": "Sind die wichtigsten Social-Profile frei und wirkt die geschäftliche Adresse (`hallo@klangwerk.de`) professionell?"
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Verlängerungsgebühren & WHOIS/RDAP-Datenschutz beachten",
+        "body": "Günstige Lockangebote im ersten Jahr steigen bei der Verlängerung oft stark an. Prüfen Sie vorab den Standardtarif ab dem zweiten Jahr sowie den kostenlosen Schutz Ihrer Kontaktdaten im WHOIS/RDAP."
+      }
+    },
+    {
+      "anchor": "haeufige-fehler-vermeiden",
+      "heading": "6. Häufige Fehler bei der Domainwahl (und wie Sie sie vermeiden)",
+      "paragraphs": [
+        "Wer die typischen Anfängerfehler kennt, spart sich spätere Umzüge und vermeidet unnötige Reibungsverluste:"
+      ],
+      "bullets": [
+        {
+          "label": "Überladene Exact-Match-Domains (EMDs) jagen",
+          "text": "Lange Keyword-Ketten wie `top-angebote-deutschland-4u.de` bringen 2027 keinen verlässlichen Ranking-Schub mehr und mindern das Vertrauen."
+        },
+        {
+          "label": "Gekünstelte Falschschreibungen wählen",
+          "text": "Ersetzungen durch Zahlen oder unübliche Buchstaben erzwingen ständiges Buchstabieren und kosten direkte Aufrufe."
+        },
+        {
+          "label": "Unbekannte Endungen nur wegen des Cent-Preises nehmen",
+          "text": "Eine minimale Ersparnis im ersten Jahr wiegt den Vertrauensverlust kaum auf, wenn Ihre Kundschaft `.de`, `.at`, `.ch` oder `.com` erwartet."
+        },
+        {
+          "label": "Die Domain über eine Agentur auf fremden Namen registrieren",
+          "text": "Inhaberdaten und Registrar-Zugang müssen von Anfang an direkt in Ihrem eigenen Unternehmens- oder Privatkonto liegen."
+        },
+        {
+          "label": "Ungünstige Wortgrenzen übersehen",
+          "text": "Lesen Sie zusammengeschriebene Wörter immer kritisch in Kleinbuchstaben, um unfreiwillig komische Silbenbilder auszuschließen."
+        },
+        {
+          "label": "Sich auf eine einzige Stadt oder Nische festnageln",
+          "text": "Sofern kein rein lokales Ladengeschäft geplant ist, sollte der Domainname Spielraum für Wachstum lassen, statt Ihr gesamtes Unternehmen dauerhaft auf einen Stadtteil oder ein Einstiegsprodukt zu beschränken."
+        },
+        {
+          "label": "Wirkung als geschäftliche E-Mail-Adresse nicht vorab testen",
+          "text": "Prüfen Sie vor dem Kauf unbedingt, wie Ihre Wunschdomain im Alltag als Absenderadresse (`kontakt@klangwerk.de` oder `service@taktflow.io`) wirkt und ob Empfänger sie auf Anhieb richtig lesen."
+        },
+        {
+          "label": "Verfügbarkeit nur für eine einzige Schreibweise oder Endung prüfen",
+          "text": "Sichern Sie bei wichtigen Projekten nach Möglichkeit die naheliegende Zweitendung mit und leiten Sie diese sauber weiter, damit Mitbewerber oder Tippfehler-Portale keine Verwirrung stiften."
+        }
+      ]
+    },
+    {
+      "anchor": "fazit-und-naechste-schritte",
+      "heading": "7. Fazit & nächste praktische Schritte",
+      "paragraphs": [
+        "Der beste Domainname im Jahr 2027 ist keine vollgepackte Suchwort-Kette, sondern eine **kurze, sofort verstandene, rechtssichere, zukunftsoffene und technisch saubere Marke**, die bei Kundinnen und Kunden vom ersten Besuch an Vertrauen weckt.",
+        "Geben Sie gleich zwei oder drei Kernbegriffe Ihres Vorhabens in den **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)** ein und vergleichen Sie Ideen aus *Pronounceable Styles*, *.COM Availability Strategies* sowie *Brand & Coinage Strategies*. Innerhalb weniger Sekunden sortieren Sie nach minimaler Zeichenzahl, prüfen freie Namen live über RDAP und DNS, bewerten die Lesbarkeit im Alltag und sichern sich Ihre Wunschdomain rechtzeitig vor der Konkurrenz.",
+        "Denken Sie langfristig: Eine sorgfältig gewählte Adresse begleitet jede neue Produktseite, jeden Pressebericht und jede Weiterempfehlung über Jahre hinweg. Nehmen Sie sich deshalb heute die Ruhe für diesen letzten Qualitätsabgleich, bevor Ihr Projekt online geht."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wie lang sollte ein guter Domainname idealerweise sein?",
+      "a": "Optimal sind 6 bis 14 Zeichen im Hauptnamen (SLD), verteilt auf ein bis zwei kurze Wörter. Kurze Domains bleiben leichter hängen, werden mobil seltener falsch getippt, lassen sich flüssig in Gesprächen wiedergeben und wirken auf Logos sowie geschäftlichen E-Mail-Adressen deutlich professioneller."
+    },
+    {
+      "q": "Helfen Keywords im Domainnamen im Jahr 2027 noch beim SEO?",
+      "a": "Suchbegriffe in der URL liefern heute nur noch ein schwaches Kontextsignal. Suchmaschinen gewichten hilfreiche Inhalte, Themenautorität, Nutzervertrauen und direkte Markensuchen wesentlich stärker — daher übertreffen einprägsame Markendomains überladene Keyword-URLs langfristig deutlich."
+    },
+    {
+      "q": "Soll ich lieber .de/.at/.ch oder .com wählen?",
+      "a": "Wählen Sie .de, .at oder .ch, wenn Ihre Zielgruppe schwerpunktmäßig im jeweiligen deutschsprachigen Markt liegt und lokale Nähe sowie rechtliche Vertrautheit gefragt sind. Für internationale Projekte eignet sich .com; idealerweise sichern Sie beide Endungen und leiten die Zweitdomain sauber per 301-Redirect weiter."
+    },
+    {
+      "q": "Sind Bindestriche (-) in einer Domain schlecht für SEO?",
+      "a": "Ein einzelner Bindestrich innerhalb des Namens ist nach RFC 1035 technisch zulässig und führt zu keiner direkten Abstufung in den Suchergebnissen. Im Alltag erschwert er jedoch die mündliche Weitergabe, erhöht Tippfehler bei mobilen Nutzern und wirkt weniger kompakt als eine Domain ohne Bindestrich."
+    },
+    {
+      "q": "Wie finde ich schnell freie Ideen für eine .com- oder .de-Domain?",
+      "a": "Nutzen Sie einen musterbasierten Generator wie domainname.web.id. Geben Sie zwei bis drei Kernwörter ein und testen Sie Strategien wie Action Prefix, Niche Suffix, Vowel Drop, Smooth Ending oder Brand Metaphor, um sofort kurze, RFC-1035-geprüfte Vorschläge inklusive Live-Verfügbarkeitstest zu erhalten."
+    },
+    {
+      "q": "Warum sollte ich vor der Registrierung die Historie einer freien Domain prüfen?",
+      "a": "Auch eine aktuell frei verfügbare Domain kann früher schon genutzt worden sein. Ein kurzer Check in der Wayback Machine zeigt, ob dort einst Spam, fragwürdige Weiterleitungen oder themenfremde Inhalte lagen, die den sauberen Neustart Ihrer Marke unnötig belasten könnten."
+    }
+  ]
+}

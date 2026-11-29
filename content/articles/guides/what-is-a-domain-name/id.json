@@ -1,0 +1,351 @@
+{
+  "id": "what-is-a-domain-name",
+  "lang": "id",
+  "readingTimeMinutes": 11,
+  "breadcrumbLabel": "Apa Itu Domain Name?",
+  "keyTakeaways": [
+    "Domain name adalah alamat unik berformat ramah manusia (seperti domainname.web.id atau kopinikmat.id) yang menggantikan deretan angka IP Address agar website mudah diakses.",
+    "Lebih dari sekadar alamat, domain membangun kredibilitas brand, membuka akses email profesional (@bisnisanda.id), memudahkan pemasaran lisan, dan menjaga portabilitas SEO saat pindah hosting.",
+    "Domain, hosting, dan website adalah tiga komponen berbeda: domain adalah alamat rumah, hosting adalah tanah dan bangunannya, sedangkan website adalah isi di dalamnya.",
+    "Tren domain 2026 menekankan kekuatan domain lokal .id, pemilihan nama brandable dibanding exact match kaku, privasi WHOIS/RDAP bawaan, keamanan DNSSEC, serta bantuan generator berbasis pola seperti di domainname.web.id."
+  ],
+  "sections": [
+    {
+      "anchor": "pengenalan-apa-itu-domain",
+      "heading": "1. Pengenalan: Mengapa Memahami Domain Name Wajib bagi Pemula Digital?",
+      "paragraphs": [
+        "Pernahkah Anda mendengar kata \"domain\", tetapi masih bingung apa sebenarnya arti dan fungsinya? Banyak calon pemilik website—baik mahasiswa yang baru membangun portofolio tugas akhir, freelancer yang menyiapkan laman jasa, pelaku UMKM pemula yang ingin membuka toko online, maupun content creator yang mulai membangun rumah media sendiri—sering tertukar antara domain, hosting, dan website itu sendiri.",
+        "Di tengah ketergantungan pada media sosial dan marketplace, memiliki alamat website pribadi memberi kendali penuh atas audiens dan reputasi digital Anda. Akun media sosial bisa terkena pembatasan algoritma atau perubahan kebijakan platform kapan saja, sementara nama domain yang Anda kelola sendiri tetap menjadi aset digital milik Anda selama masa registrasinya diperpanjang. Karena itu, memahami **apa itu domain name** secara utuh merupakan langkah fondasi paling penting sebelum Anda membeli paket hosting atau menyusun konten website.",
+        "Dalam panduan lengkap ini, Anda akan mempelajari pengertian domain (sering juga disebut *domain definition* dalam literatur teknis), cara kerjanya di balik layar DNS, lima fungsi strategisnya untuk karier dan bisnis, jenis-jenis domain berdasarkan ekstensi dan level, perbedaan domain dengan hosting, contoh nama yang bagus vs buruk, serta **8 tren domain name di tahun 2026**. Bila Anda siap langsung bereksperimen mencari ide nama, Anda dapat mencobanya kapan saja melalui **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    },
+    {
+      "anchor": "pengertian-domain-name",
+      "heading": "2. Pengertian Domain Name dan Anatomi Alamat Website",
+      "paragraphs": [
+        "Secara ringkas, **domain name adalah** alamat unik yang dapat dibaca manusia untuk mengakses sebuah website atau layanan di internet. Di tingkat jaringan komputer, setiap server tempat website berada sebenarnya diidentifikasi oleh deretan angka bernama **IP Address** (Internet Protocol Address), misalnya `192.0.2.44` untuk IPv4 atau rangkaian heksadesimal panjang untuk IPv6. Karena manusia jauh lebih mudah mengingat kata ketimbang angka acak, sistem internet memetakan nama seperti `google.com`, `tokopedia.com`, atau `domainname.web.id` ke alamat IP tersebut.",
+        "Jika dijelaskan menggunakan definisi sederhana (*what is domain* dalam bahasa sehari-hari), domain adalah \"nama panggilan\" sekaligus identitas unik alamat rumah digital Anda di internet. Tidak ada dua website publik di seluruh dunia yang bisa memiliki nama domain dan ekstensi yang persis sama secara bersamaan.",
+        "Secara teknis mengacu pada standar DNS (RFC 1035), nama domain standar ditulis dengan huruf kecil `a-z`, angka `0-9`, dan tanda hubung `-` di bagian tengah (bukan di awal atau akhir), tanpa spasi. Anda dapat melihat komponen penyusunnya pada struktur berikut."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Dua Bagian Utama Domain Name",
+          "paragraphs": [
+            "Setiap alamat domain utama terdiri dari dua komponen inti yang dipisahkan oleh tanda titik:"
+          ],
+          "bullets": [
+            "**Second-Level Domain (SLD / Nama Utama)**: Bagian nama unik yang Anda pilih sendiri sebagai identitas brand, produk, atau nama pribadi, misalnya `domainname` pada `domainname.web.id` atau `kopinikmat` pada `kopinikmat.id`.",
+            "**Top-Level Domain (TLD / Ekstensi)**: Bagian akhiran paling kanan setelah titik terakhir, misalnya `.com`, `.id`, `.web.id`, `.net`, `.io`, atau `.shop`."
+          ]
+        },
+        {
+          "heading": "2.2 Analogi Domain sebagai Alamat Rumah",
+          "paragraphs": [
+            "Bayangkan internet seperti sebuah kota metropolitan yang sangat luas, dan setiap website adalah bangunan rumah atau toko di dalamnya. Agar kurir atau tamu dapat menemukan rumah Anda dengan cepat tanpa tersesat, dibutuhkan sistem alamat yang jelas:",
+            "Dalam analogi ini, **IP Address** ibarat koordinat GPS lintang dan bujur (misalnya `-6.2088, 106.8456`): sangat akurat untuk mesin, tetapi hampir mustahil dihafal atau diucapkan lewat telepon. Sementara itu, **Domain Name** adalah nama jalan dan nomor rumah yang mudah diingat (misalnya `Jl. Merdeka No. 10`), sehingga siapa pun cukup mengingat namanya lalu membiarkan sistem navigasi mengantar mereka ke koordinat yang tepat."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domain vs URL Lengkap: Apa Bedanya?",
+        "body": "Banyak pemula menyamakan **domain** dengan **URL** (*Uniform Resource Locator*). Pada alamat `https://domainname.web.id/id/guides/`, domain utamanya hanyalah `domainname.web.id`. Bagian `https://` adalah protokol keamanan, sedangkan `/id/guides/` adalah *path* halaman spesifik di dalam website tersebut."
+      }
+    },
+    {
+      "anchor": "cara-kerja-domain-dns",
+      "heading": "3. Cara Kerja Domain Name di Balik Layar (DNS Sederhana)",
+      "paragraphs": [
+        "Bagaimana browser tahu server mana yang harus dibuka ketika Anda mengetikkan alamat website? Jawabannya adalah **DNS (Domain Name System)**, yang sering dijuluki sebagai \"buku telepon raksasa internet\". Seluruh proses penerjemahan domain menjadi alamat IP berlangsung otomatis dalam hitungan milidetik setiap kali Anda membuka halaman web.",
+        "Berikut alur sederhana cara kerja domain name saat Anda mengetik `https://domainname.web.id` di browser laptop atau ponsel:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Permintaan Browser & Cache Lokal",
+          "text": "Browser pertama-tama memeriksa cache perangkat dan browser sendiri untuk melihat apakah alamat IP untuk domain tersebut baru saja dikunjungi."
+        },
+        {
+          "label": "2. Kueri ke DNS Resolver",
+          "text": "Jika belum ada di cache, permintaan dikirim ke DNS Recursive Resolver (milik penyedia internet Anda atau resolver publik seperti Cloudflare `1.1.1.1` / Google `8.8.8.8`)."
+        },
+        {
+          "label": "3. Penelusuran Root Server & TLD Nameserver",
+          "text": "Resolver menanyakan lokasi nameserver resmi ekstensi terkait (misalnya server TLD `.id` yang dikelola PANDI atau `.com` yang dikelola Verisign)."
+        },
+        {
+          "label": "4. Jawaban Authoritative Nameserver",
+          "text": "Authoritative Nameserver tempat pengaturan DNS domain disimpan mengirimkan alamat IP server hosting (A/AAAA record) kembali ke browser."
+        },
+        {
+          "label": "5. Koneksi Server & Tampilan Website",
+          "text": "Browser menghubungi server hosting pada IP tersebut melalui HTTPS, lalu merender halaman website di layar Anda."
+        }
+      ]
+    },
+    {
+      "anchor": "fungsi-domain-name",
+      "heading": "4. Lima Fungsi Penting Domain Name untuk Karier, UMKM & Content Creator",
+      "paragraphs": [
+        "Sebagian pemula mengira domain sekadar pengganti tautan panjang. Kenyataannya, memiliki nama domain sendiri berdampak langsung pada kepercayaan audiens, efisiensi promosi, dan fleksibilitas pertumbuhan proyek Anda dalam jangka panjang."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Alamat Website Resmi & Portabilitas Tanpa Hilang Traffic",
+          "paragraphs": [
+            "Fungsi utama domain adalah pintu masuk permanen ke website Anda. Keunggulan tersembunyinya adalah **portabilitas**. Jika hari ini Anda memakai layanan hosting pemula atau platform pembuat web tertentu, lalu dua tahun lagi ingin berpindah ke server cloud yang lebih cepat, Anda cukup mengarahkan pengaturan DNS domain ke server baru. Pengunjung lama, tautan di media sosial, maupun peringkat halaman di Google Search tetap mengarah ke alamat yang sama tanpa terputus."
+          ]
+        },
+        {
+          "heading": "4.2 Membangun Branding dan Kredibilitas Instan",
+          "paragraphs": [
+            "Kesan pertama sangat menentukan apakah calon pembeli atau klien berani bertransaksi. Coba bandingkan dua alamat toko berikut: `tokobaju-murah123.blogspot.com` versus `tokobajuid.com` atau `kreasiku.id`. Domain berbayar milik sendiri memberi sinyal kuat bahwa usaha, portofolio freelancer, atau media yang Anda kelola dikerjakan secara serius dan bukan akun sementara."
+          ]
+        },
+        {
+          "heading": "4.3 Email Bisnis Profesional (@bisnisanda.id)",
+          "paragraphs": [
+            "Dengan memiliki domain sendiri, Anda bisa membuat alamat email kustom seperti `info@bisnisanda.com`, `cs@tokoanda.id`, atau `halo@namafreelancer.id`. Ketika melamar pekerjaan, mengirim proposal ke klien korporat, atau menjalin kerja sama endorsement bagi content creator, email berdomain sendiri terlihat jauh lebih kredibel dibanding alamat gratis generik dan membantu mengurangi risiko email penawaran masuk ke folder spam."
+          ]
+        },
+        {
+          "heading": "4.4 Memudahkan Pemasaran Lisan, QR Code & Materi Cetak",
+          "paragraphs": [
+            "Nama domain yang singkat, mudah dieja, dan lolos *Radio Test* (mudah ditulis dengan benar hanya dari mendengarnya sekali lewat suara) membuat orang gampang merekomendasikan website Anda dari mulut ke mulut. Alamat yang bersih juga tampil rapi di bio Instagram, kemasan produk UMKM, presentasi kampus, hingga kartu nama."
+          ]
+        },
+        {
+          "heading": "4.5 Aset Digital dan Fondasi Otoritas SEO",
+          "paragraphs": [
+            "Mesin pencari seperti Google menilai otoritas dan riwayat konsistensi pada tingkat domain. Setiap artikel berkualitas yang Anda terbitkan dan setiap backlink dari media atau blog lain akan terakumulasi memperkuat reputasi domain tersebut dari waktu ke waktu—sesuatu yang tidak pernah benar-benar Anda miliki jika menumpang di subdomain gratis milik pihak ketiga."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "jenis-jenis-domain",
+      "heading": "5. Jenis-Jenis Domain Name Berdasarkan Ekstensi, Level & Fungsi",
+      "paragraphs": [
+        "Saat pertama kali mencari nama domain, Anda akan menemui puluhan pilihan akhiran (ekstensi). Memahami pengelompokannya membantu Anda memilih akhiran yang paling tepat guna secara biaya, target pasar, maupun citra brand."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Jenis Domain Berdasarkan Ekstensi (TLD)",
+          "paragraphs": [
+            "Top-Level Domain (TLD) terbagi menjadi beberapa kategori utama yang umum dijumpai di pasar Indonesia dan global:"
+          ],
+          "bullets": [
+            "Generic TLD (gTLD) Klasik: `.com` (paling populer dan dipercaya secara global), `.net` (umumnya untuk layanan jaringan, teknologi, atau alternatif bisnis), dan `.org` (kredibel untuk organisasi nirlaba, yayasan, dan komunitas).",
+            "Country-Code TLD (ccTLD / Domain Negara): `.id` (identitas resmi Indonesia yang dipercaya pasar lokal), `.co.id` (khusus badan usaha berbadan hukum di Indonesia), `.my.id` (populer untuk personal, mahasiswa, portofolio, dan UMKM pemula karena terjangkau), `.web.id` (untuk website umum dan komunitas di Indonesia, seperti domainname.web.id), serta ccTLD negara lain seperti `.sg`, `.my`, dan `.us`.",
+            "ccTLD yang Dipakai Secara Global (Startup & Tech): `.io` dan `.ai` secara teknis adalah domain negara, namun diadopsi luas di seluruh dunia oleh startup perangkat lunak dan produk kecerdasan buatan; sementara `.co` kerap dipilih sebagai alternatif ringkas dari `.com`.",
+            "New gTLD (Ekstensi Modern Tematik): `.shop`, `.store`, `.online`, `.app`, `.dev`, `.blog`, dan `.tech` yang langsung menjelaskan jenis produk atau layanan website Anda."
+          ]
+        },
+        {
+          "heading": "5.2 Jenis Domain Berdasarkan Struktur Level",
+          "paragraphs": [
+            "Hierarki DNS membaca alamat domain dari kanan ke kiri dalam tiga tingkatan praktis:"
+          ],
+          "bullets": [
+            "Top-Level Domain (TLD): Paling kanan setelah titik terakhir (contoh: `.com` atau `.id`, serta second-level TLD nasional seperti `.web.id`, `.co.id`, `.my.id`).",
+            "Second-Level Domain (SLD): Nama inti yang Anda daftarkan (contoh: `kopinikmat` pada `kopinikmat.id` atau `domainname` pada `domainname.web.id`).",
+            "Subdomain: Cabang di sebelah kiri domain utama untuk memisahkan fungsi tanpa membeli domain baru, misalnya `blog.domainname.web.id` untuk artikel, `shop.domainname.web.id` untuk toko, atau `portal.kampus.ac.id`."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Panduan Cepat Memilih Ekstensi Domain untuk Pemula Digital (Usia 18–35 Tahun)",
+        "headers": [
+          "Profil Pengguna",
+          "Ekstensi yang Disarankan",
+          "Alasan Praktis & SEO"
+        ],
+        "rows": [
+          [
+            "Mahasiswa & Portofolio Pribadi",
+            ".my.id, .web.id, .dev, .com",
+            "Biaya perpanjangan ramah kantong pelajar, profesional saat dilampirkan di CV/LinkedIn, dan mudah ditemukan lewat pencarian nama pribadi."
+          ],
+          [
+            "Freelancer & Konsultan Mandiri",
+            ".id, .com, .my.id, .co",
+            "Meningkatkan kepercayaan klien saat mengirim proposal dan membuka email profesional seperti nama@brandanda.id."
+          ],
+          [
+            "UMKM Pemula & Toko Online",
+            ".id, .com, .shop, .co.id",
+            "Ekstensi .id memberi sinyal geografis kuat untuk pembeli Indonesia di Google Search; .com cocok jika berencana ekspansi regional."
+          ],
+          [
+            "Content Creator & Media Niche",
+            ".com, .id, .web.id, .blog",
+            "Mudah diucapkan di video YouTube/TikTok/podcast dan menjadi pusat tautan (link hub) yang aman dari perubahan algoritma medsos."
+          ],
+          [
+            "Startup Digital & Produk SaaS/AI",
+            ".com, .ai, .io, .app",
+            "Dipahami secara universal oleh audiens teknologi internasional dan investor, tetap disarankan memilih nama pendek maksimal 2 suku kata."
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "perbedaan-domain-hosting-website",
+      "heading": "6. Perbedaan Domain, Hosting, dan Website (Jangan Sampai Tertukar)",
+      "paragraphs": [
+        "Kesalahan paling umum bagi pembeli domain pertama kali adalah mengira setelah membayar sewa domain, website mereka akan langsung muncul dan bisa diisi konten. Padahal, domain hanyalah penunjuk jalan. Anda tetap memerlukan tempat menyimpan file (hosting) dan kontennya (website), meskipun ada platform seperti blog builder atau e-commerce SaaS yang sudah menyertakan hosting terkelola.",
+        "Tabel berikut merangkum perbedaan ketiganya agar Anda dapat merencanakan anggaran dengan tepat sebelum mendaftar:"
+      ],
+      "table": {
+        "caption": "Perbandingan Komponen Inti Pembuatan Website: Domain vs Hosting vs Website",
+        "headers": [
+          "Komponen",
+          "Penjelasan Singkat",
+          "Analogi Rumah",
+          "Contoh Nyata"
+        ],
+        "rows": [
+          [
+            "**Domain**",
+            "Alamat unik yang diketik di browser untuk menemukan server tujuan.",
+            "Alamat jalan & nomor rumah",
+            "`domainname.web.id`, `kopinikmat.id`"
+          ],
+          [
+            "**Hosting**",
+            "Ruang server komputer online 24 jam tempat menyimpan kode, gambar, dan database.",
+            "Tanah & bangunan fisik rumah",
+            "Cloud Hosting, VPS, Shared Hosting, Cloudflare Pages"
+          ],
+          [
+            "**Website**",
+            "Kumpulan halaman, desain antarmuka, artikel, dan katalog yang dilihat pengunjung.",
+            "Isi rumah, perabot, & dekorasi",
+            "Situs WordPress, toko online, portofolio HTML"
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "tren-domain-name-2026",
+      "heading": "7. Tren Domain Name di Tahun 2026: 8 Pergeseran Penting bagi Pencari Domain Baru",
+      "paragraphs": [
+        "Cara orang mencari, menilai, dan mengamankan nama domain pada tahun 2026 telah berubah jauh dibandingkan satu dekade lalu. Memahami tren terkini membantu pemula tidak salah membeli nama yang sudah usang secara branding maupun rentan risiko keamanan. Berikut 8 tren domain name yang paling menonjol di tahun 2026:"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Domain .id Semakin Dominan di Pasar Lokal Indonesia",
+          "paragraphs": [
+            "Semakin banyak pelaku UMKM, kreator, hingga perusahaan rintisan Indonesia memilih `.id` (serta `.my.id` dan `.web.id` untuk proyek rintisan) sebagai domain utama maupun pendamping `.com`. Selain ketersediaan nama pendek berbahasa Indonesia masih jauh lebih terbuka dibanding `.com`, faktor kepercayaan konsumen lokal dan sinyal geotargeting di Google Search Indonesia menjadi alasan utama adopsinya terus menguat."
+          ]
+        },
+        {
+          "heading": "2. Brandable Domain Lebih Diutamakan daripada Exact Match",
+          "paragraphs": [
+            "Dulu banyak pemilik situs mengejar nama panjang berbasis kata kunci persis (*Exact Match Domain*), misalnya `jual-sepatu-murah-jakarta.com`, dengan harapan cepat naik peringkat. Di tahun 2026, nama yang unik, ringkas, mudah diingat, dan **brandable** jauh lebih dihargai oleh pengguna maupun mesin pencari karena tidak terkesan spam dan mudah dikembangkan ketika lini produk bertambah."
+          ]
+        },
+        {
+          "heading": "3. Registrar Alternatif Terus Naik Daun",
+          "paragraphs": [
+            "Setelah layanan Google Domains resmi ditutup, banyak pemilik website berpindah ke registrar modern dengan harga perpanjangan yang transparan dan antarmuka keamanan lengkap, seperti Cloudflare Registrar (harga modal tanpa markup), Namecheap, Porkbun, dan Spaceship, sementara untuk ekstensi `.id` pengguna dapat memilih registrar resmi terakreditasi PANDI."
+          ]
+        },
+        {
+          "heading": "4. Domain Privacy Menjadi Standar Bawaan",
+          "paragraphs": [
+            "Hampir seluruh registrar terkemuka kini menyertakan perlindungan privasi WHOIS/RDAP (*Domain Privacy / Whois Guard*) secara gratis sejak pendaftaran. Menyembunyikan alamat email dan nomor telepon pemilik dari publik bukan lagi fitur tambahan berbayar, melainkan standar wajib untuk mencegah spam telemarketing dan scraping data."
+          ]
+        },
+        {
+          "heading": "5. Generator Berbasis Pola & AI Mempercepat Pencarian Nama",
+          "paragraphs": [
+            "Karena jutaan nama `.com` sederhana sudah terdaftar, pencari domain modern memanfaatkan alat permutasi kata, penggabungan suku kata, dan penyaringan pelafalan untuk menemukan nama yang masih kosong. Anda dapat memadukan kata kunci usaha dengan strategi awalan, akhiran, hingga pengecekan ketersediaan otomatis lewat **[domainname.web.id](https://domainname.web.id)** dalam hitungan detik."
+          ]
+        },
+        {
+          "heading": "6. Domain sebagai Aset Digital & Investasi Tetap Aktif",
+          "paragraphs": [
+            "Jual-beli domain (*domain flipping*) dan akuisisi nama pendek yang mudah dilafalkan tetap menjadi sektor yang aktif. Bagi calon pemilik brand, tren ini berarti dua hal: amankan variasi nama penting lebih awal sebelum didaftarkan pihak lain, dan selalu periksa arsip riwayat (misalnya lewat Wayback Machine) jika tertarik membeli *aged domain* atau domain bekas agar tidak mewarisi penalti spam pemilik lama."
+          ]
+        },
+        {
+          "heading": "7. Keamanan DNS & Perlindungan Akun Semakin Diperhatikan",
+          "paragraphs": [
+            "Pencurian domain akibat pengambilalihan akun semakin diantisipasi dengan mengaktifkan otentikasi dua faktor (2FA) berbasis aplikasi atau passkey, penguncian transfer registrar (*ClientTransferProhibited*), registrasi multi-tahun untuk domain inti, serta aktivasi **DNSSEC** guna mencegah manipulasi rute trafik DNS."
+          ]
+        },
+        {
+          "heading": "8. New gTLD Mulai Diterima Lebih Luas oleh Pasar",
+          "paragraphs": [
+            "Meskipun `.com` dan ccTLD nasional tetap menjadi tolok ukur kepercayaan tertinggi, ekstensi modern seperti `.shop`, `.store`, `.app`, `.dev`, `.ai`, dan `.online` kini jauh lebih familier bagi generasi muda dan konsumen digital, terutama ketika dipadukan dengan nama merek satu kata yang bersih."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Inti Tren Domain 2026",
+        "body": "Memilih domain di tahun 2026 tidak lagi sekadar mencari alamat yang \"asal tersedia\". Gabungkan nama yang **singkat & brandable**, ekstensi sesuai target pasar, perlindungan privasi + 2FA, serta pengecekan ketersediaan dan kelayakan baca terlebih dahulu di [domainname.web.id](https://domainname.web.id)."
+      }
+    },
+    {
+      "anchor": "contoh-domain-bagus-vs-buruk",
+      "heading": "8. Contoh Domain Name yang Bagus vs Buruk & 4 Langkah Mencari Domain Pertama Anda",
+      "paragraphs": [
+        "Sebelum menekan tombol bayar di registrar, pastikan kandidat nama Anda melewati uji kualitas sederhana. Perbedaan antara nama yang tampak profesional dan nama yang berisiko sering terlihat dari panjang karakter, kebersihan ejaan, dan kemudahan diucapkan."
+      ],
+      "subsections": [
+        {
+          "heading": "8.1 Perbandingan Contoh Nama Domain yang Bagus vs Kurang Baik",
+          "paragraphs": [
+            "Nama domain yang baik umumnya singkat (idealnya 6–14 karakter pada nama intinya), mudah dieja tanpa perlu penjelasan tambahan, relevan dengan karakter brand, bebas dari angka tempelan atau tanda hubung berulang, dan tersedia di ekstensi utama (`.com`, `.id`, atau `.web.id`). Contohnya: `domainname.web.id`, `kopinikmat.id`, `belajarkoding.com`, atau `ruangkarya.my.id`.",
+            "Sebaliknya, nama domain yang kurang baik biasanya terlalu panjang, memaksa memasukkan banyak kata kunci sekaligus, sulit diucapkan, memakai angka pengganti huruf, atau menumpuk tanda hubung sehingga terkesan seperti situs spam—misalnya `toko-baju-murah-terbaik-2024-online.com` atau `jasa4nd4-cepat99.net`."
+          ]
+        },
+        {
+          "heading": "8.2 Langkah Praktis Mencari Nama Domain di domainname.web.id",
+          "paragraphs": [
+            "Jika Anda belum punya daftar kandidat, ikuti alur empat langkah berikut agar tidak kehabisan ide:"
+          ],
+          "bullets": [
+            "Langkah 1 — Tentukan 1 sampai 2 Kata Kunci Inti: Tuliskan topik usaha, keahlian, atau nama proyek Anda (misalnya `kopi`, `karya`, `belajar`, atau `studio`).",
+            "Langkah 2 — Eksplorasi Pola Nama di domainname.web.id: Masukkan kata kunci tersebut di generator [domainname.web.id](https://domainname.web.id) lalu pilih strategi awalan, akhiran, kombinasi kata, atau variasi singkat agar muncul puluhan ide siap pakai.",
+            "Langkah 3 — Utamakan Kandidat Terpendek yang Lolos Radio Test: Gunakan filter ekstensi dan cek status ketersediaan langsung di tabel hasil untuk melihat nama pendek yang masih kosong dan nyaman diucapkan.",
+            "Langkah 4 — Verifikasi Merek Dagang & Daftar Resmi: Sebelum membeli di registrar pilihan Anda, pastikan nama yang dipilih tidak melanggar merek dagang terdaftar di DJKI Indonesia maupun pasar target Anda, dan segera aktifkan 2FA serta privasi WHOIS."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "kesimpulan-langkah-berikutnya",
+      "heading": "9. Kesimpulan: Mulai Langkah Pertama Anda Sekarang",
+      "paragraphs": [
+        "Domain name adalah fondasi dari setiap kehadiran digital yang serius. Ia berfungsi bukan hanya sebagai alamat teknis pengganti IP Address, melainkan juga wajah brand Anda, penentu kredibilitas email bisnis, pemudah promosi mulut ke mulut, dan aset jangka panjang yang menjaga otoritas SEO saat website Anda berkembang.",
+        "Ringkasnya: pahami perbedaan antara domain (alamat), hosting (server), dan website (konten); pilih ekstensi yang selaras dengan audiens Anda (`.id` / `.my.id` / `.web.id` untuk pasar Indonesia atau `.com` / `.io` / `.ai` untuk pasar global); dan ikuti tren domain 2026 yang mengutamakan nama singkat, brandable, privat, dan aman.",
+        "Siap menemukan alamat digital terbaik untuk portofolio, proyek kampus, kanal kreator, atau bisnis UMKM Anda? Langsung racik ide dan cek ketersediaannya secara gratis di **[domainname.web.id](https://domainname.web.id)** sekarang juga."
+      ]
+    }
+  ],
+  "methodologyNote": "Panduan pemula ini disusun berdasarkan standar teknis DNS RFC 1035, arsitektur verifikasi RDAP & DNS-over-HTTPS (DoH), serta praktik terbaik SEO on-page dan keamanan domain tahun 2026. Status ketersediaan domain pada alat pencarian bersifat indikatif sesuai waktu pengecekan dan selalu disarankan untuk dikonfirmasi ulang pada registrar terakreditasi beserta pengecekan merek dagang.",
+  "faqs": [
+    {
+      "q": "Apakah nama domain dibeli sekali seumur hidup atau harus diperpanjang?",
+      "a": "Nama domain tidak dibeli permanen sekali bayar, melainkan disewa dengan masa aktif 1 hingga 10 tahun. Anda memegang hak kendali penuh selama rutin memperpanjangnya sebelum tanggal kedaluwarsa, dan mengaktifkan auto-renew sangat disarankan agar domain tidak lepas ke pihak lain."
+    },
+    {
+      "q": "Lebih bagus memilih ekstensi .com atau .id untuk pemula di Indonesia?",
+      "a": "Jika target pembaca atau pembeli utama Anda berada di Indonesia, .id (atau .my.id / .web.id untuk tahap awal hemat biaya) sangat kuat dalam membangun kepercayaan lokal dan sinyal geotargeting Google Indonesia. Jika Anda menargetkan pasar internasional atau proyek lintas negara, .com tetap menjadi pilihan utama."
+    },
+    {
+      "q": "Apakah saya harus membeli domain dan hosting di tempat yang sama?",
+      "a": "Tidak harus. Banyak pemilik website berpengalaman sengaja memisahkan registrar domain (untuk keamanan aset dan harga perpanjangan stabil) dari penyedia hosting. Anda hanya perlu mengarahkan Nameserver atau A Record di pengaturan DNS domain ke server hosting pilihan Anda."
+    },
+    {
+      "q": "Berapa panjang ideal nama domain yang baik untuk SEO dan branding?",
+      "a": "Tidak ada batas kaku dari Google, tetapi nama inti (SLD) sepanjang 6 hingga 14 karakter tanpa tanda hubung dan angka umumnya paling mudah diingat, cepat diketik di ponsel, dan kecil risikonya salah eja."
+    },
+    {
+      "q": "Bagaimana jika nama domain .com yang saya inginkan sudah dipakai orang lain?",
+      "a": "Jangan memaksakan menambah angka acak atau banyak tanda hubung. Gunakan generator pola kata di domainname.web.id untuk mencari variasi brandable seperti awalan/akhiran kata yang mengalir atau padukan dengan ekstensi relevan seperti .id, .co, atau .shop."
+    }
+  ]
+}

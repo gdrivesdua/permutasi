@@ -1,0 +1,270 @@
+{
+  "id": "how-to-choose-a-domain-name",
+  "lang": "pt",
+  "readingTimeMinutes": 12,
+  "breadcrumbLabel": "Como Escolher um Domínio",
+  "keyTakeaways": [
+    "Um domínio memorável equilibra concisão (6 a 14 caracteres), escrita imediata ao ouvir pela primeira vez (Teste do Rádio) e fôlego para a marca crescer além de um único produto inicial.",
+    "Evite números ambíguos, hífens em excesso e trocas artificiais de letras; confira sempre a conformidade técnica RFC 1035 e pesquise marcas registradas no INPI antes da compra.",
+    "Quando o .com de palavra única já tem dono, estratégias de combinação no domainname.web.id — como Action Prefix, Niche Suffix, Vowel Drop ou Brand Metaphor — revelam opções curtas e livres.",
+    "Antes de finalizar no registrador, execute o checklist completo: histórico no Wayback Machine, qualidade de backlinks antigos, disponibilidade de perfis sociais e valor real de renovação em .com, .com.br, .pt, .io ou .ai."
+  ],
+  "sections": [
+    {
+      "anchor": "por-que-o-dominio-importa",
+      "heading": "1. Por que escolher o nome de domínio certo é tão decisivo?",
+      "paragraphs": [
+        "Quem está lançando o primeiro projeto na internet — seja um estudante montando portfólio acadêmico, um freelancer divulgando serviços, um pequeno lojista abrindo vendas digitais ou um criador de conteúdo — muitas vezes escolhe o endereço do site às pressas. Na prática, esse nome é a primeira impressão que o público recebe no Google, no cartão de visita, no link da bio ou em uma indicação pelo WhatsApp, muito antes de ler qualquer apresentação da empresa.",
+        "Em 2027, a disputa pela atenção é instantânea e o usuário desconfia rápido de endereços improvisados. Um nome limpo como `farolforte.com.br` ou `trilhaviva.com` transmite segurança e profissionalismo logo no primeiro contato. Já um endereço longo, cheio de hífens ou com números soltos gera hesitação, diminui cliques orgânicos e passa sensação amadora.",
+        "Além disso, todo investimento futuro em anúncios, produção de conteúdo e boca a boca fortalece diretamente essa URL. Se clientes precisam pedir ajuda para soletrar o endereço toda vez que tentam acessá-lo, parte valiosa do tráfego direto se perde pelo caminho.",
+        "Trocar de endereço depois que o projeto ganha tração também custa caro: exige redirecionamentos `301` bem planejados, atualização de links externos, alteração de contas de e-mail corporativo e um período de instabilidade nos buscadores. Caso queira revisar antes como funciona o sistema DNS e a estrutura básica de endereços, veja nosso guia inicial sobre [O que é um nome de domínio](/pt/guides/what-is-a-domain-name/)."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Branding e SEO caminhando juntos em 2027",
+        "body": "Os mecanismos de busca priorizam utilidade do conteúdo, autoridade temática e confiança real do usuário acima de palavras-chave repetidas no endereço. Um domínio curto e fácil de lembrar eleva a taxa de cliques (CTR) e gera buscas diretas pela marca, fatores decisivos para consolidar ranqueamentos."
+      }
+    },
+    {
+      "anchor": "10-criterios-bom-dominio",
+      "heading": "2. 10 critérios para escolher um domínio bom, brandable e SEO-friendly",
+      "paragraphs": [
+        "Em vez de escolher apenas por gosto pessoal momentâneo, avalie cada candidato por meio destes dez critérios objetivos de branding e visibilidade orgânica."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Curto, direto e fácil de memorizar",
+          "paragraphs": [
+            "Nomes concisos reduzem atrito em teclados de celular, materiais impressos e conversas rápidas. O ideal é manter o nome principal (*Second-Level Domain* ou SLD) entre **6 e 14 caracteres**, utilizando no máximo uma ou duas palavras objetivas. Quanto menor o esforço de digitação, maior a taxa de retorno direto."
+          ]
+        },
+        {
+          "heading": "2.2 Fácil de soletrar e aprovado no \"Teste do Rádio\"",
+          "paragraphs": [
+            "Imagine falar o endereço do seu site uma única vez durante uma entrevista em podcast ou ligação telefônica, sem enviar mensagem de texto. O ouvinte conseguiria digitá-lo corretamente na primeira tentativa? Se você precisa explicar grafias incomuns ou letras dobradas sem motivo, o candidato reprova no *Teste do Rádio*. Nomes claros como `pontealta.com` ou `folhaverde.pt` superam esse filtro sem esforço."
+          ]
+        },
+        {
+          "heading": "2.3 Relevante para o negócio sem limitar sua expansão",
+          "paragraphs": [
+            "Um bom domínio sugere o universo da marca sem prender você a uma única linha de produto para sempre. Se hoje você vende cafés especiais e registra `cafestorradossulcuritiba.com.br`, ficará engessado quando quiser ampliar o catálogo para acessórios, assinaturas ou novos estados. Escolher algo mais amplo e expressivo como `sabornativo.com.br` ou `caminhonovo.com` garante espaço saudável de crescimento."
+          ]
+        },
+        {
+          "heading": "2.4 Evite números e hífens em excesso (conformidade RFC 1035)",
+          "paragraphs": [
+            "Pelas regras técnicas do DNS detalhadas em nosso artigo sobre [conformidade RFC 1035](/pt/guides/rfc-1035-domain-compliance/), algarismos `0–9` e hífens internos `-` são permitidos no formato do protocolo. Contudo, no uso comercial, ambos atrapalham: ao ouvir um número falado, o visitante não sabe se digita o dígito ou a palavra por extenso, enquanto vários hífens lembram sites descartáveis de spam e desviam visitas para o concorrente sem hífen."
+          ]
+        },
+        {
+          "heading": "2.5 Disponível em .com ou na extensão principal certa",
+          "paragraphs": [
+            "Para projetos com alcance global, o `.com` continua sendo o reflexo natural da maioria dos usuários na barra do navegador. Quando a atuação é fortemente nacional, extensões consolidadas como `.com.br` no Brasil (administrada pelo **Registro.br**) ou `.pt` em Portugal oferecem alta credibilidade local imediata. Já startups de tecnologia, ferramentas SaaS e produtos digitais frequentemente adotam `.io`, `.ai` ou `.co` com ótima aceitação."
+          ]
+        },
+        {
+          "heading": "2.6 Brandable e com identidade própria",
+          "paragraphs": [
+            "Endereços puramente descritivos como `comprarmoveisbaratosonline.com.br` soam genéricos e se misturam a dezenas de sites parecidos. Já um nome *brandable* como `gestaosimples.com.br` ou `luzdigital.io` constrói personalidade e autoridade de empresa real. Nos resultados de busca, usuários clicam com muito mais confiança em marcas autênticas do que em strings mecânicas de palavras-chave."
+          ]
+        },
+        {
+          "heading": "2.7 Livre de marcas registradas de terceiros",
+          "paragraphs": [
+            "Ver o selo \"disponível\" no registrador não garante segurança jurídica. Antes de fechar a compra, pesquise o nome candidato no **INPI** (Instituto Nacional da Propriedade Industrial, no Brasil ou em Portugal) e em buscas abertas do setor. Usar um termo idêntico ou semelhante a uma marca protegida na mesma classe pode resultar em notificações extrajudiciais, perda do domínio em disputa arbitral e prejuízo total ao seu trabalho de SEO."
+          ]
+        },
+        {
+          "heading": "2.8 Boa sonoridade e equilíbrio entre vogais e consoantes",
+          "paragraphs": [
+            "Combinações pesadas de consoantes travam a fala e dificultam a memorização. Na língua portuguesa, nomes com alternância fluida de sílabas e cerca de 35% a 50% de vogais soam naturais e elegantes. Observe especialmente o encontro entre a última letra da primeira palavra e a inicial da segunda para evitar sons duros ou cacofônicos."
+          ]
+        },
+        {
+          "heading": "2.9 Leitura visual limpa e sem duplos sentidos",
+          "paragraphs": [
+            "Quando duas palavras ficam coladas sem espaço em uma URL, letras vizinhas podem formar acidentalmente termos estranhos, ambíguos ou constrangedores. Leia sempre seus finalistas em letras minúsculas contínuas e com iniciais maiúsculas, verificando se não há leituras indesejadas nas fronteiras entre sílabas."
+          ]
+        },
+        {
+          "heading": "2.10 Histórico limpo e livre de spam anterior",
+          "paragraphs": [
+            "Muitos domínios hoje disponíveis já pertenceram a antigos donos que não renovaram o registro. Se aquele endereço foi usado no passado para redes de links artificiais, páginas enganosas ou malware, rastros negativos podem prejudicar a indexação inicial. Conferir o histórico antes de registrar protege seu site novo contra heranças problemáticas."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "estrategias-de-brainstorming",
+      "heading": "3. Estratégias eficientes de brainstorming para descobrir seu domínio",
+      "paragraphs": [
+        "Quase todas as palavras isoladas do dicionário em `.com` e `.com.br` foram registradas há muitos anos. Descobrir uma opção curta e livre em 2027 exige método combinado de criação linguística e checagem instantânea."
+      ],
+      "subsections": [
+        {
+          "heading": "3.1 Fórmula palavra-chave + marca (modificadores, prefixos e sufixos)",
+          "paragraphs": [
+            "Combine uma palavra clara do seu nicho com um elemento curto que crie diferenciação. Experimente colocar um verbo de ação na frente (`usaponte.com`, `vertrilha.com.br`), adicionar um sufixo de comunidade ou estúdio (`saborhub.com.br`, `pontedigital.pt`) ou unir dois termos complementares (*Modifier Pair*) como `ventobom.com` e `marisul.pt`. Essa estrutura comunica rápido o propósito do negócio sem perder originalidade."
+          ]
+        },
+        {
+          "heading": "3.2 Uso de geradores por padrões e estratégias de nomenclatura",
+          "paragraphs": [
+            "Anotar ideias soltas no papel costuma travar depois das dez primeiras tentativas já ocupadas. Para acelerar a pesquisa com rigor linguístico, use o [Gerador de Nomes de Domínio](https://domainname.web.id), que organiza padrões testados em três grupos práticos com verificação em tempo real:"
+          ],
+          "bullets": [
+            {
+              "label": "Pronounceable Styles",
+              "text": "Cria nomes inéditos e sonoros usando [Smooth Ending](/pt/guide/any-cv/), [Short & Catchy](/pt/guide/cv-cv/) e [Vowel Bridge](/pt/guide/swap-vowel/), gerando combinações leves como `cajura`, `trilhi`, `pontelo` ou `sabora`."
+            },
+            {
+              "label": ".COM Availability Strategies",
+              "text": "Focadas em encontrar `.com` livres por meio de [Action Prefix](/pt/guide/action-prefix/), [Niche Suffix](/pt/guide/niche-suffix/), [Double-Letter Twist](/pt/guide/double-twist/) (`cajju.com`), [Portmanteau/Blend](/pt/guide/portmanteau-blend/) (`trilhaponte.com`), [Modifier Pair](/pt/guide/modifier-pair/) e [Vowel Drop](/pt/guide/vowel-drop/) (`trlha.com`, `sbrlab.com`)."
+            },
+            {
+              "label": "Brand & Coinage Strategies",
+              "text": "Transforma raízes simples em marcas modernas via [Compound Suffixes](/pt/guide/compound-suffix/) (`ponteflow.io`, `trilhamate.com`), [Latin/Greek Roots](/pt/guide/latin-greek-roots/) (`pontis.com.br`, `aurisul.com`), [Alliteration](/pt/guide/alliteration-match/) (`bellabrase.com`) e [Brand Metaphor](/pt/guide/brand-metaphor/) (`bussolapro.com.br`, `ancoratech.pt`)."
+            }
+          ]
+        },
+        {
+          "heading": "3.3 Conferir redes sociais e registros oficiais de marca",
+          "paragraphs": [
+            "Depois de filtrar dois ou três candidatos aprovados na consulta técnica RDAP e DNS, confirme se o usuário (`@suamarca`) está livre no Instagram, TikTok, YouTube, X e LinkedIn. Padronizar o nome entre site e redes sociais evita confusão quando o público pesquisa sua empresa. Por fim, valide novamente o termo exato e variações fonéticas no portal do INPI."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Validação RFC 1035 automática e ordenação do mais curto primeiro",
+        "body": "Todas as sugestões exibidas em [domainname.web.id](https://domainname.web.id) passam automaticamente pela validação sintática RFC 1035 e são ordenadas da menor quantidade de caracteres para a maior, destacando logo no topo as opções mais enxutas."
+      }
+    },
+    {
+      "anchor": "exemplos-bons-vs-ruins",
+      "heading": "4. Exemplos de nomes de domínio bons vs. ruins",
+      "paragraphs": [
+        "Comparar escolhas acertadas com erros clássicos deixa nítido como pequenas decisões no nome impactam autoridade, cliques e facilidade de divulgação."
+      ],
+      "table": {
+        "caption": "Comparação entre candidatos fortes e fracos em cenários reais de mercado",
+        "headers": ["Segmento", "Bom exemplo", "Mal exemplo", "Motivo principal"],
+        "rows": [
+          ["Cafeteria & torrefação", "`cajura.com.br` / `sabornativo.com`", "`melhor-loja-calcados-2027.com`", "Curto, memorável, aprovado no Teste do Rádio e sem hífens ou ano datado."],
+          ["Plataforma de gestão PME", "`gestaosimples.com.br` / `ponteflow.io`", "`xpto-servicos-gerais-77.net`", "Passa confiança para clientes B2B e gera e-mails limpos (`contato@ponteflow.io`)."],
+          ["Estúdio de design e produto", "`serralab.pt` / `luzdigital.co`", "`meu-negocio-online-top-br.org`", "Sonoro, moderno e flexível para atender novos tipos de projeto no futuro."],
+          ["Marketplace e logística regional", "`bussolapro.com.br` / `pontealta.com`", "`entrega-rapida-agora-10.com`", "Evita dígitos confusos e constrói marca própria duradoura no mercado."],
+          ["Portal de ecoturismo e trilhas", "`trilhaviva.com` / `casanorte.pt`", "`super-ofertas-brasil-4u.biz`", "Desperta identificação imediata e evita aparência promocional de spam."]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Repare que todos os exemplos positivos mantêm o núcleo curto, grafia alfabética limpa e versatilidade suficiente para acompanhar o crescimento do negócio nos próximos anos."
+      ]
+    },
+    {
+      "anchor": "checklist-final-compra",
+      "heading": "5. Checklist final antes de comprar o domínio",
+      "paragraphs": [
+        "Confirme cada um destes sete itens antes de concluir o pagamento no registrador ou no Registro.br:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Tamanho do SLD",
+          "text": "O nome principal tem entre 5 e 14 caracteres, sem palavras descartáveis ou repetidas?"
+        },
+        {
+          "label": "2. Teste falado e de digitação",
+          "text": "Diga o domínio em voz alta para duas pessoas e peça que digitem sem olhar para nenhum texto escrito."
+        },
+        {
+          "label": "3. Limpeza técnica RFC 1035",
+          "text": "Garanta uso apenas de letras minúsculas `a-z`, sem números que geram dúvida e sem hífens desnecessários."
+        },
+        {
+          "label": "4. Extensão certa e preço de renovação",
+          "text": "Verifique se `.com`, `.com.br`, `.pt`, `.io` ou `.ai` combina com seu público e confira o preço normal de renovação após o primeiro ano."
+        },
+        {
+          "label": "5. Pesquisa de marca no INPI",
+          "text": "Cheque conflitos exatos e fonéticos no INPI e nos primeiros resultados do Google para evitar riscos jurídicos."
+        },
+        {
+          "label": "6. Histórico no Wayback Machine",
+          "text": "Acesse `web.archive.org` para confirmar que o domínio não foi utilizado anteriormente para spam, apostas ilegais ou redirecionamentos maliciosos."
+        },
+        {
+          "label": "7. Redes sociais e leitura em e-mails",
+          "text": "Confirme a disponibilidade dos perfis sociais e teste como fica o endereço corporativo (`ola@farolforte.com.br`)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Fique atento à renovação anual e privacidade WHOIS/RDAP",
+        "body": "Promoções agressivas de primeiro ano costumam esconder tarifas bem maiores na renovação. Verifique sempre o valor padrão do segundo ano e confira se a proteção de privacidade WHOIS/RDAP está incluída sem custo extra."
+      }
+    },
+    {
+      "anchor": "erros-comuns-ao-escolher",
+      "heading": "6. Erros comuns ao escolher um domínio (e como evitar)",
+      "paragraphs": [
+        "Evitar as armadilhas mais frequentes entre iniciantes economiza tempo, verba de marketing e dores de cabeça técnicas:"
+      ],
+      "bullets": [
+        {
+          "label": "Perseguir Exact Match Domains (EMDs) cheios de palavras",
+          "text": "Registrar endereços como `comprar-moveis-baratos-sp-99.com.br` não garante vantagem real em 2027 e afasta cliques por parecer spam."
+        },
+        {
+          "label": "Apostar em grafias alteradas ou trocas de letras por números",
+          "text": "Substituir palavras por códigos (`4u`, `10`) obriga você a explicar a digitação sempre e entrega visitantes para concorrentes com grafia normal."
+        },
+        {
+          "label": "Escolher extensões desconhecidas apenas pelo preço promocional",
+          "text": "Economizar no primeiro ano raramente compensa a queda de confiança quando seus clientes estão acostumados com `.com`, `.com.br` ou `.pt`."
+        },
+        {
+          "label": "Deixar o domínio registrado no CPF ou conta de terceiros",
+          "text": "Mantenha sempre o titular administrativo e o e-mail de recuperação sob controle direto seu ou da sua empresa."
+        },
+        {
+          "label": "Ignorar encontros de letras ao colar palavras",
+          "text": "Leia o domínio inteiro em minúsculas antes de registrar para garantir que nenhuma palavra indesejada apareça na junção."
+        },
+        {
+          "label": "Restringir a marca a um bairro ou produto único logo no começo",
+          "text": "A menos que seja um serviço estritamente presencial de uma região fixa, escolha um nome capaz de crescer com novos produtos."
+        }
+      ]
+    },
+    {
+      "anchor": "conclusao-e-proximos-passos",
+      "heading": "7. Conclusão e próximos passos práticos",
+      "paragraphs": [
+        "O melhor nome de domínio em 2027 não é uma lista longa de termos de busca, mas sim um endereço **curto, fácil de pronunciar sem soletrar, juridicamente livre no INPI, escalável para sua marca e tecnicamente limpo**.",
+        "Em vez de perder horas testando opções no escuro, digite duas ou três palavras-chave do seu projeto no **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)** e compare ideias em *Pronounceable Styles*, *.COM Availability Strategies* e *Brand & Coinage Strategies*. Em poucos segundos você filtra os candidatos pelo menor número de caracteres, valida o status em tempo real via RDAP e DNS e garante o endereço ideal para o seu site."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual é o tamanho ideal para um bom nome de domínio?",
+      "a": "O ideal é manter o nome principal (SLD) entre 6 e 14 caracteres, usando uma ou duas palavras simples. Nomes curtos são lembrados mais rápido, geram menos erros no celular e ficam mais elegantes em logotipos e e-mails."
+    },
+    {
+      "q": "Ter palavra-chave no domínio ainda ajuda no SEO em 2027?",
+      "a": "Ajuda apenas como um sinal contextual leve. O Google prioriza qualidade do conteúdo, autoridade do site e buscas diretas pela marca, fazendo com que nomes brandables superem URLs entupidas de palavras-chave."
+    },
+    {
+      "q": "Devo escolher .com ou .com.br / .pt?",
+      "a": "Use .com se o seu negócio pretende atingir público internacional. Para atuar com foco forte no Brasil ou em Portugal, .com.br e .pt geram confiança imediata; sempre que possível, registre o .com e o domínio nacional juntos e redirecione com 301."
+    },
+    {
+      "q": "Usar hífen (-) no nome de domínio prejudica o SEO?",
+      "a": "Um hífen interno é válido pelas normas do DNS (RFC 1035) e não causa punição automática no Google. Ainda assim, hífens dificultam a divulgação falada, aumentam erros de digitação e costumam parecer menos profissionais que nomes limpos."
+    },
+    {
+      "q": "Como encontrar ideias rápidas de domínios .com ou .com.br que ainda estejam livres?",
+      "a": "Use um gerador baseado em padrões como o domainname.web.id. Insira suas palavras principais e teste fórmulas como Action Prefix, Niche Suffix, Vowel Drop, Smooth Ending ou Brand Metaphor para descobrir opções curtas com checagem em tempo real."
+    }
+  ]
+}

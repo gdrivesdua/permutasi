@@ -1,0 +1,270 @@
+{
+  "id": "how-to-choose-a-domain-name",
+  "lang": "es",
+  "readingTimeMinutes": 12,
+  "breadcrumbLabel": "Cómo Elegir un Dominio",
+  "keyTakeaways": [
+    "Un gran nombre de dominio combina brevedad (entre 6 y 14 caracteres), escritura clara al primer intento (prueba de radio) y margen de crecimiento para no quedar atrapado en un solo producto.",
+    "Evita números ambiguos, guiones repetidos y faltas ortográficas forzadas; comprueba siempre la higiene técnica RFC 1035 y la disponibilidad legal de marca ante la OEPM, el IMPI o el INPI.",
+    "Cuando el .com de una sola palabra ya está ocupado, las fórmulas estructuradas en domainname.web.id —como Action Prefix, Niche Suffix, Vowel Drop o Brand Metaphor— desbloquean alternativas cortas y disponibles.",
+    "Antes de pagar en el registrador, ejecuta una auditoría previa: historial en Wayback Machine, posibles enlaces tóxicos, usuarios libres en redes sociales y precio real de renovación en .com, .es, .mx, .ar, .io o .ai."
+  ],
+  "sections": [
+    {
+      "anchor": "por-que-importa-el-dominio",
+      "heading": "1. ¿Por qué es tan crucial elegir el nombre de dominio correcto?",
+      "paragraphs": [
+        "Quien lanza su primer proyecto digital —desde estudiantes que preparan su portafolio profesional o autónomos que ofrecen consultoría, hasta pymes que abren tienda online y creadores de contenido independientes— suele subestimar el peso estratégico de la dirección web. Sin embargo, ese nombre es lo primero que perciben tus clientes en los resultados de Google, en una tarjeta de presentación, en un enlace de WhatsApp o en la biografía de Instagram antes siquiera de leer tu propuesta de valor.",
+        "En 2027, la atención del usuario dura apenas segundos y la desconfianza hacia páginas improvisadas ha crecido notablemente. Una dirección limpia como `nubeclara.es` o `rutaviva.com` proyecta solidez y criterio profesional desde el primer vistazo. En cambio, una URL larga, llena de guiones o con cifras confusas despierta dudas inmediatas y reduce la tasa de clics orgánicos.",
+        "Cada campaña de marketing, cada aparición en pódcast y cada recomendación boca a boca converge en esa única dirección web. Si tu nombre exige explicaciones constantes sobre cómo se escribe, perderás tráfico directo hacia competidores más claros incluso antes de que el visitante cargue tu portada.",
+        "Además, corregir una mala elección meses después resulta mucho más caro que dedicar una hora adicional al análisis inicial. Cambiar de dominio implica configurar redirecciones `301` sin errores, actualizar miles de menciones externas, reconfigurar correos corporativos y asumir fluctuaciones temporales en el posicionamiento SEO. Si necesitas repasar primero los fundamentos técnicos del sistema DNS, consulta nuestra guía introductoria sobre [Qué es un nombre de dominio](/es/guides/what-is-a-domain-name/)."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Sinergia entre marca y SEO en 2027",
+        "body": "Google prioriza la autoridad temática, el contenido útil y la experiencia real del usuario por encima de acumular palabras clave en la URL. Aun así, un dominio breve y memorable impulsa el porcentaje de clics (CTR) y las búsquedas directas de marca, señales muy valiosas para consolidar posiciones."
+      }
+    },
+    {
+      "anchor": "10-criterios-buen-dominio",
+      "heading": "2. 10 criterios para elegir un dominio bueno, brandable y SEO-friendly",
+      "paragraphs": [
+        "En lugar de decidir solo por intuición pasajera, filtra cada candidato a través de estos diez criterios probados de nomenclatura digital y posicionamiento."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Corto, directo y fácil de recordar",
+          "paragraphs": [
+            "La memoria a corto plazo retiene con facilidad vocablos concisos y tropieza con frases extensas. Procura que el nombre principal o *Second-Level Domain* (SLD) tenga entre **6 y 14 caracteres** y no supere una o dos palabras limpias. Cada sílaba extra multiplica los errores de tecleo en pantallas móviles y debilita el recuerdo espontáneo."
+          ]
+        },
+        {
+          "heading": "2.2 Fácil de deletrear y aprobado en la «Prueba de Radio»",
+          "paragraphs": [
+            "Imagina que mencionas tu web una sola vez durante una entrevista en directo o una llamada telefónica sin enviarla por chat. ¿Podría tu interlocutor escribirla sin equivocarse al primer intento? Si debes aclarar letras mudas, grafías extranjeras o sustituciones artificiales, el nombre suspende la *Prueba de Radio*. Opciones directas como `tallersol.com` o `brisaazul.es` se entienden al instante frente a variantes artificiosas."
+          ]
+        },
+        {
+          "heading": "2.3 Relevante para tu negocio sin frenar tu crecimiento",
+          "paragraphs": [
+            "Un dominio acertado sugiere tu territorio o promesa de valor sin encadenarte a un producto específico para siempre. Si hoy vendes café de especialidad y registras `cafetostadosevillacentro.es`, te sentirás limitado cuando decidas incorporar suscripciones de té, cafeteras o envíos internacionales. Apostar por una identidad más amplia como `granoalto.com` o `cauceverde.mx` acompaña tu evolución sin obligarte a cambiar de dirección."
+          ]
+        },
+        {
+          "heading": "2.4 Evita números y guiones excesivos (cumplimiento RFC 1035)",
+          "paragraphs": [
+            "Aunque las reglas técnicas del DNS recogidas en nuestra guía sobre [estándar RFC 1035](/es/guides/rfc-1035-domain-compliance/) permiten dígitos del `0` al `9` y guiones internos `-`, ambos elementos perjudican la recordación comercial. Al pronunciar un número de viva voz, el oyente duda si debe escribir la cifra o la palabra completa. Por su parte, los guiones múltiples suelen asociarse con portales oportunistas de baja calidad y desvían visitas hacia el dominio limpio equivalente."
+          ]
+        },
+        {
+          "heading": "2.5 Disponible en .com o en la extensión principal adecuada",
+          "paragraphs": [
+            "Si tu proyecto aspira a un público hispanohablante internacional o global, `.com` sigue siendo el estándar universal que la mayoría escribe por reflejo. Cuando tu actividad se concentra en un país concreto, las extensiones territoriales como `.es` en España, `.mx` en México o `.ar` en Argentina aportan cercanía geográfica y confianza local inmediata. Para startups tecnológicas o productos SaaS, terminaciones como `.io`, `.ai` y `.co` también gozan de amplia aceptación profesional."
+          ]
+        },
+        {
+          "heading": "2.6 Brandable y con personalidad propia",
+          "paragraphs": [
+            "Las combinaciones puramente descriptivas como `comprarcalzadobaratoonline.com` suenan genéricas y se confunden entre decenas de páginas clónicas. En cambio, un nombre *brandable* como `pulsolocal.com` o `estelaweb.io` transmite carácter de marca real. En la página de resultados, las personas tienden a confiar y hacer clic con mayor frecuencia en marcas reconocibles que en cadenas mecánicas de palabras clave."
+          ]
+        },
+        {
+          "heading": "2.7 Libre de marcas registradas de terceros",
+          "paragraphs": [
+            "Que un dominio figure como disponible en el registrador no significa que esté libre de conflictos legales. Antes de comprarlo, consulta los registros oficiales de propiedad industrial correspondientes a tu mercado —como la **OEPM** en España, el **IMPI** en México o el **INPI** en Argentina—, además de búsquedas internacionales. Invadir una marca protegida puede derivar en requerimientos legales, pérdida del dominio mediante arbitraje UDRP y destrucción de tu inversión SEO."
+          ]
+        },
+        {
+          "heading": "2.8 Fluidez fonética y equilibrio entre vocales y consonantes",
+          "paragraphs": [
+            "Los nombres cargados de grupos consonánticos pesados resultan incómodos de pronunciar y se olvidan rápido. En español, una alternancia equilibrada de sílabas abiertas con una proporción aproximada del 35 % al 50 % de vocales suena natural y amable. Revisa también la unión entre dos palabras contiguas para asegurarte de que no choquen consonantes difíciles de articular juntas."
+          ]
+        },
+        {
+          "heading": "2.9 Lectura visual limpia y libre de dobles sentidos",
+          "paragraphs": [
+            "Al unir dos palabras sin espacios dentro de una URL, las letras en la frontera pueden formar accidentalmente términos cómicos, malsonantes o confusos a primera vista. Escribe siempre tus finalistas en minúsculas continuas y con mayúsculas iniciales alternas, leyéndolos con ojo crítico antes de tomar la decisión final."
+          ]
+        },
+        {
+          "heading": "2.10 Historial limpio sin rastro de spam previo",
+          "paragraphs": [
+            "Buena parte de los dominios que hoy aparecen libres pertenecieron en el pasado a otros titulares que los dejaron caducar. Si la dirección anterior alojó redes de enlaces artificiales, páginas puente o redirecciones engañosas, Google podría conservar señales de desconfianza residuales. Auditar el pasado del dominio evita heredar problemas ocultos desde el primer día."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "estrategias-brainstorming-dominio",
+      "heading": "3. Estrategias efectivas de brainstorming para encontrar tu dominio",
+      "paragraphs": [
+        "La gran mayoría de los dominios `.com` formados por una sola palabra común del diccionario llevan años registrados. Descubrir nombres frescos y memorables en 2027 requiere combinar creatividad lingüística con herramientas rápidas de verificación."
+      ],
+      "subsections": [
+        {
+          "heading": "3.1 Combinación de palabra clave + marca (modificadores, prefijos y sufijos)",
+          "paragraphs": [
+            "Une un término claro de tu sector con un elemento breve que construya identidad. Puedes anteponer un verbo de acción (`usaruta.com`, `irgrano.mx`), añadir un sufijo de comunidad o taller (`tallerhub.es`, `enviored.co`), o enlazar dos palabras naturales (*Modifier Pair*) como `pasoactivo.com` y `marcalibre.es`. Esta fórmula aporta contexto inmediato tanto al lector humano como al rastreador sin caer en URLs interminables."
+          ]
+        },
+        {
+          "heading": "3.2 Uso de generadores basados en patrones y fórmulas probadas",
+          "paragraphs": [
+            "Apuntar ideas en una hoja suele agotarse tras las primeras diez combinaciones, casi todas ya ocupadas. Para acelerar el proceso con criterio profesional, utiliza el [Generador de Nombres de Dominio](https://domainname.web.id), que organiza patrones lingüísticos reales en tres colecciones especializadas y comprueba su disponibilidad en tiempo real:"
+          ],
+          "bullets": [
+            {
+              "label": "Pronounceable Styles",
+              "text": "Crea marcas nuevas y musicales mediante fórmulas como [Smooth Ending](/es/guide/any-cv/), [Short & Catchy](/es/guide/cv-cv/) y [Vowel Bridge](/es/guide/swap-vowel/), generando opciones fluidas como `granova`, `rutali`, `enviora` o `taleri`."
+            },
+            {
+              "label": ".COM Availability Strategies",
+              "text": "Diseñadas para encontrar dominios `.com` libres con [Action Prefix](/es/guide/action-prefix/), [Niche Suffix](/es/guide/niche-suffix/), [Double-Letter Twist](/es/guide/double-twist/) (`granno.com`), [Portmanteau/Blend](/es/guide/portmanteau-blend/) (`rutactiva.com`), [Modifier Pair](/es/guide/modifier-pair/) y [Vowel Drop](/es/guide/vowel-drop/) (`tllres.com`, `nvioapp.com`)."
+            },
+            {
+              "label": "Brand & Coinage Strategies",
+              "text": "Convierte raíces simples en nombres tecnológicos o memorables usando [Compound Suffixes](/es/guide/compound-suffix/) (`rutabase.io`, `tallermate.com`), [Latin/Greek Roots](/es/guide/latin-greek-roots/) (`luminis.es`, `granora.ai`), [Alliteration](/es/guide/alliteration-match/) (`solyser.com`) y [Brand Metaphor](/es/guide/brand-metaphor/) (`farodigital.es`, `brujulacloud.com`)."
+            }
+          ]
+        },
+        {
+          "heading": "3.3 Verifica disponibilidad en redes sociales y registros legales",
+          "paragraphs": [
+            "Cuando tengas dos o tres candidatos que superen la verificación técnica RDAP y DNS, revisa de inmediato que el usuario (`@tumarca`) esté libre en Instagram, TikTok, YouTube, X y LinkedIn. Mantener el mismo identificador en todos los canales evita fugas de tráfico y refuerza la recordación de marca. Completa esta comprobación consultando las bases de marcas en la OEPM, IMPI o INPI según tu país."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Filtrado automático RFC 1035 y orden del más corto al más largo",
+        "body": "Todas las combinaciones generadas en [domainname.web.id](https://domainname.web.id) se validan automáticamente según la norma RFC 1035 y se ordenan priorizando los nombres con menos caracteres y las extensiones más relevantes."
+      }
+    },
+    {
+      "anchor": "ejemplos-buenos-vs-malos",
+      "heading": "4. Ejemplos de nombres de dominio buenos vs. malos",
+      "paragraphs": [
+        "Comparar opciones reales lado a lado ayuda a visualizar por qué unos pocos caracteres marcan la diferencia entre una marca sólida y una dirección olvidable."
+      ],
+      "table": {
+        "caption": "Comparativa práctica de dominios fuertes frente a candidatos débiles por sector",
+        "headers": ["Sector", "Buen ejemplo", "Mal ejemplo", "Razón principal"],
+        "rows": [
+          ["Tostador de café artesanal", "`granoalto.com` / `granova.es`", "`tienda-ropa-barata-madrid-2027.com`", "Evocador, compacto, pasa la prueba de radio y evita guiones y fechas caducas."],
+          ["Plataforma de logística local", "`enviora.mx` / `rutaviva.com`", "`xpress-ventas-4-ti.net`", "Fácil de dictar por teléfono a clientes empresariales sin mezclar cifras con letras."],
+          ["Taller de diseño y producto", "`tallersol.es` / `hojanueva.co`", "`los-mejores-zapatos-99-online.org`", "Transmite oficio y amplitud creativa para crecer hacia nuevos servicios digitales."],
+          ["Software de gestión pyme", "`rutabase.io` / `pulsolocal.ar`", "`el-rincon-del-ahorro-mx-12.com`", "Luce impecable en correos corporativos (`hola@rutabase.io`) y pantallas móviles."],
+          ["Consultora de sostenibilidad", "`cauceverde.com` / `vientosur.ai`", "`oferta-unica-web-top.biz`", "Construye confianza duradera en buscadores frente a términos promocionales genéricos."]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Observa que todas las alternativas ganadoras se mantienen por debajo de los 14 caracteres en su nombre principal, prescinden de guiones y permiten ampliar el catálogo sin quedar obsoletas."
+      ]
+    },
+    {
+      "anchor": "checklist-final-compra",
+      "heading": "5. Checklist final antes de comprar tu dominio",
+      "paragraphs": [
+        "Antes de introducir los datos de pago en tu registrador, repasa uno a uno estos siete puntos de control:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Longitud del SLD",
+          "text": "¿El nombre principal tiene entre 5 y 14 caracteres sin palabras de relleno innecesarias?"
+        },
+        {
+          "label": "2. Prueba oral y ortográfica",
+          "text": "Dilo en voz alta a dos o tres personas y comprueba si logran escribirlo correctamente a la primera."
+        },
+        {
+          "label": "3. Higiene RFC 1035",
+          "text": "Confirma que solo utilice letras limpias `a-z`, sin dígitos ambiguos ni guiones en bordes o repetidos."
+        },
+        {
+          "label": "4. Extensión y coste real de renovación",
+          "text": "Verifica que `.com`, `.es`, `.mx`, `.ar`, `.io` o `.ai` encaje con tu audiencia y revisa la tarifa anual de renovación a partir del segundo año."
+        },
+        {
+          "label": "5. Revisión de marca registrada",
+          "text": "Consulta OEPM, IMPI o INPI y realiza búsquedas literales y fonéticas para descartar conflictos legales."
+        },
+        {
+          "label": "6. Historial en Wayback Machine",
+          "text": "Revisa `web.archive.org` para confirmar que el dominio no alojó spam, redirecciones masivas ni contenido engañoso en años previos."
+        },
+        {
+          "label": "7. Redes sociales y correo corporativo",
+          "text": "Asegura los usuarios libres en redes prioritarias y visualiza cómo luce tu correo profesional (`contacto@nubeclara.es`)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Atención al precio de renovación y privacidad WHOIS/RDAP",
+        "body": "Muchos registradores publicitan ofertas muy bajas el primer año y multiplican el precio al renovar. Comprueba siempre la tarifa estándar de renovación y exige protección gratuita de privacidad WHOIS/RDAP."
+      }
+    },
+    {
+      "anchor": "errores-comunes-al-elegir",
+      "heading": "6. Errores comunes al elegir dominio (y cómo evitarlos)",
+      "paragraphs": [
+        "Conocer los tropiezos habituales de quien registra su primer sitio te ahorrará cambios costosos en el futuro:"
+      ],
+      "bullets": [
+        {
+          "label": "Obsesionarse con Exact Match Domains (EMD) larguísimos",
+          "text": "Abarrotar la URL con frases como `comida-rapida-domicilio-ya.com` ya no garantiza mejores posiciones en Google y transmite poca seriedad al visitante."
+        },
+        {
+          "label": "Usar abreviaturas forzadas o reemplazos de letras",
+          "text": "Cambiar sílabas por números (`4-ti`) o suprimir letras de forma antinatural obliga a deletrear tu marca en cada conversación y desvía tráfico."
+        },
+        {
+          "label": "Elegir extensiones desconocidas solo por el descuento inicial",
+          "text": "Ahorrar unos euros el primer año no compensa la pérdida de confianza si tu público espera un `.com`, `.es`, `.mx` o `.ar`."
+        },
+        {
+          "label": "Registrar el dominio a nombre de una agencia o proveedor externo",
+          "text": "Mantén siempre la titularidad administrativa y el correo de recuperación bajo tu control directo o el de tu empresa."
+        },
+        {
+          "label": "No detectar choques visuales al unir palabras",
+          "text": "Revisa el nombre completo sin espacios ni mayúsculas para evitar lecturas involuntarias que resten profesionalidad."
+        },
+        {
+          "label": "Encerrar la marca en un barrio o producto único desde el inicio",
+          "text": "Salvo negocios estrictamente presenciales de ámbito local, deja espacio en el nombre para incorporar nuevas líneas y mercados."
+        }
+      ]
+    },
+    {
+      "anchor": "conclusion-y-siguientes-pasos",
+      "heading": "7. Conclusión y próximos pasos",
+      "paragraphs": [
+        "El mejor dominio en 2027 no es el que acumula más palabras clave, sino el que resulta **breve, inolvidable al escucharlo, seguro frente a marcas registradas, preparado para crecer y limpio a nivel técnico**.",
+        "Empieza hoy mismo anotando dos o tres conceptos clave de tu proyecto y pruébalos en **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)** combinando *Pronounceable Styles*, *.COM Availability Strategies* y *Brand & Coinage Strategies*. En segundos obtendrás ideas cortas verificadas mediante RDAP y DNS en vivo para registrar tu dirección ideal antes de que alguien más la tome."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál es la longitud ideal para un nombre de dominio?",
+      "a": "Lo más recomendable es mantener el nombre principal (SLD) entre 6 y 14 caracteres (una o dos palabras cortas). Los nombres breves se recuerdan antes, reducen errores en móvil y lucen mejor en logotipos y correos."
+    },
+    {
+      "q": "¿Las palabras clave en el dominio siguen ayudando al SEO en 2027?",
+      "a": "Solo aportan una señal contextual muy ligera. Google valora mucho más la utilidad del contenido, la autoridad temática y las búsquedas directas de marca; por ello, un nombre brandable suele superar a una URL saturada de palabras clave."
+    },
+    {
+      "q": "¿Conviene elegir .com o una extensión local como .es, .mx o .ar?",
+      "a": "Usa .com si buscas proyección internacional o hispana amplia. Elige .es, .mx o .ar cuando tu público y operaciones pertenezcan claramente a ese país, o bien registra ambas y redirige la secundaria con 301."
+    },
+    {
+      "q": "¿Los guiones en el nombre de dominio perjudican el posicionamiento SEO?",
+      "a": "Un guion interno es válido según RFC 1035 y no conlleva penalización automática, pero dificulta la transmisión oral, provoca errores de escritura y proyecta menor solidez de marca que un dominio limpio sin guiones."
+    },
+    {
+      "q": "¿Cómo encontrar rápido ideas de dominios .com que sigan disponibles?",
+      "a": "Utiliza un generador por patrones como domainname.web.id. Introduce tus palabras clave y explora fórmulas como Action Prefix, Niche Suffix, Vowel Drop, Smooth Ending o Brand Metaphor para ver opciones cortas con disponibilidad verificada en vivo."
+    }
+  ]
+}

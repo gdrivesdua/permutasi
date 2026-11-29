@@ -1,0 +1,350 @@
+{
+  "id": "what-is-a-domain-name",
+  "lang": "es",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "¿Qué es un Dominio?",
+  "keyTakeaways": [
+    "Un nombre de dominio es la dirección web única y legible (como domainname.web.id o cafelatino.es) que traduce direcciones IP numéricas para que cualquiera pueda entrar a tu sitio.",
+    "Más allá de ser una dirección, un dominio propio construye credibilidad inmediata, habilita correo profesional (@tumarca.es), facilita el boca a boca y protege tu autoridad SEO si cambias de hosting.",
+    "Dominio, hosting y sitio web son tres piezas distintas: el dominio es la dirección postal, el hosting es el terreno y el edificio, y el sitio web es el contenido interior.",
+    "Las tendencias de dominios en 2026 priorizan nombres cortos y brandables frente a palabras clave rígidas, privacidad WHOIS/RDAP por defecto, seguridad DNSSEC y búsqueda por patrones en domainname.web.id."
+  ],
+  "sections": [
+    {
+      "anchor": "introduccion-dominio",
+      "heading": "1. Introducción: Por qué entender qué es un dominio es clave para empezar en digital",
+      "paragraphs": [
+        "Si alguna vez escuchaste hablar de registrar un \"dominio\" pero todavía dudas qué significa exactamente o para qué sirve, es completamente normal. Quienes crean su primer proyecto digital —estudiantes universitarios armando su portafolio, freelancers que ofrecen servicios profesionales, emprendedores y pymes que lanzan su tienda online, o creadores de contenido que buscan un espacio propio— suelen confundir dominio, hosting y página web.",
+        "Depender únicamente de redes sociales o marketplaces deja tu presencia digital expuesta a cambios de algoritmo, bloqueos de cuenta o comisiones inesperadas. Contar con tu propio nombre de dominio te otorga control permanente sobre tu identidad en internet mientras mantengas vigente el registro. Comprender **qué es un nombre de dominio** y cómo funciona te ahorrará errores costosos desde el primer día.",
+        "En esta guía completa para principiantes aprenderás la definición exacta de dominio (*domain definition*), cómo traduce direcciones mediante el sistema DNS, sus cinco funciones clave para marcas y profesionales, los tipos de dominios según extensión y jerarquía, la diferencia frente al hosting, ejemplos reales de nombres acertados frente a errores comunes y las **8 tendencias de nombres de dominio en 2026**. Si quieres probar ideas al instante, puedes generar combinaciones y revisar disponibilidad gratis en **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    },
+    {
+      "anchor": "que-es-un-nombre-de-dominio",
+      "heading": "2. Qué es un nombre de dominio: definición y anatomía",
+      "paragraphs": [
+        "Un **nombre de dominio** (*domain name*) es la dirección única y fácil de recordar que se escribe en el navegador para visitar un sitio web en internet. En el nivel técnico de red, cada servidor web se identifica mediante una secuencia numérica llamada **dirección IP** (por ejemplo `192.0.2.44` en IPv4 o cadenas hexadecimales más largas en IPv6). Como a las personas nos cuesta memorizar cifras largas, internet asigna nombres legibles como `google.com`, `rae.es` o `domainname.web.id` a esas direcciones numéricas.",
+        "En pocas palabras, un dominio es el \"nombre propio\" y la dirección postal digital de tu proyecto en la red. No pueden existir dos sitios web públicos en todo el mundo utilizando exactamente el mismo nombre y extensión al mismo tiempo.",
+        "Según la norma técnica del DNS (RFC 1035), un dominio estándar emplea letras minúsculas `a–z`, números `0–9` y guiones medios `-` únicamente en el interior (nunca al inicio ni al final), sin espacios en blanco."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Las dos partes fundamentales de un dominio",
+          "paragraphs": [
+            "Toda dirección principal se divide en dos componentes separados por un punto:"
+          ],
+          "bullets": [
+            "**Second-Level Domain (SLD / Nombre principal)**: El nombre distintivo que eliges para tu marca o proyecto, por ejemplo `domainname` en `domainname.web.id` o `cafelatino` en `cafelatino.es`.",
+            "**Top-Level Domain (TLD / Extensión)**: La terminación ubicada a la derecha tras el último punto, como `.com`, `.es`, `.mx`, `.ar`, `.org`, `.net` o `.shop`."
+          ]
+        },
+        {
+          "heading": "2.2 La analogía de la dirección de una casa",
+          "paragraphs": [
+            "Imagina internet como una ciudad inmensa donde cada sitio web es una tienda, estudio o vivienda. Para que tus clientes y visitantes lleguen sin perderse hace falta una dirección clara:",
+            "Aquí, la **dirección IP** equivale a las coordenadas GPS exactas (precisas para máquinas, imposibles de dictar por teléfono), mientras que el **nombre de dominio** equivale al nombre de la calle y número de puerta (`Calle Mayor 10`), fácil de recordar y compartir."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Dominio vs. URL completa: ¿en qué se diferencian?",
+        "body": "Es frecuente confundir **dominio** con **URL** (*Uniform Resource Locator*). En `https://domainname.web.id/es/guides/`, el dominio es solo `domainname.web.id`. El prefijo `https://` define la conexión cifrada y `/es/guides/` indica la ruta de la página concreta dentro del sitio."
+      }
+    },
+    {
+      "anchor": "como-funciona-el-dns",
+      "heading": "3. Cómo funciona un dominio por dentro (DNS explicado fácil)",
+      "paragraphs": [
+        "Cuando escribes una dirección web en el navegador, ¿cómo sabe tu móvil o computadora a qué servidor conectarse entre millones en el mundo? El responsable es el **DNS (Domain Name System)**, conocido como la agenda telefónica de internet, capaz de traducir nombres en IP en milésimas de segundo.",
+        "Este es el recorrido simplificado cada vez que alguien abre `https://domainname.web.id`:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Revisión de caché local",
+          "text": "Tu navegador y sistema operativo comprueban primero si visitaron ese dominio hace poco para reutilizar su IP guardada."
+        },
+        {
+          "label": "2. Consulta al DNS Resolver",
+          "text": "Si no está en caché, consulta a un resolver recursivo (de tu operador de internet o servicios como Cloudflare `1.1.1.1` / Google `8.8.8.8`)."
+        },
+        {
+          "label": "3. Servidores raíz y de extensión (TLD)",
+          "text": "El resolver pregunta qué registro oficial gestiona la terminación elegida (`.com`, `.es`, `.mx`, `.id`, etc.)."
+        },
+        {
+          "label": "4. Respuesta del servidor autoritativo",
+          "text": "El servidor DNS donde administras tu dominio responde con el registro `A`/`AAAA` que apunta a la IP de tu hosting."
+        },
+        {
+          "label": "5. Conexión segura y carga de la web",
+          "text": "El navegador se conecta por HTTPS a esa IP y muestra el contenido del sitio web al instante."
+        }
+      ]
+    },
+    {
+      "anchor": "funciones-de-un-dominio",
+      "heading": "4. Cinco funciones clave de un nombre de dominio para freelancers, pymes y creadores",
+      "paragraphs": [
+        "Tener dominio propio influye directamente en cómo te perciben los clientes, cuánto confían en tus mensajes y qué tan sólido crece tu proyecto digital a largo plazo."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Dirección fija y portabilidad total sin perder visitas",
+          "paragraphs": [
+            "Tu dominio funciona como una puerta de entrada permanente. Si hoy creas una web sencilla y dentro de dos años migras a un servidor cloud más potente, solo actualizas la configuración DNS: tus enlaces en redes, favoritos y posicionamiento en Google Search seguirán intactos."
+          ]
+        },
+        {
+          "heading": "4.2 Marca sólida y credibilidad profesional",
+          "paragraphs": [
+            "Compara `tiendabarata123.blogspot.com` con `tallerdigital.mx` o `cafelatino.es`. Un dominio propio transmite seriedad, permanencia y compromiso real frente a compradores primerizos o empresas contratantes."
+          ]
+        },
+        {
+          "heading": "4.3 Correo electrónico corporativo (@tumarca.es)",
+          "paragraphs": [
+            "Registrar un dominio permite usar cuentas personalizadas como `hola@tumarca.es`, `ventas@tutienda.mx` o `contacto@estudionorte.com`. Enviar presupuestos o propuestas de patrocinio desde tu propio dominio evita la apariencia amateur y mejora la entregabilidad frente a cuentas gratuitas genéricas."
+          ]
+        },
+        {
+          "heading": "4.4 Marketing boca a boca y prueba de radio",
+          "paragraphs": [
+            "Un nombre corto que supera el *Radio Test* (cualquiera puede escribirlo bien tras escucharlo una vez en un pódcast, vídeo o llamada) multiplica las recomendaciones orgánicas y luce limpio en códigos QR, empaques y tarjetas."
+          ]
+        },
+        {
+          "heading": "4.5 Activo digital y autoridad SEO acumulativa",
+          "paragraphs": [
+            "Google acumula señales de autoridad, enlaces entrantes y reconocimiento de marca alrededor de tu dominio. Cada artículo que publicas construye patrimonio en un terreno que te pertenece."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "tipos-de-dominio",
+      "heading": "5. Tipos de dominio según su extensión y estructura",
+      "paragraphs": [
+        "Al buscar tu primer nombre verás decenas de terminaciones disponibles. Conocer cómo se agrupan te permite elegir con criterio comercial y de SEO."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Clasificación por Top-Level Domain (TLD)",
+          "paragraphs": [
+            "Las extensiones se dividen en cuatro grandes categorías:"
+          ],
+          "bullets": [
+            "**gTLD clásicos (Genéricos)**: `.com` (referente global de confianza comercial), `.net` (originalmente redes y tecnología) y `.org` (estándar para organizaciones sin fines de lucro, comunidades y educación).",
+            "**ccTLD (Código de país)**: `.es` (España), `.mx` (México), `.ar` (Argentina), `.cl` (Chile), `.id` o `.web.id` (Indonesia, como `domainname.web.id`). Envían una señal geográfica directa a Google para búsquedas locales.",
+            "**ccTLD adoptados globalmente**: `.io`, `.ai` y `.co` funcionan como identificadores internacionales modernos para startups de software e inteligencia artificial.",
+            "**Nuevos gTLD temáticos**: `.shop`, `.store`, `.online`, `.app`, `.dev` y `.blog` describen de inmediato el enfoque de tu sitio."
+          ]
+        },
+        {
+          "heading": "5.2 Niveles de jerarquía en un dominio",
+          "paragraphs": [
+            "El DNS interpreta cualquier dirección de derecha a izquierda en tres niveles:"
+          ],
+          "bullets": [
+            "**Top-Level Domain (TLD)**: La extensión final (`.com`, `.es`, `.mx`, `.web.id`).",
+            "**Second-Level Domain (SLD)**: Tu nombre elegido (`cafelatino`, `domainname`).",
+            "**Subdominio**: Prefijos gratuitos para organizar áreas dentro del mismo dominio, como `blog.tumarca.es` o `tienda.tumarca.es`."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Guía rápida para elegir extensión según tu perfil profesional (18–35 años)",
+        "headers": [
+          "Perfil",
+          "Extensiones sugeridas",
+          "Ventaja principal"
+        ],
+        "rows": [
+          [
+            "Estudiantes y portafolios",
+            ".com, .dev, .es, .mx",
+            "Aspecto profesional en currículums y LinkedIn; bajo costo anual para proyectos iniciales."
+          ],
+          [
+            "Freelancers y consultores",
+            ".com, .es, .mx, .co",
+            "Refuerza la confianza en propuestas comerciales y habilita correo @tunombre."
+          ],
+          [
+            "Pymes y tiendas online",
+            ".es, .mx, .com, .shop",
+            "Los ccTLD locales generan cercanía inmediata con compradores de tu país y mejor SEO local."
+          ],
+          [
+            "Creadores de contenido",
+            ".com, .es, .blog, .tv",
+            "Fácil de pronunciar en TikTok, YouTube o pódcasts y libre de cambios algorítmicos."
+          ],
+          [
+            "Startups tech y SaaS",
+            ".com, .ai, .io, .app",
+            "Identidad reconocible en mercados internacionales de software e inversión."
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "diferencia-dominio-hosting-web",
+      "heading": "6. Diferencia entre dominio, hosting y sitio web",
+      "paragraphs": [
+        "Muchos principiantes creen que al pagar un dominio su página ya queda publicada. En realidad son tres piezas complementarias que se conectan entre sí."
+      ],
+      "table": {
+        "caption": "Comparativa clara: Dominio vs. Hosting vs. Sitio Web",
+        "headers": [
+          "Componente",
+          "Qué es exactamente",
+          "Analogía de la casa",
+          "Ejemplo"
+        ],
+        "rows": [
+          [
+            "**Dominio**",
+            "La dirección única que se escribe en el navegador.",
+            "Calle y número postal",
+            "`domainname.web.id`, `cafelatino.es`"
+          ],
+          [
+            "**Hosting**",
+            "Espacio en un servidor conectado 24/7 donde viven archivos, imágenes y bases de datos.",
+            "Terreno y construcción",
+            "Cloud Hosting, VPS, Cloudflare Pages"
+          ],
+          [
+            "**Sitio Web**",
+            "Las páginas, diseño, artículos y catálogo que ve el visitante.",
+            "Muebles y decoración interior",
+            "WordPress, tienda online, portafolio"
+          ]
+        ]
+      }
+    },
+    {
+      "anchor": "tendencias-dominios-2026",
+      "heading": "7. Tendencias de nombres de dominio en 2026: 8 cambios clave para principiantes",
+      "paragraphs": [
+        "El mercado de dominios en 2026 exige criterio estratégico más allá de buscar una palabra libre al azar. Estas son las 8 tendencias más relevantes del año:"
+      ],
+      "subsections": [
+        {
+          "heading": "1. Consolidación de dominios locales (.es, .mx, .ar, .id) en mercados nacionales",
+          "paragraphs": [
+            "Cada vez más negocios locales eligen su ccTLD nacional como dirección principal o paralela al `.com`. Ofrece mayor disponibilidad de nombres breves y transmite confianza cercana al comprador local."
+          ]
+        },
+        {
+          "heading": "2. Nombres brandables por encima del Exact Match Domain (EMD)",
+          "paragraphs": [
+            "Las cadenas rígidas llenas de palabras clave como `comprar-zapatos-baratos-online.com` pierden fuerza frente a nombres breves y memorables con identidad de marca (*brandable*), más resistentes a filtros de calidad en buscadores."
+          ]
+        },
+        {
+          "heading": "3. Auge de registradores transparentes y alternativos",
+          "paragraphs": [
+            "Tras el cierre de Google Domains, muchos creadores y desarrolladores migraron hacia Cloudflare Registrar, Porkbun, Namecheap o Spaceship buscando tarifas de renovación claras sin recargos ocultos."
+          ]
+        },
+        {
+          "heading": "4. Privacidad WHOIS/RDAP incluida como estándar",
+          "paragraphs": [
+            "Ocultar correo, teléfono y dirección postal del titular en registros públicos WHOIS/RDAP ya viene activado por defecto o sin costo extra en la mayoría de registradores confiables para frenar el spam."
+          ]
+        },
+        {
+          "heading": "5. Generadores por patrones e IA para descubrir nombres libres",
+          "paragraphs": [
+            "Con millones de `.com` ya ocupados, combinar palabras clave con prefijos, sufijos y filtros de pronunciación en herramientas como **[domainname.web.id](https://domainname.web.id)** acelera enormemente la búsqueda de ideas libres y legibles."
+          ]
+        },
+        {
+          "heading": "6. Dominios cortos y antiguos como activo digital activo",
+          "paragraphs": [
+            "El mercado secundario de dominios breves y con historial limpio sigue activo. Si consideras comprar un dominio usado (*aged domain*), revisa antes su archivo en Wayback Machine y su perfil de enlaces para evitar penalizaciones heredadas."
+          ]
+        },
+        {
+          "heading": "7. Mayor exigencia en seguridad DNS y protección de cuenta",
+          "paragraphs": [
+            "Activar DNSSEC, bloqueo de transferencia (`ClientTransferProhibited`), autenticación de dos factores (2FA o passkeys) y registros multianuales es ya práctica obligatoria contra secuestros de dominio."
+          ]
+        },
+        {
+          "heading": "8. Aceptación creciente de nuevos gTLD temáticos",
+          "paragraphs": [
+            "Terminaciones como `.shop`, `.store`, `.app`, `.dev`, `.ai` y `.online` ganan confianza entre usuarios jóvenes y proyectos digitales especializados cuando las opciones tradicionales están saturadas."
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Resumen de tendencias 2026",
+        "body": "En 2026, elegir un dominio ganador combina **brevedad brandable**, extensión acorde a tu mercado, privacidad + 2FA y verificación ágil mediante [domainname.web.id](https://domainname.web.id)."
+      }
+    },
+    {
+      "anchor": "buenos-vs-malos-ejemplos",
+      "heading": "8. Ejemplos de buenos vs. malos dominios y 4 pasos para elegir el tuyo",
+      "paragraphs": [
+        "Antes de comprar, evalúa tus finalistas con reglas simples para evitar nombres confusos."
+      ],
+      "subsections": [
+        {
+          "heading": "8.1 Cómo distinguir un buen nombre de uno deficiente",
+          "paragraphs": [
+            "**Un buen dominio** es breve (idealmente de 6 a 14 caracteres antes del punto), fácil de deletrear al oírlo, coherente con tu marca y libre de números o guiones innecesarios, como `domainname.web.id`, `cafelatino.es` o `estudiocreativo.com`.",
+            "**Un dominio débil** acumula guiones, repite modificadores genéricos o inserta cifras forzadas que parecen spam, como `mejor-tienda-ropa-barata-2024.com`."
+          ]
+        },
+        {
+          "heading": "8.2 Proceso en 4 pasos para buscar en domainname.web.id",
+          "paragraphs": [
+            "Sigue esta rutina rápida para pasar de cero ideas a una lista lista para registrar:"
+          ],
+          "bullets": [
+            "**Paso 1 — Define 1 o 2 palabras clave**: Anota el tema central o nombre de tu proyecto (por ejemplo `cafe`, `taller`, `notas`, `estudio`).",
+            "**Paso 2 — Explora combinaciones en domainname.web.id**: Introduce tus palabras en [domainname.web.id](https://domainname.web.id) y prueba prefijos, sufijos o fusiones fluidas.",
+            "**Paso 3 — Filtra los más cortos y legibles**: Ordena por menor número de caracteres, léelos en voz alta y comprueba disponibilidad en la tabla.",
+            "**Paso 4 — Verifica marcas registradas antes de pagar**: Consulta el registro de marcas de tu país (como OEPM o IMPI), registra el ganador con privacidad WHOIS y activa 2FA de inmediato."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "conclusion",
+      "heading": "9. Conclusión: asegura tu dirección digital hoy mismo",
+      "paragraphs": [
+        "Tu nombre de dominio es la base de tu proyecto en internet: convierte direcciones IP numéricas en una marca memorable, habilita correo profesional, facilita el boca a boca y resguarda tu crecimiento SEO a largo plazo.",
+        "Recuerda lo esencial: el dominio es tu dirección (distinta del hosting y la web), en 2026 ganan los nombres breves y brandables sobre las frases rígidas, y proteger tu cuenta con privacidad y 2FA es indispensable desde el primer día.",
+        "¿Listo para encontrar el nombre ideal para tu portafolio, negocio o canal? Genera ideas y revisa su disponibilidad gratis en **[domainname.web.id](https://domainname.web.id)**."
+      ]
+    }
+  ],
+  "methodologyNote": "Esta guía sigue la especificación técnica DNS RFC 1035, comprobación en vivo por RDAP y DNS-over-HTTPS (DoH) y buenas prácticas vigentes de SEO on-page y seguridad de dominios en 2026. Confirma siempre disponibilidad final y marcas registradas antes de comprar.",
+  "faqs": [
+    {
+      "q": "¿Un dominio se compra para siempre con un solo pago?",
+      "a": "No. Los dominios se registran por periodos renovables de 1 a 10 años. Conservas todos los derechos mientras renueves a tiempo, por lo que conviene activar la renovación automática."
+    },
+    {
+      "q": "¿Conviene más .com o un dominio local como .es o .mx?",
+      "a": "Si tu público es internacional, .com sigue siendo el estándar universal. Si vendes principalmente en un país, tu ccTLD local (.es, .mx, .ar, etc.) aporta cercanía y señal geográfica positiva en Google."
+    },
+    {
+      "q": "¿Debo contratar dominio y hosting en la misma empresa?",
+      "a": "No es obligatorio. Muchos usuarios prefieren separar el registrador del dominio (por seguridad y precios de renovación claros) y conectar sus DNS hacia el servidor de hosting que elijan."
+    },
+    {
+      "q": "¿Cuál es la longitud recomendada para un dominio?",
+      "a": "Aunque la norma técnica admite hasta 63 caracteres por etiqueta, el rango más práctico para recordar y escribir desde el móvil está entre 6 y 14 caracteres antes de la extensión, sin guiones ni cifras."
+    },
+    {
+      "q": "¿Qué hago si el .com exacto que quiero ya está ocupado?",
+      "a": "Evita añadir números aleatorios o guiones largos. Usa el generador de domainname.web.id para descubrir combinaciones brandables o valora alternativas respetadas como .es, .mx, .co o .io."
+    }
+  ]
+}
