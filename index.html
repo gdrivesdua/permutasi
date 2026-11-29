@@ -7541,43 +7541,9 @@
                 });
             });
 
-            // Execution order: Generate -> Calculate Score (70% Brand/Pronounceability + 30% Natural Spelling) -> Sort -> Truncate display cap -> Auto-Check Top 24
+            // Execution order: Generate -> Deterministic SOP Sort (CHARS asc -> TLD priority weight -> A-Z) -> Truncate display cap -> Auto-Check Top 24
             const MAX_DOMAINS = 200;
-            const activeTargetKeywords = getScoringTargetKeywords();
-            const spellingNaturalnessMemo = new Map();
-            const scoredDomainMeta = new Map();
-
-            for (let i = 0; i < results.length; i++) {
-                const d = results[i];
-                const { sld, ext } = splitDomainSldAndExt(d);
-                let naturalScore = spellingNaturalnessMemo.get(sld);
-                if (naturalScore === undefined) {
-                    naturalScore = calculateSpellingNaturalness(sld, activeUiLang);
-                    spellingNaturalnessMemo.set(sld, naturalScore);
-                }
-                const domainScores = computeDomainScores(d, ext, activeUiLang, activeTargetKeywords);
-                const brandPronScore = domainScores.overall_heuristic_score;
-                const combinedScore = Math.round((brandPronScore * 0.70 + naturalScore * 0.30) * 100) / 100;
-                scoredDomainMeta.set(d, {
-                    combinedScore,
-                    naturalScore,
-                    brandPronScore,
-                    sldLen: sld.length
-                });
-            }
-
-            results.sort((a, b) => {
-                const metaA = scoredDomainMeta.get(a);
-                const metaB = scoredDomainMeta.get(b);
-                const combinedDiff = metaB.combinedScore - metaA.combinedScore;
-                if (Math.abs(combinedDiff) > 0.001) return combinedDiff;
-                const naturalDiff = metaB.naturalScore - metaA.naturalScore;
-                if (naturalDiff !== 0) return naturalDiff;
-                const sldDiff = metaA.sldLen - metaB.sldLen;
-                if (sldDiff !== 0) return sldDiff;
-                if (a.length !== b.length) return a.length - b.length;
-                return a.localeCompare(b);
-            });
+            results.sort(compareDomainsDefaultSop);
 
             lastGeneratedTotalRaw = results.length;
             const isTruncated = results.length > MAX_DOMAINS;
@@ -8398,6 +8364,43 @@
             if (matchedMulti) return matchedMulti;
             const dotIdx = norm.indexOf('.');
             return dotIdx > 0 ? norm.slice(dotIdx) : '';
+        }
+
+        function getDomainTldSortWeight(domainOrExt) {
+            const raw = normalizeDomainCacheKey(domainOrExt);
+            if (!raw) return 5;
+            const ext = raw.startsWith('.') ? raw : extractDomainExtension(raw);
+            if (!ext) return 5;
+            if (ext === '.com') return 1;
+            if (ext === '.net') return 2;
+            if (ext === '.org') return 3;
+            const tldBody = ext.startsWith('.') ? ext.slice(1) : ext;
+            if (!tldBody.includes('.')) {
+                const chars = Array.from(tldBody);
+                if (chars.length === 2 && chars.every((ch) => /\p{L}/u.test(ch))) {
+                    return 4;
+                }
+            }
+            return 5;
+        }
+
+        function compareDomainsDefaultSop(a, b) {
+            const strA = String(a || '').trim();
+            const strB = String(b || '').trim();
+            if (strA.length !== strB.length) {
+                return strA.length - strB.length;
+            }
+            const weightA = getDomainTldSortWeight(strA);
+            const weightB = getDomainTldSortWeight(strB);
+            if (weightA !== weightB) {
+                return weightA - weightB;
+            }
+            const lowerA = strA.toLowerCase();
+            const lowerB = strB.toLowerCase();
+            const alphaCmp = lowerA.localeCompare(lowerB);
+            if (alphaCmp !== 0) return alphaCmp;
+            if (lowerA !== lowerB) return lowerA < lowerB ? -1 : 1;
+            return strA < strB ? -1 : (strA > strB ? 1 : 0);
         }
 
         function clampDomainScore(value, fallback) {
@@ -10281,8 +10284,10 @@
         }
 
         function sortAnalysisDomains(domains) {
-            if (!Array.isArray(domains) || domains.length <= 1 || !analysisSortKey) {
-                return Array.isArray(domains) ? domains.slice() : [];
+            if (!Array.isArray(domains)) return [];
+            if (domains.length <= 1) return domains.slice();
+            if (!analysisSortKey) {
+                return domains.slice().sort(compareDomainsDefaultSop);
             }
             const dirMult = analysisSortDir === 'desc' ? -1 : 1;
             const origIndex = new Map();
@@ -10302,8 +10307,7 @@
                 return domains.slice().sort((a, b) => {
                     const cmp = a.length - b.length;
                     if (cmp !== 0) return cmp * dirMult;
-                    const idxCmp = (origIndex.get(a) || 0) - (origIndex.get(b) || 0);
-                    return idxCmp !== 0 ? idxCmp : a.localeCompare(b);
+                    return compareDomainsDefaultSop(a, b);
                 });
             }
 
