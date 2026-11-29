@@ -894,6 +894,19 @@
                                             </div>
                                             <span id="uiPresetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-slate-900 bg-white/90 border border-slate-300 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeeshp.com, cffeeshop.com</span>
                                         </button>
+
+                                        <!-- 8: Genius Idea -->
+                                        <button type="button" id="presetCardGeniusIdea" data-preset-id="genius-idea" onclick="applyPatternPreset('genius-idea')" title="Smart root stemming + smooth brand morphemes built for short .com availability and Google PMD SEO (e.g. coffeely.com, shoply.com)" class="preset-pattern-btn min-h-[124px] text-left px-3.5 py-3 rounded-xl bg-amber-50 hover:bg-amber-100/90 border-2 border-amber-300 hover:border-amber-500 text-amber-950 shadow-sm transition-all duration-150 flex flex-col justify-between gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2165b3]">
+                                            <div class="flex flex-col gap-1 min-w-0">
+                                                <span class="flex items-start justify-between gap-1.5 w-full">
+                                                    <span id="uiPresetGeniusIdeaTitle" class="text-[15px] sm:text-[15.5px] font-bold text-amber-950 leading-[1.25]">Genius Idea</span>
+                                                    <span id="uiPresetGeniusBadge" class="shrink-0 text-[9.5px] font-bold uppercase tracking-wide text-amber-800 bg-amber-200/70 border border-amber-300 rounded px-1.5 py-0.5 whitespace-nowrap">★ SEO</span>
+                                                </span>
+                                                <span class="font-mono text-[11px] lowercase text-amber-900/90 leading-snug break-words">[seo-stem] + [ly|ify|io|ia|eo]</span>
+                                                <span id="uiPresetGeniusIdeaDesc" class="text-[11.5px] text-amber-900/85 leading-[1.35]">Short coined .com brandables for Google PMD &amp; recall</span>
+                                            </div>
+                                            <span id="uiPresetGeniusIdeaLive" class="font-mono text-[10.5px] font-semibold text-amber-950 bg-white/90 border border-amber-300 rounded-md px-2 py-1 leading-tight truncate w-full">e.g. coffeely.com, shoply.com</span>
+                                        </button>
                                     </div>
                                 </div>
 
@@ -1435,6 +1448,15 @@
                     <span id="uiSheetVowelDropTitle" class="text-[15px] font-bold text-slate-900 leading-tight">Vowel Drop (Modern Short)</span>
                     <span class="font-mono text-[11px] lowercase text-slate-700">[drop-inner-vowels]</span>
                     <span id="uiSheetVowelDropLive" class="font-mono text-[10.5px] font-semibold text-slate-900 truncate">e.g. coffeeshp.com, cffeeshop.com</span>
+                </button>
+
+                <button type="button" data-preset-id="genius-idea" onclick="applyPatternPreset('genius-idea', { closeSheet: true })" class="preset-pattern-btn min-h-[84px] w-full text-left px-4 py-3 rounded-xl bg-amber-50 hover:bg-amber-100 border-2 border-amber-300 text-amber-950 transition-all flex flex-col justify-between gap-1">
+                    <span class="flex items-center justify-between gap-2 w-full">
+                        <span id="uiSheetGeniusIdeaTitle" class="text-[15px] font-bold text-amber-950 leading-tight">Genius Idea</span>
+                        <span id="uiSheetGeniusBadge" class="text-[10px] font-bold uppercase tracking-wide text-amber-800 whitespace-nowrap">★ SEO</span>
+                    </span>
+                    <span class="font-mono text-[11px] lowercase text-amber-900/90">[seo-stem] + [ly|ify|io|ia|eo]</span>
+                    <span id="uiSheetGeniusIdeaLive" class="font-mono text-[10.5px] font-semibold text-amber-950 truncate">e.g. coffeely.com, shoply.com</span>
                 </button>
             </div>
         </div>
@@ -3595,7 +3617,7 @@
                 softConsTitle: 'Exclude heavy letters (k, q, x, z) for smoother startup-style domain names',
                 moreStylesLabel: 'More styles',
                 lessStylesLabel: 'Fewer styles',
-                viewAllStylesLabel: 'View all styles (15)',
+                viewAllStylesLabel: 'View all styles (16)',
                 sheetStylesTitle: 'Choose a Name Style',
                 sheetStylesSub: 'Tap a style to apply it and view generated domains',
                 presetAnyCvTitle: 'Smooth Ending',
@@ -3624,6 +3646,9 @@
                 presetPluralSingularDesc: 'Auto flip between singular & plural forms',
                 presetVowelDropTitle: 'Vowel Drop (Modern Short)',
                 presetVowelDropDesc: 'Trim inner vowels for sleek modern names',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'Short coined .com brandables for Google PMD & recall',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: 'Pronunciation Micro-Tips',
                 tipRuleTitle: 'Basic Rule',
                 tipRuleDesc: 'Alternating [consonant] and [vowel] creates open syllables that are easy to read and remember.',
@@ -3649,7 +3674,7 @@
                 softConsTitle: 'Kecualikan huruf berat (q, x, z) agar hasil tetap natural dan mendukung akhiran huruf k',
                 moreStylesLabel: 'Gaya lainnya',
                 lessStylesLabel: 'Tampilkan lebih sedikit',
-                viewAllStylesLabel: 'Lihat semua gaya (15)',
+                viewAllStylesLabel: 'Lihat semua gaya (16)',
                 sheetStylesTitle: 'Pilih Gaya Nama',
                 sheetStylesSub: 'Ketuk gaya untuk langsung melihat hasil domain di bawah',
                 presetAnyCvTitle: 'Akhiran Halus',
@@ -3678,6 +3703,9 @@
                 presetPluralSingularDesc: 'Otomatis balik bentuk tunggal & jamak bahasa Inggris',
                 presetVowelDropTitle: 'Vowel Drop (Modern Short)',
                 presetVowelDropDesc: 'Pangkas vokal tengah/akhir agar lebih ringkas & modern',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'Morpheme brandable singkat berdaya SEO PMD tinggi di Google',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: 'Panduan Singkat Pelafalan',
                 tipRuleTitle: 'Aturan Dasar',
                 tipRuleDesc: 'Selang-seling [consonant] dan [vowel] menciptakan suku kata terbuka yang mudah dibaca dan diingat.',
@@ -3703,7 +3731,7 @@
                 softConsTitle: 'Excluye letras pesadas (k, q, x, z) para lograr nombres más fluidos',
                 moreStylesLabel: 'Más estilos',
                 lessStylesLabel: 'Menos estilos',
-                viewAllStylesLabel: 'Ver todos los estilos (15)',
+                viewAllStylesLabel: 'Ver todos los estilos (16)',
                 sheetStylesTitle: 'Elige un Estilo de Nombre',
                 sheetStylesSub: 'Toca un estilo para aplicarlo y ver los dominios',
                 presetAnyCvTitle: 'Cierre Suave',
@@ -3732,6 +3760,9 @@
                 presetPluralSingularDesc: 'Alterna automáticamente entre singular y plural',
                 presetVowelDropTitle: 'Recorte de Vocales (Moderno)',
                 presetVowelDropDesc: 'Reduce vocales internas para lograr nombres cortos modernos',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'Morfemas de marca cortos ideales para SEO PMD en Google',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: 'Micro-Guía de Pronunciación',
                 tipRuleTitle: 'Regla Básica',
                 tipRuleDesc: 'Alternar [consonant] y [vowel] crea sílabas abiertas fáciles de leer y recordar.',
@@ -3757,7 +3788,7 @@
                 softConsTitle: 'Exclui letras pesadas (k, q, x, z) para nomes mais naturais',
                 moreStylesLabel: 'Mais estilos',
                 lessStylesLabel: 'Menos estilos',
-                viewAllStylesLabel: 'Ver todos os estilos (15)',
+                viewAllStylesLabel: 'Ver todos os estilos (16)',
                 sheetStylesTitle: 'Escolha um Estilo de Nome',
                 sheetStylesSub: 'Toque em um estilo para ver os domínios gerados',
                 presetAnyCvTitle: 'Final Suave',
@@ -3786,6 +3817,9 @@
                 presetPluralSingularDesc: 'Alterna automaticamente entre singular e plural',
                 presetVowelDropTitle: 'Corte de Vogais (Moderno)',
                 presetVowelDropDesc: 'Remove vogais internas para nomes curtos modernos',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'Morfemas curtos de marca criados para SEO PMD no Google',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: 'Micro-Dicas de Pronúncia',
                 tipRuleTitle: 'Regra Básica',
                 tipRuleDesc: 'Alternar [consonant] e [vowel] cria sílabas abertas fáceis de ler e memorizar.',
@@ -3811,7 +3845,7 @@
                 softConsTitle: 'Exclut les lettres lourdes (k, q, x, z) pour des noms plus fluides',
                 moreStylesLabel: 'Plus de styles',
                 lessStylesLabel: 'Moins de styles',
-                viewAllStylesLabel: 'Voir tous les styles (15)',
+                viewAllStylesLabel: 'Voir tous les styles (16)',
                 sheetStylesTitle: 'Choisir un Style de Nom',
                 sheetStylesSub: 'Touchez un style pour afficher les domaines générés',
                 presetAnyCvTitle: 'Finale Douce',
@@ -3840,6 +3874,9 @@
                 presetPluralSingularDesc: 'Alterne automatiquement entre singulier et pluriel',
                 presetVowelDropTitle: 'Élision de Voyelles (Moderne)',
                 presetVowelDropDesc: 'Allège les voyelles internes pour un style court moderne',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'Morphèmes courts de marque conçus pour le SEO Google PMD',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: 'Micro-Conseils de Prononciation',
                 tipRuleTitle: 'Règle de Base',
                 tipRuleDesc: 'Alterner [consonant] et [vowel] crée des syllabes ouvertes faciles à lire et retenir.',
@@ -3865,7 +3902,7 @@
                 softConsTitle: 'Schließt harte Buchstaben (k, q, x, z) für flüssigere Namen aus',
                 moreStylesLabel: 'Weitere Stile',
                 lessStylesLabel: 'Weniger Stile',
-                viewAllStylesLabel: 'Alle Stile ansehen (15)',
+                viewAllStylesLabel: 'Alle Stile ansehen (16)',
                 sheetStylesTitle: 'Namensstil wählen',
                 sheetStylesSub: 'Tippen Sie auf einen Stil für sofortige Ergebnisse',
                 presetAnyCvTitle: 'Weiche Endung',
@@ -3894,6 +3931,9 @@
                 presetPluralSingularDesc: 'Automatischer Wechsel zwischen Einzahl & Mehrzahl',
                 presetVowelDropTitle: 'Vokal-Kürzung (Modern)',
                 presetVowelDropDesc: 'Kürzt innere Vokale für moderne kurze Namen',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'Kurze Marken-Morpheme für starke Google-PMD-Relevanz',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: 'Aussprache-Kurztipps',
                 tipRuleTitle: 'Grundregel',
                 tipRuleDesc: 'Der Wechsel von [consonant] und [vowel] erzeugt offene, leicht merkbare Silben.',
@@ -3919,7 +3959,7 @@
                 softConsTitle: 'Исключает резкие и редкие буквы (k, q, x, z) для более плавного звучания',
                 moreStylesLabel: 'Другие стили',
                 lessStylesLabel: 'Скрыть лишние',
-                viewAllStylesLabel: 'Показать все стили (15)',
+                viewAllStylesLabel: 'Показать все стили (16)',
                 sheetStylesTitle: 'Выберите стиль имени',
                 sheetStylesSub: 'Нажмите на стиль, чтобы сразу увидеть результаты',
                 presetAnyCvTitle: 'Плавное окончание',
@@ -3948,6 +3988,9 @@
                 presetPluralSingularDesc: 'Переключение между единственным и множественным числом',
                 presetVowelDropTitle: 'Сжатие гласных (Модерн)',
                 presetVowelDropDesc: 'Убирает внутренние гласные для современного стиля',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'Короткие бренд-морфемы для сильного PMD-ранжирования в Google',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: 'Краткие советы по звучанию',
                 tipRuleTitle: 'Базовое правило',
                 tipRuleDesc: 'Чередование [consonant] и [vowel] создает открытые слоги, которые легко читать и запоминать.',
@@ -3973,7 +4016,7 @@
                 softConsTitle: 'k, q, x, z を除外して自然で呼びやすい名前を生成します',
                 moreStylesLabel: 'その他のスタイル',
                 lessStylesLabel: '閉じる',
-                viewAllStylesLabel: 'すべてのスタイルを見る (15)',
+                viewAllStylesLabel: 'すべてのスタイルを見る (16)',
                 sheetStylesTitle: 'ネーミングスタイルを選択',
                 sheetStylesSub: 'タップして下の生成結果を確認します',
                 presetAnyCvTitle: 'なめらかな語尾',
@@ -4002,6 +4045,9 @@
                 presetPluralSingularDesc: '英語の単数形と複数形 (-s / -es) を自動生成',
                 presetVowelDropTitle: '母音省略（モダン短縮）',
                 presetVowelDropDesc: '中間の母音を省いてモダンで短い名称を生成',
+                presetGeniusIdeaTitle: 'Genius Idea',
+                presetGeniusIdeaDesc: 'GoogleのPMD評価と覚えやすさを両立する短い造語',
+                presetGeniusBadge: '★ SEO',
                 pronounceTipsTitle: '発音しやすいネーミングのヒント',
                 tipRuleTitle: '基本ルール',
                 tipRuleDesc: '[consonant] と [vowel] を交互に並べると、読みやすく覚えやすい開音節になります。',
@@ -5707,6 +5753,11 @@
                 uiPresetVowelDropTitle: t.presetVowelDropTitle,
                 uiSheetVowelDropTitle: t.presetVowelDropTitle,
                 uiPresetVowelDropDesc: t.presetVowelDropDesc,
+                uiPresetGeniusIdeaTitle: t.presetGeniusIdeaTitle,
+                uiSheetGeniusIdeaTitle: t.presetGeniusIdeaTitle,
+                uiPresetGeniusIdeaDesc: t.presetGeniusIdeaDesc,
+                uiPresetGeniusBadge: t.presetGeniusBadge,
+                uiSheetGeniusBadge: t.presetGeniusBadge,
                 uiPronounceTipsTitle: t.pronounceTipsTitle,
                 uiTipRuleTitle: t.tipRuleTitle,
                 uiTipRuleDesc: t.tipRuleDesc,
@@ -7093,6 +7144,186 @@
             return out;
         }
 
+        const GENIUS_MORPHEME_TIER1 = ['ly', 'io', 'ia', 'ify', 'eo', 'sy', 'ora', 'era'];
+        const GENIUS_MORPHEME_TIER2 = ['ry', 'al', 'el', 'er', 'or', 'ist', 'able', 'lo', 'on', 'ix', 'ex'];
+
+        function isSmoothGeniusCandidate(candidate) {
+            if (!candidate || candidate.length < 3 || candidate.length > 63) return false;
+            if (/(.)\1\1/.test(candidate)) return false;
+            if (/[bcdfghjklmnpqrstvwxyz]{4,}/.test(candidate)) return false;
+            if (/[aeiou]{3,}/.test(candidate)) return false;
+            if (/(?:xtr|qzt|pph|ngh|zzk|vwx|jq|qj|qz|zq|qx|xq|xz|zx|vx|xv|bk|tp|pk|kp|bg|gb|dt|td|fv|vf|sz|zs|pb|bp|kg|gk|cj|dj|qh|xh|zj)/.test(candidate)) return false;
+            return /[aeiouy]/.test(candidate);
+        }
+
+        function extractGeniusStems(word) {
+            const w = toAsciiStem(word);
+            if (!w) return [];
+            const stems = [];
+            const seen = new Set();
+            const pushStem = (stem, meta) => {
+                if (!stem || stem.length < 2 || seen.has(stem)) return;
+                seen.add(stem);
+                stems.push({ stem, ...meta });
+            };
+
+            // 1. Intact root preserves maximum Google PMD keyword signal
+            pushStem(w, { isIntact: true, isVowelElided: false, isMorphRoot: false });
+
+            // 2. Derivational English root trimming for long keywords (e.g. marketing -> market, shopping -> shop)
+            if (w.length >= 6) {
+                let deriv = '';
+                if (w.endsWith('ing') && w.length >= 7) {
+                    deriv = w.slice(0, -3);
+                    if (deriv.length >= 4 && deriv[deriv.length - 1] === deriv[deriv.length - 2]) {
+                        deriv = deriv.slice(0, -1);
+                    }
+                } else if (w.endsWith('ment') && w.length >= 7) {
+                    deriv = w.slice(0, -4);
+                } else if (w.endsWith('ness') && w.length >= 7) {
+                    const base = w.slice(0, -4);
+                    if (!base.endsWith('i')) deriv = base;
+                } else if (w.endsWith('tion') && w.length >= 7) {
+                    deriv = w.slice(0, -3);
+                }
+                if (deriv.length >= 3 && /[aeiouy]/.test(deriv)) {
+                    pushStem(deriv, { isIntact: false, isVowelElided: false, isMorphRoot: true });
+                }
+            }
+
+            // 3. Smart vowel elision for clean seam before vowel-initial morphemes (e.g. coffee -> coff, crypto -> crypt)
+            const strippedVowelTail = w.replace(/[aeiou]+$/, '');
+            if (strippedVowelTail !== w && strippedVowelTail.length >= 3 && /[aeiouy]/.test(strippedVowelTail)) {
+                pushStem(strippedVowelTail, { isIntact: false, isVowelElided: true, isMorphRoot: false });
+            }
+            if (/(?:ee|oo|aa)$/.test(w) && w.length >= 5) {
+                pushStem(w.slice(0, -1), { isIntact: false, isVowelElided: false, isSingleVowelTrim: true });
+            }
+            if (w.length >= 4 && /[bcdfghjklmnpqrstvwxz]y$/.test(w)) {
+                pushStem(w.slice(0, -1), { isIntact: false, isVowelElided: true, isMorphRoot: false });
+            }
+            return stems;
+        }
+
+        function buildGeniusStemPool(activeKeywords) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            const pool = [];
+            const seen = new Set();
+            words.forEach(w => {
+                extractGeniusStems(w).forEach(entry => {
+                    if (!seen.has(entry.stem)) {
+                        seen.add(entry.stem);
+                        pool.push(entry.stem);
+                    }
+                });
+            });
+            return pool;
+        }
+
+        function buildGeniusIdeaVariants(activeKeywords, activeConsonants, wordPermOptions) {
+            const words = (activeKeywords || []).map(toAsciiStem).filter(Boolean);
+            if (words.length === 0) return [];
+            const consPool = (activeConsonants && activeConsonants.length > 0) ? activeConsonants : softConsonants;
+            const activeConsSet = new Set(consPool);
+            const includeDash = wordPermOptions ? Boolean(wordPermOptions.includeDash) : false;
+            const includeNoDash = wordPermOptions ? wordPermOptions.includeNoDash !== false : true;
+            const include2Words = wordPermOptions ? wordPermOptions.include2Words !== false : true;
+
+            const isAllowedMorpheme = (suf) => Array.from(suf).every(ch => vowels.includes(ch) || activeConsSet.has(ch));
+            const allMorphemes = [...GENIUS_MORPHEME_TIER1, ...GENIUS_MORPHEME_TIER2].filter(isAllowedMorpheme);
+
+            const out = [];
+            const seen = new Set();
+            const add = (val) => {
+                const clean = String(val || '').replace(/^-+|-+$/g, '');
+                if (!clean || seen.has(clean)) return;
+                const parts = clean.split('-');
+                if (parts.every(isSmoothGeniusCandidate) && clean.length <= 63) {
+                    seen.add(clean);
+                    out.push(clean);
+                }
+            };
+
+            const generateForWord = (word) => {
+                const stems = extractGeniusStems(word);
+                if (word.length >= 8) {
+                    stems.sort((a, b) => Number(b.isMorphRoot) - Number(a.isMorphRoot));
+                }
+                const list = [];
+                const localSeen = new Set();
+                const pushCand = (cand) => {
+                    if (cand && !localSeen.has(cand) && isSmoothGeniusCandidate(cand)) {
+                        localSeen.add(cand);
+                        list.push(cand);
+                    }
+                };
+
+                allMorphemes.forEach(suf => {
+                    const sufStartsVowel = /^[aeiou]/.test(suf);
+                    const sufFirst = suf[0];
+                    stems.forEach(entry => {
+                        const s = entry.stem;
+                        const sEndsVowel = /[aeiou]$/.test(s);
+                        if (sufStartsVowel) {
+                            if (entry.isSingleVowelTrim) return;
+                            if (sEndsVowel && (entry.isIntact || s.endsWith(sufFirst))) return;
+                        } else {
+                            if (entry.isVowelElided) return;
+                            if (s.endsWith(sufFirst) && (s.endsWith(sufFirst + sufFirst) || suf.length <= 2)) return;
+                        }
+                        pushCand(s + suf);
+                    });
+                });
+                return list;
+            };
+
+            // Round-robin interleave across active keywords so top results & live preview showcase crisp SEO coinages
+            const perWordLists = words.map(generateForWord);
+            const maxLen = perWordLists.reduce((m, arr) => Math.max(m, arr.length), 0);
+            for (let i = 0; i < maxLen; i++) {
+                perWordLists.forEach(arr => {
+                    if (i < arr.length) add(arr[i]);
+                });
+            }
+
+            // Compact dual-keyword SEO + Brandable combinations when >= 2 keywords are provided
+            if (words.length >= 2 && include2Words) {
+                const lightEndings = ['ly', 'io', 'ia', 'eo', 'o', 'a', 'y'].filter(isAllowedMorpheme);
+                const pairs = permuteWords([words[0], words[1]]);
+                pairs.forEach(([w1, w2]) => {
+                    const s1List = extractGeniusStems(w1).slice(0, 2).map(x => x.stem);
+                    const s2List = extractGeniusStems(w2).slice(0, 2).map(x => x.stem);
+                    s1List.forEach(s1 => {
+                        s2List.forEach(s2 => {
+                            const joined = s1 + s2;
+                            if (joined.length <= 10) {
+                                lightEndings.slice(0, 5).forEach(end => {
+                                    if (includeNoDash || !includeDash) add(joined + end);
+                                    if (includeDash) add(s1 + '-' + s2 + end);
+                                });
+                            }
+                        });
+                    });
+                    // Crisp head-prefix (3-4 chars) + intact second keyword + light brand ending
+                    [3, 4].forEach(pLen => {
+                        if (w1.length >= pLen) {
+                            const head = w1.slice(0, pLen);
+                            const core = head + w2;
+                            if (core.length >= 5 && core.length <= 12) {
+                                if (includeNoDash || !includeDash) {
+                                    lightEndings.forEach(end => add(core + end));
+                                }
+                                if (includeDash) {
+                                    lightEndings.slice(0, 4).forEach(end => add(head + '-' + w2 + end));
+                                }
+                            }
+                        }
+                    });
+                });
+            }
+            return out;
+        }
+
         function generateDomains(options) {
             syncAllInputClearButtons();
             if (analysisSkeletonTimer) {
@@ -7161,6 +7392,8 @@
             const modifierPairVariants = buildModifierPairVariants(activeKeywords, wordPermOptions);
             const pluralSingularVariants = buildPluralSingularVariants(activeKeywords, wordPermOptions);
             const vowelDropVariants = buildVowelDropVariants(activeKeywords, wordPermOptions);
+            const geniusIdeaVariants = buildGeniusIdeaVariants(activeKeywords, activeConsonants, wordPermOptions);
+            const geniusStemsPool = buildGeniusStemPool(activeKeywords);
             const prefixKw1Pool = keyword ? [toAsciiStem(keyword).slice(0, 3), toAsciiStem(keyword).slice(0, 4)].filter(Boolean) : [''];
             const suffixKw2Pool = keyword2 ? [toAsciiStem(keyword2).slice(-4), toAsciiStem(keyword2).slice(-3)].filter(Boolean) : [''];
 
@@ -7206,6 +7439,9 @@
                 '[singular<->plural]': pluralSingularVariants.length > 0 ? pluralSingularVariants : [''],
                 '[singular <-> plural]': pluralSingularVariants.length > 0 ? pluralSingularVariants : [''],
                 '[drop-inner-vowels]': vowelDropVariants.length > 0 ? vowelDropVariants : [''],
+                '[seo-stem]': geniusStemsPool.length > 0 ? geniusStemsPool : [''],
+                '[ly|ify|io|ia|eo]': ['ly', 'ify', 'io', 'ia', 'eo'],
+                '[genius-idea]': geniusIdeaVariants.length > 0 ? geniusIdeaVariants : [''],
                 '[vokal]': vowels,
                 '[vowel]': vowels,
                 '[vocal]': vowels,
@@ -7267,7 +7503,7 @@
                 wordOrderResult.variants.forEach(variant => rawPatternSet.add(variant));
             }
 
-            const FORMULA_USES_KEYWORD_RE = /\[(?:any|primary|keyword|palabra_clave|palavra_chave|mot_cle|schlüsselwort|ключевое_слово|キーワード|secondary|keyword2|palabra_clave2|palavra_chave2|mot_cle2|schlüsselwort2|ключевое_слово2|キーワード2|tertiary|keyword3|palabra_clave3|palavra_chave3|mot_cle3|schlüsselwort3|ключевое_слово3|キーワード3|short4|words-dash|swap-last-vowel|swap-last-cons|double-vowel|double-cons|prefix-kw1|suffix-kw2|portmanteau|singular\s*<->\s*plural|drop-inner-vowels)\]/i;
+            const FORMULA_USES_KEYWORD_RE = /\[(?:any|primary|keyword|palabra_clave|palavra_chave|mot_cle|schlüsselwort|ключевое_слово|キーワード|secondary|keyword2|palabra_clave2|palavra_chave2|mot_cle2|schlüsselwort2|ключевое_слово2|キーワード2|tertiary|keyword3|palabra_clave3|palavra_chave3|mot_cle3|schlüsselwort3|ключевое_слово3|キーワード3|short4|words-dash|swap-last-vowel|swap-last-cons|double-vowel|double-cons|prefix-kw1|suffix-kw2|portmanteau|singular\s*<->\s*plural|drop-inner-vowels|seo-stem|genius-idea)\]/i;
             if (formula && (activeKeywords.length > 0 || !FORMULA_USES_KEYWORD_RE.test(formula))) {
                 let formulaPatterns;
                 if (/^\s*\[short4\]\s*\+\s*\[cvc\|vcv\]\s*$/i.test(formula)) {
@@ -7280,6 +7516,8 @@
                     formulaPatterns = modifierPairVariants;
                 } else if (/^\s*\[prefix-kw1\]\s*\+\s*\[suffix-kw2\]\s*$/i.test(formula)) {
                     formulaPatterns = portmanteauVariants;
+                } else if (/^\s*\[seo-stem\]\s*\+\s*\[ly\|ify\|io\|ia\|eo\]\s*$/i.test(formula)) {
+                    formulaPatterns = geniusIdeaVariants;
                 } else {
                     formulaPatterns = expand(formula);
                 }
@@ -10695,7 +10933,8 @@
             'portmanteau-blend': '[prefix-kw1] + [suffix-kw2]',
             'modifier-pair': '[fresh|daily|pure|true|raw|urban] + [any]',
             'plural-singular': '[singular <-> plural]',
-            'vowel-drop': '[drop-inner-vowels]'
+            'vowel-drop': '[drop-inner-vowels]',
+            'genius-idea': '[seo-stem] + [ly|ify|io|ia|eo]'
         };
 
         const COM_AVAIL_PRESETS = [
@@ -10775,6 +11014,17 @@
                 cardId: 'presetCardVowelDrop',
                 liveIds: ['uiPresetVowelDropLive', 'uiSheetVowelDropLive'],
                 generate: (kws, activeCons, opts) => buildVowelDropVariants(kws, opts)
+            },
+            {
+                id: 'genius-idea',
+                category: 'com-availability',
+                titleKey: 'presetGeniusIdeaTitle',
+                descKey: 'presetGeniusIdeaDesc',
+                patternPreview: '[seo-stem] + [ly|ify|io|ia|eo]',
+                formula: '[seo-stem] + [ly|ify|io|ia|eo]',
+                cardId: 'presetCardGeniusIdea',
+                liveIds: ['uiPresetGeniusIdeaLive', 'uiSheetGeniusIdeaLive'],
+                generate: (kws, activeCons, opts) => buildGeniusIdeaVariants(kws, activeCons, opts)
             }
         ];
         let presetBadgeTimer = null;
