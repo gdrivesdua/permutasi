@@ -367,12 +367,18 @@
             #domainExtShortcutBar {
                 gap: 0.25rem;
             }
-            #domainExtShortcutBar > span {
+            #domainExtShortcutBar span,
+            #domainMaxCharsWrap label {
                 font-size: 10px;
             }
             #domainExtShortcutBar button {
                 min-height: 26px;
                 padding: 0.125rem 0.4375rem;
+                font-size: 11px;
+            }
+            #autoCheckMaxCharSelect {
+                min-height: 26px;
+                padding: 0.125rem 0.375rem;
                 font-size: 11px;
             }
             #domainAdvancedToolsPanel {
@@ -1154,8 +1160,29 @@
 
                 <!-- Combined Secondary Row: Extension Filter Shortcuts + Inline Advanced / Bulk Tools -->
                 <div id="domainSecondaryToolbarRow" class="pt-2 border-t border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-x-2 gap-y-1.5 min-w-0">
-                    <!-- Active Extension Filter Shortcuts -->
-                    <div id="domainExtShortcutBar" class="hidden flex-wrap items-center gap-1 min-w-0" role="group" aria-label="Filter results by extension"></div>
+                    <!-- Active Extension Filter Shortcuts + Max Char-Length Override for Auto-Check -->
+                    <div id="domainExtShortcutBar" class="hidden flex-wrap items-center gap-1 min-w-0" role="group" aria-label="Filter results by extension">
+                        <div id="domainExtButtonsWrap" class="contents"></div>
+                        <div id="domainMaxCharsWrap" class="inline-flex items-center gap-1.5 pl-1.5 ml-0.5 border-l border-slate-200 dark:border-slate-700 shrink-0">
+                            <label id="uiMaxCharLengthLabel" for="autoCheckMaxCharSelect" class="text-[11px] uppercase tracking-wider font-semibold text-[#3F3042] dark:text-slate-400 whitespace-nowrap select-none">Max:</label>
+                            <select id="autoCheckMaxCharSelect" onchange="onAutoCheckMaxCharLengthChange(this.value)" title="Override maximum character length for automatic availability check (Auto = standard rules)" aria-label="Maximum character length override for automatic availability check" class="min-h-[32px] sm:min-h-[30px] px-1.5 py-0.5 text-[11.5px] sm:text-[12px] font-mono font-semibold bg-[#FFFFFF] dark:bg-slate-800 text-[#292929] dark:text-slate-100 border border-[#C9D8D8] dark:border-slate-700 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-[#578686] dark:focus:ring-blue-500 cursor-pointer">
+                                <option id="uiMaxCharOptAuto" value="" selected>Auto</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                                <option value="11">11</option>
+                                <option value="12">12</option>
+                                <option value="13">13</option>
+                                <option value="14">14</option>
+                                <option value="15">15</option>
+                                <option value="16">16</option>
+                            </select>
+                        </div>
+                    </div>
 
                     <!-- Advanced / Power-User Controls (Hidden by default, present in static HTML DOM for SEO/Googlebot) -->
                     <div id="domainAdvancedToolsPanel" class="hidden flex-wrap items-center gap-1 sm:gap-1.5 min-w-0">
@@ -3165,6 +3192,7 @@
                 kw1Placeholder: 'e.g. business, coffee, ai', extPlaceholder: '.com, .net, .io, .ai, .co',
                 extQuickGlobalLabel: 'Global:', extQuickLocalLabel: 'Regional:', extQuickNeutralLabel: 'Quick pick:',
                 extFilterBarLabel: 'Filter ext:', extFilterAllBtn: 'All', extFilterClearTitle: 'Show all extensions',
+                maxCharFilterLabel: 'Max:', maxCharFilterAutoOpt: 'Auto', maxCharFilterTitle: 'Override maximum character length for automatic availability check (Auto = standard rules)', maxCharFilterAria: 'Maximum character length override for automatic availability check',
                 genMicrocopy: '✓ RFC 1035 compliant · ✓ No tracking · ✓ Runs offline in browser',
                 microRfc: '✓ RFC 1035 compliant', microNoTrack: '✓ No tracking', microOffline: '✓ Runs offline in browser',
                 advOptionsLabel: 'Advanced Options',
@@ -3239,6 +3267,7 @@
                 navGen: 'Generator', navResults: 'Hasil', navGuide: 'Panduan', navFaq: 'FAQ',
                 extQuickGlobalLabel: 'Global:', extQuickLocalLabel: 'Lokal:', extQuickNeutralLabel: 'Pilih cepat:',
                 extFilterBarLabel: 'Filter ekstensi:', extFilterAllBtn: 'Semua', extFilterClearTitle: 'Tampilkan semua ekstensi',
+                maxCharFilterLabel: 'Maks:', maxCharFilterAutoOpt: 'Auto', maxCharFilterTitle: 'Override batas maksimal panjang karakter untuk cek ketersediaan otomatis (Auto = aturan standar)', maxCharFilterAria: 'Override batas maksimal panjang karakter untuk cek ketersediaan otomatis',
                 genMicrocopy: '✓ Standar RFC 1035 · ✓ Tanpa pelacakan · ✓ Berjalan offline di browser',
                 microRfc: '✓ Standar RFC 1035', microNoTrack: '✓ Tanpa pelacakan', microOffline: '✓ Berjalan offline di browser',
                 advOptionsLabel: 'Opsi Lanjutan',
@@ -3313,6 +3342,7 @@
                 navGen: 'Generador', navResults: 'Resultados', navGuide: 'Guía', navFaq: 'FAQ',
                 extQuickGlobalLabel: 'Global:', extQuickLocalLabel: 'Regional:', extQuickNeutralLabel: 'Selección rápida:',
                 extFilterBarLabel: 'Filtrar ext:', extFilterAllBtn: 'Todas', extFilterClearTitle: 'Mostrar todas las extensiones',
+                maxCharFilterLabel: 'Máx:', maxCharFilterAutoOpt: 'Auto', maxCharFilterTitle: 'Anular longitud máxima de caracteres para verificación automática (Auto = estándar)', maxCharFilterAria: 'Longitud máxima de caracteres para verificación automática',
                 genMicrocopy: '✓ Cumple RFC 1035 · ✓ Sin rastreo · ✓ Funciona offline tras cargar',
                 microRfc: '✓ Cumple RFC 1035', microNoTrack: '✓ Sin rastreo', microOffline: '✓ Funciona offline tras cargar',
                 advOptionsLabel: 'Opciones Avanzadas',
@@ -3387,6 +3417,7 @@
                 navGen: 'Gerador', navResults: 'Resultados', navGuide: 'Guia', navFaq: 'FAQ',
                 extQuickGlobalLabel: 'Globais:', extQuickLocalLabel: 'Regionais:', extQuickNeutralLabel: 'Escolha rápida:',
                 extFilterBarLabel: 'Filtrar ext:', extFilterAllBtn: 'Todas', extFilterClearTitle: 'Mostrar todas as extensões',
+                maxCharFilterLabel: 'Máx:', maxCharFilterAutoOpt: 'Auto', maxCharFilterTitle: 'Substituir comprimento máximo de caracteres para verificação automática (Auto = padrão)', maxCharFilterAria: 'Comprimento máximo de caracteres para verificação automática',
                 genMicrocopy: '✓ Padrão RFC 1035 · ✓ Sem rastreamento · ✓ Funciona offline após carregar',
                 microRfc: '✓ Padrão RFC 1035', microNoTrack: '✓ Sem rastreamento', microOffline: '✓ Funciona offline após carregar',
                 advOptionsLabel: 'Opções Avançadas',
@@ -3461,6 +3492,7 @@
                 navGen: 'Générateur', navResults: 'Résultats', navGuide: 'Guide', navFaq: 'FAQ',
                 extQuickGlobalLabel: 'Mondiales :', extQuickLocalLabel: 'Régionales :', extQuickNeutralLabel: 'Choix rapide :',
                 extFilterBarLabel: 'Filtrer ext :', extFilterAllBtn: 'Toutes', extFilterClearTitle: 'Afficher toutes les extensions',
+                maxCharFilterLabel: 'Max :', maxCharFilterAutoOpt: 'Auto', maxCharFilterTitle: 'Remplacer la longueur maximale de caractères pour vérification automatique (Auto = standard)', maxCharFilterAria: 'Longueur maximale de caractères pour vérification automatique',
                 genMicrocopy: '✓ Conforme RFC 1035 · ✓ Sans suivi · ✓ Fonctionne hors ligne',
                 microRfc: '✓ Conforme RFC 1035', microNoTrack: '✓ Sans suivi', microOffline: '✓ Fonctionne hors ligne',
                 advOptionsLabel: 'Options Avancées',
@@ -3535,6 +3567,7 @@
                 navGen: 'Generator', navResults: 'Ergebnisse', navGuide: 'Leitfaden', navFaq: 'FAQ',
                 extQuickGlobalLabel: 'Global:', extQuickLocalLabel: 'Regional:', extQuickNeutralLabel: 'Schnellwahl:',
                 extFilterBarLabel: 'Endung:', extFilterAllBtn: 'Alle', extFilterClearTitle: 'Alle Endungen anzeigen',
+                maxCharFilterLabel: 'Max:', maxCharFilterAutoOpt: 'Auto', maxCharFilterTitle: 'Maximale Zeichenlänge für automatische Prüfung überschreiben (Auto = Standardregeln)', maxCharFilterAria: 'Maximale Zeichenlänge für automatische Verfügbarkeitsprüfung',
                 genMicrocopy: '✓ RFC 1035-konform · ✓ Kein Tracking · ✓ Offline nutzbar',
                 microRfc: '✓ RFC 1035-konform', microNoTrack: '✓ Kein Tracking', microOffline: '✓ Offline nutzbar',
                 advOptionsLabel: 'Erweiterte Optionen',
@@ -3609,6 +3642,7 @@
                 navGen: 'Генератор', navResults: 'Результаты', navGuide: 'Руководство', navFaq: 'FAQ',
                 extQuickGlobalLabel: 'Общие:', extQuickLocalLabel: 'Регион:', extQuickNeutralLabel: 'Быстрый выбор:',
                 extFilterBarLabel: 'Зоны:', extFilterAllBtn: 'Все', extFilterClearTitle: 'Показать все зоны',
+                maxCharFilterLabel: 'Макс:', maxCharFilterAutoOpt: 'Авто', maxCharFilterTitle: 'Переопределить макс. длину домена для автопроверки (Авто = стандартные правила)', maxCharFilterAria: 'Максимальная длина домена для автоматической проверки',
                 genMicrocopy: '✓ Стандарт RFC 1035 · ✓ Без отслеживания · ✓ Работает офлайн',
                 microRfc: '✓ Стандарт RFC 1035', microNoTrack: '✓ Без отслеживания', microOffline: '✓ Работает офлайн',
                 advOptionsLabel: 'Расширенные настройки',
@@ -3683,6 +3717,7 @@
                 navGen: 'ジェネレータ', navResults: '結果一覧', navGuide: 'ガイド', navFaq: 'FAQ',
                 extQuickGlobalLabel: '汎用:', extQuickLocalLabel: '地域:', extQuickNeutralLabel: 'クイック選択:',
                 extFilterBarLabel: '拡張子:', extFilterAllBtn: 'すべて', extFilterClearTitle: 'すべての拡張子を表示',
+                maxCharFilterLabel: '最大:', maxCharFilterAutoOpt: '自動', maxCharFilterTitle: '自動空き状況チェックの最大文字数を上書き（自動 = 標準ルール）', maxCharFilterAria: '自動空き状況チェックの最大文字数',
                 genMicrocopy: '✓ RFC 1035準拠 · ✓ 追跡なし · ✓ 読み込み後はオフライン動作',
                 microRfc: '✓ RFC 1035準拠', microNoTrack: '✓ 追跡なし', microOffline: '✓ 読み込み後はオフライン動作',
                 advOptionsLabel: '詳細オプション',
@@ -4907,16 +4942,46 @@
             rowEl.classList.toggle('flex', showRow);
         }
 
+        function syncAutoCheckMaxCharUi() {
+            const t = dict[currentLang] || dict.en;
+            const labelEl = document.getElementById('uiMaxCharLengthLabel');
+            const selectEl = document.getElementById('autoCheckMaxCharSelect');
+            const autoOptEl = document.getElementById('uiMaxCharOptAuto');
+            if (labelEl) {
+                labelEl.textContent = t.maxCharFilterLabel || 'Max:';
+            }
+            if (autoOptEl) {
+                autoOptEl.textContent = t.maxCharFilterAutoOpt || 'Auto';
+            }
+            if (selectEl) {
+                const titleText = t.maxCharFilterTitle || 'Override maximum character length for automatic availability check (Auto = standard rules)';
+                const ariaText = t.maxCharFilterAria || titleText;
+                selectEl.setAttribute('title', titleText);
+                selectEl.setAttribute('aria-label', ariaText);
+                const maxVal = getAutoCheckMaxCharLength();
+                const targetVal = maxVal === null ? '' : String(maxVal);
+                if (selectEl.value !== targetVal) {
+                    selectEl.value = targetVal;
+                }
+            }
+        }
+
         function renderDomainExtShortcuts() {
             const barEl = document.getElementById('domainExtShortcutBar');
             if (!barEl) return;
+            const buttonsWrapEl = document.getElementById('domainExtButtonsWrap');
             const t = dict[currentLang] || dict.en;
             const extInputEl = document.getElementById('extInput');
             const activeExts = parseExtensionsInput(extInputEl ? extInputEl.value : '');
             if (activeExts.length === 0) {
-                barEl.innerHTML = '';
+                if (buttonsWrapEl) {
+                    buttonsWrapEl.innerHTML = '';
+                } else {
+                    barEl.innerHTML = '';
+                }
                 barEl.classList.add('hidden');
                 barEl.classList.remove('flex');
+                syncAutoCheckMaxCharUi();
                 syncSecondaryToolbarRowVisibility();
                 return;
             }
@@ -4940,7 +5005,13 @@
                 return `<button type="button" data-ext-filter="${escapeHtmlAttr(ext)}" onclick="toggleExtensionShortcutFilter(this.getAttribute('data-ext-filter'))" aria-pressed="${isSelected ? 'true' : 'false'}" class="inline-flex items-center min-h-[32px] sm:min-h-[30px] px-2 py-0.5 rounded-md border text-[11.5px] sm:text-[12px] font-mono transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#EA580C] ${cls}">${escapeHtmlText(ext)}</button>`;
             }).join('');
 
-            barEl.innerHTML = `<span class="text-[11px] uppercase tracking-wider font-semibold text-[#3F3042] dark:text-slate-400 mr-0.5 shrink-0">${barLabel}</span><button type="button" onclick="toggleExtensionShortcutFilter('')" title="${clearTitle}" aria-pressed="${allActive ? 'true' : 'false'}" class="inline-flex items-center min-h-[32px] sm:min-h-[30px] px-2 py-0.5 rounded-md border text-[11.5px] sm:text-[12px] transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#578686] ${allBtnCls}">${allLabel}</button>${extBtns}`;
+            const buttonsHtml = `<span class="text-[11px] uppercase tracking-wider font-semibold text-[#3F3042] dark:text-slate-400 mr-0.5 shrink-0">${barLabel}</span><button type="button" onclick="toggleExtensionShortcutFilter('')" title="${clearTitle}" aria-pressed="${allActive ? 'true' : 'false'}" class="inline-flex items-center min-h-[32px] sm:min-h-[30px] px-2 py-0.5 rounded-md border text-[11.5px] sm:text-[12px] transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#578686] ${allBtnCls}">${allLabel}</button>${extBtns}`;
+            if (buttonsWrapEl) {
+                buttonsWrapEl.innerHTML = buttonsHtml;
+            } else {
+                barEl.innerHTML = buttonsHtml;
+            }
+            syncAutoCheckMaxCharUi();
             syncSecondaryToolbarRowVisibility();
         }
 
@@ -4962,6 +5033,7 @@
                 }
             }
             syncInputClearButton('analysisFilterInput');
+            triggerAutoAvailabilityChecksForCurrentResults(true);
             renderDomainAnalysisList(true);
         }
 
@@ -4976,6 +5048,7 @@
                     activeExtensionFilter = '';
                 }
             }
+            triggerAutoAvailabilityChecksForCurrentResults(false);
             renderDomainAnalysisList(true);
         }
 
@@ -6319,6 +6392,9 @@
             // Render Localized Educational Content & FAQ Accordion
             renderEducationalContent(t);
             renderFaqAccordion(t);
+
+            // Sync Max Char-Length dropdown labels before re-generating
+            syncAutoCheckMaxCharUi();
 
             // Re-generate domains with updated stats label
             generateDomains();
@@ -8468,7 +8544,7 @@
             const isImmediateAutoCheck = !hasDoneInitialAutoCheck || Boolean(options && options.scrollToResults);
             hasDoneInitialAutoCheck = true;
 
-            scheduleAutoAvailabilityChecks(results, isImmediateAutoCheck);
+            scheduleAutoAvailabilityChecks(getPrioritizedAutoCheckPool(results), isImmediateAutoCheck);
             renderExtensionQuickPicks();
             renderDomainExtShortcuts();
             if (options && options.showSkeleton) {
@@ -8508,6 +8584,8 @@
             '.io': 7,
             '.id': 7
         };
+        const MIN_AUTO_CHECK_MAX_CHAR_OPTION = 4;
+        const MAX_AUTO_CHECK_MAX_CHAR_OPTION = 16;
         const AUTO_CHECK_CONCURRENCY = 2;
         const AUTO_CHECK_BATCH_SIZE = 4;
         const AUTO_CHECK_STAGGER_MS = 120;
@@ -8525,11 +8603,26 @@
         const availabilityInFlight = new Map();
         const autoCheckPendingDomains = new Set();
         const rdapHostCooldownUntil = new Map();
+        // null = empty/Auto (standard AUTO_CHECK_EXTENSION_MAX_LENGTH_EXCLUSIVE rules); integer 4..16 = global max charLength override
+        let autoCheckMaxCharLengthOverride = null;
         let autoCheckDebounceTimer = null;
         let autoCheckGenerationId = 0;
         let hasDoneInitialAutoCheck = false;
         let lastCachePruneAt = 0;
         let ianaRdapBootstrapPromise = null;
+
+        function normalizeAutoCheckMaxCharLength(rawVal) {
+            const trimmed = String(rawVal ?? '').trim();
+            if (!trimmed) return null;
+            const parsed = Number.parseInt(trimmed, 10);
+            if (!Number.isFinite(parsed)) return null;
+            return Math.min(MAX_AUTO_CHECK_MAX_CHAR_OPTION, Math.max(MIN_AUTO_CHECK_MAX_CHAR_OPTION, parsed));
+        }
+
+        function getAutoCheckMaxCharLength() {
+            autoCheckMaxCharLengthOverride = normalizeAutoCheckMaxCharLength(autoCheckMaxCharLengthOverride);
+            return autoCheckMaxCharLengthOverride;
+        }
 
         function normalizeDomainCacheKey(domain) {
             return String(domain || '').trim().toLowerCase();
@@ -10675,6 +10768,12 @@
             if (!normDomain || asciiDomain.length > MAX_CHECK_DOMAIN_LENGTH) return false;
             const { sld, ext } = splitDomainSldAndExt(normDomain);
             if (!sld || !ext) return false;
+
+            const maxCharOverride = getAutoCheckMaxCharLength();
+            if (maxCharOverride !== null) {
+                return normDomain.length <= maxCharOverride;
+            }
+
             if (!Object.prototype.hasOwnProperty.call(AUTO_CHECK_EXTENSION_MAX_LENGTH_EXCLUSIVE, ext)) {
                 return false;
             }
@@ -10686,6 +10785,61 @@
                 return !hasHardToPronounceSyllables(sld, uiLang, targetKeywords);
             }
             return true;
+        }
+
+        function getPrioritizedAutoCheckPool(sourceDomains) {
+            const baseList = Array.isArray(sourceDomains) ? sourceDomains : [];
+            if (baseList.length === 0) return [];
+            const filterEl = document.getElementById('analysisFilterInput');
+            const query = filterEl ? filterEl.value.trim().toLowerCase() : '';
+            const activeExtAscii = activeExtensionFilter ? (toAsciiExtension(activeExtensionFilter) || activeExtensionFilter) : '';
+            const queryAsciiExt = query ? (toAsciiExtension(query) || query) : '';
+            const exactExtShortcutActive = Boolean(activeExtAscii && query && queryAsciiExt === activeExtAscii);
+            if (!exactExtShortcutActive && !query) {
+                return baseList.slice();
+            }
+            const prioritized = [];
+            const deferred = [];
+            for (let i = 0; i < baseList.length; i++) {
+                const d = baseList[i];
+                let matches = true;
+                if (exactExtShortcutActive) {
+                    const rowExtAscii = toAsciiExtension(extractDomainExtension(d)) || extractDomainExtension(d).toLowerCase();
+                    matches = rowExtAscii === activeExtAscii;
+                } else if (query) {
+                    const dLower = d.toLowerCase();
+                    const dAscii = toAsciiDomain(dLower) || dLower;
+                    matches = dLower.includes(query) || dAscii.includes(query);
+                }
+                if (matches) {
+                    prioritized.push(d);
+                } else {
+                    deferred.push(d);
+                }
+            }
+            const sortedPrioritized = sortAnalysisDomains(prioritized);
+            return sortedPrioritized.concat(deferred);
+        }
+
+        function triggerAutoAvailabilityChecksForCurrentResults(immediate) {
+            if (!Array.isArray(lastGeneratedDomains) || lastGeneratedDomains.length === 0) {
+                if (autoCheckDebounceTimer) {
+                    clearTimeout(autoCheckDebounceTimer);
+                    autoCheckDebounceTimer = null;
+                }
+                autoCheckGenerationId++;
+                autoCheckPendingDomains.clear();
+                return;
+            }
+            const prioritized = getPrioritizedAutoCheckPool(lastGeneratedDomains);
+            scheduleAutoAvailabilityChecks(prioritized, Boolean(immediate));
+        }
+
+        function onAutoCheckMaxCharLengthChange(rawValue) {
+            autoCheckMaxCharLengthOverride = normalizeAutoCheckMaxCharLength(rawValue);
+            syncAutoCheckMaxCharUi();
+            triggerAutoAvailabilityChecksForCurrentResults(true);
+            renderDomainAnalysisList(false);
         }
 
         function scheduleAutoAvailabilityChecks(domains, immediate) {
@@ -11607,6 +11761,12 @@
             if (extEl) extEl.value = explicitLang ? (t.defaultExts || '.com, .net') : '.com, .net';
             if (formulaEl) formulaEl.value = t.defaultFormula || '[any] + [vowel] + [consonant]';
             activeExtensionFilter = '';
+            autoCheckMaxCharLengthOverride = null;
+            const maxCharSelectEl = document.getElementById('autoCheckMaxCharSelect');
+            if (maxCharSelectEl) {
+                maxCharSelectEl.value = '';
+            }
+            syncAutoCheckMaxCharUi();
 
             const fullWordPermEl = document.getElementById('fullWordPermCheckbox');
             const perm1El = document.getElementById('wordPerm1Checkbox');
@@ -12325,6 +12485,10 @@
                 pruneExpiredAvailabilityCache(false);
             }, AVAILABILITY_CACHE_PRUNE_INTERVAL_MS);
             setActiveGenerateSlot('basic');
+            const maxCharInitEl = document.getElementById('autoCheckMaxCharSelect');
+            if (maxCharInitEl) {
+                autoCheckMaxCharLengthOverride = normalizeAutoCheckMaxCharLength(maxCharInitEl.value);
+            }
             const urlParams = new URLSearchParams(window.location.search);
             const gasParams = (typeof window !== 'undefined' && window.__GAS_INIT_PARAMS__) ? window.__GAS_INIT_PARAMS__ : {};
             const staticLang = (typeof window !== 'undefined' && window.__STATIC_PAGE_LANG__) ? String(window.__STATIC_PAGE_LANG__).toLowerCase() : null;

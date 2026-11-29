@@ -528,7 +528,7 @@ function setElementInnerTextById(html, id, text) {
 }
 
 function updateSelectedLangOption(html, lang) {
-  let out = html.replace(/(<option\b[^>]*\bvalue="[a-z-]*"[^>]*?)\s+selected(?=>)/gi, '$1');
+  let out = html.replace(/(<option\b[^>]*\bvalue="[a-z-]+"[^>]*?)\s+selected(?=>)/gi, '$1');
   const targetRegex = new RegExp(`(<option\\b[^>]*\\bvalue="${lang}"[^>]*?)(?=>)`, 'i');
   out = out.replace(targetRegex, '$1 selected');
   return out;
@@ -868,6 +868,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
         quickExRotateTitle: 'Putar contoh cepat',
         quickExamples: ['toko kopi', 'jasa web', 'baju anak', 'skincare lokal'],
         analysisTitle: 'Hasil Domain',
+        maxCharLabel: 'Maks:',
+        maxCharAutoOpt: 'Auto',
         moreToolsBtn: 'Alat Lainnya / Bulk',
         availOnlyBtn: 'Hanya Available',
         howToBadge: '3 Langkah Cepat',
@@ -905,6 +907,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
         quickExRotateTitle: 'Rotar ejemplos rápidos',
         quickExamples: ['tienda cafe', 'app fitness', 'agencia web', 'moda infantil'],
         analysisTitle: 'Resultados de Dominios',
+        maxCharLabel: 'Máx:',
+        maxCharAutoOpt: 'Auto',
         moreToolsBtn: 'Más Herramientas / Bulk',
         availOnlyBtn: 'Solo disponibles',
         howToBadge: '3 Pasos',
@@ -942,6 +946,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
         quickExRotateTitle: 'Alternar exemplos rápidos',
         quickExamples: ['cafeteria', 'app fitness', 'agencia web', 'moda infantil'],
         analysisTitle: 'Resultados de Domínios',
+        maxCharLabel: 'Máx:',
+        maxCharAutoOpt: 'Auto',
         moreToolsBtn: 'Mais Ferramentas / Bulk',
         availOnlyBtn: 'Apenas disponíveis',
         howToBadge: '3 Passos',
@@ -979,6 +985,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
         quickExRotateTitle: 'Faire défiler les exemples rapides',
         quickExamples: ['atelier cafe', 'app fitness', 'agence web', 'mode enfant'],
         analysisTitle: 'Résultats de Domaines',
+        maxCharLabel: 'Max :',
+        maxCharAutoOpt: 'Auto',
         moreToolsBtn: 'Plus d’Outils / Bulk',
         availOnlyBtn: 'Disponibles uniquement',
         howToBadge: '3 Étapes',
@@ -1016,6 +1024,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
         quickExRotateTitle: 'Schnellbeispiele wechseln',
         quickExamples: ['kaffee rosterei', 'fitness app', 'webagentur', 'kindermode'],
         analysisTitle: 'Domain-Ergebnisse',
+        maxCharLabel: 'Max:',
+        maxCharAutoOpt: 'Auto',
         moreToolsBtn: 'Mehr Tools / Bulk',
         availOnlyBtn: 'Nur freie',
         howToBadge: '3 Schritte',
@@ -1053,6 +1063,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
         quickExRotateTitle: 'Обновить быстрые примеры',
         quickExamples: ['кофейня', 'фитнес приложение', 'веб студия', 'детская одежда'],
         analysisTitle: 'Результаты доменов',
+        maxCharLabel: 'Макс:',
+        maxCharAutoOpt: 'Авто',
         moreToolsBtn: 'Ещё / Bulk',
         availOnlyBtn: 'Только свободные',
         howToBadge: '3 шага',
@@ -1090,6 +1102,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
         quickExRotateTitle: 'クイック例を切り替え',
         quickExamples: ['コーヒーショップ', 'フィットネスアプリ', 'ウェブ制作', '子供服'],
         analysisTitle: 'ドメイン候補',
+        maxCharLabel: '最大:',
+        maxCharAutoOpt: '自動',
         moreToolsBtn: '詳細ツール / Bulk',
         availOnlyBtn: '取得可能のみ',
         howToBadge: '3ステップ',
@@ -1131,6 +1145,8 @@ function localizeIndexHtml(rawHtml, lang, config) {
       uiAdvOptionsHint: atf.advHint,
       uiQuickExLabel: atf.quickExLabel,
       uiAnalysisTitle: atf.analysisTitle,
+      uiMaxCharLengthLabel: atf.maxCharLabel,
+      uiMaxCharOptAuto: atf.maxCharAutoOpt,
       uiMoreToolsBtnLabel: atf.moreToolsBtn,
       uiAvailOnlyBtn: atf.availOnlyBtn,
       uiHowToBadge: atf.howToBadge,
