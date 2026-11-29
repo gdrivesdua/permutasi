@@ -1,0 +1,944 @@
+{
+  "ui": {
+    "directoryEyebrow": "24種類のプリセット詳細ガイド",
+    "directoryTitle": "ドメイン命名プリセット戦略をすべて探る",
+    "directoryIntro": "ジェネレーターの各プリセットは、実績ある言語学・商業ネーミングパターンに基づいています。各ガイドでは、オフラインからオンラインまでのブランディング史、ブランド哲学、商標・法的強度、リスク、他方式との比較を詳しく解説します。",
+    "readPresetGuide": "詳細ガイドを読む →",
+    "formulaLabel": "パターン式",
+    "guideHubLabel": "ネーミングガイド",
+    "presetEyebrow": "プリセット戦略プレイブック",
+    "tryPresetBtn": "ジェネレーターでこのプリセットを試す →",
+    "backToGuideBtn": "← 全24プリセットガイド一覧へ",
+    "secHistory": "1. ブランディングの歴史的背景（オフライン＆オンライン）",
+    "secPhilosophy": "2. ブランド哲学と認知的意味",
+    "secWhyGood": "3. このプリセットが実務で優れている理由",
+    "secRealWorld": "4. 実例ブランドとジェネレーター出力例",
+    "secRealWorldBrandsTitle": "このモデルを採用した著名ブランド",
+    "secSampleTableTitle": "出力サンプル（SOP順：文字数 CHARS が短い順 → TLD優先度順）",
+    "colDomain": "ドメイン例",
+    "colChars": "CHARS",
+    "colExt": "EXT",
+    "colOrderNote": "SOP優先順位",
+    "sopFootnote": "標準SOPルールに厳密準拠して並べ替え：総文字数 CHARS 昇順 → 拡張子優先度（.com > .net > .org > 2文字ccTLD > その他TLD）→ A–Z アルファベット順。",
+    "secAdvantages": "5. 多角的なメリット",
+    "advMarketing": "マーケティング・記憶定着",
+    "advLegal": "法的保護・商標の強さ",
+    "advBranding": "ブランディング・資産価値",
+    "advUserMindset": "ユーザー心理・ラジオテスト",
+    "advDomainProspects": "ドメイン将来性・リセール価値",
+    "secRisks": "6. 注意すべき弱点とリスク",
+    "riskMarketing": "マーケティング上のリスク",
+    "riskUserMindset": "認知・入力ミスのリスク",
+    "riskLegalAvailability": "法的・取得可能性のリスク",
+    "secComparison": "7. 他プリセットとの比較",
+    "compBestWhen": "このプリセットが最適な場面",
+    "compAvoidWhen": "別プリセットへ切り替えるべき場面",
+    "compPeersTitle": "類似・対抗プリセット比較",
+    "prevPresetLabel": "← 前のプリセット",
+    "nextPresetLabel": "次のプリセット →"
+  },
+  "groups": {
+    "pronounceable": {
+      "title": "Pronounceable Styles（8つの基本発音パターン）",
+      "desc": "子音と母音の自然なリズムを軸に設計されており、造語であっても初見の音声・ラジオテストで一発で聞き取れる名前を生成します。"
+    },
+    "com-avail": {
+      "title": ".COM Availability Strategies（8つの構造・形態戦略）",
+      "desc": "競争の激しいキーワードを、接頭辞・接尾辞・二重文字・合成語・PMD語幹によって短く登録可能な .com 候補へと変換します。"
+    },
+    "brand-coinage": {
+      "title": "Brand & Coinage Strategies（8つの現代スタートアップ造語エンジン）",
+      "desc": "SaaS接尾辞、ラテン・ギリシャ語根、音節入替、頭韻、地域ハブ、動詞語尾、数値トークン、ブランド比喩を組み合わせて独創的な名前を生み出します。"
+    }
+  },
+  "presets": {
+    "any-cv": {
+      "title": "Smooth Ending",
+      "tagline": "語尾に「子音＋母音」を添え、開かれた親しみやすいブランド名を作ります。",
+      "metaTitle": "Smooth Ending プリセットガイド（[any] + [子音] + [母音]）— Domain Name",
+      "metaDesc": "Smooth Endingパターンの徹底解説：ブランディング史、音声心理、商標識別力、リスク、SOP出力例と比較。",
+      "badge": "★ おすすめ筆頭",
+      "history": "インターネット登場以前から、欧州や日本の工業デザイナーは母音で開く語尾（Leica、Kodak、Sony、Hondaなど）が国境を越えて発音しやすく、製品ロゴや看板でも美しく映えることを発見していました。Web黎明期には、一般的な語幹に明快なCV音節を足すことで独自の登録可能ネームを作る手法が広まりました。\n\nモバイルアプリやSaaS時代に入り、Canva、Figma、Hulu、Rokuなどの成功が「短い母音終わりブランド」のグローバルな強さを証明しています。",
+      "philosophy": "母音で終わる音は声を前へ開いたまま残し、軽やかさ・親しみ・創造性を伝えます。実用的なキーワードに生き生きとした人間味を与えます。",
+      "whyGood": [
+        "ドメイン末尾に発音しづらい子音連続ができるのを自動的に防ぎます。",
+        "中核キーワードを保ったまま心地よい造語を作り、.com や .io の空き枠を大きく広げます。",
+        "ソフト文字フィルター（k, q, x, z 除外）に対応し、多言語でも滑らかに読めます。"
+      ],
+      "realWorldNote": "Canva、Roku、Huluのように明快なCV語尾は音声広告でも記憶に残ります。既定キーワード「coffee」「shop」では shopba、shopbe、shopbo などが生成されます。",
+      "advantages": {
+        "marketing": "軽快なリズムが音声メディアや口コミでの想起率を高めます。",
+        "legal": "単なる説明的二語よりも造語性が高く、商標登録での識別力が向上します。",
+        "branding": "ミニマルなロゴタイプや海外展開にも違和感なく馴染みます。",
+        "userMindset": "2音節がはっきり聞き取れ、初見でも迷わずタイプできます。",
+        "domainProspects": "6〜8文字の自然なCV語尾 .com はスタートアップ市場で高い流動性を保っています。"
+      },
+      "risks": {
+        "marketing": "造語語尾だけでは業種が伝わりにくいため、トップページのキャッチコピーで補う必要があります。",
+        "userMindset": "似た母音終わり（-a と -o など）は視覚的にしっかり印象づける工夫が求められます。",
+        "legalAvailability": "人気名詞の5〜6文字CV変形は各国で既存商標と重なる場合があるため事前調査が不可欠です。"
+      },
+      "comparison": {
+        "summary": "Smooth Endingはキーワードを削らず滑らかな響きを得たいときの最もバランスの取れた起点です。",
+        "bestWhen": "9文字未満で、国際的に親しみやすいブランド名を作りたいとき。",
+        "avoidWhen": "直接的な機能語が欲しいとき（Action Prefix / Compound Suffixes）や長い語を短縮したいとき（Short & Catchy）。",
+        "peers": [
+          { "id": "any-vc", "note": "Modern Endingは子音で締めくくり、より引き締まったB2B・技術系の印象を与えます。" },
+          { "id": "cv-cv", "note": "Short & Catchyは長いキーワードを先に4文字へ圧縮します。" },
+          { "id": "genius-idea", "note": "Genius Ideaは任意のCVペアではなく実績あるSaaS形態素（-ly, -ify, -io, -ia）を用います。" }
+        ]
+      }
+    },
+    "cv-cv": {
+      "title": "Short & Catchy",
+      "tagline": "キーワードを短い語幹に圧縮し、歯切れの良い CVC / VCV リズムを続けます。",
+      "metaTitle": "Short & Catchy プリセットガイド（[short4] + [cvc|vcv]）— Domain Name",
+      "metaDesc": "Short & Catchyの活用法：ラジオCMからスマホアプリアイコンまでの歴史、短縮の強み、リスク、他プリセット比較。",
+      "badge": "",
+      "history": "かつてのラジオ広告では、聞き手が3秒で覚えてメモできる短さが勝負でした。代理店は語幹を3〜4文字に切り詰め、弾む2音節を添える技法を磨きました。\n\nスマートフォン時代には小さなアプリアイコンやホーム画面の表示制約から、TikTok、Zomato、Monzo、Trelloのような6〜7文字のリズミカルな名前が主流となりました。",
+      "philosophy": "短さはスピードと洗練の象徴です。語幹を4文字以内に抑え子音と母音を交互に並べることで、意図して設計された製品名らしい響きが生まれます。",
+      "whyGood": [
+        "7〜12文字の長いキーワードを .com 取得現実圏である8文字未満へ一気に圧縮します。",
+        "CVC/VCVの交互配列によって発音のもたつきを防ぎます。",
+        "フィンテックやモバイルアプリ向けの均整の取れた候補を大量に生み出します。"
+      ],
+      "realWorldNote": "ZomatoやMonzoが持つ軽快なリズムです。「coffee」「shop」では coffee を cof に縮め、cofaba、cofabe、cofabi などを生み出します。",
+      "advantages": {
+        "marketing": "SNSアカウント名やアプリストア見出しで途切れず綺麗に収まります。",
+        "legal": "語幹短縮によって一般辞書語から距離が生まれ、商標登録が有利になります。",
+        "branding": "無駄のない現代的なテック製品らしさを演出できます。",
+        "userMindset": "スマホでの入力文字数が半減し、タイプミスも抑えられます。",
+        "domainProspects": "発音可能な6〜7文字の .com はスタートアップ投資・転売市場で極めて高評価です。"
+      },
+      "risks": {
+        "marketing": "4文字へ短縮することで元の業界イメージが伝わりにくくなる場合があります。",
+        "userMindset": "一部の造語語尾は伝統的な法律・金融分野にはややカジュアルに響くことがあります。",
+        "legalAvailability": "6文字CVCVパターンは世界中で調査されやすいため、Wayback Machine等で過去履歴を確認しましょう。"
+      },
+      "comparison": {
+        "summary": "主キーワードが6文字以上のとき、Short & Catchyは複合系プリセットより確実に短い結果を出せます。",
+        "bestWhen": "長い単語から6〜8文字のシャープなブランドを作りたいとき。",
+        "avoidWhen": "検索意図をそのまま伝えるため元の単語を丸ごと残したいとき。",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Endingはキーワードを切り詰めず全文を保持します。" },
+          { "id": "portmanteau-blend", "note": "Portmanteauは抽象語尾ではなく2つの実キーワードを融合します。" },
+          { "id": "vowel-drop", "note": "Vowel Dropは単語末尾を切らず子音骨格全体を残します。" }
+        ]
+      }
+    },
+    "any-vc": {
+      "title": "Modern Ending",
+      "tagline": "語尾を「母音＋子音」で締め、知的で揺るぎない信頼感を打ち出します。",
+      "metaTitle": "Modern Ending プリセットガイド（[any] + [母音] + [子音]）— Domain Name",
+      "metaDesc": "Modern Ending戦略の完全解説：工業・B2B史、子音止めの心理効果、商標保護、注意点と比較。",
+      "badge": "",
+      "history": "KodakやCompaqなどのハードウェア老舗からGitLabのようなクラウド基盤まで、子音で終わる名前は精密さと物理的な堅牢さを伝えてきました。\n\n現代のB2BやデータSaaSでも、-al、-ab、-en、-or といったVC語尾は、遊び心のあるコンシューマー向けアプリと一線を画すプロフェッショナルな印象を築いています。",
+      "philosophy": "母音終わりが空気へ開くのに対し、子音終わりは決断力と分析的な安定感で言葉を着地させます。",
+      "whyGood": [
+        "coffeeのように母音で終わる語に、引き締まった子音アンカーを補えます。",
+        "母音系サフィックスほど競合が密集していない .com の余地を開拓できます。",
+        "ソフト文字フィルター併用時も耳障りのない終わり方を維持できます。"
+      ],
+      "realWorldNote": "KajabiやGitLabは穏やかな子音終わりでも十分に発音しやすいことを示しています。「shop」からは shopab、shopac、shopal が得られます。",
+      "advantages": {
+        "marketing": "B2B購買層、金融、エンジニアリング分野で即座に信頼感を与えます。",
+        "legal": "独自のVC結合により記述的標章と明確に差別化できます。",
+        "branding": "大文字ロゴや提案資料、請求書でも重厚に映えます。",
+        "userMindset": "-al、-el、-or などは既存の専門用語に近く自然に読めます。",
+        "domainProspects": "コンパクトなVC語尾 .com はB2B企業からの需要が堅調です。"
+      },
+      "risks": {
+        "marketing": "組み合わせによっては流音（-al, -an, -or）よりやや硬く響く場合があります。",
+        "userMindset": "口頭伝達時に中間の母音が聞き取りやすいか確認しましょう。",
+        "legalAvailability": "-al や -or は医療・化学分野の登録商標と重なりやすい傾向があります。"
+      },
+      "comparison": {
+        "summary": "親しみやすさより分析力・専門性・B2Bの重みを重視するならSmooth EndingよりModern Endingが適しています。",
+        "bestWhen": "元語が母音終わり、または法人・専門職向けサービスを作るとき。",
+        "avoidWhen": "語幹がすでに重い二重子音で終わっているとき。",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Endingは一般消費者・ライフスタイル向けに軽やかな響きを作ります。" },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Rootsは古典語尾（-on, -um, -is）でさらに格調を高めます。" },
+          { "id": "compound-suffix", "note": "Compound Suffixesは意味の明確な機能接尾辞（-able, -base, -wise）を使います。" }
+        ]
+      }
+    },
+    "cv-any": {
+      "title": "With Prefix",
+      "tagline": "主要キーワードの前に短い「子音＋母音」音節を置き、鮮やかに差別化します。",
+      "metaTitle": "With Prefix プリセットガイド（[子音] + [母音] + [any]）— Domain Name",
+      "metaDesc": "2文字の頭音節で競合ワードの短い .com を獲得する方法：歴史、SEO保持、商標上の利点とリスク。",
+      "badge": "",
+      "history": "電話帳や業界名簿の時代から、語頭の2文字を工夫することで業種名を保ったまま独自のポジションを確保する手法が活用されてきました。\n\nWeb時代にはRevolut、Vimeo、Klaviyo、Deelなどが軽快なCV接頭音節を用いて激戦領域の短い .com を手中に収めています。",
+      "philosophy": "冒頭の一拍を変えることで、ありふれた名詞を一瞬で新しいブランド視点へ切り替えます。",
+      "whyGood": [
+        "キーワード本体を語尾に丸ごと残すため、何のサービスか一目で伝わります。",
+        "定番接尾辞よりも調べ尽くされていないため .com 発見率が大幅に上がります。",
+        "shop、pay、fit、dev といった単音節キーワードと抜群に相性が良いです。"
+      ],
+      "realWorldNote": "RevolutやKlaviyoは2文字起筆の推進力を体現しています。「shop」では bashop、beshop、boshop などが生成されます。",
+      "advantages": {
+        "marketing": "冒頭の音で注意を引き、競合リストの中でも印象に残ります。",
+        "legal": "造語接頭音節を付けることで一般名詞の商標登録性が大きく高まります。",
+        "branding": "6〜7文字前後のアプリ向きサイズに収まりやすい構成です。",
+        "userMindset": "be-、re-、co-、vi- のような音節は詰まらず読めます。",
+        "domainProspects": "強い商業語を伴う短いCV接頭 .com は安定した需要があります。"
+      },
+      "risks": {
+        "marketing": "ストーリーと結びつかないと冒頭音が無作為に見えることがあります。",
+        "userMindset": "初期はユーザーが語尾だけ覚えて接頭音節を忘れがちです。",
+        "legalAvailability": "Re- や Co- など定番音節はIT・金融分野で登録済みが多い点に注意。"
+      },
+      "comparison": {
+        "summary": "キーワードを削らずに、飽和した接尾辞を回避したいときWith Prefixが最も効果的です。",
+        "bestWhen": "3〜5文字の短いキーワードを新鮮に立ち上げたいとき。",
+        "avoidWhen": "Get- や Pure- のような明確な実在語を前に置きたいとき。",
+        "peers": [
+          { "id": "any-cv", "note": "Smooth Endingは音声変化を語頭ではなく語尾に置きます。" },
+          { "id": "action-prefix", "note": "Action Prefixは実在の行動語（get, try, go）を前に置きます。" },
+          { "id": "alliteration-match", "note": "Alliterationは同じ頭文字を持つ語だけを前に組み合わせます。" }
+        ]
+      }
+    },
+    "cvc-v": {
+      "title": "Two Words Dash",
+      "tagline": "2つのキーワードをハイフンで繋ぎ、視認性と文字通りの正確さを最大化します。",
+      "metaTitle": "Two Words Dash プリセットガイド（[words-dash]）— Domain Name",
+      "metaDesc": "ハイフン入りドメインの使いどころ：著名企業の歴史、SEO可読性、音声伝達の弱点と代替策。",
+      "badge": "",
+      "history": "印刷広告やカタログの時代からCoca-Cola、Mercedes-Benz、Chick-fil-Aなどはハイフンを用いて2語の境界を明確にし、誤読を防いできました。\n\n欧州のSEO市場などでも、連結版が取得済みの場合に完全一致キーワードを .com / .net / .org で確保する手段として定着しています。",
+      "philosophy": "曖昧さより明快さを優先。ハイフンが視覚的な区切りとなり、文字の衝突による誤読を防ぎます。",
+      "whyGood": [
+        "2語の境界での不自然な文字つながりや誤読を完全に防ぎます。",
+        "連結版が埋まっている .com / .net / .org の空き候補を一気に引き出します。",
+        "語中に置く形式はRFC 1035規格に完全準拠しています。"
+      ],
+      "realWorldNote": "Coca-ColaやT-Mobileはハイフンを公式ブランドに定着させました。「coffee」「shop」では coffee-shop や shop-coffee が生成されます。",
+      "advantages": {
+        "marketing": "名刺、広告見出し、テキストリンク上で業種が瞬時に伝わります。",
+        "legal": "地域ポータルや特定キャンペーン用の補助ドメインとして実用的です。",
+        "branding": "語尾と語頭の連結による不都合な綴り事故を回避できます。",
+        "userMindset": "視覚的に2つの単語を一瞬で切り分けて読めます。",
+        "domainProspects": "情報サイトや転送用として実利がある一方、.com転売価値は控えめです。"
+      },
+      "risks": {
+        "marketing": "口頭やラジオでは「ハイフン」と毎回説明する必要があり不利です。",
+        "userMindset": "ユーザーがハイフンを省いて入力し競合サイトへ流れる恐れがあります。",
+        "legalAvailability": "無ハイフン版 .com が同業の有力ブランドである場合、混同リスクが高まります。"
+      },
+      "comparison": {
+        "summary": "Two Words Dashは音声の流暢さと引き換えに、視覚的な正確さと取得しやすさを最大化します。",
+        "bestWhen": "音声広告に頼らない地域サイト、情報ディレクトリ、リンク流入中心の施策。",
+        "avoidWhen": "口コミやラジオなど音声ベースの集客を重視するスタートアップ。",
+        "peers": [
+          { "id": "natural-3", "note": "Natural 3-Partはハイフン代わりに母音ブリッジで2語を繋ぎます。" },
+          { "id": "modifier-pair", "note": "Modifier Pairはハイフンなしで自然な2語連結 .com を作ります。" },
+          { "id": "geo-vibe", "note": "Geo / Regional Vibeは地域要素をハイフンなしで結合します。" }
+        ]
+      }
+    },
+    "natural-3": {
+      "title": "Natural 3-Part",
+      "tagline": "2語の間に橋渡し母音を挟み、ハイフンなしで滑らかに意味を繋ぎます。",
+      "metaTitle": "Natural 3-Part プリセットガイド（[any] + [母音] + [第2語]）— Domain Name",
+      "metaDesc": "橋渡し母音で2つのキーワードを自然なブランド名に統合する方法：歴史、強みと比較。",
+      "badge": "",
+      "history": "学術語から現代のShopify、Dropbox、Squarespace、Mailchimpまで、2語の間に母音のつなぎを入れる構造は子音の衝突を避ける定番手法です。\n\nWeb上では検索キーワードの明快さとブランド独自の響きを両立できます。",
+      "philosophy": "真ん中に短い母音の呼吸を挟むだけで、単なる2語の並びがひとつの生きた固有名詞へと昇華します。",
+      "whyGood": [
+        "入力した2つのキーワードをどちらも捨てずに活かせます。",
+        "ハイフンを使わずに滑らかな音節リズムを保てます。",
+        "テーマの分かりやすさと独自性を同時に満たします。"
+      ],
+      "realWorldNote": "ShopifyやPinterestも連続合成語の良例です。「coffee」「shop」では shopashop や shopeshop などが生成されます。",
+      "advantages": {
+        "marketing": "事業内容をすぐ伝えつつ親しみやすい響きを残せます。",
+        "legal": "橋渡し母音により単なる語連結より造語性が増し保護しやすくなります。",
+        "branding": "ロゴデザインで前後を2色分けしやすく視認性に優れます。",
+        "userMindset": "読み手が両方の意味要素を瞬時に理解できます。",
+        "domainProspects": "特化型ECサイトや専門ツール分野で根強い需要があります。"
+      },
+      "risks": {
+        "marketing": "両方の元語が長いと12文字を超えやすくなります。",
+        "userMindset": "もっとも直感的なつなぎ母音（-o- や -a- など）を選ばないと綴りを迷わせます。",
+        "legalAvailability": "大手既存ブランドに響きが近すぎないか事前確認が必要です。"
+      },
+      "comparison": {
+        "summary": "両方のキーワードを削らず残したい場合、Natural 3-PartはTwo Words DashとPortmanteauのちょうど中間解になります。",
+        "bestWhen": "3〜5文字程度の短いキーワード2つを組み合わせたいとき。",
+        "avoidWhen": "合計文字数が11文字を超える場合（その場合はPortmanteauが最適です）。",
+        "peers": [
+          { "id": "cvc-v", "note": "Two Words Dashはハイフンで区切り、Natural 3-Partは母音で繋ぎます。" },
+          { "id": "portmanteau-blend", "note": "Portmanteauは前後を切り詰めて融合し、さらに短く仕上げます。" },
+          { "id": "compound-suffix", "note": "Compound Suffixesは2語目の代わりに実績あるSaaS語尾を用います。" }
+        ]
+      }
+    },
+    "swap-vowel": {
+      "title": "Vowel Swap",
+      "tagline": "既知の単語の末尾母音を入れ替え、短く取得可能なバリエーションを作ります。",
+      "metaTitle": "Vowel Swap プリセットガイド（[swap-last-vowel]）— Domain Name",
+      "metaDesc": "LyftやXeroのように母音1文字を変えて短いブランドを作る手法：歴史、綴りリスクと比較。",
+      "badge": "",
+      "history": "小売ブランドやシリコンバレーの起業家（Lyft、Xero）は、母音を1字入れ替えることで元の単語の記憶を借りながら独自の登録可能な綴りを生み出してきました。\n\n4〜5文字クラスの希少な .com を獲得する有効な手段のひとつです。",
+      "philosophy": "耳馴染みのある概念を土台にしつつ、視覚的なひねりで固有の署名を与えます。",
+      "whyGood": [
+        "元語ならではの極端な短さ（4〜6文字）をそのまま維持できます。",
+        "正字法 .com が高額なときでも .com や .io の空きが見つかります。",
+        "親しみのあるリズムに現代的な感覚を加えられます。"
+      ],
+      "realWorldNote": "LyftやXeroがこの微調整の力を証明しています。「shop」からは shap、shep、ship、shup が即座に得られます。",
+      "advantages": {
+        "marketing": "見慣れた単語とのわずかな違いが広告上で目を引きます。",
+        "legal": "専門家の確認のもと、特定区分で視覚的差別化要素になり得ます。",
+        "branding": "アプリアイコンに映える4〜5文字の超短縮名が得られます。",
+        "userMindset": "モバイル端末での入力が非常に軽快です。",
+        "domainProspects": "発音できる4〜5文字の .com は希少価値が高い資産です。"
+      },
+      "risks": {
+        "marketing": "独自の綴りを定着させるためのビジュアル訴求が欠かせません。",
+        "userMindset": "口コミだけでは通常の辞書綴りで検索されてしまう恐れがあります。",
+        "legalAvailability": "他社の登録商標に母音替えを適用してはいけません（称呼類似で侵害になります）。"
+      },
+      "comparison": {
+        "summary": "元語がすでに4〜5文字の場合、Vowel Swapは超短縮ブランド生成機として最適です。",
+        "bestWhen": "よく知られた語感に近い4〜5文字の短いドメインを探しているとき。",
+        "avoidWhen": "母音を変えると別意味の単語（shop → ship など）になってしまうとき。",
+        "peers": [
+          { "id": "swap-cons", "note": "Consonant Swapは母音ではなく末尾の子音を入れ替えます。" },
+          { "id": "vowel-drop", "note": "Vowel DropはFlickrやTumblrのように語中の母音を抜きます。" },
+          { "id": "double-twist", "note": "Double-Letter Twistは文字を変えず（Fiverrのように）1文字重ねます。" }
+        ]
+      }
+    },
+    "swap-cons": {
+      "title": "Consonant Swap",
+      "tagline": "キーワードの末尾子音を入れ替え、短く独創的な造語バリエーションを作ります。",
+      "metaTitle": "Consonant Swap プリセットガイド（[swap-last-cons]）— Domain Name",
+      "metaDesc": "4〜6文字の超短縮ドメインを生むConsonant Swap戦略：音声特性、商標力、注意点と比較。",
+      "badge": "",
+      "history": "時計・精密機器・製薬メーカーは古くから、心地よい語幹の末尾子音だけを差し替えて新しい登録商標を創出してきました。\n\nデジタル業界でもNuro、Kiva、Velt、Codaといった4文字ブランドがこのミニマルな美しさを体現しています。",
+      "philosophy": "中心の母音が持つ雰囲気を保ったまま、新しい語尾子音によってまったく別個の固有名詞を確立します。",
+      "whyGood": [
+        "元の字数を1文字も増やさず4〜6文字の候補を多数生成します。",
+        "ソフト文字フィルターによって耳障りな終端を避けられます。",
+        "アプリやテック系の極めて短い抽象ブランド探索に最適です。"
+      ],
+      "realWorldNote": "VeltやCodaは4文字ブランドの洗練を示します。「shop」から shob、shoc、shod、shof のような4文字候補が生まれます。",
+      "advantages": {
+        "marketing": "文字数を増やさず完全に新鮮な印象を与えられます。",
+        "legal": "子音の差し替えにより明確な新造語となり高い商標識別力を得られます。",
+        "branding": "4文字ドメインはあらゆる媒体で力強い存在感を放ちます。",
+        "userMindset": "母音替えより元の単語と音が明確に異なるため混同が減ります。",
+        "domainProspects": "読みやすい4文字 .com が見つかれば高い資産価値を持ちます。"
+      },
+      "risks": {
+        "marketing": "結果によっては元の業種イメージから大きく離れることがあります。",
+        "userMindset": "b/p や d/t のような近い子音は電話口でははっきり伝える必要があります。",
+        "legalAvailability": "4文字の文字列は国内外の企業略称と重複しやすいため事前調査が必須です。"
+      },
+      "comparison": {
+        "summary": "子音は母音より種類が多いため、Consonant SwapはVowel Swapよりはるかに多くの4〜5文字候補を生み出します。",
+        "bestWhen": "キーワードを出発点にした超短縮の抽象ブランドを求めているとき。",
+        "avoidWhen": "URLを見ただけで業種が完全に分かる必要のあるとき。",
+        "peers": [
+          { "id": "swap-vowel", "note": "Vowel Swapは末尾子音を固定し母音のみを変化させます。" },
+          { "id": "double-twist", "note": "Double-Letter Twistは文字置換せず既存文字を重複させます。" },
+          { "id": "syllable-chop", "note": "Syllable Chopは複数キーワード間の音節を組み替えます。" }
+        ]
+      }
+    },
+    "action-prefix": {
+      "title": "Action Prefix",
+      "tagline": "短い動詞・所有語（get, try, use, go, my, hey）を先頭に置き行動を促します。",
+      "metaTitle": "Action Prefix プリセットガイド（[get|try|use|go|my|hey] + [any]）— Domain Name",
+      "metaDesc": "GoPro、GetResponse、HeyGenが行動接頭辞を採用する理由：コンバージョン効果、歴史、リスクと比較。",
+      "badge": "",
+      "history": "ダイレクトレスポンス広告の時代から、見出しや電話番号の冒頭に「行動の呼びかけ」を置く手法は鉄則でした。\n\nSaaSの世界ではGoPro、GetResponse、MyFitnessPal、TryHackMe、HeyGenがその呼びかけ自体を .com ドメインに組み込んで大成功を収めました。",
+      "philosophy": "サイトが開く前からドメイン名そのものがCTAボタンのように機能し、「試す・使う・始める」気持ちを後押しします。",
+      "whyGood": [
+        "キーワード全文を維持するため事業内容が即座に伝わります。",
+        "単語単体が超高額な分野でも手頃な .com を開拓できます。",
+        "広告文や検索結果でのクリック率向上に役立ちます。"
+      ],
+      "realWorldNote": "GoProやHeyGenは短い行動語の拡張性を証明しています。「shop」では goshop や myshop が生成されます。",
+      "advantages": {
+        "marketing": "即時行動を促し、キャッチコピーとも自然に連動します。",
+        "legal": "単なる一般名詞だけの状態に比べ差別化の手掛かりになります。",
+        "branding": "「Go...」「My...」のようにシリーズ展開しやすい構造です。",
+        "userMindset": "意味の理解に迷いがなく、綴りも簡単です。",
+        "domainProspects": "SaaS、ツール、Eコマース分野で安定した商業需要があります。"
+      },
+      "risks": {
+        "marketing": "デザインや世界観が弱いと「本ドメインが取れなかった妥協案」に見える恐れがあります。",
+        "userMindset": "利用初期は get か try かを迷うユーザーが出ることがあります。",
+        "legalAvailability": "他社の登録商標の前に「get」を付ける使い方は避けてください。"
+      },
+      "comparison": {
+        "summary": "Action Prefixは競争の激しいキーワード周辺で、分かりやすくコンバージョン志向の .com を素早く見つける最短ルートです。",
+        "bestWhen": "SaaSや実用サービスで明快な行動喚起を打ち出したいとき。",
+        "avoidWhen": "辞書にない時代を超越した完全造語を作りたいとき。",
+        "peers": [
+          { "id": "action-verb-suffix", "note": "Action Verb Suffixは動詞の推進力を語尾（run, sync, works）に置きます。" },
+          { "id": "modifier-pair", "note": "Modifier Pairは動詞ではなく品質形容詞（fresh, pure, true）を前に置きます。" },
+          { "id": "niche-suffix", "note": "Niche Suffixは語尾に拠点・スタジオ語（hq, lab, co）を添えます。" }
+        ]
+      }
+    },
+    "niche-suffix": {
+      "title": "Niche Suffix",
+      "tagline": "語尾に拠点やコミュニティを表す語（hq, lab, spot, co, club, studio, craft, box）を添えます。",
+      "metaTitle": "Niche Suffix プリセットガイド（[any] + [hq|lab|spot|co|club|studio|craft|box]）— Domain Name",
+      "metaDesc": "GitLabやDropboxのようにキーワードへ「場所・工房・クラブ」の輪郭を与えるNiche Suffix戦略の解説。",
+      "badge": "",
+      "history": "街の工房やデザインスタジオ、会員制クラブの命名文化を受け継ぎ、オンラインではGitLab、Dropbox、Dollar Shave Club、Minecraftなどが「場・拠点」を表す接尾辞で世界的ブランドを築きました。\n\nドメイン探索においても、意味を損なわず .com の空きを見つける実用的な解法です。",
+      "philosophy": "単なるモノの名前に「そこが集まる場所・研究所・工房・クラブである」という物語の器を与えます。",
+      "whyGood": [
+        "URLの段階で業態（工房、ラボ、サブスクBOX、会員クラブ）を明確にできます。",
+        "主要キーワードを先頭に据えるためSEO・視認性ともに優れます。",
+        "飽和したジャンルでも短い .com の選択肢が広がります。"
+      ],
+      "realWorldNote": "GitLabやDropboxが短構造接尾辞の力を示しています。「shop」からは shopco や shophq のような簡潔な候補が出ます。",
+      "advantages": {
+        "marketing": "手仕事系（-craft）、実験系（-lab）、コミュニティ型（-club）などの立ち位置を瞬時に伝えます。",
+        "legal": "テーマ性の強い複合語となり、単体名詞より商標上の独自性が増します。",
+        "branding": "パッケージや会員証、配送ボックスの世界観と相性抜群です。",
+        "userMindset": "クリック前からサイトの雰囲気を直感できます。",
+        "domainProspects": "D2Cブランド、制作会社、SaaSプロダクトで高い人気を誇ります。"
+      },
+      "risks": {
+        "marketing": "-box や -club のように業態を限定しすぎると将来のピボット時に窮屈になることがあります。",
+        "userMindset": "「shopspot」のような意味の重複は避けましょう。",
+        "legalAvailability": "-co や -lab は世界的に競争が激しい接尾辞です。"
+      },
+      "comparison": {
+        "summary": "Niche Suffixは工房文化、ラボ的な専門性、コミュニティの居場所を感じさせたいときに最も輝きます。",
+        "bestWhen": "制作スタジオ、サブスクリプション、会員コミュニティ、ラボ系プロダクトを始めるとき。",
+        "avoidWhen": "業態イメージを限定せず極限まで短く中立な名前が欲しいとき。",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefixは場ではなく語頭の行動喚起に焦点を当てます。" },
+          { "id": "compound-suffix", "note": "Compound SuffixesはSaaSの機能接尾辞（-ly, -ify, -flow, -base）を使います。" },
+          { "id": "geo-vibe", "note": "Geo / Regional Vibeは拠点形式ではなく地理的スケールを添えます。" }
+        ]
+      }
+    },
+    "double-twist": {
+      "title": "Double-Letter Twist",
+      "tagline": "母音または子音を1文字重ね、視覚的インパクトと取得可能性を同時に高めます。",
+      "metaTitle": "Double-Letter Twist プリセットガイド — Domain Name",
+      "metaDesc": "Reddit、Dribbble、Fiverrが文字を重ねる理由：ロゴ映え、商標上の距離、口頭伝達の注意点と比較。",
+      "badge": "",
+      "history": "Reddit、Dribbble、Fiverr、Diggなどの著名Webサービスは、1文字を意図的に重ねることで元の語感を保ったまま独自の .com を確保し、タイポグラフィの個性を確立しました。",
+      "philosophy": "二重になった文字が読み手の視線をほんの一瞬だけ引き止め、音の印象を壊さずに遊び心と独自性を刻みます。",
+      "whyGood": [
+        "元のキーワードからわずか1文字増やすだけで済みます。",
+        "激戦名詞でも .com や .io の空きが見つかりやすくなります。",
+        "ロゴマーク内で文字の対称性を活かしたデザインに展開しやすいです。"
+      ],
+      "realWorldNote": "FiverrとDribbbleがこの技法の代表格です。「shop」では shoop や shopp が生成されます。",
+      "advantages": {
+        "marketing": "SNSのタイムラインや名刺で一目で記憶に引っかかります。",
+        "legal": "クリエイティブ領域では綴り差の個性になり得ます（要事前調査）。",
+        "branding": "重なった2文字をアイコンやシンボルのモチーフにできます。",
+        "userMindset": "音自体は元の単語とほぼ同じため親しみがあります。",
+        "domainProspects": "デザイン、メディア、SNSアプリ領域で好評です。"
+      },
+      "risks": {
+        "marketing": "音声のみのCMでは二重文字であることを毎回添える必要があります。",
+        "userMindset": "口頭では「pが2つのshopp」とスペル説明が必要になります。",
+        "legalAvailability": "同業種の既存ブランドと発音が同一になる場合は商標侵害リスクが高まります。"
+      },
+      "comparison": {
+        "summary": "Double-Letter Twistは別の文字へ置き換えるSwap系より変化が穏やかで、原形の印象を最も強く残します。",
+        "bestWhen": "4〜6文字の短い単語にさりげない視覚的アクセントを加えたいとき。",
+        "avoidWhen": "ラジオや電話営業など音声経由の流入が大半を占めるとき。",
+        "peers": [
+          { "id": "vowel-drop", "note": "Vowel Dropは文字を増やす代わりに母音を1字削ります。" },
+          { "id": "swap-vowel", "note": "Vowel Swapは末尾の母音を別の母音に置き換えます。" },
+          { "id": "swap-cons", "note": "Consonant Swapは末尾の子音を別文字へ変えます。" }
+        ]
+      }
+    },
+    "portmanteau-blend": {
+      "title": "Portmanteau / Blend",
+      "tagline": "1語目の前半と2語目の後半を滑らかに融合させ、1つの新しいブランド語を作ります。",
+      "metaTitle": "Portmanteau / Blend プリセットガイド — Domain Name",
+      "metaDesc": "FedEx、Instagram、Pinterestに学ぶかばん語（混成語）命名術：歴史、法的強度、注意点とSOP例。",
+      "badge": "",
+      "history": "文学者ルイス・キャロルによって広まり、FedEx（Federal Express）やMicrosoftといった巨大企業で定着した「かばん語」は、2つの概念を1つの言葉へ凝縮する王道技法です。\n\n現代でもInstagram、Pinterest、Airbnbなどがスタートアップ命名の頂点としてこの手法の力を示しています。",
+      "philosophy": "2語をそのまま足して長くするのではなく、溶け合う境界で接合して「最初からその1語だったかのように」見せます。",
+      "whyGood": [
+        "2つのキーワードのエッセンスを4〜8文字へスマートに凝縮します。",
+        ".com の競合が少ない真新しい造語を生み出せます。",
+        "権利化しやすい強力なオリジナルブランドになりやすいです。"
+      ],
+      "realWorldNote": "FedExやInstagramがかばん語の威力を示しています。「coffee」と「shop」を融合すると coop や shee のような短い候補が現れます。",
+      "advantages": {
+        "marketing": "サービスの価値提案を1語の中に知的に凝縮できます。",
+        "legal": "完成度の高い混成語は非常に強い商標保護を受けられます。",
+        "branding": "洗練された意図を感じさせ、世界展開にも適しています。",
+        "userMindset": "2つの語源に気づいた瞬間の心地よい納得感が記憶を深めます。",
+        "domainProspects": "ブランドドメイン市場で最も高く評価されるカテゴリーのひとつです。"
+      },
+      "risks": {
+        "marketing": "切り継ぎが不自然だと発音しづらくなるため、響きの良い候補を選ぶ必要があります。",
+        "userMindset": "削りすぎると元の2語のつながりが分からなくなります。",
+        "legalAvailability": "4文字前後の短い融合語は他言語の単語や略称と重ならないか必ず確認しましょう。"
+      },
+      "comparison": {
+        "summary": "2つのキーワードからハイフンのない本物のブランド名を作りたいなら、PortmanteauはTwo Words Dashを大きく上回ります。",
+        "bestWhen": "互いに補い合う2つのキーワードを持ち、短い固有ブランドを作りたいとき。",
+        "avoidWhen": "キーワードが1つしかない、または完全一致の検索語が必要なとき。",
+        "peers": [
+          { "id": "syllable-chop", "note": "Syllable Chopは最大3語の間で音節順の入替・反転まで行います。" },
+          { "id": "cv-cv", "note": "Short & Catchyは2語ではなく抽象的なCVC/VCV語尾を添えます。" },
+          { "id": "genius-idea", "note": "Genius IdeaはSEO語幹と実績あるSaaS形態素を組み合わせます。" }
+        ]
+      }
+    },
+    "modifier-pair": {
+      "title": "Modifier Pair",
+      "tagline": "価値を表す形容詞（fresh, daily, pure, true, raw, urban）をキーワードの前に組み合わせます。",
+      "metaTitle": "Modifier Pair プリセットガイド — Domain Name",
+      "metaDesc": "FreshBooksやPureGymのように前置き形容詞で信頼感を築く方法：心理効果、ラジオテスト、リスクと比較。",
+      "badge": "",
+      "history": "食品パッケージや雑誌タイトルからFreshBooks、TrueCar、PureGym、Urban Outfittersに至るまで、質の高い形容詞を先頭に置く手法は製品説明の前にブランド姿勢を伝えてきました。\n\nECや情報メディアでは、造語に頼らず自然な英語のまま .com を確保できる強みがあります。",
+      "philosophy": "形容詞が感情的・品質的な約束を語り、後ろの名詞がカテゴリーを明確に定めます。",
+      "whyGood": [
+        "説明不要で0.5秒以内に意味が伝わります。",
+        "URLだけでポジション（新鮮、純粋、毎日、都会的）を確立できます。",
+        "標準スペルのためラジオや口頭伝達でも非常に強いです。"
+      ],
+      "realWorldNote": "FreshBooksやPureGymはこの組み合わせの自然さを示しています。「shop」では rawshop、pureshop、trueshop が生成されます。",
+      "advantages": {
+        "marketing": "初見の瞬間から品質基準や利用頻度を訴求できます。",
+        "legal": "名詞単体よりも明確に差別化しやすい構成です。",
+        "branding": "食品、ウェルネス、ファッション、日刊メディア、小売と好相性です。",
+        "userMindset": "馴染みのあるスペルで入力ストレスが一切ありません。",
+        "domainProspects": "短い2語構成の .com は中小企業やショップから常に需要があります。"
+      },
+      "risks": {
+        "marketing": "pure や true のような定番語は競合が多い業界では平凡に映ることがあります。",
+        "userMindset": "自社の実態と合った形容詞だけを厳選しましょう。",
+        "legalAvailability": "一般的な形容詞＋名詞ペアはすでに商号利用されている例が多いです。"
+      },
+      "comparison": {
+        "summary": "Modifier Pairは造語の抽象性よりも、即座の分かりやすさと品質メッセージの温かみを優先します。",
+        "bestWhen": "ライフスタイル、飲食、小売、日常向けツールを展開するとき。",
+        "avoidWhen": "元語が8文字以上で合計が長くなりすぎるとき。",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefixは形容詞ではなく動詞（get, try）を前に置きます。" },
+          { "id": "brand-metaphor", "note": "Brand Metaphorは直訳の性質語ではなく比喩表現（nova, aura, mint）を使います。" },
+          { "id": "alliteration-match", "note": "Alliteration Matchは修飾語とキーワードの頭文字一致を必須にします。" }
+        ]
+      }
+    },
+    "plural-singular": {
+      "title": "Plural / Singular Flip",
+      "tagline": "単数形と複数形を切り替え、ドメインの空き枠とブランドのスケール感を調整します。",
+      "metaTitle": "Plural / Singular Flip プリセットガイド — Domain Name",
+      "metaDesc": "Cars.com、Hotels.com、Threadsに見る単数・複数切り替えの効果：品揃え訴求、注意点と比較。",
+      "badge": "",
+      "history": "Cars.comやHotels.comのような大型ディレクトリ、さらにThreadsのようなプラットフォームでは、複数形が豊富な選択肢やコミュニティを、単数形が一点集中の権威を表現してきました。\n\n単数と複数の逆側を調べることは、良質なドメインを見つける最も堅実な基本動作です。",
+      "philosophy": "単数形は鋭い専門性、複数形はマーケットプレイスやコレクションの広がりを意味します。",
+      "whyGood": [
+        "語尾の -s / -es を出し入れするだけで即座に取得候補を確認できます。",
+        "最小文字数と自然なスペルをそのまま保てます。",
+        "競合が反対の形を押さえていないかの防衛確認にも役立ちます。"
+      ],
+      "realWorldNote": "Cars.comやHotels.comは複数形を市場全体の代名詞にしました。「coffee」「shop」では shops や coffees が生成されます。",
+      "advantages": {
+        "marketing": "ECや比較サイトでは複数形が品揃えの豊富さを伝えます。",
+        "legal": "防衛取得として有効ですが、単数形の既存商標に対抗する独自保護力にはなりません。",
+        "branding": "狙ったキーワードからの変更幅を最小に抑えられます。",
+        "userMindset": "英語として自然な複数形なら違和感なく覚えられます。",
+        "domainProspects": "複数形が自然な商業ワードでは非常に高い資産価値を持ちます。"
+      },
+      "risks": {
+        "marketing": "単語によっては複数形が商号として不自然になることがあります（例：coffees）。",
+        "userMindset": "末尾の s を付け忘れて反対側のドメインへ誤アクセスするリスクがあります。",
+        "legalAvailability": "同業種で単数形が商標登録済みの場合、複数形に変えても法的回避にはなりません。"
+      },
+      "comparison": {
+        "summary": "Plural / Singular Flipは最も保守的な調整法であり、逆の数形の方が文法的に自然なときに最適です。",
+        "bestWhen": "マーケットプレイス、一覧ディレクトリ、複数リソース集を作るとき。",
+        "avoidWhen": "反対の形がすでに強固な競合ブランドとして稼働しているとき。",
+        "peers": [
+          { "id": "double-twist", "note": "Double-Letter Twistは単複ではなく内部文字を重ねて変化をつけます。" },
+          { "id": "niche-suffix", "note": "Niche Suffixは混同を防ぐ明確な語尾（-hq, -co）を追加します。" },
+          { "id": "cvc-v", "note": "Two Words Dashはハイフンによる明示的な切り分けを提供します。" }
+        ]
+      }
+    },
+    "vowel-drop": {
+      "title": "Vowel Drop",
+      "tagline": "語中の不要な母音を省き、Web 2.0風の引き締まったシルエットを生み出します。",
+      "metaTitle": "Vowel Drop プリセットガイド — Domain Name",
+      "metaDesc": "Flickr、Tumblr、Scribdの母音省略テクニックを解明：歴史、デザインのキレ、音声伝達のリスクと比較。",
+      "badge": "",
+      "history": "電報の略記やナンバープレートから、Web 2.0時代のFlickr、Tumblr、Scribd、Grindr、Razerまで、語中母音を省く手法は一般名詞を鋭くコンパクトな .com ブランドへと変貌させてきました。\n\n現代の小さなアプリアイコンでも、この凝縮感はスピード感を演出します。",
+      "philosophy": "人間の脳は主に子音の骨組みから単語を認識します。余分な母音を抜くことで視覚的な伝達速度が高まります。",
+      "whyGood": [
+        "元の単語の面影を残したまま一目で長さを縮められます。",
+        "飽和した一般名詞でも .com や .io の空きを切り開きます。",
+        "デジタルネイティブで俊敏な美意識を演出できます。"
+      ],
+      "realWorldNote": "FlickrとTumblrはこの表現を世界標準にしました。「coffee」からは coff、cffee、coffe といった凝縮候補が得られます。",
+      "advantages": {
+        "marketing": "幾何学フォントや正方形アイコンの中で視覚的フックが強くなります。",
+        "legal": "省略綴りは視覚的独自性を生むことがあります（商標調査は必須）。",
+        "branding": "少ない文字数でこなれたスタートアップ感を表現できます。",
+        "userMindset": "画面上で文字を見れば元の単語がすぐ連想できます。",
+        "domainProspects": "SNS、音楽、メディア、クリエイティブスタジオ分野で好まれます。"
+      },
+      "risks": {
+        "marketing": "現代的なデザインを伴わないと一昔前のWeb 2.0風に見える場合があります。",
+        "userMindset": "口頭や音声メディアでは毎回スペルを説明する必要があります。",
+        "legalAvailability": "母音を抜いた結果が別の実在単語や既存商標と一致しないか確認しましょう。"
+      },
+      "comparison": {
+        "summary": "Short & Catchyが単語末尾を切り落とすのに対し、Vowel Dropは単語全体の子音骨格を残します。",
+        "bestWhen": "SNSや広告リンク、アプリストアなど視覚導線が中心で、短いシルエットを狙うとき。",
+        "avoidWhen": "ラジオCMや電話案内など音声での記憶に頼るとき。",
+        "peers": [
+          { "id": "double-twist", "note": "Double-Letter Twistは母音を抜く代わりに文字を増やします。" },
+          { "id": "cv-cv", "note": "Short & Catchyは語尾を非常に発音しやすいCVC/VCV音節に置き換えます。" },
+          { "id": "syllable-chop", "note": "Syllable Chopは母音を落とさず音節の順番を入れ替えます。" }
+        ]
+      }
+    },
+    "genius-idea": {
+      "title": "Genius Idea",
+      "tagline": "洗練されたSEO語幹と高価値SaaS形態素（-ly, -ify, -io, -ia, -eo）を最短で結びます。",
+      "metaTitle": "Genius Idea プリセットガイド（[seo-stem] + [ly|ify|io|ia|eo]）— Domain Name",
+      "metaDesc": "Shopify、Grammarly、Bitly型の短くSEOに強いSaaSブランドを設計するGenius Ideaの仕組みとSOP例。",
+      "badge": "★ SEO + 短縮",
+      "history": "ここ20年のSaaS成長期において、Shopify、Spotify、Grammarly、Bitly、Twilioといった評価額数十億ドル級の企業は、「3〜5文字の意味ある語幹＋軽快な形態素」が最強のブランド資産になることを示しました。\n\n本プリセットは無作為な接尾辞ではなく、検索文脈を保つSEO語幹と実証済みの語尾だけを掛け合わせます。",
+      "philosophy": "検索意図のシグナルと造語の洗練の黄金比：検索結果で分野を匂わせる明快さと、グローバルブランドとして定着する短さを両立します。",
+      "whyGood": [
+        "重い音節を引きずらずに意味が通じる語幹だけを抽出します。",
+        "数多くの資金調達スタートアップで実証された語尾（-ly, -ify, -io, -ia, -eo）を採用。",
+        ".com と .io 向けに最適化された5〜8文字の優良候補を生成します。"
+      ],
+      "realWorldNote": "Shopify、Grammarly、Bitlyがこの黄金律を体現しています。「coffee」から語幹「coff」を抽出し、coffal、coffel、coffeo、coffia、coffio を生成します。",
+      "advantages": {
+        "marketing": "初見から完成度の高い現代テックプロダクトの響きを備えます。",
+        "legal": "形態素造語は商標登録において非常に強い識別力を発揮します。",
+        "branding": "業種ヒントと独自ブランドのちょうど理想的な中間点に位置します。",
+        "userMindset": "多くのユーザーがすでに慣れ親しんだ語尾であり、タイプも容易です。",
+        "domainProspects": ".com市場全体の中でもトップクラスの流動性と再販価値を持つパターンです。"
+      },
+      "risks": {
+        "marketing": "-ly や -ify は人気が高いため、明確なブランドデザインで個性を添える必要があります。",
+        "userMindset": "名前末尾の -io と .io ドメインの組み合わせは重複感が出ることがあります。",
+        "legalAvailability": "ソフトウェア区分（第9類・第42類）での競合が多いため先行商標調査は必須です。"
+      },
+      "comparison": {
+        "summary": "短く発音しやすくスケール可能な .com ブランドを狙うなら、Genius Ideaが最有力の中核戦略です。",
+        "bestWhen": "SaaS、AIツール、現代的EC、成長志向のデジタルプロダクトを立ち上げるとき。",
+        "avoidWhen": "切り詰めなしの2語説明型（Modifier PairやAction Prefix）を望むとき。",
+        "peers": [
+          { "id": "compound-suffix", "note": "Compound Suffixesは単語を切り詰めず、より幅広い機能接尾辞を付けます。" },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Rootsは権威ある古典語尾（-um, -on, -ora, -ix）を探ります。" },
+          { "id": "portmanteau-blend", "note": "Portmanteauは固定形態素ではなくユーザー自身の2語を融合させます。" }
+        ]
+      }
+    },
+    "compound-suffix": {
+      "title": "Compound / Coined Suffixes",
+      "tagline": "キーワードに実用的なSaaS・機能接尾辞（-ly, -ify, -able, -flow, -base, -wise）を繋ぎます。",
+      "metaTitle": "Compound / Coined Suffixes プリセットガイド — Domain Name",
+      "metaDesc": "Cloudflare、Webflow、Coinbase型の機能語尾戦略：製品役割の伝達力、商標登録性、リスクと比較。",
+      "badge": "",
+      "history": "伝統的な工業接尾辞からCloudflare、Webflow、Airtable、Coinbase、TransferWiseといった現代クラウドの代表格まで、機能的な語尾は「その製品がどう働くか」を一瞬で示してきました。\n\n-flow、-base、-wise のような語尾は生産性や基盤の信頼感を端的に伝えます。",
+      "philosophy": "「テーマ語幹＋仕組み」：接尾辞がそのままプロダクトの動作約束（流れ・基盤・自動化）として機能します。",
+      "whyGood": [
+        "キーワードを全文残したまま世界共通の機能ニュアンスを加えられます。",
+        "SaaS・業務自動化・フィンテック向けの候補を数十件単位で生み出します。",
+        "1語でも複数の短いキーワードでも同様に機能します。"
+      ],
+      "realWorldNote": "WebflowやCoinbaseがこのパターンの商業的強さを証明しています。既定語「be」「sim」「count」では bely、beful、begen、beify、beish 等が生成されます。",
+      "advantages": {
+        "marketing": "1語で実務上のベネフィット（流れ・拠点・賢さ）を説明できます。",
+        "legal": "暗示的結合として商標登録されやすい傾向にあります。",
+        "branding": "複数の関連ツールを束ねるモジュラー製品群にも馴染みます。",
+        "userMindset": "B2Bユーザーにとって役割が直感的に理解できます。",
+        "domainProspects": "SaaS、フィンテック、B2Bソフトウェア起業で根強い人気があります。"
+      },
+      "risks": {
+        "marketing": "-ly や -ify など採用例の多い語尾ではビジュアル差別化が重要です。",
+        "userMindset": "元のキーワードが7文字を超えると全体がやや長くなります。",
+        "legalAvailability": "-base、-flow、-wise はソフトウェア領域で先行登録を確認しましょう。"
+      },
+      "comparison": {
+        "summary": "Compound Suffixesはキーワードを丸ごと残しつつ、より多彩なプラットフォーム語尾を提供することでGenius Ideaを補完します。",
+        "bestWhen": "元語が短く（2〜5文字）、明確なSaaS機能を打ち出したいとき。",
+        "avoidWhen": "元語が長く、-able や -flow を足すと12文字を超えてしまうとき。",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Ideaは短さを優先して先にSEO語幹へ切り詰めます。" },
+          { "id": "niche-suffix", "note": "Niche Suffixは機能ではなく拠点や場（-hq, -lab, -club）を表します。" },
+          { "id": "action-verb-suffix", "note": "Action Verb Suffixは動的動詞（-go, -run, -sync, -works）で勢いを出します。" }
+        ]
+      }
+    },
+    "latin-greek-roots": {
+      "title": "Abstract / Latin & Greek Roots",
+      "tagline": "語幹に古典的語尾（-a, -ia, -um, -us, -on, -is, -ora, -ix）を加え格調高い名を作ります。",
+      "metaTitle": "Abstract / Latin & Greek Roots プリセットガイド — Domain Name",
+      "metaDesc": "Lexus、Verizon、Novartisに学ぶ古典語尾ネーミング：歴史的権威、国際通用性、法的強さとリスク。",
+      "badge": "",
+      "history": "何世紀もの間、医学・科学・自動車産業はラテン語と古代ギリシャ語から普遍的な威厳を持つ名前（Lexus、Verizon、Novartis、Altria）を紡ぎ出してきました。\n\nデジタル時代においても、-ix、-ora、-on、-ia といった語尾は研究力・先進性・グローバル規模の象徴であり続けています。",
+      "philosophy": "古典形態素はありふれた言葉に制度的な品格を与え、一過性のトレンドに左右されない永続性を生み出します。",
+      "whyGood": [
+        "語幹末尾のつなぎを滑らかに調整し、古典語尾と自然に結合させます。",
+        "欧米・アジアを問わず重厚で知的な響きを保ちます。",
+        "3〜7文字の短く .com 取得しやすい候補を豊富に生成します。"
+      ],
+      "realWorldNote": "Lexus、Novartis、Netflixがこの古典的リズムを活かしています。「be」「sim」「count」からは bea、beis、beon、beum、beus が生まれます。",
+      "advantages": {
+        "marketing": "科学的信頼感、研究力、揺るぎないスケールを印象づけます。",
+        "legal": "高い造語性により商標法上のオリジナル性が極めて高くなります。",
+        "branding": "数十年経っても時代遅れになりにくい普遍性があります。",
+        "userMindset": "古典語尾は多言語話者にとっても発音しやすい音構造です。",
+        "domainProspects": "バイオ、AI、金融、コンサルティング、プレミアムブランドで高く評価されます。"
+      },
+      "risks": {
+        "marketing": "若年層向けやカジュアルなブランドには硬すぎる印象を与えることがあります。",
+        "userMindset": "生成語が英語・日本語・他言語で意図しない意味を持たないか確認しましょう。",
+        "legalAvailability": "医薬・ヘルスケア分野では -is、-um、-ora の登録が特に多く見られます。"
+      },
+      "comparison": {
+        "summary": "Latin & Greek Rootsは軽快なSaaS接尾辞よりも、格調・伝統・権威ある佇まいを作りたいときに優れます。",
+        "bestWhen": "医療、金融、研究、ラグジュアリー、ディープテック領域を構築するとき。",
+        "avoidWhen": "親しみやすい街のお店や気軽な日常トーンを出したいとき。",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Ideaは古典的荘厳さよりも現代スタートアップの機敏さを優先します。" },
+          { "id": "brand-metaphor", "note": "Brand Metaphorは古典語の代わりに現代の詩的イメージ（nova, aura, pulse）を用います。" },
+          { "id": "any-vc", "note": "Modern Endingは学術的響きを抑えた中立な子音語尾を作ります。" }
+        ]
+      }
+    },
+    "syllable-chop": {
+      "title": "Syllable / Word Chop & Rearrange",
+      "tagline": "複数キーワードの音節を切り出し・並べ替えて全く新しい造語を発見します。",
+      "metaTitle": "Syllable / Word Chop & Rearrange プリセットガイド — Domain Name",
+      "metaDesc": "Skype、Wipro、Hariboに見る音節再構成術：生成ロジック、商標上の独自性、注意点と比較。",
+      "badge": "",
+      "history": "老舗のHaribo（Hans Riegel Bonn）から現代のSkype（Sky Peer-to-Peer）、Wiproに至るまで、音節を切り出して組み直す手法は長い説明を一瞬で記憶できる短い言葉へ圧縮してきました。\n\n複数の音パーツを反転・交差させることで、通常の接頭辞発想では見つからない名前が浮かび上がります。",
+      "philosophy": "単語の固定的な枠を取り払い、音の素材そのものから思いがけない短い名結晶を取り出します。",
+      "whyGood": [
+        "2〜3個の短いキーワードを入力したときに最大の効果を発揮します。",
+        "線形な接辞付けでは見つからない3〜6文字の宝石を発掘できます。",
+        "一般競争から離れた完全オリジナルの候補を生み出します。"
+      ],
+      "realWorldNote": "SkypeやHariboは音節の切り貼りから生まれました。「be」「sim」「count」からは ism、mis、smi などの短い結合が生まれます。",
+      "advantages": {
+        "marketing": "ブランド誕生のストーリーを語れる真の固有名称になります。",
+        "legal": "完全な新造語となるため商標保護力が極めて高いです。",
+        "branding": "世界中のスマホ画面に収まる超短縮名に最適です。",
+        "userMindset": "響きの良い組合せを選べば最初から辞書語のように自然に聞こえます。",
+        "domainProspects": "空いている4〜6文字の .com を掘り当てる強力な武器になります。"
+      },
+      "risks": {
+        "marketing": "すべての並び替えが元の意味を連想させるわけではないため、耳触りの良い候補の選別が重要です。",
+        "userMindset": "発音しづらい文字並びは避けましょう。",
+        "legalAvailability": "3〜4文字の短い並び替え結果は既存の略称と一致する場合があるため要確認です。"
+      },
+      "comparison": {
+        "summary": "Syllable Chopは最大3語の間で音節反転や並び替えを許容する点でPortmanteauより自由度が高い手法です。",
+        "bestWhen": "2〜3個のテーマ語から意表を突く短い造語を掘り出したいとき。",
+        "avoidWhen": "単語が1つだけで、そのままの文字通りの意味を保ちたいとき。",
+        "peers": [
+          { "id": "portmanteau-blend", "note": "Portmanteauは「1語目の前＋2語目の後」の自然な語順を保ちます。" },
+          { "id": "vowel-drop", "note": "Vowel Dropは語順を変えず母音だけを抜いて短縮します。" },
+          { "id": "swap-cons", "note": "Consonant Swapは1語のみを対象に末尾子音を変えます。" }
+        ]
+      }
+    },
+    "alliteration-match": {
+      "title": "Alliteration",
+      "tagline": "キーワードと全く同じ頭文字から始まる語を前に組み合わせ、頭韻の響きを作ります。",
+      "metaTitle": "Alliteration プリセットガイド（[同じ頭文字] + [kw]）— Domain Name",
+      "metaDesc": "PayPal、Coca-Cola、Best Buyが頭韻を使う理由：音声記憶の科学、モノグラム効果、注意点と比較。",
+      "badge": "",
+      "history": "インターネット以前から、新聞・ラジオ・店舗看板の世界でCoca-Cola、Best Buy、Dunkin' Donutsは「同じ頭文字の反復」が人間の記憶に最小の労力で刻まれることを証明してきました。\n\nデジタル時代でもPayPalやSubstackが同じ音の快感を活かしています。",
+      "philosophy": "冒頭音が反響し合うことで2つの単語が音楽的に結びつき、聞いた瞬間に口ずさみたくなる一体感を生みます。",
+      "whyGood": [
+        "入力された各キーワードの最初の文字に合う修飾語を自動でペアリングします。",
+        "コンシューマー商品、コンテンツ、SaaSのいずれでも魅力を発揮します。",
+        "声に出したときのリズムが極めて心地よい候補が揃います。"
+      ],
+      "realWorldNote": "PayPalやBest Buyは時代を超えた頭韻の強さを示します。「be」「sim」「count」からは basebe、beambe、bebest、bebold が生まれます。",
+      "advantages": {
+        "marketing": "動画広告やポッドキャストでの無助成想起率を大きく高めます。",
+        "legal": "リズムある頭韻ペアは固有ブランドとして定着しやすい特徴があります。",
+        "branding": "「BB」「PP」のような対称的なモノグラムロゴに発展させやすいです。",
+        "userMindset": "同じ音で始まる組み合わせは脳が予測しやすく忘れにくい性質があります。",
+        "domainProspects": "クリエイターブランド、D2C、現代スタートアップで好まれます。"
+      },
+      "risks": {
+        "marketing": "頭文字を合わせるために意味が不自然な組み合わせを選ぶと早口言葉のように聞こえます。",
+        "userMindset": "前後2語のつなぎ目で同じ文字が重なりすぎないか確認しましょう。",
+        "legalAvailability": "一般的な2語の組み合わせは既存商号との重複確認が必要です。"
+      },
+      "comparison": {
+        "summary": "Alliteration Matchは同じ頭文字の音楽性によって、記憶定着と口頭での気持ちよさでModifier Pairを上回ります。",
+        "bestWhen": "動画・音声・口コミで耳に残りやすいブランドを作りたいとき。",
+        "avoidWhen": "その頭文字の修飾語に理想のトーンと合うものがないとき。",
+        "peers": [
+          { "id": "modifier-pair", "note": "Modifier Pairは頭文字を縛らず最も意味の合う形容詞を選びます。" },
+          { "id": "brand-metaphor", "note": "Brand Metaphorは音の反復よりも視覚的な詩的メタファーを重視します。" },
+          { "id": "action-prefix", "note": "Action Prefixは頭文字に関係なく短い行動動詞を先頭に置きます。" }
+        ]
+      }
+    },
+    "geo-vibe": {
+      "title": "Geo / Regional / Global Vibe",
+      "tagline": "地域や世界規模（global, world, hub, zone, city, asia, id）を結び、活動領域を明確にします。",
+      "metaTitle": "Geo / Regional / Global Vibe プリセットガイド — Domain Name",
+      "metaDesc": "AirAsia、AutoZone、GitHubに学ぶ地域・グローバル展開ネーミング：戦略、法的注意点と比較。",
+      "badge": "",
+      "history": "航空会社や小売チェーン、金融サービス（AirAsia、WorldRemit、AutoZone）は、社名に活動範囲や拠点感を含めることで顧客の安心感を勝ち取ってきました。\n\nテック領域では「hub」などの空間語がGitHubのような世界的プラットフォームの象徴へと進化しています。",
+      "philosophy": "事業のスケールと立ち位置を一目で宣言します。身近なローカル密着か、国境なきグローバル展開かを明確にします。",
+      "whyGood": [
+        ".com ドメイン自体で対象地域や国際志向をアピールできます。",
+        "地域密着型のサポートを期待する利用者の信頼を獲得しやすいです。",
+        "競合の多いキーワード周辺で明確な差別化枠を作れます。"
+      ],
+      "realWorldNote": "AirAsiaやAutoZoneは専門性と領域を結びつけています。「be」「sim」「count」からは beid や mybe などの短い形が得られます。",
+      "advantages": {
+        "marketing": "地域やスケールに応じてターゲット層を一瞬で惹きつけます。",
+        "legal": "地域限定サービスとして明確ですが、地理的名称の商標審査基準には留意が必要です。",
+        "branding": "業界の中心拠点（-hub, -zone）としてのポジションを築けます。",
+        "userMindset": "自分の地域や求める規模に合致しているか即座に判断できます。",
+        "domainProspects": "不動産、旅行、物流、地域ポータル分野で安定した需要があります。"
+      },
+      "risks": {
+        "marketing": "狭すぎる地域語（asia や id など）は将来世界展開へ広がる際に窮屈に映ることがあります。",
+        "userMindset": "「global」を名乗るなら実際の対応言語や提供範囲が伴っている必要があります。",
+        "legalAvailability": "単なる地名＋一般名詞は商標登録上「記述的」と判断されるケースが多いため注意。"
+      },
+      "comparison": {
+        "summary": "対象地域や「業界ハブ」としての集約力が強みである場合、Geo Vibeが最良の選択肢になります。",
+        "bestWhen": "地域マーケットプレイス、旅行、配送、エリアコミュニティを運営するとき。",
+        "avoidWhen": "国境を問わない中立的なグローバルソフトウェアを作るとき。",
+        "peers": [
+          { "id": "niche-suffix", "note": "Niche Suffixは地域ではなく場の形態（-lab, -studio, -club）に焦点を当てます。" },
+          { "id": "modifier-pair", "note": "Modifier Pairは地理制限のない製品品質を強調します。" },
+          { "id": "cvc-v", "note": "Two Words Dashはハイフン区切りでの別表現を提供します。" }
+        ]
+      }
+    },
+    "action-verb-suffix": {
+      "title": "Action Verb Suffix",
+      "tagline": "語尾に躍動的な動詞（go, run, hit, pop, sync, link, craft, works）を添えて推進力を与えます。",
+      "metaTitle": "Action Verb Suffix プリセットガイド — Domain Name",
+      "metaDesc": "Freshworks、DreamWorks、Chainlinkのように動詞語尾で動きを生む命名法：歴史、ブランディング、リスクと比較。",
+      "badge": "",
+      "history": "老舗スタジオのDreamWorksからSaaS大手のFreshworks、技術基盤のChainlinkに至るまで、語尾に「動く・繋ぐ・創る」動詞を置くと、静的な名詞が一気に稼働するエンジンへと変わります。",
+      "philosophy": "「対象＋推進力」：前半であなたの領域を示し、後半でそこで起こる活発なアクションを描きます。",
+      "whyGood": [
+        "スピード感、同期、実行力、職人的ものづくりを直感させます。",
+        "キーワードを先頭に保つため視認性とSEO上の明快さが保たれます。",
+        "短いブランド名にもB2B業務ツールにもよく馴染みます。"
+      ],
+      "realWorldNote": "FreshworksやDreamWorksはこの構造の世界的成功例です。「be」「sim」「count」からは bego、behit、bepop、berun、simgo が生まれます。",
+      "advantages": {
+        "marketing": "初見から躍動感と実行力を印象づけます。",
+        "legal": "動的動詞との組み合わせは単体名詞より商標上の個性を出しやすいです。",
+        "branding": "矢印や波、火花のような動きのあるアイコンへ展開しやすい構造です。",
+        "userMindset": "実務を前に進めてくれる実用ツールとして記憶に残りやすいです。",
+        "domainProspects": "業務自動化、生産性向上、フィンテック、開発者ツールで好まれます。"
+      },
+      "risks": {
+        "marketing": "-hit や -pop は硬派な法人向けソフトにはややポップに響くことがあります。",
+        "userMindset": "スペースなしで連結した際に不自然な文字列にならないか確認しましょう。",
+        "legalAvailability": "-works や -sync はソフトウェア商標として既存件数が多めです。"
+      },
+      "comparison": {
+        "summary": "Action Verb Suffixは冒頭の命令形ではなく、語尾に「ツールが何を実行するか」の推進力を配置します。",
+        "bestWhen": "ワークフロー自動化、連携基盤、生産性アプリを立ち上げるとき。",
+        "avoidWhen": "静けさや抽象的な余白を大切にするブランドを作るとき。",
+        "peers": [
+          { "id": "action-prefix", "note": "Action Prefixはユーザーへの呼びかけ（get, try, go）を語頭に置きます。" },
+          { "id": "compound-suffix", "note": "Compound Suffixesは構造的語尾（-base, -flow, -able）を用います。" },
+          { "id": "niche-suffix", "note": "Niche Suffixは動きではなく空間（-studio, -lab）を強調します。" }
+        ]
+      }
+    },
+    "number-tech-token": {
+      "title": "Numbers & Short Tech Tokens",
+      "tagline": "キーワードに意味ある数字（24, 360, 101）や短いテック語（pro, plus, go, x）を掛け合わせます。",
+      "metaTitle": "Numbers & Short Tech Tokens プリセットガイド — Domain Name",
+      "metaDesc": "3M、7-Eleven、GoPro、Xboxに見る数字・テックトークン命名法：専門性の訴求、入力上の注意点と比較。",
+      "badge": "",
+      "history": "実店舗の3Mや7-Elevenからテック企業のGoPro、Xbox、Bitrix24まで、数字や1〜3文字のテックトークンは「24時間対応」「360度網羅」「プロ仕様」を一瞬で伝える記号として機能してきました。\n\nドメインでも最小の文字数で明確な付加価値を加えられます。",
+      "philosophy": "数字は客観的な約束（常時稼働・基礎101・全方位）を示し、proやxといったトークンが技術的グレードを引き上げます。",
+      "whyGood": [
+        "わずか2〜3文字でサービスの強み（24/7、360°、Pro品質）を言い切れます。",
+        "単語を丸ごと使っても全体がコンパクトに収まります。",
+        "24時間サポート、入門講座、分析ダッシュボード、ハードウェアに最適です。"
+      ],
+      "realWorldNote": "7-Eleven、GoPro、Xboxがその記憶定着力を証明しています。「be」「sim」「count」からは 24be、be24、bepro、beio、beos などが得られます。",
+      "advantages": {
+        "marketing": "長い説明なしでプロ仕様や常時対応をアピールできます。",
+        "legal": "バッジやモジュール型ロゴで視覚的アクセントを作れます。",
+        "branding": "すっきりした現代的・技術的デザインに映えます。",
+        "userMindset": "24、360、101、pro の意味は世界中で直感的に通じます。",
+        "domainProspects": "サポート業務、オンライン教育、SaaSユーティリティで需要が安定しています。"
+      },
+      "risks": {
+        "marketing": "特定の数字は将来サービス形態が変わったときに制約に見える場合があります。",
+        "userMindset": "音声で聞いた人が数字ではなく英単語（twentyfour）と勘違いするケースがあります。",
+        "legalAvailability": "既存語に pro や plus を付ける際は先行商標のチェックを忘れずに行いましょう。"
+      },
+      "comparison": {
+        "summary": "Numbers & Tech Tokensはプロ品質、常時稼働、網羅性を最短文字数で示すもっとも直接的な方法です。",
+        "bestWhen": "24時間対応、入門101講座、360°分析、Pro向けツールを提供するとき。",
+        "avoidWhen": "数字を一切含まない文学的・クラフト系ブランドを目指すとき。",
+        "peers": [
+          { "id": "action-verb-suffix", "note": "Action Verb Suffixは数字を使わずアルファベットの動詞のみで表現します。" },
+          { "id": "cv-cv", "note": "Short & Catchyはアルファベットだけで同等の短さを実現します。" },
+          { "id": "genius-idea", "note": "Genius Ideaは英字のみの洗練されたSaaSスタイルを提供します。" }
+        ]
+      }
+    },
+    "brand-metaphor": {
+      "title": "Brand Metaphor",
+      "tagline": "キーワードに詩的な比喩語（nova, aura, mint, wave, nest, pulse, orbit, loom）を添えます。",
+      "metaTitle": "Brand Metaphor プリセットガイド — Domain Name",
+      "metaDesc": "Nest、Mint、Orbitz、Loomのように記憶へ刻まれる比喩ブランドの作り方：物語性、商標強度、リスクと比較。",
+      "badge": "★ 創造的アイデア",
+      "history": "愛されるブランドの多くはスペックを並べる代わりにひとつのイメージを届けます。Nest、Mint、Orbitz、Loom、Waveなどの成功が示す通り、明るく具体的な比喩語はユーザーの感情と直結します。\n\n短いテーマ語に美しい比喩を組み合わせることで、業種文脈と物語性を同時に手に入れられます。",
+      "philosophy": "提供価値と利用体験の感覚をつなぐ橋を架けます。新鮮さ（mint）、安心の巣（nest）、鼓動（pulse）、新星（nova）、波（wave）といった心象風景です。",
+      "whyGood": [
+        "初日からストーリーテリングとシンボルマークの素材が自然に揃います。",
+        "暗示的・象徴的な名称として極めて高い商標保護力を持ちます。",
+        "一流スタートアップのような風格を持つ魅力的な .com 候補を開きます。"
+      ],
+      "realWorldNote": "Nest、Mint、Loom、Waveが明快な比喩の力を体現しています。「be」「sim」「count」からは aurabe、beloom、bemint、benova 等が生まれます。",
+      "advantages": {
+        "marketing": "感情に響くキャンペーンや世界観づくりに圧倒的な力を発揮します。",
+        "legal": "比喩の複合語は記述的表現と比べて非常に強力な法的防御力を備えます。",
+        "branding": "葉、波、軌道といった象徴的なアイコンへ自然に落とし込めます。",
+        "userMindset": "実在する美しい言葉のため発音しやすく映像として記憶に残ります。",
+        "domainProspects": "VC調達スタートアップや独自D2Cブランドからの注目度が高い形式です。"
+      },
+      "risks": {
+        "marketing": "トップページに何のサービスか明記するサブタイトルが不可欠です。",
+        "userMindset": "製品の実際の価値と噛み合う比喩を選ばないとちぐはぐな印象になります。",
+        "legalAvailability": "比喩語単体は競争が激しいものの、あなたの語幹と組み合わせることで空き枠が大きく広がります。"
+      },
+      "comparison": {
+        "summary": "機能説明よりも感情・デザイン・長く愛されるブランド資産を築きたいとき、Brand Metaphorは機能系接尾辞を凌駕します。",
+        "bestWhen": "独自の世界観、物語性、デザインの力で競合から抜きん出たいとき。",
+        "avoidWhen": "集客が完全一致の記述的検索キーワードのみに依存するとき。",
+        "peers": [
+          { "id": "genius-idea", "note": "Genius Ideaは詩的描写よりも極限の短さとSaaSシグナルを優先します。" },
+          { "id": "latin-greek-roots", "note": "Latin & Greek Rootsは現代的比喩ではなく古典的な威厳を採用します。" },
+          { "id": "alliteration-match", "note": "Alliteration Matchは比喩のイメージよりも頭文字一致の音楽性を優先します。" }
+        ]
+      }
+    }
+  }
+}

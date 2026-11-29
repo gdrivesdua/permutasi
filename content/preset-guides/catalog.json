@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "pronounceable",
+      "badgeColor": "blue",
+      "presetIds": [
+        "any-cv",
+        "cv-cv",
+        "any-vc",
+        "cv-any",
+        "cvc-v",
+        "natural-3",
+        "swap-vowel",
+        "swap-cons"
+      ]
+    },
+    {
+      "id": "com-avail",
+      "badgeColor": "emerald",
+      "presetIds": [
+        "action-prefix",
+        "niche-suffix",
+        "double-twist",
+        "portmanteau-blend",
+        "modifier-pair",
+        "plural-singular",
+        "vowel-drop",
+        "genius-idea"
+      ]
+    },
+    {
+      "id": "brand-coinage",
+      "badgeColor": "violet",
+      "presetIds": [
+        "compound-suffix",
+        "latin-greek-roots",
+        "syllable-chop",
+        "alliteration-match",
+        "geo-vibe",
+        "action-verb-suffix",
+        "number-tech-token",
+        "brand-metaphor"
+      ]
+    }
+  ],
+  "presets": {
+    "any-cv": {
+      "id": "any-cv",
+      "group": "pronounceable",
+      "formula": "[any] + [consonant] + [vowel]",
+      "accent": "emerald",
+      "badgeType": "top-pick",
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shopba.io", "shopbe.io", "shopbi.io", "shopbo.io", "shopba.com", "shopbe.com", "shopba.net", "shopba.org"],
+      "realWorldBrands": [
+        { "name": "Shazam", "domain": "shazam.com" },
+        { "name": "Hulu", "domain": "hulu.com" },
+        { "name": "Roku", "domain": "roku.com" },
+        { "name": "Canva", "domain": "canva.com" },
+        { "name": "Figma", "domain": "figma.com" }
+      ],
+      "comparePeers": ["any-vc", "cv-cv", "genius-idea"]
+    },
+    "cv-cv": {
+      "id": "cv-cv",
+      "group": "pronounceable",
+      "formula": "[short4] + [cvc|vcv]",
+      "accent": "cyan",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["cofaba.io", "cofabe.io", "cofabi.io", "cofabo.io", "cofaba.com", "cofabe.com", "cofaba.net", "cofaba.org"],
+      "realWorldBrands": [
+        { "name": "TikTok", "domain": "tiktok.com" },
+        { "name": "Zomato", "domain": "zomato.com" },
+        { "name": "Rakuten", "domain": "rakuten.com" },
+        { "name": "Monzo", "domain": "monzo.com" },
+        { "name": "Trello", "domain": "trello.com" }
+      ],
+      "comparePeers": ["any-cv", "portmanteau-blend", "vowel-drop"]
+    },
+    "any-vc": {
+      "id": "any-vc",
+      "group": "pronounceable",
+      "formula": "[any] + [vowel] + [consonant]",
+      "accent": "rose",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shopab.io", "shopac.io", "shopad.io", "shopal.io", "shopab.com", "shopal.com", "shopal.net", "shopal.org"],
+      "realWorldBrands": [
+        { "name": "Kajabi", "domain": "kajabi.com" },
+        { "name": "HubSpot", "domain": "hubspot.com" },
+        { "name": "Asana", "domain": "asana.com" },
+        { "name": "GitLab", "domain": "gitlab.com" },
+        { "name": "Vimeo", "domain": "vimeo.com" }
+      ],
+      "comparePeers": ["any-cv", "latin-greek-roots", "compound-suffix"]
+    },
+    "cv-any": {
+      "id": "cv-any",
+      "group": "pronounceable",
+      "formula": "[consonant] + [vowel] + [any]",
+      "accent": "violet",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["bashop.io", "beshop.io", "boshop.io", "cashop.io", "bashop.com", "beshop.com", "beshop.net", "beshop.org"],
+      "realWorldBrands": [
+        { "name": "Revolut", "domain": "revolut.com" },
+        { "name": "Bumble", "domain": "bumble.com" },
+        { "name": "Klaviyo", "domain": "klaviyo.com" },
+        { "name": "Deel", "domain": "deel.com" },
+        { "name": "Zelle", "domain": "zellepay.com" }
+      ],
+      "comparePeers": ["any-cv", "action-prefix", "alliteration-match"]
+    },
+    "cvc-v": {
+      "id": "cvc-v",
+      "group": "pronounceable",
+      "formula": "[words-dash]",
+      "accent": "amber",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["coffee-shop.io", "shop-coffee.io", "coffee-shop.com", "shop-coffee.com", "coffee-shop.net", "shop-coffee.net", "coffee-shop.org", "shop-coffee.org"],
+      "realWorldBrands": [
+        { "name": "Coca-Cola", "domain": "coca-cola.com" },
+        { "name": "Mercedes-Benz", "domain": "mercedes-benz.com" },
+        { "name": "Chick-fil-A", "domain": "chick-fil-a.com" },
+        { "name": "T-Mobile", "domain": "t-mobile.com" },
+        { "name": "F-Secure", "domain": "f-secure.com" }
+      ],
+      "comparePeers": ["natural-3", "modifier-pair", "geo-vibe"]
+    },
+    "natural-3": {
+      "id": "natural-3",
+      "group": "pronounceable",
+      "formula": "[any] + [vowel] + [secondary]",
+      "accent": "sky",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shopashop.io", "shopeshop.io", "shopishop.io", "shoposhop.io", "shopashop.com", "shopeshop.com", "shopashop.net", "shopashop.org"],
+      "realWorldBrands": [
+        { "name": "Shopify", "domain": "shopify.com" },
+        { "name": "Dropbox", "domain": "dropbox.com" },
+        { "name": "Squarespace", "domain": "squarespace.com" },
+        { "name": "Mailchimp", "domain": "mailchimp.com" },
+        { "name": "Pinterest", "domain": "pinterest.com" }
+      ],
+      "comparePeers": ["cvc-v", "portmanteau-blend", "compound-suffix"]
+    },
+    "swap-vowel": {
+      "id": "swap-vowel",
+      "group": "pronounceable",
+      "formula": "[swap-last-vowel]",
+      "accent": "pink",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shap.io", "shep.io", "ship.io", "shup.io", "shap.com", "shep.com", "ship.com", "shup.com"],
+      "realWorldBrands": [
+        { "name": "Lyft", "domain": "lyft.com" },
+        { "name": "Fiverr", "domain": "fiverr.com" },
+        { "name": "Xero", "domain": "xero.com" },
+        { "name": "Chime", "domain": "chime.com" },
+        { "name": "Qonto", "domain": "qonto.com" }
+      ],
+      "comparePeers": ["swap-cons", "vowel-drop", "double-twist"]
+    },
+    "swap-cons": {
+      "id": "swap-cons",
+      "group": "pronounceable",
+      "formula": "[swap-last-cons]",
+      "accent": "indigo",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shob.io", "shoc.io", "shod.io", "shof.io", "shog.io", "shob.com", "shoc.com", "shod.com"],
+      "realWorldBrands": [
+        { "name": "Zappos", "domain": "zappos.com" },
+        { "name": "Kiva", "domain": "kiva.org" },
+        { "name": "Nuro", "domain": "nuro.ai" },
+        { "name": "Velt", "domain": "velt.dev" },
+        { "name": "Coda", "domain": "coda.io" }
+      ],
+      "comparePeers": ["swap-vowel", "double-twist", "syllable-chop"]
+    },
+    "action-prefix": {
+      "id": "action-prefix",
+      "group": "com-avail",
+      "formula": "[get|try|use|go|my|hey] + [any]",
+      "accent": "teal",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["goshop.io", "myshop.io", "goshop.com", "myshop.com", "goshop.net", "myshop.net", "goshop.org", "myshop.org"],
+      "realWorldBrands": [
+        { "name": "GoPro", "domain": "gopro.com" },
+        { "name": "GetResponse", "domain": "getresponse.com" },
+        { "name": "MyFitnessPal", "domain": "myfitnesspal.com" },
+        { "name": "TryHackMe", "domain": "tryhackme.com" },
+        { "name": "HeyGen", "domain": "heygen.com" }
+      ],
+      "comparePeers": ["action-verb-suffix", "modifier-pair", "niche-suffix"]
+    },
+    "niche-suffix": {
+      "id": "niche-suffix",
+      "group": "com-avail",
+      "formula": "[any] + [hq|lab|spot|co|club|studio|craft|box]",
+      "accent": "blue",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shopco.io", "shophq.io", "shopco.com", "shophq.com", "shopco.net", "shophq.net", "shopco.org", "shophq.org"],
+      "realWorldBrands": [
+        { "name": "GitLab", "domain": "gitlab.com" },
+        { "name": "Dollar Shave Club", "domain": "dollarshaveclub.com" },
+        { "name": "Dropbox", "domain": "dropbox.com" },
+        { "name": "ClickUp HQ", "domain": "clickup.com" },
+        { "name": "Minecraft", "domain": "minecraft.net" }
+      ],
+      "comparePeers": ["action-prefix", "compound-suffix", "geo-vibe"]
+    },
+    "double-twist": {
+      "id": "double-twist",
+      "group": "com-avail",
+      "formula": "[double-vowel / double-cons]",
+      "accent": "fuchsia",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shoop.io", "shopp.io", "shoop.com", "shopp.com", "shoop.net", "shopp.net", "shoop.org", "shopp.org"],
+      "realWorldBrands": [
+        { "name": "Reddit", "domain": "reddit.com" },
+        { "name": "Dribbble", "domain": "dribbble.com" },
+        { "name": "Fiverr", "domain": "fiverr.com" },
+        { "name": "Google", "domain": "google.com" },
+        { "name": "Upwork / Digg", "domain": "digg.com" }
+      ],
+      "comparePeers": ["vowel-drop", "swap-vowel", "swap-cons"]
+    },
+    "portmanteau-blend": {
+      "id": "portmanteau-blend",
+      "group": "com-avail",
+      "formula": "[prefix-kw1] + [suffix-kw2]",
+      "accent": "orange",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["coop.io", "shee.io", "coop.com", "shee.com", "coop.net", "shee.net", "coop.org", "shee.org"],
+      "realWorldBrands": [
+        { "name": "FedEx", "domain": "fedex.com" },
+        { "name": "Instagram", "domain": "instagram.com" },
+        { "name": "Pinterest", "domain": "pinterest.com" },
+        { "name": "Microsoft", "domain": "microsoft.com" },
+        { "name": "Airbnb", "domain": "airbnb.com" }
+      ],
+      "comparePeers": ["syllable-chop", "cv-cv", "genius-idea"]
+    },
+    "modifier-pair": {
+      "id": "modifier-pair",
+      "group": "com-avail",
+      "formula": "[fresh|daily|pure|true|raw|urban] + [any]",
+      "accent": "lime",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["rawshop.io", "rawshop.com", "rawshop.net", "rawshop.org", "pureshop.io", "trueshop.io", "rawshop.app", "pureshop.com"],
+      "realWorldBrands": [
+        { "name": "FreshBooks", "domain": "freshbooks.com" },
+        { "name": "TrueCar", "domain": "truecar.com" },
+        { "name": "DailyMail", "domain": "dailymail.co.uk" },
+        { "name": "Urban Outfitters", "domain": "urbanoutfitters.com" },
+        { "name": "PureGym", "domain": "puregym.com" }
+      ],
+      "comparePeers": ["action-prefix", "brand-metaphor", "alliteration-match"]
+    },
+    "plural-singular": {
+      "id": "plural-singular",
+      "group": "com-avail",
+      "formula": "[singular <-> plural]",
+      "accent": "slate",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["shops.io", "shops.com", "shops.net", "shops.org", "shops.app", "coffees.io", "coffees.com", "coffees.net"],
+      "realWorldBrands": [
+        { "name": "Cars.com", "domain": "cars.com" },
+        { "name": "Hotels.com", "domain": "hotels.com" },
+        { "name": "Squares", "domain": "squarespace.com" },
+        { "name": "Forms", "domain": "typeform.com" },
+        { "name": "Threads", "domain": "threads.net" }
+      ],
+      "comparePeers": ["double-twist", "niche-suffix", "cvc-v"]
+    },
+    "vowel-drop": {
+      "id": "vowel-drop",
+      "group": "com-avail",
+      "formula": "[drop-inner-vowels]",
+      "accent": "emerald",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["coff.io", "coff.com", "coff.net", "coff.org", "cffee.io", "coffe.io", "coff.app", "cffee.com"],
+      "realWorldBrands": [
+        { "name": "Flickr", "domain": "flickr.com" },
+        { "name": "Tumblr", "domain": "tumblr.com" },
+        { "name": "Scribd", "domain": "scribd.com" },
+        { "name": "Grindr", "domain": "grindr.com" },
+        { "name": "Razor / Razer", "domain": "razer.com" }
+      ],
+      "comparePeers": ["double-twist", "cv-cv", "syllable-chop"]
+    },
+    "genius-idea": {
+      "id": "genius-idea",
+      "group": "com-avail",
+      "formula": "[seo-stem] + [ly|ify|io|ia|eo]",
+      "accent": "amber",
+      "badgeType": "seo",
+      "demoKeywords": { "kw1": "coffee", "kw2": "shop", "kw3": "" },
+      "sampleDomains": ["coffal.io", "coffel.io", "coffeo.io", "coffer.io", "coffia.io", "coffio.io", "coffal.com", "coffeo.com"],
+      "realWorldBrands": [
+        { "name": "Shopify", "domain": "shopify.com" },
+        { "name": "Spotify", "domain": "spotify.com" },
+        { "name": "Grammarly", "domain": "grammarly.com" },
+        { "name": "Bitly", "domain": "bitly.com" },
+        { "name": "Twilio", "domain": "twilio.com" }
+      ],
+      "comparePeers": ["compound-suffix", "latin-greek-roots", "portmanteau-blend"]
+    },
+    "compound-suffix": {
+      "id": "compound-suffix",
+      "group": "brand-coinage",
+      "formula": "[any] + [ly|ify|able|ful|ish|mate|wise|gen|flow|base]",
+      "accent": "sky",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["bely.io", "bely.com", "bely.net", "bely.org", "beful.io", "begen.io", "beify.io", "beish.io"],
+      "realWorldBrands": [
+        { "name": "Cloudflare", "domain": "cloudflare.com" },
+        { "name": "Webflow", "domain": "webflow.com" },
+        { "name": "Airtable", "domain": "airtable.com" },
+        { "name": "Coinbase", "domain": "coinbase.com" },
+        { "name": "TransferWise (Wise)", "domain": "wise.com" }
+      ],
+      "comparePeers": ["genius-idea", "niche-suffix", "action-verb-suffix"]
+    },
+    "latin-greek-roots": {
+      "id": "latin-greek-roots",
+      "group": "brand-coinage",
+      "formula": "[stem/any] + [a|ia|um|us|on|is|ora|ix]",
+      "accent": "violet",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["bea.io", "bea.com", "bea.net", "bea.org", "beis.io", "beon.io", "beum.io", "beus.io"],
+      "realWorldBrands": [
+        { "name": "Lexus", "domain": "lexus.com" },
+        { "name": "Verizon", "domain": "verizon.com" },
+        { "name": "Novartis", "domain": "novartis.com" },
+        { "name": "Altria", "domain": "altria.com" },
+        { "name": "Netflix", "domain": "netflix.com" }
+      ],
+      "comparePeers": ["genius-idea", "brand-metaphor", "any-vc"]
+    },
+    "syllable-chop": {
+      "id": "syllable-chop",
+      "group": "brand-coinage",
+      "formula": "[syllable-flip | anagram / letter-swap]",
+      "accent": "amber",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["ism.io", "mis.io", "smi.io", "ism.com", "mis.com", "smi.com", "ism.net", "mis.net"],
+      "realWorldBrands": [
+        { "name": "Skype", "domain": "skype.com" },
+        { "name": "Wipro", "domain": "wipro.com" },
+        { "name": "FedEx", "domain": "fedex.com" },
+        { "name": "Haribo", "domain": "haribo.com" },
+        { "name": "IKEA", "domain": "ikea.com" }
+      ],
+      "comparePeers": ["portmanteau-blend", "vowel-drop", "swap-cons"]
+    },
+    "alliteration-match": {
+      "id": "alliteration-match",
+      "group": "brand-coinage",
+      "formula": "[same-start-letter: prefix/modifier + kw]",
+      "accent": "emerald",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["basebe.io", "beambe.io", "bebase.io", "bebeam.io", "bebest.io", "bebold.io", "bebest.com", "bebold.com"],
+      "realWorldBrands": [
+        { "name": "PayPal", "domain": "paypal.com" },
+        { "name": "Coca-Cola", "domain": "coca-cola.com" },
+        { "name": "Best Buy", "domain": "bestbuy.com" },
+        { "name": "Dunkin' Donuts", "domain": "dunkindonuts.com" },
+        { "name": "Substack / Krispy Kreme", "domain": "krispykreme.com" }
+      ],
+      "comparePeers": ["modifier-pair", "brand-metaphor", "action-prefix"]
+    },
+    "geo-vibe": {
+      "id": "geo-vibe",
+      "group": "brand-coinage",
+      "formula": "[any] + [global|world|hub|zone|city|local|asia|id]",
+      "accent": "teal",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["beid.io", "mybe.io", "beid.com", "mybe.com", "beid.net", "mybe.net", "beid.org", "mybe.org"],
+      "realWorldBrands": [
+        { "name": "Tripadvisor / Traveloka", "domain": "traveloka.com" },
+        { "name": "AirAsia", "domain": "airasia.com" },
+        { "name": "GitHub", "domain": "github.com" },
+        { "name": "AutoZone", "domain": "autozone.com" },
+        { "name": "WorldRemit", "domain": "worldremit.com" }
+      ],
+      "comparePeers": ["niche-suffix", "modifier-pair", "cvc-v"]
+    },
+    "action-verb-suffix": {
+      "id": "action-verb-suffix",
+      "group": "brand-coinage",
+      "formula": "[any] + [go|run|hit|pop|sync|link|craft|works]",
+      "accent": "indigo",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["bego.io", "bego.com", "bego.net", "bego.org", "behit.io", "bepop.io", "berun.io", "simgo.io"],
+      "realWorldBrands": [
+        { "name": "Freshworks", "domain": "freshworks.com" },
+        { "name": "DreamWorks", "domain": "dreamworks.com" },
+        { "name": "Box / MindCraft", "domain": "minecraft.net" },
+        { "name": "Indiegogo", "domain": "indiegogo.com" },
+        { "name": "CloudSync / Chainlink", "domain": "chain.link" }
+      ],
+      "comparePeers": ["action-prefix", "compound-suffix", "niche-suffix"]
+    },
+    "number-tech-token": {
+      "id": "number-tech-token",
+      "group": "brand-coinage",
+      "formula": "[any] + [24|360|101|pro|plus|go|x]",
+      "accent": "cyan",
+      "badgeType": null,
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["24be.io", "be24.io", "bego.io", "beio.io", "beos.io", "gobe.io", "be24.com", "bepro.com"],
+      "realWorldBrands": [
+        { "name": "3M", "domain": "3m.com" },
+        { "name": "7-Eleven", "domain": "7-eleven.com" },
+        { "name": "GoPro", "domain": "gopro.com" },
+        { "name": "Xbox", "domain": "xbox.com" },
+        { "name": "24HourFitness / Bitrix24", "domain": "bitrix24.com" }
+      ],
+      "comparePeers": ["action-verb-suffix", "cv-cv", "genius-idea"]
+    },
+    "brand-metaphor": {
+      "id": "brand-metaphor",
+      "group": "brand-coinage",
+      "formula": "[any] + [nova|aura|mint|wave|nest|pulse|orbit|loom]",
+      "accent": "pink",
+      "badgeType": "idea",
+      "demoKeywords": { "kw1": "be", "kw2": "sim", "kw3": "count" },
+      "sampleDomains": ["aurabe.io", "beambe.io", "beaura.io", "bebeam.io", "beloom.io", "bemint.io", "beloom.com", "benova.com"],
+      "realWorldBrands": [
+        { "name": "Nest", "domain": "nest.com" },
+        { "name": "Mint (Intuit)", "domain": "mint.intuit.com" },
+        { "name": "Orbitz", "domain": "orbitz.com" },
+        { "name": "Loom", "domain": "loom.com" },
+        { "name": "Wave", "domain": "waveapps.com" }
+      ],
+      "comparePeers": ["genius-idea", "latin-greek-roots", "alliteration-match"]
+    }
+  }
+}
