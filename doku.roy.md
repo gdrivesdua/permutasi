@@ -179,38 +179,7 @@ H1: Cara Transfer Domain ke Registrar Lain
 **Target kata:** 1.800–2.200
 
 ---
-
-### 9. Domain Authority: Apa Itu & Cara Meningkatkannya
-
-**Judul yang disarankan:**  
-Domain Authority: Apa Itu, Cara Cek, dan Tips Meningkatkan DA Website
-
-**Meta Description:**  
-Pelajari apa itu Domain Authority (DA), cara mengeceknya, faktor yang memengaruhi, dan strategi praktis untuk menaikkan Domain Authority website Anda.
-
-**Outline:**
-
-H1: Domain Authority: Apa Itu & Cara Meningkatkannya
-
-- Pendahuluan (kenapa DA penting untuk SEO)
-- H2: Apa Itu Domain Authority?
-  - H3: Pengertian Domain Authority menurut Moz
-  - H3: Skala Domain Authority (1–100)
-- H2: Perbedaan Domain Authority vs Page Authority vs Domain Rating
-- H2: Cara Cek Domain Authority
-  - H3: Tools gratis & berbayar (Moz, Ahrefs, SEMrush, dll)
-- H2: Faktor yang Mempengaruhi Domain Authority
-- H2: Cara Meningkatkan Domain Authority
-  - H3: Bangun backlink berkualitas
-  - H3: Perbaiki struktur internal linking
-  - H3: Tingkatkan kualitas konten
-  - H3: Optimasi teknis website
-- H2: Berapa Lama Domain Authority Naik?
-- H2: Kesalahan Umum Saat Mengejar DA
-- H2: Kesimpulan + CTA
-
-**Target kata:** 1.800–2.200
-
+ 
 ---
 
 ### 10. Domain Age Checker & Pentingnya Usia Domain untuk SEO
