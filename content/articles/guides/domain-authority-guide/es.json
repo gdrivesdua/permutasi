@@ -1,0 +1,339 @@
+{
+  "id": "domain-authority-guide",
+  "lang": "es",
+  "readingTimeMinutes": 14,
+  "breadcrumbLabel": "Guía de Domain Authority (DA)",
+  "keyTakeaways": [
+    "El Domain Authority (DA) es una métrica predictiva de 1 a 100 creada por Moz para estimar la fuerza competitiva de un dominio en los resultados de búsqueda según su perfil de enlaces.",
+    "El DA no es un factor de posicionamiento oficial de Google: una web con menor DA puede superar a un competidor más grande si responde mejor la intención de búsqueda.",
+    "No compares directamente DA de Moz con Page Authority (PA) o Domain Rating (DR) de Ahrefs, ya que cada herramienta utiliza índices y algoritmos distintos.",
+    "Aumentar la autoridad real exige constancia en cuatro frentes: backlinks editoriales relevantes, enlazado interno en clústeres, contenido único digno de cita y salud técnica."
+  ],
+  "sections": [
+    {
+      "anchor": "introduccion-domain-authority",
+      "heading": "1. Introducción: Qué papel juega el Domain Authority en el SEO",
+      "paragraphs": [
+        "Si estás dando tus primeros pasos en el posicionamiento web, seguro has escuchado hablar del **Domain Authority (DA)** o Autoridad de Dominio. Los consultores SEO la utilizan habitualmente para estimar la solidez del perfil de enlaces de un sitio frente a sus competidores.",
+        "Muchos principiantes creen que subir el DA garantiza automáticamente los primeros puestos en Google. Sin embargo, conviene aclararlo desde el inicio: **el Domain Authority no es un factor de ranking oficial de Google**, sino una métrica externa pensada para realizar comparativas relativas.",
+        "Aun así, comprender cómo funciona resulta muy práctico para evaluar tu sector, detectar oportunidades reales de enlace y construir una marca digital sólida a largo plazo.",
+        "En esta guía verás qué mide exactamente el DA, cómo interpretar la escala del 1 al 100, en qué se diferencia de PA y DR, cómo consultarlo y qué estrategias seguras impulsan su crecimiento."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Úsalo como brújula competitiva, no como meta única",
+        "body": "Evalúa tu Domain Authority únicamente frente a rivales directos de tu misma temática. El éxito real en SEO se mide por tráfico orgánico cualificado, visibilidad y conversiones."
+      }
+    },
+    {
+      "anchor": "que-es-domain-authority",
+      "heading": "2. ¿Qué es el Domain Authority? Definición y escala del 1 al 100",
+      "paragraphs": [
+        "Entender cómo calcula Moz esta puntuación—y por qué cuesta mucho más subir en los tramos altos—evita objetivos poco realistas."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Definición según Moz",
+          "paragraphs": [
+            "El Domain Authority (DA) es un indicador desarrollado por **Moz** que predice la capacidad de un dominio raíz para competir en las páginas de resultados (*SERP*) en una escala de **1 a 100**. Su modelo analiza principalmente la cantidad y calidad de los dominios que enlazan hacia tu sitio.",
+            "Imagina que tu blog tecnológico `pulsodigital.es` tiene DA 24 frente a un competidor veterano como `redbinaria.mx` con DA 42. Esa diferencia indica que `redbinaria.mx` acumula un perfil de enlaces más robusto en el índice de Moz, pero no lo vuelve invencible.",
+            "Una guía más clara, actualizada y bien estructurada en un dominio modesto puede posicionarse por encima de medios grandes cuando satisface mejor la búsqueda del usuario."
+          ]
+        },
+        {
+          "heading": "2.2 La escala logarítmica de 1 a 100",
+          "paragraphs": [
+            "El DA funciona sobre una **escala logarítmica**. Pasar de 10 a 20 suele ser mucho más accesible que avanzar de 70 a 80, tramo reservado para sitios que reciben menciones editoriales constantes de medios e instituciones globales."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Guía orientativa para interpretar los tramos de Domain Authority (1–100)",
+        "headers": ["Rango DA", "Interpretación General", "Contexto Habitual"],
+        "rows": [
+          ["1–10", "Dominio recién lanzado o sin perfil de enlaces", "Punto de partida normal; prioriza publicar contenidos base sólidos"],
+          ["11–20", "Primeras señales de autoridad", "Suficiente para competir en palabras clave específicas y locales"],
+          ["21–30", "Perfil de backlinks en crecimiento sano", "Frecuente en blogs de nicho y pymes digitales activas"],
+          ["31–40", "Autoridad intermedia consolidada", "Muestra citas editoriales recurrentes dentro de su industria"],
+          ["41–60", "Autoridad fuerte frente a la media", "Medios especializados, proyectos SaaS maduros y marcas nacionales"],
+          ["61–80", "Autoridad alta", "Grandes portales informativos, universidades y empresas internacionales"],
+          ["81–100", "Autoridad máxima", "Plataformas globales y referentes históricos de internet"]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Esta tabla es meramente orientativa y no constituye una clasificación oficial de Moz. Un proyecto especializado con DA 22 puede rendir mejor comercialmente que un directorio generalista con DA 55."
+      ]
+    },
+    {
+      "anchor": "diferencias-da-pa-dr",
+      "heading": "3. Diferencias entre Domain Authority (DA), PA y Domain Rating (DR)",
+      "paragraphs": [
+        "Las distintas plataformas SEO emplean nombres parecidos para métricas con alcances distintos.",
+        "Por ejemplo, `tallernube.com.ar` puede tener un DA global de 33 mientras que su guía estrella alcanza un **Page Authority (PA)** de 44 por concentrar más enlaces directos. Del mismo modo, ver DA 31 en Moz y **Domain Rating (DR)** 45 en Ahrefs es normal porque cada plataforma rastrea la web con bases de datos propias."
+      ],
+      "table": {
+        "caption": "Comparativa de métricas de autoridad SEO entre herramientas",
+        "headers": ["Métrica", "Plataforma", "Enfoque Principal"],
+        "rows": [
+          ["Domain Authority (DA)", "Moz", "Potencial competitivo de todo el dominio según la base de enlaces de Moz"],
+          ["Page Authority (PA)", "Moz", "Fuerza potencial de posicionamiento de una URL concreta"],
+          ["Domain Rating (DR)", "Ahrefs", "Solidez del perfil de backlinks del dominio en el índice de Ahrefs"],
+          ["Authority Score (AS)", "Semrush", "Puntuación compuesta de enlaces, tráfico estimado y señales de calidad"]
+        ]
+      }
+    },
+    {
+      "anchor": "como-consultar-domain-authority",
+      "heading": "4. Cómo comprobar el Domain Authority y analizar rivales",
+      "paragraphs": [
+        "Puedes consultar la puntuación de cualquier dominio en segundos con herramientas gratuitas o de pago. Elige una plataforma de referencia y mantén la misma para evaluar tu evolución."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Herramientas principales para revisar el DA",
+          "paragraphs": [
+            "Estas cuatro soluciones cubren la mayoría de auditorías de autoridad:"
+          ],
+          "bullets": [
+            {
+              "label": "Moz Link Explorer",
+              "text": "La herramienta oficial para ver el DA y PA de un sitio junto con sus dominios de referencia, enlaces entrantes e indicadores de spam."
+            },
+            {
+              "label": "Ahrefs Website Authority Checker",
+              "text": "Muestra gratuitamente el Domain Rating (DR), el total de backlinks y los dominios que enlazan para contrastar tendencias."
+            },
+            {
+              "label": "Semrush Authority Score",
+              "text": "Permite vigilar el Authority Score junto con la visibilidad orgánica y la salud del perfil de enlaces."
+            },
+            {
+              "label": "Extensión MozBar",
+              "text": "Muestra el DA y PA directamente mientras navegas por páginas o resultados de búsqueda para hacer cribados rápidos."
+            }
+          ]
+        },
+        {
+          "heading": "4.2 Cómo interpretar una comparativa real de nicho",
+          "paragraphs": [
+            "Supongamos que analizas tres sitios ficticios del sector tecnológico hispano antes de lanzar tu proyecto:"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Ejemplo de análisis competitivo más allá de la cifra de DA",
+        "headers": ["Dominio (Ficticio)", "DA", "Siguiente paso recomendado"],
+        "rows": [
+          ["farocodigo.com", "18", "Perfil ligero; fácil de igualar con guías paso a paso más completas"],
+          ["pulsodigital.es", "32", "Buenas menciones en comunidades técnicas en España; analiza sus artículos más enlazados"],
+          ["redbinaria.mx", "45", "Líder del grupo; revisa qué estudios o recursos gratuitos atrajeron sus enlaces"]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Aunque `redbinaria.mx` marque DA 45, no descartes competir por sus temáticas: revisa cuántos dominios únicos lo enlazan, la calidad real de sus textos y los huecos informativos que puedes cubrir mejor."
+      ]
+    },
+    {
+      "anchor": "factores-domain-authority",
+      "heading": "5. Seis factores que influyen en el Domain Authority",
+      "paragraphs": [
+        "El algoritmo de aprendizaje automático de Moz evalúa señales de enlaces para calcular el DA. Estos son los factores decisivos:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Calidad y afinidad temática de los backlinks",
+          "text": "Un enlace editorial desde un medio especializado o blog respetado aporta mucho más valor que decenas de enlaces en directorios genéricos."
+        },
+        {
+          "label": "2. Número de dominios de referencia únicos",
+          "text": "Obtener 20 enlaces procedentes de 20 webs distintas demuestra mayor respaldo que 20 enlaces repetidos desde un mismo sitio."
+        },
+        {
+          "label": "3. Fuerza de los sitios que enlazan",
+          "text": "Los enlaces desde dominios bien posicionados con perfiles limpios transmiten señales más positivas."
+        },
+        {
+          "label": "4. Contenidos originales que invitan a enlazar",
+          "text": "Estudios de datos, guías definitivas o herramientas gratuitas atraen citas naturales sin pedirlas."
+        },
+        {
+          "label": "5. Arquitectura web y salud técnica",
+          "text": "Aunque HTTPS o la velocidad no entran directamente en la fórmula de Moz, facilitan el rastreo y mejoran el rendimiento global de tus páginas enlazables."
+        },
+        {
+          "label": "6. Dinámica del índice y competencia",
+          "text": "Como el DA es relativo entre 1 y 100, tu cifra puede variar levemente cuando Moz actualiza su índice o grandes portales suman nuevos enlaces."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Distingue el SEO técnico del cálculo de enlaces de Moz",
+        "body": "Optimizar la velocidad y la experiencia móvil mejora tus posiciones reales en Google, aunque el puntaje DA de Moz siga basándose esencialmente en el grafo de backlinks."
+      }
+    },
+    {
+      "anchor": "como-mejorar-domain-authority",
+      "heading": "6. Cuatro estrategias seguras para mejorar el Domain Authority",
+      "paragraphs": [
+        "No existen atajos milagrosos ni botones mágicos. Subir la autoridad de forma estable requiere trabajar cuatro áreas en paralelo."
+      ],
+      "subsections": [
+        {
+          "heading": "6.1 Consigue backlinks editoriales de calidad",
+          "paragraphs": [
+            "Prioriza la relevancia editorial frente a la acumulación masiva:"
+          ],
+          "bullets": [
+            {
+              "label": "Artículos invitados útiles",
+              "text": "Aporta análisis prácticos en publicaciones serias que compartan audiencia con tu web."
+            },
+            {
+              "label": "Digital PR y datos propios",
+              "text": "Publica estadísticas o comparativas originales que periodistas y redactores necesiten citar."
+            },
+            {
+              "label": "Enlaces rotos y páginas de recursos",
+              "text": "Sugiere tus guías actualizadas para reemplazar enlaces antiguos que devuelven error 404."
+            },
+            {
+              "label": "Alianzas del sector",
+              "text": "Colabora en herramientas, seminarios o investigaciones conjuntas con proyectos afines."
+            }
+          ]
+        },
+        {
+          "heading": "6.2 Ordena el enlazado interno por clústeres temáticos",
+          "paragraphs": [
+            "Un buen enlazado interno reparte relevancia entre guías clave usando textos ancla claros. Por ejemplo, conecta tus contenidos principales sobre dominios como [Cómo Elegir un Nombre de Dominio](/es/guides/como-elegir-nombre-de-dominio/), [Cómo Comprar un Dominio](/es/guides/como-comprar-un-nombre-de-dominio/), [¿Qué Es un Nombre de Dominio?](/es/guides/what-is-a-domain-name/) y [Norma Técnica RFC 1035](/es/guides/rfc-1035-domain-compliance/)."
+          ]
+        },
+        {
+          "heading": "6.3 Crea piezas únicas sobre un dominio sólido",
+          "paragraphs": [
+            "Las guías completas y calculadoras web atraen menciones durante años. Además, contar con un nombre de dominio corto y memorable como `bitacorapro.es` aumenta la confianza cuando otros editores deciden citarte.",
+            "Si estás eligiendo nombre para un proyecto nuevo, prueba patrones de marca en **[domainname.web.id/es/](https://domainname.web.id/es/)** con [Aliteración](/es/guide/alliteration-match/), [Fusión / Portmanteau](/es/guide/portmanteau-blend/), [Puente Vocálico](/es/guide/swap-vowel/) y [Raíces Latinas y Griegas](/es/guide/latin-greek-roots/)."
+          ]
+        },
+        {
+          "heading": "6.4 Cuida la base técnica del sitio",
+          "paragraphs": [
+            "Garantiza que los buscadores y lectores recorran tus páginas sin fricciones técnicas:"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Puntos técnicos esenciales para acompañar el crecimiento SEO",
+        "headers": ["Área Técnica", "Buena Práctica Recomendada"],
+        "rows": [
+          ["HTTPS activo", "Protege todo el sitio con certificado SSL válido"],
+          ["Diseño móvil", "Asegura lectura cómoda, tablas adaptables y botones accesibles en teléfono"],
+          ["Core Web Vitals", "Mantén carga rápida y evita saltos visuales durante la lectura"],
+          ["Sitemap XML y Robots", "Mantén sitemaps limpios y evita bloquear contenidos importantes"],
+          ["Canónicas y 404", "Usa etiquetas canonical consistentes y corrige enlaces internos rotos"]
+        ]
+      }
+    },
+    {
+      "anchor": "tiempos-errores-y-conclusion",
+      "heading": "7. Plazos reales, errores frecuentes y lista de acción",
+      "paragraphs": [
+        "Consolidar la autoridad de un dominio es un trabajo progresivo a medio plazo."
+      ],
+      "subsections": [
+        {
+          "heading": "7.1 ¿Cuánto tarda en subir el Domain Authority?",
+          "paragraphs": [
+            "No existe un plazo fijo. Un dominio recién creado suele necesitar varios meses para acumular suficientes dominios de referencia rastreados por Moz, mientras que un estudio viral puede acelerar ese ciclo. Revisa la tendencia cada **1–3 meses** junto con tus clics e impresiones en Search Console."
+          ]
+        },
+        {
+          "heading": "7.2 Seis errores frecuentes que debes evitar",
+          "paragraphs": [
+            "Evita estas prácticas que frenan o ponen en riesgo tu proyecto:"
+          ],
+          "bullets": [
+            {
+              "label": "Comprar paquetes masivos de backlinks",
+              "text": "Miles de enlaces baratos de sitios spam no crean autoridad real e infringen las normas contra spam."
+            },
+            {
+              "label": "Obsesionarse con el número de DA",
+              "text": "Priorizar una puntuación de terceros por encima de ayudar al lector."
+            },
+            {
+              "label": "Descuidar la afinidad temática",
+              "text": "Conseguir enlaces de webs sin relación alguna con tu sector."
+            },
+            {
+              "label": "Abusar de redes PBN",
+              "text": "Usar redes privadas pensadas para manipular rankings expone el dominio a penalizaciones."
+            },
+            {
+              "label": "Publicar contenido superficial",
+              "text": "Sin artículos útiles, fiables y centrados en las personas, los enlaces por sí solos no sostienen posiciones."
+            },
+            {
+              "label": "Comparar métricas de plataformas distintas",
+              "text": "Mezclar DA, DR y Authority Score como si compartieran exactamente la misma fórmula."
+            }
+          ]
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Construye autoridad pensando primero en las personas",
+        "body": "Google prioriza contenidos útiles, originales y verificables. Enfoca tus esfuerzos en crear recursos dignos de referencia y cuidar tu marca digital."
+      },
+      "bullets": [
+        {
+          "label": "1. Define tu punto de partida",
+          "text": "Registra tu DA actual y tus dominios de referencia frente a 3 competidores directos."
+        },
+        {
+          "label": "2. Publica activos enlazables y conéctalos",
+          "text": "Combina guías pilar profundas con un enlazado interno ordenado."
+        },
+        {
+          "label": "3. Cuida la base técnica y tu dominio",
+          "text": "Mantén la web rápida en HTTPS y elige un dominio claro en **[domainname.web.id/es/](https://domainname.web.id/es/)**."
+        }
+      ]
+    }
+  ],
+  "methodologyNote": "Domain Authority (DA) y Page Authority (PA) son métricas exclusivas de Moz; Domain Rating (DR) pertenece a Ahrefs y Authority Score a Semrush. Las explicaciones sobre estas métricas y las directrices de contenido útil reflejan el estado verificado en noviembre de 2026 y pueden variar con las actualizaciones de cada herramienta.",
+  "faqs": [
+    {
+      "q": "¿Qué es el Domain Authority en SEO?",
+      "a": "El Domain Authority (DA) es una puntuación de 1 a 100 creada por Moz para estimar la capacidad de un dominio de competir en buscadores según la cantidad y calidad de sus backlinks."
+    },
+    {
+      "q": "¿Influye directamente el Domain Authority en el ranking de Google?",
+      "a": "No de forma directa. El DA no es un factor de posicionamiento oficial de Google, sino un indicador externo de análisis competitivo."
+    },
+    {
+      "q": "¿Qué puntuación de Domain Authority se considera buena?",
+      "a": "Depende totalmente de tu nicho y competencia. En sectores especializados, un DA de 20–30 puede ser suficiente para competir por los primeros puestos."
+    },
+    {
+      "q": "¿Cómo puedo subir el Domain Authority rápido?",
+      "a": "No existen atajos seguros instantáneos. La vía más eficaz es publicar recursos útiles dignos de cita, conseguir backlinks editoriales afines, mejorar el enlazado interno y cuidar el SEO técnico."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre DA y DR?",
+      "a": "El DA es la métrica de Moz y el DR (Domain Rating) pertenece a Ahrefs. Cada plataforma usa una base de datos y una fórmula distintas, por lo que no son directamente equivalentes."
+    },
+    {
+      "q": "¿Puede un sitio nuevo tener un DA alto?",
+      "a": "Con el tiempo sí, pero primero debe acumular menciones y dominios de referencia relevantes; la antigüedad por sí sola no garantiza un DA elevado."
+    },
+    {
+      "q": "¿Un dominio .com tiene más DA que un .es o .mx?",
+      "a": "No. La extensión (.com, .es, .mx, .com.ar) no otorga mayor DA automáticamente; la puntuación depende de los enlaces que apuntan al dominio."
+    },
+    {
+      "q": "¿Cambiar de dominio hace bajar el Domain Authority?",
+      "a": "Al migrar a un dominio nuevo, la puntuación medida puede variar mientras se procesan los enlaces hacia la nueva dirección. Aplica redirecciones 301 correctas, actualiza enlaces internos y vigila Search Console."
+    }
+  ]
+}
