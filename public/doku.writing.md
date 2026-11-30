@@ -76,13 +76,14 @@ Seluruh artikel dikelompokkan ke dalam 3 jalur URL (`section`):
 ### Jenis 3: Halaman Alat Interaktif + Benchmark (*Interactive Tools* — `/tools/...`)
 **Tujuan Utama**: Utilitas *linkbait* yang mendapatkan tautan berkelanjutan karena membantu pengguna mengambil keputusan langsung.
 
-- **Target Panjang**: Minimal 800 – 1.200 kata dokumentasi & interpretasi di bawah/sekitar area alat.
+- **Utilitas Bawaan Aktif**: Direktori `/tools/` saat ini sudah menayangkan halaman alat bawaan **WHOIS & RDAP Domain Lookup** pada **`/tools/whois/`** (beserta 8 versi bahasa `/<lang>/tools/whois/` yang dirender dari `templates/whois.html`, `content/tools/whois-i18n.json`, `assets/whois-tool.js`, dan endpoint `GET /api/whois`). Untuk artikel/alat baru tambahan berbasiskan JSON, ikuti standar di bawah:
+- **Target Panjang (Artikel Alat di `manifest.json`)**: Minimal 800 – 1.200 kata dokumentasi & interpretasi di bawah/sekitar area alat.
 - **`articleType` di manifest**: `"WebApplication"`.
 - **Struktur Wajib**:
   1. **Penjelasan Cara Kerja Alat (`interactiveWidgetNotice` / blok pengantar)**: Fungsi alat, input yang dibutuhkan, dan bagaimana hasil benchmark dibandingkan terhadap data agregat `available_domains`.
   2. **Contoh Kasus & Interpretasi Skor**: Berikan 2–3 contoh nyata (skor rendah vs sedang vs tinggi) lengkap dengan arti tiap sub-skor.
   3. **Rumus & Transparansi Penilaian**: Tautkan ke Pillar Artikel *Metodologi Penilaian Domain* untuk memperkuat E-E-A-T.
-  4. **Batasan Teknis & FAQ**: Jelaskan bahwa kalkulasi berjalan di browser tanpa menyimpan input pengguna (*privacy-first*).
+  4. **Batasan Teknis & FAQ**: Jelaskan bahwa kalkulasi berjalan tanpa melacak data pribadi pengunjung (*privacy-first*), dan cantumkan keterbatasan teknis sinyal RDAP/DNS secara jujur.
 
 ---
 
@@ -110,8 +111,8 @@ Seluruh artikel dikelompokkan ke dalam 3 jalur URL (`section`):
 ### Jenis 5: Copywriting Halaman Hub (`content/articles/hubs.json`)
 Halaman `/guides/`, `/research/`, dan `/tools/` bertindak sebagai pintu masuk tematik.
 - Pastikan `h1`, `metaDesc`, dan `intro` singkat, jelas, serta menggunakan istilah alami per bahasa.
-- Jangan menaruh iklan AdSense di halaman hub sebelum kategori memiliki narasi pengantar editorial yang cukup (template hub saat ini menonaktifkan slot iklan secara default).
-- Hub yang belum memiliki minimal 1 artikel `"published": true` pada bahasa tersebut otomatis memakai `<meta name="robots" content="noindex, follow">` dan **tidak** dimasukkan ke `sitemap.xml`.
+- Jangan menaruh iklan AdSense di halaman hub sebelum kategori memiliki narasi pengantar editorial yang cukup (template hub saat ini menonaktifkan slot iklan secara default, dan `/tools/whois/` juga beroperasi dengan **0 slot iklan**).
+- Hub `/guides/` dan `/research/` yang belum memiliki minimal 1 artikel `"published": true` pada bahasa tersebut otomatis memakai `<meta name="robots" content="noindex, follow">` dan **tidak** dimasukkan ke `sitemap.xml`; khusus hub **`/tools/`**, karena sudah memuat kartu utilitas bawaan **WHOIS & RDAP Domain Lookup (`/tools/whois/`)** di seluruh 8 bahasa, `/tools/` (dan `/<lang>/tools/`) langsung memakai `index, follow` dan tercetak di `sitemap.xml` untuk semua 8 bahasa.
 
 ---
 
@@ -236,7 +237,7 @@ Seluruh nilai teks di-escape otomatis oleh `scripts/site-builder.mjs` (tulis seb
      - `ja`: `.jp`, `.co.jp`.
 3. **Disiplin Tautan Internal vs Eksternal**:
    - Jangan menyisipkan tautan eksternal keluar `domainname.web.id` kecuali benar-benar tak terhindarkan; sebutkan nama penyedia pihak ketiga (registrar/platform) dalam teks biasa/tebal agar tidak mengalirkan *link juice* keluar situs.
-   - Maksimalkan tautan internal lokal menuju generator utama (`/` atau `/<lang>/?kw=...`), panduan teknis (`/guides/rfc-1035-domain-compliance/`), artikel terkait, serta halaman playbook `/guide/<preset>/`.
+   - Maksimalkan tautan internal lokal menuju generator utama (`/` atau `/<lang>/?kw=...`), alat inspeksi **`/tools/whois/`** (atau `/<lang>/tools/whois/` saat membahas pengecekan registrasi RDAP/WHOIS, kunci transfer EPP, DNSSEC, umur domain, siklus kedaluwarsa, dan kontak penyalahgunaan/ICANN RDRS), panduan teknis (`/guides/rfc-1035-domain-compliance/`), artikel terkait, serta halaman playbook `/guide/<preset>/`.
 4. **Aturan Ketat Bahasa Belum Terjemah**:
    - Dilarang keras mengisi `id.json` dengan teks bahasa Inggris lalu menyetel `"published": true`.
    - Saat artikel baru hanya terbit di `en` dan `id`, `site-builder.mjs` otomatis hanya mengeluarkan tag `hreflang` dan entri `sitemap.xml` untuk `en` dan `id`, serta mengarahkan language switcher bahasa lain ke halaman hub kategori (`/es/guides/`, dll.) agar tidak pernah memunculkan halaman `404`.
@@ -274,9 +275,11 @@ Bagian ini merangkum pembaruan teknis rendering dan estetika tampilan baca halam
    - Menambahkan `applyArticleDeleteToManifest` dan `listRepoDirectoryFiles` serta dukungan penghapusan blob pada `commitRepoFilesAtomic` agar penghapusan artikel membersihkan entri `manifest.json` dan berkas `<lang>.json` secara konsisten dalam satu commit atomik.
 6. **Integrasi Kurasi, Tautan Cek Keyword SLD & Export Tabel Markdown di `/admin-data/` (`admin-data.html` + `lib/d1-admin-domains.js`)**:
    - Halaman **Database D1** (`/admin-data/`) memisahkan kolom **`SLD`** (SLD murni yang tertaut eksternal ke halaman depan `/?kw=...&kw2=...&kw3=...` untuk mengecek ketersediaan keyword), **`Ext TLD`**, dan **`Len`** di tabel kurasi, menyediakan **pemilih Kolom Export (`20 kolom`)** dengan preset *Semua*, *Sesuai Tabel*, dan *Ringkas (SLD + Ext + Len + Skor)*, serta 4 tombol ringkas (**To CSV**, **To XLS**, **To JSON**, **To MD Table**)—di mana **To MD Table** (`GET /api/admin-data/export?format=md`) menghasilkan tabel pipe GFM siap salin ke modal `+Tabel Dalam Paragraf (MD)` di Article Studio.
-7. **Navigasi Hamburger Mobile Terstruktur pada Halaman Hub, Artikel, Guide, & FAQ (`templates/*.html` + `scripts/site-builder.mjs`)**:
-   - Seluruh halaman hub (`/guides/`, `/research/`, `/tools/` beserta edisi bahasa `/<lang>/.../`), halaman baca artikel (`templates/article.html`), `/guide/`, 192 halaman playbook preset (`templates/guide-preset.html`), dan `/faq.html` kini menampilkan tombol hamburger mobile (`#mobileMenuBtn`, `md:hidden`), backdrop (`#mobilePageBackdrop`), serta drawer slide-down terstruktur 3 grup (`Workspace` untuk Generator/Guide/FAQ, kartu sorotan *Articles / Research / Tools* dengan subjudul deskriptif 8 bahasa dan status `aria-current="page"` pada bagian aktif, serta tautan *Information*), lengkap dengan toggle ikon dan dukungan tutup via `Escape`.
+7. **Navigasi Hamburger Mobile Terstruktur pada Halaman Hub, Artikel, Tools, Guide, & FAQ (`templates/*.html` + `scripts/site-builder.mjs`)**:
+   - Seluruh halaman hub (`/guides/`, `/research/`, `/tools/` beserta edisi bahasa `/<lang>/.../`), halaman baca artikel (`templates/article.html`), halaman alat WHOIS / RDAP (`templates/whois.html`), `/guide/`, 192 halaman playbook preset (`templates/guide-preset.html`), dan `/faq.html` kini menampilkan tombol hamburger mobile (`#mobileMenuBtn`, `md:hidden`), backdrop (`#mobilePageBackdrop`), serta drawer slide-down terstruktur 3 grup (`Workspace` untuk Generator/Guide/FAQ, kartu sorotan *Articles / Research / Tools* dengan subjudul deskriptif 8 bahasa dan status `aria-current="page"` pada bagian aktif, serta tautan *Information*), lengkap dengan toggle ikon dan dukungan tutup via `Escape`.
 8. **Dukungan Penuh Sub-Bagian Berlabel (`subsections[].bullets`), `paragraphsAfterTable`, & Standar Artikel Pillar (`scripts/site-builder.mjs` + `lib/article-schema.js` + `admin-articles.html`)**:
    - Menyeragamkan rendering dan normalisasi daftar poin lewat `renderBulletItemsHtml` (`scripts/site-builder.mjs`), `normalizeBulletList` (`lib/article-schema.js`), dan `admin-articles.html` sehingga item objek `{ label, text }` di dalam `subsections[].bullets` (termasuk penghitungan kata dan pratinjau editor) selalu dirender rapi sebagai **Label:** Penjelasan tanpa bug `[object Object]`.
    - Menambahkan rendering `paragraphsAfterTable` di `renderArticleSectionsHtml` serta memperketat kepatuhan struktur artikel pillar (`>= 6` bagian H2 agar jarak antar-slot AdSense `slot1`–`slot4` tetap proporsional dan nyaman dibaca, seperti pada pillar 8 bahasa `free-domain-name-guide`, `how-to-buy-a-domain-name`, dan `domain-authority-guide`).
+9. **Integrasi Utilitas WHOIS & RDAP Lookup 8 Bahasa (`/tools/whois/` & Hub `/tools/`)**:
+   - Meluncurkan halaman alat bawaan **`/tools/whois/`** (beserta `/<lang>/tools/whois/` di 8 bahasa) melalui `templates/whois.html`, `content/tools/whois-i18n.json`, `assets/whois-tool.js`, `lib/whois-rdap.js`, dan API `/api/whois` (`functions/api/whois.js` + `server.js`), sekaligus mengaktifkan kartu tautan pada hub `/tools/` agar dapat dijadikan rujukan internal langsung oleh artikel pillar maupun studi riset.
 

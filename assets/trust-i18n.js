@@ -39,6 +39,12 @@
             const slug = presetMatch[1].toLowerCase();
             return `${!lang || lang === 'en' ? `/guide/${slug}/` : `/${lang}/guide/${slug}/`}${hashPart}`;
         }
+        if (restTrimmed === 'tools/whois' || restTrimmed === 'tools/whois/index.html') {
+            return `${!lang || lang === 'en' ? '/tools/whois/' : `/${lang}/tools/whois/`}${hashPart}`;
+        }
+        if (restTrimmed === 'tools' || restTrimmed === 'guides' || restTrimmed === 'research') {
+            return `${!lang || lang === 'en' ? `/${restTrimmed}/` : `/${lang}/${restTrimmed}/`}${hashPart}`;
+        }
         if (!TRUST_PAGES.includes(restPath)) {
             return rawHref;
         }

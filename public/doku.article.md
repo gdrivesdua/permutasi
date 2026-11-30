@@ -256,7 +256,7 @@ Agar selaras dengan `scripts/site-builder.mjs`, redirect `_redirects` (`/en/*` -
 | --- | --- | --- | --- |
 | **Pillar Articles** | `/guides/` & `/id/guides/` | `/guides/domain-scoring-methodology/`<br>`/guides/radio-test-brand-linguistics/`<br>`/guides/dns-ns-vs-rdap-availability/`<br>`/guides/domain-red-flags-due-diligence/`<br>`/guides/compound-word-morphology/`<br>`/guides/cctld-vs-gtld-international-seo/` | Penguatan E-E-A-T & rujukan metodologi/edukasi |
 | **Studi Data, Indeks, & Kurasi** | `/research/` & `/id/research/` | `/research/tld-length-availability-study/`<br>`/research/emd-pmd-over-optimization-data/`<br>`/research/domain-quality-index-2026-q4/`<br>`/research/curated-ai-saas-domains/` | Magnet backlink (*data studies*) & kurasi editorial |
-| **Alat Interaktif** | `/tools/` & `/id/tools/` | `/tools/domain-explorer/`<br>`/tools/radio-test-calculator/` | Utilitas *linkbait* berbasis data agregat D1 |
+| **Alat Interaktif** | `/tools/` & `/id/tools/` | `/tools/whois/` *(aktif, 8 bahasa)*<br>`/tools/domain-explorer/` *(rencana)*<br>`/tools/radio-test-calculator/` *(rencana)* | Utilitas *linkbait* (inspeksi RDAP/WHOIS langsung & alat berbasis data D1) |
 
 ### C. Pemilihan Slug Multilingual: *Uniform ASCII Slugs* vs *Localized Slugs*
 - **Opsi 1 — Uniform ASCII Slugs *(Direkomendasikan)***:
@@ -296,10 +296,18 @@ Agar artikel pillar, riset data D1, kurasi, dan alat interaktif terkelola rapi t
 │   │   │   ├── no-tracking-privacy-architecture/ # Pillar terbit (8 bahasa)
 │   │   │   └── offline-browser-domain-generator/ # Pillar terbit (8 bahasa)
 │   │   ├── research/                             # Folder studi data & kurasi niche
-│   │   └── tools/                                # Folder halaman alat interaktif
+│   │   └── tools/                                # Folder artikel halaman alat interaktif (manifest)
+│   ├── tools/
+│   │   └── whois-i18n.json                       # Paket lokalisasi 8 bahasa untuk utilitas bawaan /tools/whois/
 │   └── preset-guides/
 │       ├── catalog.json                          # Katalog 3 kelompok & 24 preset (formula, contoh SOP, brand nyata, comparePeers)
 │       └── {en,id,es,pt,fr,de,ru,ja}.json        # Narasi 7 bagian playbook preset × 8 bahasa (192 halaman)
+├── assets/
+│   └── whois-tool.js                             # Skrip klien WHOIS/RDAP (Punycode RFC 3492, validasi RFC 1035, DOM rendering aman)
+├── functions/api/
+│   └── whois.js                                  # Cloudflare Pages Function GET /api/whois (RDAP-first + Edge Cache)
+├── lib/
+│   └── whois-rdap.js                             # Mesin bersama Punycode, IANA RDAP Bootstrap, parser EPP/DNSSEC/lifecycle, SSRF guard
 ├── public/
 │   ├── doku.writing.md                           # Panduan penulisan & publikasi artikel (live readable)
 │   ├── doku.article.md                           # Dokumen strategi konten & arsitektur ini (live readable)
@@ -308,13 +316,14 @@ Agar artikel pillar, riset data D1, kurasi, dan alat interaktif terkelola rapi t
 ├── templates/
 │   ├── article.html                              # Template HTML artikel (termasuk kontrol font A−/A+ & marker AdSense)
 │   ├── article-hub.html                          # Template HTML halaman indeks kategori (/guides/, /research/, /tools/)
+│   ├── whois.html                                # Template HTML halaman alat WHOIS / RDAP (/tools/whois/ × 8 bahasa)
 │   ├── guide.html                                # Template HTML hub /guide/index.html (8 bahasa + direktori 24 preset)
 │   ├── guide-preset.html                         # Template HTML playbook /guide/<preset>/index.html (24 preset × 8 bahasa)
 │   └── faq.html                                  # Template HTML /faq.html (8 bahasa)
 └── scripts/
     ├── edu-faq-i18n.json                         # Paket teks 8 bahasa untuk /guide/ & /faq.html
-    ├── site-builder.mjs                          # Helper validasi manifest, render halaman/hub/artikel/guide/preset/faq, _redirects, _headers, & sitemap.xml
-    └── build-static.mjs                          # Loop render halaman statis, /guide/ + 192 preset, faq, hub, artikel terbit, studio admin, & dist/public/
+    ├── site-builder.mjs                          # Helper validasi manifest, render halaman/hub/artikel/whois/guide/preset/faq, _redirects, _headers, & sitemap.xml
+    └── build-static.mjs                          # Loop render halaman statis, /tools/whois/, /guide/ + 192 preset, faq, hub, artikel terbit, studio admin, & dist/public/
 ```
 
 **Aturan Isolasi Direktori:**
@@ -455,19 +464,22 @@ Seluruh artikel dan halaman hub menggunakan pola direktori `.../index.html` agar
 | --- | --- | --- | --- |
 | Hub Kategori | `en` (default) | `dist/<section>/index.html` | `/guides/`, `/research/`, `/tools/` |
 | Hub Kategori | non-`en` (`id`, dll.) | `dist/<lang>/<section>/index.html` | `/id/guides/`, `/id/research/`, `/id/tools/` |
+| Utilitas WHOIS / RDAP | `en` (default) | `dist/tools/whois/index.html` | `/tools/whois/` |
+| Utilitas WHOIS / RDAP | non-`en` (`id`, dll.) | `dist/<lang>/tools/whois/index.html` | `/id/tools/whois/` |
 | Artikel / Tool | `en` (default) | `dist/<section>/<slug>/index.html` | `/guides/domain-scoring-methodology/` |
 | Artikel / Tool | non-`en` (`id`, dll.) | `dist/<lang>/<section>/<slug>/index.html` | `/id/guides/domain-scoring-methodology/` |
 
 ### B. Aturan Redirect & Normalisasi URL
-1. **Prefix `/en/*` (`dist/_redirects` & `server.js`)**: Aturan existing di `buildCloudflareRedirects()` (`/en/* /:splat 301`) secara otomatis mengarahkan `/en/guides/...` ke `/guides/...` dengan status `301`.
+1. **Prefix `/en/*` (`dist/_redirects` & `server.js`)**: Aturan di `buildCloudflareRedirects()` mengarahkan `/en/* -> /:splat 301` (termasuk `/en/guides/...`, `/en/tools*`, `/en/tools/whois*`) serta `/tools`, `/tools/index.html`, `/tools/whois`, `/tools/whois/index.html` (dan versi `/<lang>/...`) ke rute direktori berakhiran `/` dengan status `301`.
 2. **Enforce Trailing Slash di `server.js` (Express Preview)**:
-   - Request tanpa trailing slash (`/guides/domain-scoring-methodology` atau `/id/guides`) di-redirect `301` ke versi dengan trailing slash (`/guides/domain-scoring-methodology/` atau `/id/guides/`).
-   - Request dengan `/index.html` di akhir path (`/guides/domain-scoring-methodology/index.html`) di-redirect `301` ke `/guides/domain-scoring-methodology/` agar perilaku preview lokal identik dengan produksi Cloudflare Pages.
+   - Rute khusus `/tools/whois*` (dan `/<lang>/tools/whois*`) didaftarkan di `server.js` **sebelum** rute wildcard `/:section/:slug` agar tidak tertangkap sebagai slug artikel.
+   - Request tanpa trailing slash (`/guides/domain-scoring-methodology`, `/tools/whois`, atau `/id/guides`) di-redirect `301` ke versi dengan trailing slash (`/guides/domain-scoring-methodology/`, `/tools/whois/`, atau `/id/guides/`).
+   - Request dengan `/index.html` di akhir path (`/guides/domain-scoring-methodology/index.html` atau `/tools/whois/index.html`) di-redirect `301` ke versi direktori berakhiran `/` agar perilaku preview lokal identik dengan produksi Cloudflare Pages.
 3. **Header Cache (`dist/_headers`)**:
    - Halaman HTML artikel tetap memakai header keamanan global (`X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy: strict-origin-when-cross-origin`).
    - File aset statis (`/assets/*`) memakai cache panjang `public, max-age=86400, stale-while-revalidate=604800`, sedangkan file XML/TXT (`/sitemap.xml`, `/robots.txt`, `/ads.txt`) memakai `max-age=3600`.
 4. **Placeholder Config Situs Wajib di Template**:
-   - `templates/article.html` dan `templates/article-hub.html` **wajib** mempertahankan komentar marker `<!-- SITE_CONFIG:HEAD_START -->` dan `<!-- SITE_CONFIG:HEAD_END -->` agar `buildHeadTags(config)` di `scripts/site-builder.mjs` tetap menyuntikkan tag verifikasi GSC/Bing/Yandex/Ahrefs, GA4, dan meta AdSense secara otomatis, serta mengganti fallback URL `https://domainname.web.id` jika `site.config.json` berubah.
+   - `templates/article.html`, `templates/article-hub.html`, dan `templates/whois.html` **wajib** mempertahankan komentar marker `<!-- SITE_CONFIG:HEAD_START -->` dan `<!-- SITE_CONFIG:HEAD_END -->` agar `buildHeadTags(config)` di `scripts/site-builder.mjs` tetap menyuntikkan tag verifikasi GSC/Bing/Yandex/Ahrefs, GA4 (`G-N9W2F7PMYN` / `GA_MEASUREMENT_ID`), dan meta AdSense secara otomatis, serta mengganti fallback URL `https://domainname.web.id` jika `site.config.json` berubah.
 
 ---
 
@@ -562,7 +574,7 @@ Setiap artikel menyertakan satu blok `<script type="application/ld+json">` beris
 
 ### A. Urutan Blok Wajib di Body Artikel (`templates/article.html`)
 1. **Top Navigation Bar, Mobile Hamburger Drawer, & Language Switcher**:
-   - Header desktop (`hidden md:flex`) dan menu hamburger mobile (`#mobileMenuBtn`, `#mobilePageBackdrop`, `#mobilePageDrawer` via `buildEditorialMobileNav` pada `templates/article.html`, `templates/article-hub.html`, `templates/guide.html`, `templates/guide-preset.html`, dan `templates/faq.html`) menyediakan navigasi kembali ke Generator (`/` atau `/<lang>/`), Guide/FAQ, kartu sorotan Hub (`/guides/`, `/research/`, `/tools/` dengan subjudul deskriptif 8 bahasa dan status `aria-current="page"` pada bagian aktif), serta *Trust Pages* (`about.html`–`contact.html`).
+   - Header desktop (`hidden md:flex`) dan menu hamburger mobile (`#mobileMenuBtn`, `#mobilePageBackdrop`, `#mobilePageDrawer` via `buildEditorialMobileNav` pada `templates/article.html`, `templates/article-hub.html`, `templates/whois.html`, `templates/guide.html`, `templates/guide-preset.html`, dan `templates/faq.html`) menyediakan navigasi kembali ke Generator (`/` atau `/<lang>/`), Guide/FAQ, kartu sorotan Hub (`/guides/`, `/research/`, `/tools/` dengan subjudul deskriptif 8 bahasa dan status `aria-current="page"` pada bagian aktif), serta *Trust Pages* (`about.html`–`contact.html`).
    - **Aturan Fallback Language Switcher**: Saat pengguna memilih bahasa tujuan `targetLang`:
      1. Jika artikel aktif memiliki versi `published: true` pada `targetLang` -> arahkan ke URL artikel tersebut.
      2. Jika belum ada terjemahannya -> arahkan ke hub `/<targetLang>/<section>/` (jika hub tersedia), atau fallback aman ke `/<targetLang>/`. **Jangan pernah** mengarahkan ke URL `404`.
@@ -577,7 +589,7 @@ Setiap artikel menyertakan satu blok `<script type="application/ld+json">` beris
    - Untuk konten berbasiskan data `available_domains`, wajib menyertakan kotak **Catatan Metodologi & Keterbatasan Data** (menjelaskan perbedaan status `available` DNS/RDAP, ukuran sampel, dan ketidakpastian harga registrasi aktual).
 7. **Blok Hub-and-Spoke (*Baca Juga & Alat Terkait*)**:
    - Minimal 2 tautan internal ke artikel pillar/riset lain dalam bahasa yang sama.
-   - 1 CTA kontekstual menuju generator utama (`/` atau `/<lang>/`) atau alat interaktif (`/tools/domain-explorer/`).
+   - 1 CTA kontekstual menuju generator utama (`/` atau `/<lang>/`) atau alat interaktif (`/tools/whois/` maupun alat benchmark berikutnya).
 8. **Footer Kepatuhan (*Trust Pages*)**:
    - Wajib memuat tautan lokal ke `about.html`, `privacy-policy.html`, `terms.html`, `disclaimer.html`, dan `contact.html` sesuai konvensi `assets/trust-i18n.js`.
 
@@ -588,7 +600,7 @@ Selaras dengan konfigurasi `site.config.json` (`"enableAutoAdsScript": false`, `
   - **Artikel (`slot1`–`slot5`)**: `slot1` di bawah Ringkasan Utama (sebelum Daftar Isi), `slot2` setelah Bagian 2 / Tabel Ringkasan Metrik, `slot3` rata tengah di antara Tabel Kurasi, `slot4` setelah Bagian 4 / sebelum Metodologi & FAQ, dan `slot5` Anchor Ad sticky bawah dengan tombol tutup (`×`). Setiap slot inline wajib menjaga jarak margin vertikal min. `20–24px`.
   - **Halaman Lain**: `home-slot1`/`home-slot2` pada Front Page 8 bahasa, `guide-slot1`/`guide-slot2` pada hub `/guide/` & 24 halaman preset `/guide/<preset>/` (8 bahasa), dan `faq-slot1` pada `/faq.html`.
   - **Slot Bersih di Publik**: Slot yang kosong, berstatus simulasi, atau dinonaktifkan otomatis disembunyikan (`dn-ad-mount hidden`) agar tidak meninggalkan kotak kosong.
-- **Halaman Hub Indeks (`/guides/`, `/research/`, `/tools/`)**: **0 slot iklan** karena hanya berisi daftar kartu ringkasan artikel, guna menghindari pelanggaran *Valuable Inventory: Scraped/Thin Content*.
+- **Halaman Hub Indeks (`/guides/`, `/research/`, `/tools/`) & Alat `/tools/whois/`**: **0 slot iklan** agar navigasi direktori serta ruang inspeksi domain tetap bersih, cepat, dan bebas *Valuable Inventory: Thin Content*.
 - **Halaman Admin (`/admin-articles/`, `/adsense-studio/`, `/admin-lexicon`, `/admin-data/`) & `/api/*`**: Dilarang keras memuat skrip AdSense atau analytics publik.
 
 ---
@@ -601,10 +613,11 @@ Extend `buildSitemapXml(config)` di `scripts/site-builder.mjs` agar menggabungka
    - `/` (`priority: 1.0`) dan `/<lang>/` (`0.9`).
    - Trust pages (`about.html`, `privacy-policy.html`, `terms.html`, `disclaimer.html`, `contact.html`) dengan `priority: 0.6` (`en`) / `0.5` (non-`en`).
 2. **Halaman Hub Kategori** (`/guides/`, `/research/`, `/tools/`):
-   - Hanya dicetak untuk bahasa yang memiliki minimal 1 artikel `published: true` di kategori tersebut.
+   - Untuk `/guides/` dan `/research/`, hanya dicetak untuk bahasa yang memiliki minimal 1 artikel `published: true` di kategori tersebut (`<lastmod>` dari `dateModified` terbaru artikel di dalam hub).
+   - Khusus `/tools/`, karena sudah menampilkan utilitas bawaan **WHOIS & RDAP Lookup** di seluruh 8 bahasa, seluruh `/tools/` (dan `/<lang>/tools/`) selalu berstatus `index, follow` dan dicetak ke `sitemap.xml` untuk semua 8 bahasa.
    - `priority`: `0.8` (`en`) / `0.7` (non-`en`), `changefreq: weekly`.
-   - `<lastmod>`: tanggal `dateModified` terbaru dari artikel di dalam hub tersebut (bukan `new Date()` build).
-3. **Halaman Artikel & Alat Interaktif**:
+3. **Halaman Alat Bawaan (`/tools/whois/` × 8 bahasa) & Artikel Terbit**:
+   - `/tools/whois/` (`priority: 0.8` `en` / `0.7` non-`en`, `changefreq: weekly`) dicetak lengkap dengan 8 `hreflang` + `x-default`.
    - Hanya dicetak untuk bahasa dengan `locales[lang].published === true`.
    - `priority`: `0.8` (`en` pillar) / `0.7` (non-`en` pillar & `en` research/tool) / `0.6` (non-`en` research/tool).
    - `changefreq`: `monthly` untuk panduan/riset yang stabil, `weekly` untuk studi/indeks yang diperbarui berkala.
@@ -627,13 +640,15 @@ Sebelum hasil build `dist/` di-push ke Cloudflare Pages, `validateArticleManifes
    - `content/articles/hubs.json` berisi copywriting lokal 8 bahasa (`en`, `id`, `es`, `pt`, `fr`, `de`, `ru`, `ja`) untuk halaman hub `/guides/` (label nav **Articles**/**Artikel**), `/research/`, dan `/tools/`.
    - Template (`templates/article.html`, `templates/article-hub.html`, `templates/guide.html`, `templates/guide-preset.html`, `templates/faq.html`) mendukung `<head>` SEO lengkap (`canonical` trailing slash untuk artikel/hub/guide/preset, `hreflang`, Open Graph), JSON-LD `@graph`, bar metadata E-E-A-T, Key Takeaways, TOC otomatis, tabel/callout/kode/`paragraphsAfterTable`, `subsections[].bullets` bertipe string maupun `{ label, text }`, catatan metodologi, Hub-and-Spoke Related Articles, kontrol font pembaca `A− / A+` terpadu (`85%–130%`), menu hamburger mobile terstruktur 3 grup (`#mobileMenuBtn` + `#mobilePageDrawer` dengan `Escape` & backdrop dismiss), serta penempatan slot AdSense kondisional (`assets/adsense-slots.js` + `assets/article-reader.js`).
 2. **Builder & Sitemap (`scripts/site-builder.mjs` & `scripts/build-static.mjs`)**:
-   - Menyediakan `loadArticleManifest`, `loadArticleHubs`, `loadPresetGuidesCatalog`, `loadPresetGuideLocale`, `validateArticleManifest`, `findPublishedArticleByRoute`, `getPublishedArticlesForHub`, `getActiveArticleHubs`, `buildEditorialMobileNav`, `renderBulletItemsHtml`, `renderGuidePage`, `renderPresetGuidePage`, `renderFaqPage`, `renderArticlePage`, dan `renderArticleHubPage`.
-   - `buildSitemapXml` otomatis menyertakan halaman inti, `/guide/` & `/faq.html` 8 bahasa, **192 halaman playbook preset** (`/guide/<preset>/` × 8 bahasa), hub kategori aktif, dan artikel `published: true` dengan `<lastmod>` dari `dateModified`.
-   - `scripts/build-static.mjs` memvalidasi manifest sebelum merender halaman statis inti (48 file), `/guide/index.html` (8 file), **192 halaman playbook preset**, `/faq.html` (8 file), 24 halaman hub kategori, seluruh artikel terbit, 4 halaman admin studio (`admin-articles`, `adsense-studio`, `admin-lexicon`, `admin-data`), serta menyalin `/public/*.md`, `doku.writer.html`, dan `doku.adsense.html` ke `dist/public/`.
-3. **Routing Express (`server.js`) & 4 Studio Terpadu**:
-   - Menyediakan route untuk halaman inti, `/guide/`, `/guide/<preset>/`, `/faq.html`, hub, dan artikel pada bahasa default (`/<section>/`, `/<section>/<slug>/`) dan 7 bahasa lain (`/<lang>/<section>/`, `/<lang>/<section>/<slug>/`).
-   - Menegakkan redirect `301` untuk `/guide`, `/guide.html`, `/en/guide*`, `/<lang>/guide.html` -> `/guide/` (dan `/<lang>/guide/`), `/en/...` -> `/...`, normalisasi non-trailing slash -> trailing `/` pada artikel/hub/guide/preset, serta `/index.html` -> `/`.
+   - Menyediakan `loadArticleManifest`, `loadArticleHubs`, `loadPresetGuidesCatalog`, `loadPresetGuideLocale`, `loadWhoisI18n`, `validateArticleManifest`, `findPublishedArticleByRoute`, `getPublishedArticlesForHub`, `getActiveArticleHubs`, `buildEditorialMobileNav`, `renderBulletItemsHtml`, `renderGuidePage`, `renderPresetGuidePage`, `renderFaqPage`, `renderArticlePage`, `renderArticleHubPage`, dan `renderWhoisToolPage`.
+   - `buildSitemapXml` otomatis menyertakan halaman inti, `/guide/` & `/faq.html` 8 bahasa, `/tools/whois/` 8 bahasa, **192 halaman playbook preset** (`/guide/<preset>/` × 8 bahasa), hub kategori aktif (termasuk `/tools/` 8 bahasa), dan artikel `published: true` dengan `<lastmod>` dari `dateModified`.
+   - `scripts/build-static.mjs` memvalidasi manifest sebelum merender halaman statis inti (48 file), `/guide/index.html` (8 file), **192 halaman playbook preset**, `/faq.html` (8 file), **8 halaman WHOIS / RDAP Lookup (`/tools/whois/index.html` × 8 bahasa)**, 24 halaman hub kategori, seluruh artikel terbit, 4 halaman admin studio (`admin-articles`, `adsense-studio`, `admin-lexicon`, `admin-data`), serta menyalin `/public/*.md`, `doku.writer.html`, dan `doku.adsense.html` ke `dist/public/`.
+3. **Routing Express (`server.js`), Functions (`functions/api/*`) & 4 Studio Terpadu**:
+   - Menyediakan route untuk halaman inti, `/guide/`, `/guide/<preset>/`, `/faq.html`, `/tools/whois/`, hub, dan artikel pada bahasa default (`/<section>/`, `/<section>/<slug>/`) dan 7 bahasa lain (`/<lang>/<section>/`, `/<lang>/<section>/<slug>/`).
+   - Menegakkan redirect `301` untuk `/guide`, `/guide.html`, `/en/guide*`, `/<lang>/guide.html`, `/tools`, `/tools/index.html`, `/tools/whois`, `/tools/whois/index.html`, `/en/tools*`, `/en/...` -> rute kanonik berakhiran `/`, serta `/index.html` -> `/`.
    - Melayani 4 studio saling terhubung (`/admin-articles/`, `/adsense-studio/`, `/admin-lexicon`, `/admin-data/`) dengan sesi admin terpadu (di mana `/adsense-studio/` memuat daftar artikel & konten 8 bahasa langsung dari `/api/articles`, mendukung `subsections[]`/`paragraphsAfterTable`/`codeBlock`, `langOverrides` pada slot artikel, serta ekspor `enableAutoAdsScript: false`), plus adapter SQLite lokal (`lib/local-d1-adapter.js`) untuk `/api/admin-data/*`.
    - Memblokir akses publik langsung ke `/content/*`, `/templates/*`, `/lib/*`, `/functions/*`, `/migrations/*`, dan `/scripts/*` (`404`), serta menyajikan `/public/doku.writing.md`, `/public/doku.article.md`, `/public/doku.writer.html`, dan `/public/doku.adsense.html`.
 4. **Panduan Penulisan & Pengelolaan (`/public/doku.writing.md`, `doku.writer.html`, `doku.adsense.html`)**:
-   - Menyediakan alur kerja publikasi dari data D1 (`/admin-data/` lewat **To MD Table** / **To CSV** / **To XLS** / **To JSON** maupun Wrangler CLI) ke Article Studio / build `dist/`, panduan penulisan spesifik untuk Studi Data & Statistik, Kurasi Niche Editorial, Alat Interaktif, 7 Pillar Articles E-E-A-T, dan Hub Kategori, panduan visual penulis & monetisasi AdSense, serta checklist QC pra-publikasi.
+   - Menyediakan alur kerja publikasi dari data D1 (`/admin-data/` lewat **To MD Table** / **To CSV** / **To XLS** / **To JSON** maupun Wrangler CLI) ke Article Studio / build `dist/`, panduan penulisan spesifik untuk Studi Data & Statistik, Kurasi Niche Editorial, Alat Interaktif (termasuk `/tools/whois/`), 7 Pillar Articles E-E-A-T, dan Hub Kategori, panduan visual penulis & monetisasi AdSense, serta checklist QC pra-publikasi.
+5. **Utilitas WHOIS & RDAP Domain Lookup (`/tools/whois/` & `GET /api/whois`)**:
+   - Dibangun dengan arsitektur **RDAP-first** bersama `lib/whois-rdap.js`, `functions/api/whois.js` (Cloudflare Pages Function + Edge Cache + opsional `WHOIS_PROXY_URL`), serta dukungan fallback WHOIS port 43 TCP pada `server.js` Node.js, lengkap dengan Punycode RFC 3492 untuk IDN, dukungan ccTLD multi-level (`.web.id`, `.my.id`, `.co.id`, `.co.uk`, dll.), status 6 kunci EPP, DNSSEC, umur/sisa masa aktif, linimasa siklus hidup domain, rendering DOM aman tanpa `innerHTML`, serta 5 butir catatan akurasi & keterbatasan teknis di 8 bahasa (`content/tools/whois-i18n.json`).
