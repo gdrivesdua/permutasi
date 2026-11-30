@@ -1308,12 +1308,21 @@ export function buildCloudflareRedirects() {
     '/guide /guide/ 301',
     '/guide.html /guide/ 301',
     '/guide/index.html /guide/ 301',
+    '/tools /tools/ 301',
+    '/tools/index.html /tools/ 301',
+    '/tools/whois /tools/whois/ 301',
+    '/tools/whois/index.html /tools/whois/ 301',
     '/en / 301',
     '/en/ / 301',
     '/en/guide /guide/ 301',
     '/en/guide/ /guide/ 301',
     '/en/guide.html /guide/ 301',
     '/en/guide/* /guide/:splat 301',
+    '/en/tools /tools/ 301',
+    '/en/tools/ /tools/ 301',
+    '/en/tools/whois /tools/whois/ 301',
+    '/en/tools/whois/ /tools/whois/ 301',
+    '/en/tools/whois/index.html /tools/whois/ 301',
     '/en/* /:splat 301'
   ];
   for (const lang of SUPPORTED_LANGUAGES) {
@@ -1321,6 +1330,10 @@ export function buildCloudflareRedirects() {
     lines.push(`/${lang}/guide /${lang}/guide/ 301`);
     lines.push(`/${lang}/guide.html /${lang}/guide/ 301`);
     lines.push(`/${lang}/guide/index.html /${lang}/guide/ 301`);
+    lines.push(`/${lang}/tools /${lang}/tools/ 301`);
+    lines.push(`/${lang}/tools/index.html /${lang}/tools/ 301`);
+    lines.push(`/${lang}/tools/whois /${lang}/tools/whois/ 301`);
+    lines.push(`/${lang}/tools/whois/index.html /${lang}/tools/whois/ 301`);
   }
   lines.push('');
   return lines.join('\n');
@@ -1463,6 +1476,26 @@ export function buildSitemapXml(config, rootDir = DEFAULT_ROOT_DIR) {
         changefreq: 'weekly',
         priority: lang === 'en' ? '0.8' : '0.7',
         alternates
+      });
+    }
+  }
+
+  {
+    const whoisAltLinks = langs.map((altLang) => {
+      const href = `${baseUrl}${getWhoisToolPath(altLang)}`;
+      return `    <xhtml:link rel="alternate" hreflang="${escapeHtmlAttr(altLang)}" href="${escapeHtmlAttr(href)}" />`;
+    });
+    whoisAltLinks.push(
+      `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(`${baseUrl}${getWhoisToolPath('en')}`)}" />`
+    );
+    const whoisAlternatesXml = whoisAltLinks.join('\n');
+    for (const lang of langs) {
+      urls.push({
+        loc: `${baseUrl}${getWhoisToolPath(lang)}`,
+        lastmod: today,
+        changefreq: 'weekly',
+        priority: lang === 'en' ? '0.8' : '0.7',
+        alternates: whoisAlternatesXml
       });
     }
   }
@@ -1741,6 +1774,18 @@ export function getHubPath(section, lang = 'en') {
   return lang === 'en' ? `/${section}/` : `/${lang}/${section}/`;
 }
 
+export function getWhoisToolPath(lang = 'en') {
+  return !lang || lang === 'en' ? '/tools/whois/' : `/${lang}/tools/whois/`;
+}
+
+export function loadWhoisI18n(rootDir = DEFAULT_ROOT_DIR) {
+  const i18nPath = path.join(rootDir, 'content', 'tools', 'whois-i18n.json');
+  if (!fs.existsSync(i18nPath)) {
+    return { locales: {} };
+  }
+  return JSON.parse(fs.readFileSync(i18nPath, 'utf8'));
+}
+
 export function getArticlePath(section, slug, lang = 'en') {
   return lang === 'en' ? `/${section}/${slug}/` : `/${lang}/${section}/${slug}/`;
 }
@@ -1842,9 +1887,11 @@ export function getPublishedArticlesForHub(rootDir, section, lang = 'en', manife
 export function getActiveArticleHubs(rootDir, config = loadSiteConfig(rootDir), manifest = loadArticleManifest(rootDir)) {
   const hubs = [];
   for (const section of ARTICLE_SECTIONS) {
-    const publishedLangs = config.languages.filter(
-      (lang) => getPublishedArticlesForHub(rootDir, section, lang, manifest).length > 0
-    );
+    const publishedLangs = section === 'tools'
+      ? [...config.languages]
+      : config.languages.filter(
+        (lang) => getPublishedArticlesForHub(rootDir, section, lang, manifest).length > 0
+      );
     for (const lang of publishedLangs) {
       const items = getPublishedArticlesForHub(rootDir, section, lang, manifest);
       const latestMod = items
@@ -2591,9 +2638,11 @@ export function renderArticleHubPage(rootDir, section, lang = 'en', config = loa
   const canonicalUrl = `${config.siteUrl}${hubPath}`;
   const homeHref = targetLang === 'en' ? '/' : `/${targetLang}/`;
 
-  const activeHubLangs = config.languages.filter(
-    (l) => getPublishedArticlesForHub(rootDir, section, l, manifest).length > 0
-  );
+  const activeHubLangs = section === 'tools'
+    ? [...config.languages]
+    : config.languages.filter(
+      (l) => getPublishedArticlesForHub(rootDir, section, l, manifest).length > 0
+    );
   const hreflangLangs = activeHubLangs.length > 0 ? activeHubLangs : config.languages;
   const xDefaultLang = hreflangLangs.includes('en') ? 'en' : hreflangLangs[0];
   const hreflangLines = hreflangLangs.map((l) => (
@@ -2614,8 +2663,28 @@ export function renderArticleHubPage(rootDir, section, lang = 'en', config = loa
     return `<a href="${escapeHtmlAttr(href)}" class="${cls}">${escapeHtmlText(label)}</a>`;
   }).join('');
 
+  const builtInToolsCards = [];
+  if (section === 'tools') {
+    const whoisI18n = loadWhoisI18n(rootDir);
+    const wLoc = whoisI18n?.locales?.[targetLang] || whoisI18n?.locales?.en || {};
+    const whoisHref = getWhoisToolPath(targetLang);
+    builtInToolsCards.push(`<article class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between gap-4 hover:border-blue-400 dark:hover:border-blue-500 transition-colors">
+        <div class="space-y-2.5">
+          <div class="flex flex-wrap items-center gap-2 text-[11px] font-medium text-slate-500 dark:text-slate-400">
+            <span class="px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 font-semibold uppercase tracking-wider">${escapeHtmlText(wLoc.hubCardBadge || 'Interactive Utility')}</span>
+            <span>· ${escapeHtmlText(wLoc.hubCardMeta || 'RDAP-First · IDN & ccTLD Ready')}</span>
+          </div>
+          <h2 class="text-lg font-bold text-slate-900 dark:text-white leading-snug"><a href="${escapeHtmlAttr(whoisHref)}" class="hover:text-blue-600 dark:hover:text-blue-400">${escapeHtmlText(wLoc.hubCardTitle || 'WHOIS & RDAP Domain Lookup')}</a></h2>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${escapeHtmlText(wLoc.hubCardDesc || '')}</p>
+        </div>
+        <div>
+          <a href="${escapeHtmlAttr(whoisHref)}" class="inline-flex items-center text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline">${escapeHtmlText(wLoc.hubCardBtn || hubCopy.readMoreLabel || 'Open Tool')} &rarr;</a>
+        </div>
+      </article>`);
+  }
+
   let cardsHtml = '';
-  if (items.length === 0) {
+  if (items.length === 0 && builtInToolsCards.length === 0) {
     cardsHtml = `<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="space-y-1.5">
           <h2 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">${escapeHtmlText(hubCopy.emptyTitle || 'Coming Soon')}</h2>
@@ -2644,8 +2713,8 @@ export function renderArticleHubPage(rootDir, section, lang = 'en', config = loa
           <a href="${escapeHtmlAttr(href)}" class="inline-flex items-center text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline">${escapeHtmlText(hubCopy.readMoreLabel || 'Read More')} &rarr;</a>
         </div>
       </article>`;
-    }).join('\n');
-    cardsHtml = `<section class="grid grid-cols-1 md:grid-cols-2 gap-5">${cards}</section>`;
+    });
+    cardsHtml = `<section class="grid grid-cols-1 md:grid-cols-2 gap-5">${[...builtInToolsCards, ...cards].join('\n')}</section>`;
   }
 
   const schemaGraph = [
@@ -2672,7 +2741,7 @@ export function renderArticleHubPage(rootDir, section, lang = 'en', config = loa
     }
   ];
   const safeJsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': schemaGraph }, null, 2).replace(/</g, '\\u003c');
-  const robotsMeta = items.length > 0 ? 'index, follow' : 'noindex, follow';
+  const robotsMeta = (items.length > 0 || builtInToolsCards.length > 0) ? 'index, follow' : 'noindex, follow';
   const siteHost = config.siteUrl.replace(/^https?:\/\//i, '');
 
   const html = applyTemplateReplacements(rawTemplate, {
@@ -3452,4 +3521,118 @@ export function renderFaqPage(rootDir, lang = 'en', config = loadSiteConfig(root
 
   return renderStaticHtml(html, config);
 }
+
+export function renderWhoisToolPage(rootDir, lang = 'en', config = loadSiteConfig(rootDir)) {
+  const targetLang = SUPPORTED_LANGUAGES.includes(lang) ? lang : 'en';
+  const templatePath = path.join(rootDir, 'templates', 'whois.html');
+  const rawTemplate = fs.readFileSync(templatePath, 'utf8');
+  const hubsData = loadArticleHubs(rootDir);
+  const whoisI18n = loadWhoisI18n(rootDir);
+  const wLoc = whoisI18n?.locales?.[targetLang] || whoisI18n?.locales?.en || {};
+  const chrome = trustI18n.CHROME[targetLang] || trustI18n.CHROME.en;
+
+  const pagePath = getWhoisToolPath(targetLang);
+  const canonicalUrl = `${config.siteUrl}${pagePath}`;
+  const homeHref = targetLang === 'en' ? '/' : `/${targetLang}/`;
+  const toolsHubHref = getHubPath('tools', targetLang);
+  const toolsHubLabel = getSectionLabel(hubsData, 'tools', targetLang);
+
+  const hreflangLines = config.languages.map((l) => (
+    `<link rel="alternate" hreflang="${escapeHtmlAttr(l)}" href="${escapeHtmlAttr(`${config.siteUrl}${getWhoisToolPath(l)}`)}">`
+  ));
+  hreflangLines.push(
+    `<link rel="alternate" hreflang="x-default" href="${escapeHtmlAttr(`${config.siteUrl}${getWhoisToolPath('en')}`)}">`
+  );
+
+  const { selectOptions, footerLinks } = buildLanguageTargetsMarkup(
+    targetLang,
+    config,
+    (code) => getWhoisToolPath(code)
+  );
+
+  const limitationsList = Array.isArray(wLoc.limitations) ? wLoc.limitations : [];
+  const limitationsHtml = limitationsList
+    .map((item) => `<li>${escapeHtmlText(item)}</li>`)
+    .join('\n                ');
+
+  const schemaGraph = [
+    {
+      '@type': 'WebApplication',
+      '@id': `${canonicalUrl}#webapp`,
+      url: canonicalUrl,
+      name: wLoc.metaTitle || 'WHOIS & RDAP Domain Lookup',
+      description: wLoc.metaDesc || '',
+      applicationCategory: 'UtilitiesApplication',
+      operatingSystem: 'All',
+      inLanguage: targetLang,
+      isAccessibleForFree: true,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD'
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Domain Name',
+        url: `${config.siteUrl}/`,
+        email: config.contactEmail
+      }
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonicalUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: chrome.home, item: `${config.siteUrl}${homeHref}` },
+        { '@type': 'ListItem', position: 2, name: toolsHubLabel, item: `${config.siteUrl}${toolsHubHref}` },
+        { '@type': 'ListItem', position: 3, name: wLoc.breadcrumbTool || 'WHOIS / RDAP Lookup', item: canonicalUrl }
+      ]
+    }
+  ];
+  const safeJsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': schemaGraph }, null, 2).replace(/</g, '\\u003c');
+  const safeClientI18nJson = JSON.stringify(wLoc).replace(/</g, '\\u003c');
+  const siteHost = config.siteUrl.replace(/^https?:\/\//i, '');
+
+  const html = applyTemplateReplacements(rawTemplate, {
+    PAGE_LANG: escapeHtmlAttr(targetLang),
+    META_TITLE: escapeHtmlText(wLoc.metaTitle || 'WHOIS & RDAP Domain Lookup'),
+    META_DESC: escapeHtmlAttr(wLoc.metaDesc || ''),
+    CONTACT_EMAIL: escapeHtmlAttr(config.contactEmail),
+    CANONICAL_URL: escapeHtmlAttr(canonicalUrl),
+    HREFLANG_LINKS: hreflangLines.join('\n    '),
+    OG_LOCALE: escapeHtmlAttr(trustI18n.OG_LOCALE[targetLang] || 'en_US'),
+    OG_SITE_NAME: escapeHtmlAttr(INDEX_SEO_BY_LANG[targetLang]?.ogSiteName || 'Domain Name — domainname.web.id'),
+    JSON_LD: safeJsonLd,
+    HOME_HREF: escapeHtmlAttr(homeHref),
+    HOME_LABEL: escapeHtmlText(chrome.home),
+    TOOLS_HUB_HREF: escapeHtmlAttr(toolsHubHref),
+    TOOLS_HUB_LABEL: escapeHtmlText(toolsHubLabel),
+    BREADCRUMB_TOOL: escapeHtmlText(wLoc.breadcrumbTool || 'WHOIS / RDAP Lookup'),
+    HEADER_NAV_LINKS: buildEditorialHeaderNav(targetLang, 'tools', hubsData),
+    MOBILE_NAV_LINKS: buildEditorialMobileNav(targetLang, 'tools', hubsData),
+    LANG_SELECT_OPTIONS: selectOptions,
+    WHOIS_EYEBROW: escapeHtmlText(wLoc.eyebrow || ''),
+    WHOIS_H1: escapeHtmlText(wLoc.h1 || 'WHOIS & RDAP Domain Lookup'),
+    WHOIS_INTRO: escapeHtmlText(wLoc.intro || ''),
+    INPUT_LABEL: escapeHtmlText(wLoc.inputLabel || 'Domain name or URL'),
+    INPUT_PLACEHOLDER: escapeHtmlAttr(wLoc.inputPlaceholder || 'example.com'),
+    CLEAR_BTN: escapeHtmlAttr(wLoc.clearBtn || 'Clear'),
+    LOOKUP_BTN: escapeHtmlText(wLoc.lookupBtn || 'Inspect Domain'),
+    QUICK_SAMPLE_LABEL: escapeHtmlText(wLoc.quickSampleLabel || 'Quick examples:'),
+    EMPTY_STATE_TITLE: escapeHtmlText(wLoc.emptyStateTitle || ''),
+    EMPTY_STATE_BODY: escapeHtmlText(wLoc.emptyStateBody || ''),
+    LIMITATIONS_TITLE: escapeHtmlText(wLoc.limitationsTitle || ''),
+    LIMITATIONS_ITEMS_HTML: limitationsHtml,
+    WHOIS_I18N_JSON: safeClientI18nJson,
+    FOOTER_SLOGAN: escapeHtmlText(chrome.footerSlogan),
+    SITE_HOST: escapeHtmlText(siteHost),
+    FOOTER_EDITIONS_TITLE: escapeHtmlText(chrome.footerEditions),
+    FOOTER_EDITIONS_LINKS: footerLinks,
+    FOOTER_LEGAL_TITLE: escapeHtmlText(chrome.footerLegal),
+    FOOTER_LEGAL_LINKS: buildEditorialFooterLinks(targetLang),
+    FOOTER_COPYRIGHT: escapeHtmlText(chrome.copyright)
+  });
+
+  return renderStaticHtml(html, config);
+}
+
 

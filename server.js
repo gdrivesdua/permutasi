@@ -1,6 +1,7 @@
 import express from 'express';
 import crypto from 'crypto';
 import fs from 'fs';
+import net from 'node:net';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import {
@@ -12,6 +13,7 @@ import {
   loadArticleManifest,
   findPublishedArticleByRoute,
   getHubPath,
+  getWhoisToolPath,
   loadPresetGuidesCatalog,
   getGuideHubPath,
   getPresetGuidePath,
@@ -21,6 +23,7 @@ import {
   renderFaqPage,
   renderArticleHubPage,
   renderArticlePage,
+  renderWhoisToolPage,
   buildAdsTxt,
   buildRobotsTxt,
   buildSitemapXml
@@ -69,6 +72,11 @@ import {
   queryAdminDomains,
   updateAdminDomainRow
 } from './lib/d1-admin-domains.js';
+import {
+  isSafeWhoisHostname,
+  lookupWhoisRdap,
+  parseLookupTarget
+} from './lib/whois-rdap.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -183,6 +191,36 @@ for (const lang of SUPPORTED_LANGUAGES) {
       return sendRenderedPage(res, pageFile, lang);
     });
   }
+}
+
+app.get(['/en/tools/whois', '/en/tools/whois/', '/en/tools/whois/index.html'], (_req, res) => {
+  return res.redirect(301, '/tools/whois/');
+});
+
+app.get(['/tools/whois', '/tools/whois/', '/tools/whois/index.html'], (req, res) => {
+  const queryLang = String(req.query?.lang || '').toLowerCase();
+  if (SUPPORTED_LANGUAGES.includes(queryLang) && queryLang !== 'en') {
+    const qs = req.query?.domain ? `?domain=${encodeURIComponent(String(req.query.domain))}` : '';
+    return res.redirect(301, `${getWhoisToolPath(queryLang)}${qs}`);
+  }
+  const canonicalPath = getWhoisToolPath('en');
+  if (req.path !== canonicalPath) {
+    return res.redirect(301, canonicalPath);
+  }
+  const config = loadSiteConfig(__dirname);
+  return res.type('html').send(renderWhoisToolPage(__dirname, 'en', config));
+});
+
+for (const lang of SUPPORTED_LANGUAGES) {
+  if (lang === 'en') continue;
+  app.get([`/${lang}/tools/whois`, `/${lang}/tools/whois/`, `/${lang}/tools/whois/index.html`], (req, res) => {
+    const canonicalPath = getWhoisToolPath(lang);
+    if (req.path !== canonicalPath) {
+      return res.redirect(301, canonicalPath);
+    }
+    const config = loadSiteConfig(__dirname);
+    return res.type('html').send(renderWhoisToolPage(__dirname, lang, config));
+  });
 }
 
 for (const section of ARTICLE_SECTIONS) {
@@ -1044,6 +1082,99 @@ app.get('/api/admin-data/export', async (req, res) => {
     return res.send(exp.body);
   } catch (err) {
     return res.status(500).json({ ok: false, error: err?.message || 'Gagal mengekspor data D1.' });
+  }
+});
+
+function queryWhoisPort43Socket(whoisHost, asciiDomain) {
+  return new Promise((resolve) => {
+    if (!isSafeWhoisHostname(whoisHost) || !/^[a-z0-9.-]{1,253}$/.test(asciiDomain)) {
+      return resolve({ ok: false, rawText: '' });
+    }
+    const socket = net.createConnection({ host: whoisHost, port: 43 });
+    const chunks = [];
+    let totalBytes = 0;
+    let settled = false;
+    const finish = (ok) => {
+      if (settled) return;
+      settled = true;
+      try { socket.destroy(); } catch {}
+      const rawText = Buffer.concat(chunks).toString('utf8');
+      resolve({ ok: Boolean(ok && rawText.trim()), rawText });
+    };
+    socket.setTimeout(6000);
+    socket.on('connect', () => {
+      const payload = whoisHost === 'whois.verisign-grs.com'
+        ? `domain ${asciiDomain}\r\n`
+        : `${asciiDomain}\r\n`;
+      socket.write(payload);
+    });
+    socket.on('data', (chunk) => {
+      totalBytes += chunk.length;
+      if (totalBytes <= 131072) {
+        chunks.push(chunk);
+      } else {
+        finish(true);
+      }
+    });
+    socket.on('timeout', () => finish(false));
+    socket.on('error', () => finish(false));
+    socket.on('end', () => finish(true));
+  });
+}
+
+async function whoisTcpLookupNode(whoisServer, asciiDomain) {
+  const initial = await queryWhoisPort43Socket(whoisServer, asciiDomain);
+  if (!initial.ok) return initial;
+  const referralMatch = initial.rawText.match(/^\s*(?:Registrar WHOIS Server|Whois Server|Refer):\s*([a-z0-9.-]+)\s*$/im);
+  if (referralMatch) {
+    const refHost = String(referralMatch[1] || '').trim().toLowerCase();
+    if (refHost && refHost !== whoisServer.toLowerCase() && isSafeWhoisHostname(refHost)) {
+      const deeper = await queryWhoisPort43Socket(refHost, asciiDomain);
+      if (deeper.ok && deeper.rawText.length > 80) {
+        return {
+          ok: true,
+          rawText: `${initial.rawText}\n--- Referral (${refHost}) ---\n${deeper.rawText}`
+        };
+      }
+    }
+  }
+  return initial;
+}
+
+app.get('/api/whois', async (req, res) => {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  try {
+    const rawDomain = String(req.query?.domain || req.query?.q || '').trim();
+    const bypassCache = String(req.query?.refresh || '') === '1';
+    const parsed = parseLookupTarget(rawDomain);
+    if (!parsed.ok) {
+      res.setHeader('Cache-Control', 'no-store');
+      return res.status(400).json({
+        ok: false,
+        queryType: parsed.queryType,
+        code: parsed.code,
+        extractedHost: parsed.extractedHost || null,
+        error: parsed.error
+      });
+    }
+    const result = await lookupWhoisRdap(rawDomain, {
+      bypassCache,
+      whoisTcpLookup: whoisTcpLookupNode,
+      whoisProxyUrl: process.env.WHOIS_PROXY_URL || undefined
+    });
+    const ttlSeconds = Number(result.payload?.meta?.cacheTtlSeconds || 300);
+    res.setHeader(
+      'Cache-Control',
+      result.statusCode === 200 ? `public, max-age=${Math.min(1800, Math.max(120, ttlSeconds))}` : 'no-store'
+    );
+    return res.status(result.statusCode).json(result.payload);
+  } catch {
+    res.setHeader('Cache-Control', 'no-store');
+    return res.status(500).json({
+      ok: false,
+      code: 'LOOKUP_INTERNAL_ERROR',
+      error: 'Unable to complete lookup at this time. Please retry shortly.'
+    });
   }
 });
 

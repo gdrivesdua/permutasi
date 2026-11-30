@@ -17,6 +17,7 @@ import {
   renderFaqPage,
   renderArticleHubPage,
   renderArticlePage,
+  renderWhoisToolPage,
   buildCloudflareRedirects,
   buildCloudflareHeaders,
   buildAdsTxt,
@@ -88,6 +89,14 @@ for (const lang of config.languages) {
   fs.mkdirSync(path.dirname(faqOut), { recursive: true });
   fs.writeFileSync(faqOut, faqHtml, 'utf8');
   console.log(`Generated ${lang === 'en' ? 'dist/faq.html' : `dist/${lang}/faq.html`}`);
+
+  const whoisHtml = renderWhoisToolPage(rootDir, lang, config);
+  const whoisOut = lang === 'en'
+    ? path.join(distDir, 'tools', 'whois', 'index.html')
+    : path.join(distDir, lang, 'tools', 'whois', 'index.html');
+  fs.mkdirSync(path.dirname(whoisOut), { recursive: true });
+  fs.writeFileSync(whoisOut, whoisHtml, 'utf8');
+  console.log(`Generated ${lang === 'en' ? 'dist/tools/whois/index.html' : `dist/${lang}/tools/whois/index.html`}`);
 }
 
 for (const section of ARTICLE_SECTIONS) {

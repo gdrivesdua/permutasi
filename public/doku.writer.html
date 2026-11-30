@@ -112,7 +112,7 @@
                             <tr>
                                 <td class="px-4 py-2.5 font-mono font-semibold">tools</td>
                                 <td class="px-4 py-2.5 font-mono">/tools/... atau /id/tools/...</td>
-                                <td class="px-4 py-2.5">Penjelasan alat/kalkulator benchmark domain beserta contoh skor dan interpretasi.</td>
+                                <td class="px-4 py-2.5">Penjelasan alat/kalkulator benchmark domain beserta contoh skor dan interpretasi. Direktori <code class="font-mono text-xs">/tools/</code> saat ini juga telah aktif menautkan utilitas bawaan <code class="font-mono text-xs">/tools/whois/</code> (WHOIS &amp; RDAP Lookup 8 bahasa); artikel baru di section <code class="font-mono text-xs">tools</code> akan berdampingan di direktori tersebut.</td>
                             </tr>
                         </tbody>
                     </table>
@@ -180,7 +180,7 @@
                 <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
                     <li>Periksa panel <strong>Checklist Kualitas</strong> di sidebar kanan bawah (pastikan judul maks. 60 karakter, meta description 115–155 karakter, minimal 2 bagian H2 atau &ge; 6 bagian untuk artikel pillar, minimal 2 FAQ, dan kedalaman kata minimal 800+ kata terpenuhi).</li>
                     <li>Saat menerbitkan artikel multibahasa, pastikan contoh nama domain (SLD) dan ccTLD regional unik sesuai budaya audiens bahasa tersebut (tidak menduplikasi contoh domain antarbahasa) serta gunakan slug Inggris ringkas untuk edisi Indonesia (<code class="font-mono text-xs">id</code>).</li>
-                    <li>Utamakan tautan internal ke generator <code class="font-mono text-xs">domainname.web.id</code>, halaman <code class="font-mono text-xs">/guide/&lt;preset&gt;/</code>, dan panduan lain tanpa menaruh tautan eksternal keluar situs kecuali sangat diperlukan.</li>
+                    <li>Utamakan tautan internal ke generator <code class="font-mono text-xs">domainname.web.id</code>, halaman alat <code class="font-mono text-xs">/tools/whois/</code> (atau versi bahasa lokal <code class="font-mono text-xs">/&lt;lang&gt;/tools/whois/</code> saat membahas cek status RDAP/WHOIS, kunci domain EPP, DNSSEC, atau tanggal kedaluwarsa), halaman <code class="font-mono text-xs">/guide/&lt;preset&gt;/</code>, dan panduan lain tanpa menaruh tautan eksternal keluar situs kecuali sangat diperlukan.</li>
                     <li>Jika mengutip statistik ketersediaan domain dari database, isi kolom <em>Snapshot Dataset D1</em> (jumlah sampel &amp; rentang tanggal) serta <em>Catatan Metodologi</em>.</li>
                     <li>Hindari mengklaim bahwa suatu nama domain "dijamin ranking #1 di Google" atau "pasti tersedia selamanya" tanpa mengingatkan pembaca untuk memeriksa merek dagang dan cek RDAP/registrar terbaru.</li>
                     <li>Centang 2–4 <strong>Artikel Terkait (Related IDs)</strong> di sidebar kanan agar pembaca diarahkan ke panduan relevan lainnya.</li>
@@ -236,6 +236,13 @@
                         <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
                             <li>Editor, pratinjau, penghitung kata, dan builder statis kini menjaga utuh format poin berlabel <code class="font-mono text-xs">{ label, text }</code> di dalam sub-bagian H3 (<code class="font-mono text-xs">subsections[].bullets</code>) sehingga tampil rapi sebagai <strong>Label:</strong> Penjelasan (mencegah bug <code class="font-mono text-xs">[object Object]</code>).</li>
                             <li>Ditambahkan dukungan penuh blok <code class="font-mono text-xs">paragraphsAfterTable</code> di bagian penutup tabel H2 agar narasi kesimpulan setelah tabel tetap terbawa saat render statis maupun penyimpanan melalui <code class="font-mono text-xs">/admin-articles/</code>.</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/50 space-y-1.5">
+                        <p class="font-bold text-slate-900 dark:text-white">Pembaruan 7 — Peluncuran Halaman Alat WHOIS / RDAP (<code class="font-mono text-xs">/tools/whois/</code>) &amp; Aktivasi Hub <code class="font-mono text-xs">/tools/</code></p>
+                        <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                            <li>Halaman alat bawaan <strong>WHOIS &amp; RDAP Domain Lookup</strong> kini aktif di <code class="font-mono text-xs">/tools/whois/</code> (dan 8 rute bahasa <code class="font-mono text-xs">/id/tools/whois/</code>–<code class="font-mono text-xs">/ja/tools/whois/</code>) dengan kartu direktori resmi di hub <code class="font-mono text-xs">/tools/</code>.</li>
+                            <li>Penulis disarankan menautkan secara internal ke <code class="font-mono text-xs">/tools/whois/</code> (atau rute bahasa lokalnya) ketika membahas pengecekan status registrasi domain, kunci transfer EPP, DNSSEC, umur/masa aktif domain, atau kontak penyalahgunaan/ICANN RDRS.</li>
                         </ul>
                     </div>
                 </div>
