@@ -375,7 +375,7 @@ export function normalizeAdSenseIds(rawPublisherId) {
 export function normalizeGaMeasurementId(rawId) {
   const val = String(rawId || '').trim();
   if (!val) return '';
-  if (/^(G|GT|AW|DC)-[A-Z0-9-]+$/i.test(val)) {
+  if (/^(G|GT|AW|DC|GTM)-[A-Z0-9-]+$/i.test(val)) {
     return val.toUpperCase();
   }
   return '';
@@ -481,14 +481,24 @@ export function buildHeadTags(config) {
 
   const gaId = config.googleAnalytics.measurementId;
   if (gaId) {
-    const safeGaJson = JSON.stringify(gaId).replace(/</g, '\\u003c');
-    lines.push(`    <!-- Google Analytics (GA4) -->`);
-    lines.push(
-      `    <script async src="https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}"></script>`
-    );
-    lines.push(
-      `    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${safeGaJson});</script>`
-    );
+    if (gaId.startsWith('GTM-')) {
+      lines.push(`    <!-- Google Tag Manager / Google Analytics -->`);
+      lines.push(
+        `    <script async src="https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gaId)}"></script>`
+      );
+      lines.push(
+        `    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>`
+      );
+    } else {
+      const safeGaJson = JSON.stringify(gaId).replace(/</g, '\\u003c');
+      lines.push(`    <!-- Google Analytics (GA4) -->`);
+      lines.push(
+        `    <script async src="https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}"></script>`
+      );
+      lines.push(
+        `    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',${safeGaJson});</script>`
+      );
+    }
   }
 
   if (lines.length === 0) {

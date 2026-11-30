@@ -3,7 +3,7 @@
   "contactEmail": "admin@domainname.web.id",
   "languages": ["en", "id", "es", "pt", "fr", "de", "ru", "ja"],
   "googleAnalytics": {
-    "measurementId": ""
+    "measurementId": "G-N9W2F7PMYN"
   },
   "googleSearchConsole": {
     "verificationToken": ""
