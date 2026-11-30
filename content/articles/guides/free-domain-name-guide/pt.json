@@ -1,0 +1,249 @@
+{
+  "id": "free-domain-name-guide",
+  "lang": "pt",
+  "readingTimeMinutes": 11,
+  "breadcrumbLabel": "Domínio Grátis e Alternativas",
+  "keyTakeaways": [
+    "Opções legítimas sem custo inicial ainda existem pelo GitHub Student Developer Pack para estudantes, pacotes anuais de hospedagem com 1º ano incluso e subdomínios $0 vitalícios no GitHub Pages, Cloudflare Pages e Blogger.",
+    "O Freenom (.tk, .ml, .ga, .cf, .gq) encerrou novos registros gratuitos em março de 2023 e deixou o mercado de domínios em 2024 — evite sites externos que prometem novos domínios gratuitos do Freenom.",
+    "Quase toda oferta de 'domínio .com grátis' cobre apenas os primeiros 12 meses junto a um plano anual de hospedagem; a taxa de renovação do segundo ano define o custo real.",
+    "Para lojas, empresas ou marcas duradouras, vale registrar um domínio próprio acessível (.com, .com.br, .pt ou .io) encontrado com fórmulas de nomes no domainname.web.id para evitar dependência de plataforma."
+  ],
+  "sections": [
+    {
+      "anchor": "vale-a-pena-dominio-gratis",
+      "heading": "1. Introdução: Ainda dá para ter um domínio grátis e vale a pena?",
+      "paragraphs": [
+        "Colocar o seu primeiro site no ar não exige um grande orçamento logo na largada. Seja para montar um portfólio acadêmico, testar deploys estáticos ou validar uma ideia antes de investir em tráfego pago, procurar um **domínio grátis** é um caminho natural.",
+        "Antes de aproveitar qualquer oferta, porém, é essencial separar três modelos bem diferentes vendidos sob o mesmo rótulo. Primeiro, **programas estudantis** que liberam 1 ano de um domínio real mediante vínculo acadêmico comprovado. Segundo, **combos de hospedagem**, que isentam a anuidade inicial do domínio dentro da contratação anual de servidor. Terceiro, **subdomínios de plataforma**, gratuitos para sempre, mas ligados ao endereço do provedor.",
+        "Essa diferença define o seu nível real de controle. Um domínio próprio como `serraluz.com` ou `oficinacosta.com.br` fica na sua conta do registrador, aponta via DNS para qualquer servidor e habilita e-mail profissional `contato@serraluz.com`. Já um subdomínio como `cadernoalto.blogspot.com` ou `codigomar.github.io` permanece preso aos termos e ao nome da plataforma.",
+        "**Resumo direto:** Sim, rotas gratuitas funcionam muito bem para estudar, criar protótipos e publicar documentação sem gastar nada. Assim que você passar a vender produtos, investir em autoridade orgânica ou consolidar uma marca, um domínio próprio e [em conformidade com a RFC 1035](/pt/guides/rfc-1035-domain-compliance/) se paga rapidamente."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domínio raiz próprio vs. subdomínio gratuito de plataforma",
+        "body": "Se amanhã você migrar seu site estático para uma VPS ou plataforma de e-commerce, um domínio próprio (`serraluz.com`) exige apenas ajustar registros DNS sem quebrar nenhum link. Um subdomínio (`cadernoalto.blogspot.com`) não pode ser transferido para outro provedor."
+      }
+    },
+    {
+      "anchor": "onde-conseguir-dominio-gratis",
+      "heading": "2. Onde conseguir um domínio grátis (opções reais e ativas)",
+      "paragraphs": [
+        "O cenário dos domínios gratuitos mudou bastante após o fim das antigas extensões gratuitas tomadas por spam automatizado. Veja o panorama atualizado de novembro de 2026 com o que realmente funciona e suas exigências."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Situação do Freenom (.tk, .ml, .ga, .cf, .gq)",
+          "paragraphs": [
+            "Durante anos, o **Freenom** liderou listas de domínio gratuito por liberar registros `.tk`, `.ml`, `.ga`, `.cf` e `.gq` sem pagamento inicial. Estudantes e desenvolvedores o utilizavam amplamente para testes de DNS e projetos pessoais.",
+            "Esse ciclo chegou ao fim. O Freenom interrompeu novos registros gratuitos em **março de 2023** e encerrou suas atividades no setor de registro de domínios em **2024**, após disputas jurídicas e operacionais. Essas extensões não estão mais disponíveis em cadastro gratuito aberto.",
+            "Desconfie de tutoriais antigos ou páginas de terceiros prometendo registrar domínios Freenom gratuitos hoje. Para qualquer projeto atual, **o Freenom não é mais uma opção válida nem recomendada**."
+          ]
+        },
+        {
+          "heading": "2.2 GitHub Student Developer Pack / GitHub Education",
+          "paragraphs": [
+            "Para quem está matriculado no ensino médio, técnico ou superior, o **GitHub Student Developer Pack** do GitHub Education continua sendo a forma mais limpa de obter um domínio real de primeiro nível gratuitamente, sem precisar contratar hospedagem paga.",
+            "Por meio de registradores parceiros oficiais, estudantes aprovados costumam receber 12 meses gratuitos em extensões voltadas a criadores e tecnologia — como `.me` (via Namecheap), opções como `.live`, `.studio`, `.software`, `.app` ou `.dev` (via Name.com) e um domínio `.tech` pelo primeiro ano. Como os parceiros podem variar anualmente, confira sempre os benefícios ativos no painel estudantil.",
+            "Para resgatar: acesse sua conta GitHub, envie a comprovação acadêmica no GitHub Education (e-mail institucional ou comprovante de matrícula), aguarde a aprovação e aplique o cupom no checkout do registrador parceiro. Lembre-se de que a renovação padrão passa a valer a partir do segundo ano."
+          ]
+        },
+        {
+          "heading": "2.3 Registradores com domínio 'grátis' na hospedagem anual",
+          "paragraphs": [
+            "Grandes registradores e empresas de hospedagem — como **GoDaddy** (em planos anuais elegíveis para `.com`, `.net`, `.org`, `.xyz` ou `.club`) e **Hostinger** (em planos anuais compartilhados ou WordPress) — oferecem com frequência o primeiro ano de domínio sem custo extra.",
+            "Na prática, trata-se de um **desconto embutido no pacote**: o custo de atacado do primeiro ano entra na assinatura anual do servidor. Se você já precisa contratar hospedagem por 12 meses, aproveitar o `.com` ou `.pt` incluso gera economia real. Se você só quer guardar o nome ou hospedar grátis em redes estáticas, pagar o combo apenas pelo domínio tende a sair mais caro.",
+            "Antes de concluir o pedido, confira quatro pontos: confirme que a isenção vale apenas para o 1º ano, cheque o valor cheio da renovação no 2º ano com taxas ICANN, verifique eventuais regras de CPF/CNPJ ou residência em ccTLDs e confirme a liberdade de transferência após o período inicial."
+          ]
+        },
+        {
+          "heading": "2.4 Subdomínios gratuitos para sempre (GitHub Pages, Cloudflare Pages, Blogger, Vercel)",
+          "paragraphs": [
+            "Se você busca uma solução **definitiva sem cartão de crédito, sem vínculo estudantil e sem boletos de renovação**, utilizar um subdomínio em plataformas consolidadas é a alternativa mais segura.",
+            "Boas opções incluem **GitHub Pages** (`codigomar.github.io`) e **Cloudflare Pages** (`codigomar.pages.dev`) para portfólios e documentação, **Netlify** (`trilhaverde.netlify.app`) e **Vercel** (`trilhaverde.vercel.app`) para aplicações web, além de **Blogger** (`cadernoalto.blogspot.com`) ou **WordPress.com** (`cadernoalto.wordpress.com`) para blogs rápidos.",
+            "Todas entregam HTTPS automático e boa estabilidade sem manutenção de servidor. A contrapartida é dividir a URL com a marca da plataforma e não contar com caixas de e-mail personalizadas sob domínio próprio."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "vantagens-desvantagens-riscos",
+      "heading": "3. Vantagens, desvantagens e riscos ocultos do domínio grátis",
+      "paragraphs": [
+        "Endereços sem custo facilitam o primeiro passo na web, mas cobram seu preço em limitações técnicas e de marca quando o site ganha tração. Avaliar os dois lados evita retrabalho futuro."
+      ],
+      "bullets": [
+        {
+          "label": "Vantagem 1 — Zero risco financeiro para aprender",
+          "text": "Permite praticar zonas DNS, SSL e publicação estática sem assumir renovações anuais."
+        },
+        {
+          "label": "Vantagem 2 — Hospedagem e HTTPS prontos",
+          "text": "Subdomínios de desenvolvedores e blogs dispensam configuração manual de servidor."
+        },
+        {
+          "label": "Vantagem 3 — Agilidade para demos e hackathons",
+          "text": "Excelente escolha para protótipos, trabalhos acadêmicos e documentações open source."
+        },
+        {
+          "label": "Risco 1 — Ausência de propriedade real",
+          "text": "Mudanças de política, bloqueios de conta ou encerramento do serviço podem tirar seu endereço do ar."
+        },
+        {
+          "label": "Risco 2 — Menor credibilidade e sem e-mail próprio",
+          "text": "Clientes confiam muito mais em `serraluz.com` do que em `cadernoalto.blogspot.com`, e subdomínios não permitem criar `oi@serraluz.com`."
+        },
+        {
+          "label": "Risco 3 — Pegadinhas de renovação e filtros antispam",
+          "text": "Ofertas grátis no 1º ano podem renovar acima da média no 2º ano, enquanto antigas extensões grátis sofreram bloqueios severos por spam."
+        }
+      ],
+      "table": {
+        "caption": "Comparativo entre rotas gratuitas e domínios próprios acessíveis",
+        "headers": ["Opção", "Custo Ano 1", "Custo Ano 2+", "Controle e Portabilidade", "Indicado Para"],
+        "rows": [
+          ["GitHub Student Pack (.me / .dev / .tech)", "$0 (vínculo estudantil)", "Renovação padrão do registrador", "Controle total de DNS e transferência", "Estudantes, devs e portfólios"],
+          ["Combo anual de hospedagem (.com / .pt)", "$0 domínio (com plano pago)", "Renovação cheia + hospedagem", "Controle DNS após trava inicial", "Quem já vai pagar 12 meses de host"],
+          ["Subdomínio de plataforma (Pages / Blogspot)", "$0 para sempre", "$0 para sempre", "Preso à plataforma; sem transferência", "Estudos, demos, docs e hobby blogs"],
+          ["Domínio próprio acessível (.com / .com.br / .pt / .io)", "Registro anual enxuto", "Renovação anual previsível", "100% posse, DNS, e-mail e autoridade SEO", "Empresas, lojas, criadores e marcas"]
+        ]
+      }
+    },
+    {
+      "anchor": "quando-migrar-para-dominio-proprio",
+      "heading": "4. Quando vale a pena migrar para um domínio pago próprio?",
+      "paragraphs": [
+        "Começar com um subdomínio gratuito faz sentido enquanto você testa uma ideia. Contudo, adiar demais a troca depois que o projeto ganha audiência gera dor de cabeça para corrigir links, atualizar redes sociais e recuperar acessos.",
+        "Registre um domínio próprio assim que atingir qualquer um destes cinco marcos:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Você recebe pagamentos ou propostas comerciais",
+          "text": "Para lojas, serviços ou SaaS, um endereço limpo como `lojavento.com.br` ou `portoideia.pt` transmite confiança imediata."
+        },
+        {
+          "label": "2. Precisa de e-mail profissional com sua marca",
+          "text": "Enviar orçamentos por `contato@oficinacosta.com.br` evita cair na caixa de spam e reforça seu posicionamento."
+        },
+        {
+          "label": "3. Vai investir em SEO orgânico de longo prazo",
+          "text": "Todo artigo publicado e cada backlink conquistado em domínio próprio seguem com você se trocar de servidor. Veja a base técnica em [O que é um nome de domínio?](/pt/guides/what-is-a-domain-name/)."
+        },
+        {
+          "label": "4. Quer um nome curto e fácil de falar",
+          "text": "Remover sufixos como `.github.io` ou `.wordpress.com` evita erros de digitação quando alguém ouve sua marca."
+        },
+        {
+          "label": "5. Exige controle completo de DNS e integrações",
+          "text": "Autenticação de e-mail SPF/DKIM, CDN próprio e subdomínios dedicados exigem domínio raiz sob sua titularidade."
+        }
+      ]
+    },
+    {
+      "anchor": "alternativas-acessiveis-e-formulas-de-nomes",
+      "heading": "5. Alternativas acessíveis e como descobrir nomes disponíveis",
+      "paragraphs": [
+        "Sair do plano gratuito não significa pagar fortunas por domínios no mercado secundário. Extensões tradicionais como `.com`, opções regionais como `.com.br` ou `.pt`, além de alternativas modernas como `.io`, `.co` e `.dev`, continuam com valores acessíveis em registradores transparentes.",
+        "Na maioria das vezes, iniciantes só recorrem a extensões duvidosas porque a primeira palavra imaginada em `.com` já tem dono. Em vez de apelar para hifens ou números, combine termos no **[Gerador de Nomes de Domínio (domainname.web.id/pt/)](https://domainname.web.id/pt/)** para achar nomes curtos compatíveis com a RFC 1035 e livres agora:"
+      ],
+      "bullets": [
+        {
+          "label": "Estilos Pronunciáveis",
+          "text": "Gere nomes fluidos com [Terminação Suave](/pt/guide/any-cv/), [Curto e Marcante](/pt/guide/cv-cv/) e [Ponte Vocálica](/pt/guide/swap-vowel/), chegando a opções sonoras como `serrara` ou `marova`."
+        },
+        {
+          "label": "Estratégias de Disponibilidade .COM",
+          "text": "Contorne a disputa do `.com` usando [Prefixo de Ação](/pt/guide/action-prefix/) (`abreoficina.com`), [Sufixo de Nicho](/pt/guide/niche-suffix/) (`farois.co`), [Par Modificador](/pt/guide/modifier-pair/) (`serraluz.com`) e [Queda de Vogal](/pt/guide/vowel-drop/)."
+        },
+        {
+          "label": "Estratégias de Marca e Cunhagem",
+          "text": "Crie nomes originais para startups via [Sufixos Compostos](/pt/guide/compound-suffix/) (`ventoflow.io`), [Raízes Latinas e Gregas](/pt/guide/latin-greek-roots/) e [Metáfora de Marca](/pt/guide/brand-metaphor/)."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Teste ideias econômicas disponíveis em segundos",
+        "body": "Experimente combinações prontas no gerador com buscas como [domainname.web.id/pt/?kw=serra&kw2=luz](https://domainname.web.id/pt/?kw=serra&kw2=luz), [domainname.web.id/pt/?kw=oficina&kw2=digital](https://domainname.web.id/pt/?kw=oficina&kw2=digital) ou [domainname.web.id/pt/?kw=porto&kw2=estudio](https://domainname.web.id/pt/?kw=porto&kw2=estudio) e confira disponibilidade via RDAP/DNS em tempo real."
+      }
+    },
+    {
+      "anchor": "checklist-antes-de-registrar",
+      "heading": "6. Checklist antes de resgatar uma promoção ou domínio econômico",
+      "paragraphs": [
+        "Antes de confirmar um voucher estudantil, aproveitar um combo anual de hospedagem ou comprar um `.com` avulso, revise estes cinco pontos essenciais:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Confira o preço de renovação no 2º ano",
+          "text": "Não olhe apenas para o banner de '$0' inicial; verifique a tabela regular de renovação e taxas ICANN."
+        },
+        {
+          "label": "2. Garanta titularidade e transferência livre",
+          "text": "Registre sob um e-mail seu e confira a possibilidade de transferir o domínio após os 60 dias padrão."
+        },
+        {
+          "label": "3. Exija privacidade WHOIS/RDAP gratuita",
+          "text": "Bons registradores oferecem proteção de dados sem cobrança extra anual, respeitando regras locais de ccTLDs."
+        },
+        {
+          "label": "4. Verifique histórico e registro de marca",
+          "text": "Cheque se o nome não teve histórico problemático e consulte bases de marcas seguindo nosso guia sobre [como escolher um nome de domínio](/pt/guides/como-escolher-nome-de-dominio/)."
+        },
+        {
+          "label": "5. Valide sintaxe RFC 1035 e clareza",
+          "text": "Prefira nomes curtos sem hifens nem dígitos filtrando suas opções no [domainname.web.id/pt/](https://domainname.web.id/pt/?kw=marca&kw2=online)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Cuidado com 'domínio grátis' com trava de saída",
+        "body": "Desconfie de plataformas obscuras que dão um 'domínio grátis' mantendo a propriedade legal no nome da empresa, bloqueando DNS avançado ou cobrando multa para liberar a transferência."
+      }
+    },
+    {
+      "anchor": "conclusao-matriz-decisao",
+      "heading": "7. Conclusão e matriz prática de decisão",
+      "paragraphs": [
+        "Ainda é possível publicar sem pagar caro por endereço web, desde que você conheça os limites reais de cada opção. Como o **Freenom não oferece mais novos registros gratuitos**, as três vias confiáveis hoje são o **GitHub Student Developer Pack**, os **subdomínios $0 de plataformas consolidadas** e os **combos anuais de hospedagem** quando você já precisa do servidor.",
+        "No momento em que seu projeto deixar a fase de testes para conquistar clientes ou leitores fiéis, investir em um domínio próprio protege todo o esforço aplicado no site."
+      ],
+      "table": {
+        "caption": "Matriz rápida de escolha conforme o objetivo do site",
+        "headers": ["Objetivo do Projeto", "Caminho Recomendado", "Por Que Funciona Melhor"],
+        "rows": [
+          ["Estudar HTML/CSS ou manter blog casual", "Subdomínio Blogger ou WordPress.com", "$0 vitalício, sem cartão e HTTPS pronto"],
+          ["Portfólio dev e documentação técnica", "GitHub Pages / Cloudflare Pages / Vercel", "CDN global rápido, deploy via Git e $0 fixo"],
+          ["Projeto escolar ou universitário", "GitHub Student Pack (.me / .dev / .tech)", "TLD real grátis por 1 ano para treinar DNS"],
+          ["Loja virtual, SaaS ou empresa", "Domínio próprio .com / .com.br / .pt / .io", "Credibilidade alta, e-mail próprio e SEO portátil"],
+          ["Orçamento curto com controle total", "Registro transparente .com / .me / .co", "Renovação clara e gestão livre no registrador"]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Comece sem custos enquanto valida sua ideia e garanta um nome curto e memorável em **[domainname.web.id/pt/](https://domainname.web.id/pt/)** assim que o projeto ganhar fôlego."
+      ]
+    }
+  ],
+  "methodologyNote": "As extensões parceiras do pacote estudantil, os combos de domínio com hospedagem anual e o encerramento do Freenom (suspensão dos registros grátis em 2023 e saída do mercado em 2024) refletem o cenário verificado em novembro de 2026 e podem mudar conforme cada provedor. As consultas ao vivo do domainname.web.id aplicam filtragem RFC 1035 junto a verificações RDAP e DNS/NS, sem substituir pesquisa de marcas nem cotação final de checkout.",
+  "faqs": [
+    {
+      "q": "O Freenom ainda oferece domínios .tk, .ml, .ga, .cf ou .gq grátis?",
+      "a": "Não. O Freenom interrompeu novos cadastros gratuitos em março de 2023 e saiu do mercado de registro de domínios em 2024. As alternativas gratuitas confiáveis hoje são subdomínios como GitHub Pages e Cloudflare Pages ou o GitHub Student Developer Pack para estudantes."
+    },
+    {
+      "q": "Como conseguir um domínio .com grátis de verdade?",
+      "a": "Um .com avulso não existe grátis de forma permanente porque o registro central cobra taxa de atacado. Você consegue isenção no primeiro ano apenas ao contratar planos anuais de hospedagem elegíveis, pagando a renovação normal a partir do segundo ano."
+    },
+    {
+      "q": "Qual a diferença entre domínio grátis por 1 ano e subdomínio grátis?",
+      "a": "Um domínio grátis no 1º ano entrega controle total de um endereço raiz como serraluz.com por 12 meses junto à hospedagem, com renovação paga depois. Um subdomínio como codigomar.github.io continua $0 para sempre, mas preso ao domínio da plataforma."
+    },
+    {
+      "q": "Subdomínio grátis atrapalha o SEO ou aprovação de anúncios?",
+      "a": "O Google indexa normalmente bons conteúdos em plataformas conhecidas como Blogger ou GitHub Pages, porém construir autoridade duradoura, confiança comercial e monetização independente é muito mais seguro com domínio próprio."
+    },
+    {
+      "q": "Qual a melhor alternativa barata quando um domínio grátis não atende?",
+      "a": "Escolha um registrador transparente com renovação justa em .com, .com.br, .pt ou .me, e utilize o domainname.web.id/pt/ para gerar combinações curtas, fáceis de pronunciar e disponíveis em tempo real."
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "id": "how-to-buy-a-domain-name",
+  "lang": "pt",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "Como Comprar um Domínio",
+  "keyTakeaways": [
+    "Registrar seu domínio por 1 ano em um provedor transparente já basta para começar; lembre-se de que o domínio é apenas o endereço — ainda é preciso hospedagem ou plataforma web para publicar o site.",
+    "Antes de pagar, valide a sintaxe RFC 1035, verifique marcas registradas e cheque a disponibilidade ao vivo no domainname.web.id/pt/ para evitar hifens e números confusos.",
+    "Cuidado com a armadilha de renovação: promoções iniciais baixas podem dobrar ou triplicar no segundo ano, por isso compare sempre o valor cheio de renovação e a privacidade WHOIS gratuita.",
+    "Logo após a compra, clique no link de verificação de e-mail da ICANN (quando aplicável), configure nameservers ou registros DNS e ative a trava de transferência com 2FA."
+  ],
+  "sections": [
+    {
+      "anchor": "introducao-comprar-dominio",
+      "heading": "1. Introdução: O que saber antes de comprar um domínio",
+      "paragraphs": [
+        "Quer colocar seu primeiro site no ar, mas ainda tem dúvidas sobre como comprar um nome de domínio do zero até deixá-lo ativo? Apesar de parecer técnico, o processo de registro é rápido mesmo para quem está começando agora.",
+        "O domínio é o endereço digitado no navegador — como `novavale.com` ou `lojavertente.com.br` — que leva o visitante ao seu projeto. Ter endereço próprio passa profissionalismo, facilita o boca a boca e habilita contas de e-mail corporativo.",
+        "Um detalhe essencial antes da compra: **registrar um domínio não coloca o site no ar automaticamente**. O domínio funciona como a placa de endereço do imóvel, enquanto os arquivos, imagens e textos ficam na **hospedagem** ou no construtor de sites. Você pode adquirir o domínio agora e conectá-lo depois à hospedagem que preferir, até mesmo em empresas diferentes.",
+        "Neste guia passo a passo, você verá o planejamento prévio, como comparar registradores nacionais e internacionais, os cuidados no checkout, as configurações obrigatórias pós-compra e como fugir de tarifas surpresa na renovação."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domínio e hospedagem não precisam ser da mesma empresa",
+        "body": "Você pode registrar seu domínio em um provedor focado em transparência (como Registro.br ou registradores internacionais de custo fixo) e apontar o DNS para qualquer hospedagem ou plataforma estática separada."
+      }
+    },
+    {
+      "anchor": "preparacao-antes-de-comprar",
+      "heading": "2. Preparação antes de comprar um domínio",
+      "paragraphs": [
+        "Dedicar quinze minutos antes de abrir o carrinho evita erros de digitação permanentes, gastos desnecessários com extras e futuras trocas de marca."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Defina e pesquise um nome disponível",
+          "paragraphs": [
+            "Para negócios, priorize o nome da marca; para blogs e portfólios, escolha termos fáceis de lembrar e digitar. Garanta conformidade técnica com a [RFC 1035](/pt/guides/rfc-1035-domain-compliance/) (apenas letras `a-z`, números `0-9` e hifens internos), boa pronúncia falada e ausência de conflito com marcas registradas.",
+            "Se a sua primeira ideia como `farolweb.com` já tiver dono, evite improvisar números e utilize padrões estruturados no **[Gerador de Nomes de Domínio (domainname.web.id/pt/)](https://domainname.web.id/pt/)** para descobrir alternativas livres:"
+          ],
+          "bullets": [
+            {
+              "label": "Estilos Pronunciáveis",
+              "text": "Gere nomes sonoros com [Terminação Suave](/pt/guide/any-cv/), [Curto e Marcante](/pt/guide/cv-cv/) e [Ponte Vocálica](/pt/guide/swap-vowel/) fáceis de soletrar."
+            },
+            {
+              "label": "Estratégias de Disponibilidade .COM",
+              "text": "Contorne palavras concorridas no `.com` via [Prefixo de Ação](/pt/guide/action-prefix/) (`abreloja.com`), [Sufixo de Nicho](/pt/guide/niche-suffix/) (`farolhub.co`), [Par Modificador](/pt/guide/modifier-pair/) e [Queda de Vogal](/pt/guide/vowel-drop/)."
+            },
+            {
+              "label": "Estratégias de Marca e Cunhagem",
+              "text": "Desenvolva identidades modernas com [Sufixos Compostos](/pt/guide/compound-suffix/), [Raízes Latinas e Gregas](/pt/guide/latin-greek-roots/), [Aliteração](/pt/guide/alliteration-match/) e [Metáfora de Marca](/pt/guide/brand-metaphor/)."
+            }
+          ]
+        },
+        {
+          "heading": "2.2 Escolha a extensão ideal (.com, .com.br, .pt)",
+          "paragraphs": [
+            "A extensão (*Top-Level Domain*) indica o posicionamento do projeto. Enquanto `.com` domina o reconhecimento global, `.com.br` e `.pt` reforçam confiança regional e presença local nos buscadores."
+          ]
+        },
+        {
+          "heading": "2.3 Separe e-mail próprio e forma de pagamento",
+          "paragraphs": [
+            "O registrador usará seu e-mail principal para enviar confirmações de posse, links de verificação ICANN e alertas de vencimento. Cadastre sempre sob um e-mail seu de uso contínuo — jamais um endereço temporário ou conta de terceiros — e tenha em mãos Pix, boleto, cartão ou método compatível."
+          ]
+        },
+        {
+          "heading": "2.4 Planeje o orçamento considerando a renovação",
+          "paragraphs": [
+            "Não decida apenas pelo preço promocional do primeiro ano. Um `.com` anunciado por **R$ 19,90** na entrada e renovado por **R$ 89,90/ano** nos anos 2 e 3 totaliza **R$ 199,70** em três anos. Compare sempre o custo acumulado."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Guia prático das extensões mais usadas em português",
+        "headers": ["Extensão", "Uso Recomendado", "Regras e Observações"],
+        "rows": [
+          [".com", "Empresas, projetos globais, e-commerce", "Registro aberto internacional; alta memorabilidade"],
+          [".com.br / .pt", "Marcas e lojas voltadas ao Brasil ou Portugal", "Exige CPF/CNPJ válido no Registro.br (.com.br) ou regras locais (.pt)"],
+          [".net / .org", "Tecnologia/redes (.net) e instituições (.org)", "Registro livre; alternativas clássicas ao .com"],
+          [".io / .co", "Startups de software e serviços digitais", "Custo anual mais elevado do que extensões tradicionais"],
+          [".info / .me", "Portais de conteúdo (.info) e portfólio pessoal (.me)", "Entrada acessível; confira o valor cheio de renovação"]
+        ]
+      }
+    },
+    {
+      "anchor": "escolhendo-melhor-registrador",
+      "heading": "3. Como escolher um bom registrador de domínios",
+      "paragraphs": [
+        "O registrador é a entidade oficial responsável pelo cadastro, painel DNS e renovação do seu endereço. Avalie os principais perfis disponíveis:"
+      ],
+      "bullets": [
+        {
+          "label": "Registro.br (Oficial para domínios .br)",
+          "text": "Referência direta para `.com.br` e demais terminações brasileiras com preço anual estável em reais, pagamento por Pix/boleto e sem pegadinhas de renovação."
+        },
+        {
+          "label": "Namecheap e Porkbun (Internacionais)",
+          "text": "Ótimas opções para `.com` e gTLDs com interface limpa, gerenciamento completo de DNS e privacidade WHOIS gratuita nos domínios elegíveis."
+        },
+        {
+          "label": "Cloudflare Registrar (Preço de custo)",
+          "text": "Cobra o valor de atacado sem margem comercial para renovações transparentes, mas exige que o domínio utilize exclusivamente os nameservers da Cloudflare."
+        },
+        {
+          "label": "Registradores com hospedagem (Hostinger, GoDaddy)",
+          "text": "Práticos por reunirem tudo em um só painel e oferecerem promoções iniciais, exigindo atenção redobrada aos extras no checkout e às taxas do 2º ano."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "6 pontos obrigatórios ao comparar registradores",
+        "body": "Verifique sempre: (1) valor de renovação a partir do 2º ano, (2) clareza do editor DNS, (3) privacidade WHOIS/RDAP inclusa, (4) facilidade de transferência sem multas, (5) autenticação em dois fatores (**2FA**), e (6) qualidade do suporte."
+      }
+    },
+    {
+      "anchor": "passo-a-passo-compra",
+      "heading": "4. Passo a passo para comprar seu domínio até o pagamento",
+      "paragraphs": [
+        "Independentemente do provedor escolhido, o fluxo de compra segue quatro etapas bem definidas."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Pesquisar disponibilidade e entender os status",
+          "paragraphs": [
+            "Teste ideias livres primeiro no **[domainname.web.id/pt/](https://domainname.web.id/pt/?kw=ponto&kw2=claro)** antes de abrir o registrador, e digite o nome escolhido como `pontoclaro.com` na busca. O sistema retorna três cenários:"
+          ],
+          "bullets": [
+            {
+              "label": "Disponível (Available)",
+              "text": "Livre para registro imediato pela tabela padrão."
+            },
+            {
+              "label": "Registrado (Taken)",
+              "text": "Já pertence a outro titular; ajuste o termo com prefixos, sufixos ou extensão regional."
+            },
+            {
+              "label": "Domínio Premium",
+              "text": "Negociado a valores altos por revenda; dispensável para projetos iniciantes."
+            }
+          ]
+        },
+        {
+          "heading": "4.2 Definir o período de registro (1 ano ou mais)",
+          "paragraphs": [
+            "Para quem está começando, contratar **1 ano** reduz o compromisso inicial. Em projetos empresariais já consolidados, registrar por 2 a 5 anos evita esquecimentos anuais — lembrando que ainda será necessário renovar ao fim do ciclo."
+          ]
+        },
+        {
+          "heading": "4.3 Avaliar add-ons no carrinho sem pagar à toa",
+          "paragraphs": [
+            "Nesta tela surgem ofertas complementares opcionais. Mantenha apenas o essencial:"
+          ],
+          "bullets": [
+            {
+              "label": "Privacidade WHOIS / RDAP",
+              "text": "Oculta seus dados pessoais em consultas públicas de gTLDs; muitos provedores já oferecem sem custo adicional."
+            },
+            {
+              "label": "E-mail profissional",
+              "text": "Contas como `contato@trilhamata.com.br` podem ser criadas depois via hospedagem ou provedor de e-mail dedicado."
+            },
+            {
+              "label": "Hospedagem e Certificado SSL",
+              "text": "Dispense SSL pago se sua hospedagem ou rede estática (Cloudflare Pages, GitHub Pages) já fornece **SSL gratuito (Let's Encrypt)**."
+            }
+          ]
+        },
+        {
+          "heading": "4.4 Conferir a grafia e concluir o checkout",
+          "paragraphs": [
+            "Revise letra por letra antes de confirmar o pagamento. Erros de digitação em um domínio recém-registrado dificilmente são estornados após o envio ao registro central. Valide seus dados de titularidade e conclua a transação."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Prazo ideal de registro conforme o momento do projeto",
+        "headers": ["Período", "Indicado Para", "Observação"],
+        "rows": [
+          ["1 ano", "Iniciantes, testes de mercado, portfólios", "Menor desembolso inicial para validar a ideia"],
+          ["2 anos", "Sites de serviços e blogs em crescimento", "Menos renovações frequentes"],
+          ["3–5 anos", "Marcas estabelecidas e empresas", "Continua sujeito à renovação no vencimento"]
+        ]
+      }
+    },
+    {
+      "anchor": "o-que-fazer-apos-a-compra",
+      "heading": "5. Após comprar o domínio: 4 passos obrigatórios",
+      "paragraphs": [
+        "Concluir o pagamento é só o começo. Execute estas quatro configurações no painel para manter o domínio ativo e ligado ao seu site."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Confirmar o e-mail de verificação (Regra ICANN)",
+          "paragraphs": [
+            "Confira sua caixa de entrada e spam logo após a compra. Para extensões genéricas sob regras da ICANN (`.com`, `.net`, `.org`), não clicar no link de confirmação em cerca de 15 dias leva à suspensão temporária do domínio."
+          ]
+        },
+        {
+          "heading": "5.2 Configurar Nameservers ou DNS",
+          "paragraphs": [
+            "Acesse **Gerenciar Domínio → Nameservers Personalizados** para inserir os dois servidores DNS fornecidos pela sua hospedagem, ou mantenha o DNS padrão do registrador usando registros `A` e `CNAME`. A propagação costuma iniciar em minutos e estabilizar em até 24–48 horas."
+          ]
+        },
+        {
+          "heading": "5.3 Checar privacidade, trava de transferência e 2FA",
+          "paragraphs": [
+            "Confirme se o bloqueio de transferência (`clientTransferProhibited`) e a privacidade WHOIS estão ativos (observando regras específicas de cada ccTLD como o `.br`), e habilite **2FA** na conta."
+          ]
+        },
+        {
+          "heading": "5.4 Conectar ao site e ativar HTTPS",
+          "paragraphs": [
+            "Adicione o domínio ao painel da sua hospedagem, WordPress ou plataforma estática e ative o certificado SSL gratuito para abrir com `https://`. Para revisar como o DNS funciona na prática, leia [O que é um nome de domínio?](/pt/guides/what-is-a-domain-name/)."
+          ]
+        }
+      ],
+      "codeBlock": {
+        "caption": "Exemplo de formato de Nameservers (substitua pelos dados da sua hospedagem)",
+        "code": "ns1.hospedagem-exemplo.example\nns2.hospedagem-exemplo.example"
+      }
+    },
+    {
+      "anchor": "custos-ocultos-e-armadilha-renovacao",
+      "heading": "6. Custos do domínio e como evitar a armadilha de renovação",
+      "paragraphs": [
+        "Um domínio funciona como assinatura anual. Muitos iniciantes caem na **armadilha de renovação (*renewal trap*)** ao focar apenas no desconto do primeiro ano sem olhar a tarifa padrão dos ciclos seguintes."
+      ],
+      "subsections": [
+        {
+          "heading": "6.1 Simulação: preço promocional vs. custo em 3 anos",
+          "paragraphs": [
+            "Se um `.com` custa **R$ 19,90** no 1º ano, mas renova por **R$ 89,90** nos anos 2 e 3, a soma trienal atinge **R$ 199,70** — superior a pagar **R$ 55–R$ 65/ano** em um provedor de preço linear."
+          ]
+        },
+        {
+          "heading": "6.2 Taxas extras: transferência, resgate e privacidade",
+          "paragraphs": [
+            "Considere também o custo de transferência entre registradores (em gTLDs inclui +1 ano de extensão), eventuais cobranças de privacidade e tarifas pesadas de resgate (*redemption*) caso o domínio vença."
+          ]
+        },
+        {
+          "heading": "6.3 Cuidados com renovação automática e expiração",
+          "paragraphs": [
+            "A **renovação automática** protege sites ativos contra quedas por esquecimento, desde que o cartão esteja atualizado. Se preferir pagar manualmente, crie lembretes 30 dias antes do vencimento para evitar que o endereço entre no período de resgate caro ou retorne ao mercado."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Simulação de custos em 3 anos e taxas do ciclo de vida do domínio",
+        "headers": ["Tipo de Custo", "Referência Comum", "Como Economizar"],
+        "rows": [
+          ["Registro Ano 1 (Promo)", "R$ 19 – R$ 55", "Consulte a tabela padrão sem desconto antes de fechar"],
+          ["Renovação Ano 2 e 3", "R$ 40 – R$ 110+ / ano", "Compare o total de 3 anos entre registradores"],
+          ["Transferência", "Equivale a 1 anuidade (+1 ano)", "Inicie 30 dias antes de vencer com código EPP/Auth"],
+          ["Resgate (Redemption)", "3× a 10× o valor da renovação", "Nunca deixe passar do período de carência"],
+          ["Privacidade WHOIS/RDAP", "Grátis nos principais registradores", "Evite pagar extras desnecessários por proteção básica"]
+        ]
+      },
+      "callout": {
+        "tone": "warning",
+        "title": "6 dicas para escapar da armadilha de renovação",
+        "body": "1) Compare sempre o valor do 2º ano; 2) Confira taxas e impostos no total final; 3) Remova add-ons dispensáveis; 4) Salve a data de validade; 5) Use e-mail ativo para avisos; 6) Se ainda está apenas testando sem orçamento, conheça as opções em [Domínio Grátis e Alternativas](/pt/guides/dominio-gratis-como-conseguir/)."
+      }
+    },
+    {
+      "anchor": "conclusao-checklist-compra",
+      "heading": "7. Conclusão e checklist final de compra",
+      "paragraphs": [
+        "Comprar um domínio próprio é simples quando você segue a ordem certa: defina um nome curto e claro, escolha `.com`, `.com.br` ou `.pt` conforme seu público, compare a renovação real do registrador e finalize a verificação de e-mail e DNS logo após o pagamento.",
+        "Para refinar a escolha do nome ideal antes de registrar, confira também nosso guia [Como escolher um nome de domínio](/pt/guides/como-escolher-nome-de-dominio/)."
+      ],
+      "bullets": [
+        {
+          "label": "1. Grafia e disponibilidade validadas",
+          "text": "Confira cada caractere e cheque a disponibilidade ao vivo no **[domainname.web.id/pt/](https://domainname.web.id/pt/)** antes do checkout."
+        },
+        {
+          "label": "2. Valor de renovação do 2º ano conferido",
+          "text": "Verifique o preço padrão anual e a gratuidade da proteção de privacidade."
+        },
+        {
+          "label": "3. Titularidade direta e 2FA ativados",
+          "text": "Registre sempre em sua própria conta e e-mail, nunca em nome de terceiros."
+        },
+        {
+          "label": "4. Verificação ICANN e DNS concluídos",
+          "text": "Confirme seu e-mail imediatamente e aponte nameservers ou registros DNS para o servidor do site."
+        }
+      ]
+    }
+  ],
+  "methodologyNote": "Os fluxos de compra, regras de verificação ICANN para gTLDs, normas nacionais como Registro.br e política de nameservers do Cloudflare Registrar refletem condições verificadas em novembro de 2026 e podem mudar conforme cada provedor. As consultas em tempo real do domainname.web.id aplicam validação RFC 1035 com checagens RDAP e DNS/NS; confirme valores finais, tributos e exigências de documentos diretamente no registrador escolhido.",
+  "faqs": [
+    {
+      "q": "Comprar um domínio já deixa meu site no ar?",
+      "a": "Não. O domínio é apenas o endereço do site. Você ainda precisa conectá-lo a uma hospedagem, VPS ou plataforma de sites para exibir suas páginas."
+    },
+    {
+      "q": "Quanto custa comprar um domínio para começar?",
+      "a": "No Brasil, um .com.br no Registro.br custa em torno de R$ 40/ano com preço estável. Já um .com internacional varia em média de R$ 55 a R$ 100/ano na renovação padrão (mesmo com promoções mais baixas no 1º ano)."
+    },
+    {
+      "q": "Preciso comprar domínio e hospedagem na mesma empresa?",
+      "a": "Não. É perfeitamente normal registrar o domínio em um local e apontar os nameservers ou registros A/CNAME para outra empresa de hospedagem ou plataforma estática."
+    },
+    {
+      "q": "O que acontece se eu esquecer de verificar o e-mail após comprar um domínio .com?",
+      "a": "Pelas regras da ICANN para domínios genéricos (.com, .net, .org), não confirmar o link enviado ao e-mail do titular em cerca de 15 dias pode suspender temporariamente o domínio até a validação."
+    },
+    {
+      "q": "O que fazer se o nome de domínio que eu queria já estiver registrado?",
+      "a": "Evite colocar hifens ou números sem necessidade. Use o Gerador de Nomes do domainname.web.id/pt/ com fórmulas como Prefixo de Ação, Sufixo de Nicho ou Terminação Suave para encontrar variações curtas disponíveis."
+    }
+  ]
+}

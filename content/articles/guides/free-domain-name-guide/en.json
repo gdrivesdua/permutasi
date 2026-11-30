@@ -1,0 +1,249 @@
+{
+  "id": "free-domain-name-guide",
+  "lang": "en",
+  "readingTimeMinutes": 11,
+  "breadcrumbLabel": "Free Domain Names & Alternatives",
+  "keyTakeaways": [
+    "Legitimate free domain options still exist via the GitHub Student Developer Pack for students, first-year domain bundles tied to annual hosting plans, and $0 forever subdomains on GitHub Pages, Cloudflare Pages, and Blogger.",
+    "Freenom (.tk, .ml, .ga, .cf, .gq) halted free registrations in March 2023 and exited the domain business in 2024—avoid third-party sites claiming to offer fresh free Freenom domains.",
+    "Almost every 'free .com domain' offer from registrars covers only year one when bundled with hosting; year-two renewal fees and transfer lock rules determine the real long-term cost.",
+    "When launching a business, newsletter, or commercial brand, pairing an affordable owned domain (.com, .co.uk, .ca, .au, .us, or .io) discovered with pattern formulas on domainname.web.id avoids platform lock-in."
+  ],
+  "sections": [
+    {
+      "anchor": "is-a-free-domain-worth-it",
+      "heading": "1. Introduction: Can You Still Get a Free Domain Name (and Is It Worth It)?",
+      "paragraphs": [
+        "Launching your first website shouldn't require a big upfront budget. Whether you are a student shipping a capstone portfolio, a developer testing static deployments, or a side-hustle founder validating an idea before spending on ads, searching for a **free domain name** is a sensible first step.",
+        "Before claiming any offer, however, you need to separate three very different things often marketed under the same label. First, **student programs** cover one year of a real top-level domain while you hold verified academic status. Second, **hosting-bundled promos** waive year-one domain fees only when you prepay for an annual web hosting plan. Third, **platform subdomains** give you a genuinely $0 forever address, but attach the host's brand name to the end of your URL.",
+        "That distinction directly shapes what you actually own. An independent address such as `northpine.com` or `oakledger.co.uk` sits in your own registrar account, routes freely to any server via DNS, and supports custom `@northpine.com` email. By contrast, a hosted subdomain like `pixelharbor.blogspot.com` or `cedarlabs.github.io` remains bound to that platform's terms and identity.",
+        "**The short answer:** Yes, free domain routes are genuinely useful for learning, prototypes, documentation, and zero-budget personal portfolios. Once you plan to collect payments, build durable search authority, or grow a lasting brand, owning a clean, [RFC 1035-compliant](/guides/rfc-1035-domain-compliance/) domain under your direct registrar control pays for itself quickly."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Root Domain Ownership vs. Platform Subdomains",
+        "body": "If you ever move your site from a static host to a cloud VPS or managed storefront, an owned root domain (`northpine.com`) lets you update DNS records without changing a single link. A platform subdomain (`pixelharbor.blogspot.com`) cannot be transferred away when you outgrow that host."
+      }
+    },
+    {
+      "anchor": "where-to-get-a-free-domain",
+      "heading": "2. Where to Get a Free Domain Name (Real, Active Options)",
+      "paragraphs": [
+        "The free-domain landscape changed significantly after legacy free-ccTLD giveaways collapsed under global spam abuse. Here is an honest breakdown of the paths that actually work as of November 2026, along with what each one requires."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Freenom Status Update (.tk, .ml, .ga, .cf, .gq)",
+          "paragraphs": [
+            "For years, **Freenom** topped nearly every list of free domain providers because it allowed users to register `.tk`, `.ml`, `.ga`, `.cf`, and `.gq` names with zero upfront payment. Hobbyists, students, and early testers relied on it heavily for quick DNS experiments.",
+            "That era is over. Freenom stopped accepting new free domain registrations in **March 2023** and subsequently exited the domain registration business in **2024** amid legal and operational disputes. Those extensions are no longer offered through an open, free self-service pool.",
+            "Treat any third-party site or outdated tutorial claiming you can still register fresh free Freenom domains with skepticism. For new projects today, **Freenom is no longer a viable or recommended option**."
+          ]
+        },
+        {
+          "heading": "2.2 GitHub Student Developer Pack / GitHub Education",
+          "paragraphs": [
+            "If you are currently enrolled in high school, college, or university, the **GitHub Student Developer Pack** via GitHub Education remains the cleanest way to claim a genuine top-level domain for free—without needing to bundle paid web hosting.",
+            "Through official registrar partners, eligible students have historically received free first-year access to developer- and creator-friendly extensions—such as `.me` (via Namecheap), select options like `.live`, `.studio`, `.software`, `.app`, and `.dev` (via Name.com), plus a standard `.tech` domain for 12 months. Partner extensions can rotate annually, so always review the active offer sheet inside your student dashboard.",
+            "To claim one: sign in to your GitHub account, submit academic verification in GitHub Education (using a school email or enrollment proof), wait for approval, and redeem the partner coupon at checkout. Keep in mind that standard annual renewal pricing kicks in after year one."
+          ]
+        },
+        {
+          "heading": "2.3 Registrars Offering a 'Free' Domain with Annual Hosting",
+          "paragraphs": [
+            "Major registrars and hosting companies—including **GoDaddy** (on qualifying annual hosting or site-builder plans covering `.com`, `.net`, `.org`, `.xyz`, or `.club`) and **Hostinger** (on annual shared or WordPress hosting tiers)—routinely advertise a free domain for the first year.",
+            "Technically, this is a **bundled discount rather than a standalone freebie**: the domain's first-year wholesale cost is absorbed by your annual hosting commitment. If you already need hosting for a full year, claiming the bundled `.com` or `.co.uk` saves real money. If you only want to reserve a name or host for free on static edge networks, buying a full hosting bundle just for the domain usually costs more overall.",
+            "Before checking out, verify four details: confirm the domain is only free for year one, inspect year-two renewal pricing plus ICANN fees, check any residency/eligibility requirements on regional extensions (such as `.ca`, `.au`, or `.us`), and confirm standard registrar transfer portability."
+          ]
+        },
+        {
+          "heading": "2.4 Truly $0 Forever Subdomains (GitHub Pages, Cloudflare Pages, Blogger, Vercel)",
+          "paragraphs": [
+            "If you want a permanent **$0 setup with no credit card, no student ID, and zero renewal bills**, a subdomain on a reputable publishing or developer platform is the most dependable choice available.",
+            "Strong options include **GitHub Pages** (`cedarlabs.github.io`) and **Cloudflare Pages** (`cedarlabs.pages.dev`) for static portfolios and technical docs, **Netlify** (`trailcrest.netlify.app`) and **Vercel** (`trailcrest.vercel.app`) for web apps, and **Blogger** (`pixelharbor.blogspot.com`) or **WordPress.com** (`pixelharbor.wordpress.com`) for straightforward blogging.",
+            "You get managed HTTPS and reliable uptime out of the box. The trade-off is sharing your URL with the host's domain and having no native support for custom `@yourdomain` email."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "pros-cons-and-risks",
+      "heading": "3. Pros, Cons, and Hidden Risks of Free Domains",
+      "paragraphs": [
+        "Zero-cost addresses lower the barrier to publishing, yet they introduce operational limits that surface as soon as a project gains traction. Weighing both sides upfront keeps you from building momentum on an address you will soon have to abandon."
+      ],
+      "bullets": [
+        {
+          "label": "Pro 1 — Zero Financial Risk for Learning",
+          "text": "Practice configuring DNS records, SSL certificates, and static deployments without committing annual renewal fees."
+        },
+        {
+          "label": "Pro 2 — Hosting & HTTPS Built In",
+          "text": "Developer and blogging subdomains eliminate separate server setup so you can publish in minutes."
+        },
+        {
+          "label": "Pro 3 — Fast Launch for Demos & Hackathons",
+          "text": "Ideal for hackathon prototypes, class projects, and open-source documentation."
+        },
+        {
+          "label": "Risk 1 — Lack of True Ownership",
+          "text": "Platform policy shifts, account suspensions, or service sunsets can take a free subdomain offline permanently."
+        },
+        {
+          "label": "Risk 2 — Lower Brand Credibility & Missing Email",
+          "text": "Customers trust `oakledger.com` far more than `pixelharbor.blogspot.com`, and free subdomains cannot power `hello@oakledger.com`."
+        },
+        {
+          "label": "Risk 3 — Renewal Traps & Spam Reputation",
+          "text": "Free-for-year-one promos frequently renew above market rates in year two, while historically free ccTLDs suffered widespread spam blacklisting."
+        }
+      ],
+      "table": {
+        "caption": "Comparison of Free Domain Routes vs. Owned Budget Domains",
+        "headers": ["Option", "Year 1 Cost", "Year 2+ Cost", "Control & Portability", "Best Fit"],
+        "rows": [
+          ["GitHub Student Pack (.me / .dev / .tech)", "$0 (student verification)", "Standard registrar renewal", "Full DNS & transfer control while active", "Students, indie devs, & coding portfolios"],
+          ["Annual Hosting Bundle (.com / .co.uk)", "$0 domain (with paid hosting)", "Full domain renewal + hosting", "Full DNS control after initial lock window", "Sites already purchasing 12-month hosting"],
+          ["Platform Subdomain (Pages / Blogspot)", "$0 forever", "$0 forever", "Tied to host platform; no root transfer", "Learning, docs, hobby blogs, & app demos"],
+          ["Direct Low-Cost Domain (.com / .us / .co.uk / .io)", "Low standard registration", "Predictable annual renewal", "100% ownership, DNS, email, & SEO equity", "Businesses, creators, & long-term brands"]
+        ]
+      }
+    },
+    {
+      "anchor": "when-to-upgrade-to-paid",
+      "heading": "4. When Should You Upgrade to Your Own Paid Domain?",
+      "paragraphs": [
+        "Starting on a free subdomain is completely fine during prototyping. Waiting too long after traction arrives, however, creates painful migration work—requiring broken-link cleanup, social profile updates, and re-educating repeat visitors.",
+        "Switch to an owned domain as soon as any of these five milestones apply:"
+      ],
+      "bullets": [
+        {
+          "label": "1. You Are Accepting Payments or Client Leads",
+          "text": "Whether selling products, SaaS subscriptions, or freelance services, a clean domain like `maplecraft.ca` or `swiftatlas.us` builds immediate buyer confidence."
+        },
+        {
+          "label": "2. You Need Branded Business Email",
+          "text": "Sending proposals from `founder@oakledger.com` avoids spam-folder skepticism and separates client correspondence from personal webmail."
+        },
+        {
+          "label": "3. You Are Investing in Long-Term Organic SEO",
+          "text": "Every article and backlink earned on your own domain stays portable across any future hosting provider. Review the fundamentals in [What Is a Domain Name?](/guides/what-is-a-domain-name/)."
+        },
+        {
+          "label": "4. You Want a Short Name That Passes the Radio Test",
+          "text": "Removing a long `.github.io` or `.wordpress.com` suffix lets podcast listeners and word-of-mouth referrals type your URL accurately on the first try."
+        },
+        {
+          "label": "5. You Require Full DNS & Third-Party Integrations",
+          "text": "Custom CDN routing, SPF/DKIM email authentication, and multi-service subdomains require authoritative DNS control over your root domain."
+        }
+      ]
+    },
+    {
+      "anchor": "affordable-alternatives-and-naming-formulas",
+      "heading": "5. Affordable Domain Alternatives & How to Find Available Names",
+      "paragraphs": [
+        "Moving off free options doesn't mean paying premium aftermarket prices. Standard `.com` registrations remain affordable at transparent registrars, while regional options such as `.co.uk`, `.ca`, `.au`, or `.us`—and developer-favorite `.dev` or `.me`—offer trusted identities without inflated year-two surprises.",
+        "Most beginners only get pushed toward questionable free extensions because their first single-word `.com` idea is already taken. Instead of adding messy hyphens or digits, you can combine keywords with structured linguistic patterns inside the **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)** to uncover short, RFC 1035-compliant names that are actually available:"
+      ],
+      "bullets": [
+        {
+          "label": "Pronounceable Styles",
+          "text": "Generate smooth, original brand names via [Smooth Ending](/guide/any-cv/), [Short & Catchy](/guide/cv-cv/), and [Vowel Bridge](/guide/swap-vowel/)—turning roots into flowing options like `cedarova`, `pinera`, or `briskly`."
+        },
+        {
+          "label": ".COM Availability Strategies",
+          "text": "Bypass crowded `.com` words using [Action Prefix](/guide/action-prefix/) (`tryoakledger.com`), [Niche Suffix](/guide/niche-suffix/) (`cedarlabs.co`), [Modifier Pair](/guide/modifier-pair/) (`northpine.com`), and [Vowel Drop](/guide/vowel-drop/)."
+        },
+        {
+          "label": "Brand & Coinage Strategies",
+          "text": "Craft modern startup identities through [Compound Suffixes](/guide/compound-suffix/) (`cedarflow.io`, `brisknote.ai`), [Latin/Greek Roots](/guide/latin-greek-roots/), and [Brand Metaphor](/guide/brand-metaphor/)."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Test Available Budget Ideas in Seconds",
+        "body": "Run instant keyword combinations on our generator using ready-made queries like [domainname.web.id/?kw=cheap&kw2=domain](https://domainname.web.id/?kw=cheap&kw2=domain), [domainname.web.id/?kw=starter&kw2=studio](https://domainname.web.id/?kw=starter&kw2=studio), or [domainname.web.id/?kw=free&kw2=alternative](https://domainname.web.id/?kw=free&kw2=alternative) to inspect shortest-first options with live RDAP/DNS checks."
+      }
+    },
+    {
+      "anchor": "pre-claim-checklist",
+      "heading": "6. Pre-Registration Checklist Before Claiming a Promo or Budget Domain",
+      "paragraphs": [
+        "Whether you are redeeming a student domain voucher, taking a hosting bundle, or buying a standalone `.com`, verify these five checkpoints before finalizing registration:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Verify Year-Two Renewal Pricing",
+          "text": "Ignore giant year-one '$0' or '$0.99' banners until you confirm the standard annual renewal rate and ICANN fee."
+        },
+        {
+          "label": "2. Confirm Account Ownership & Transfer Freedom",
+          "text": "Register under an email account you personally control and verify you can transfer the domain to another registrar after the standard 60-day ICANN lock."
+        },
+        {
+          "label": "3. Ensure Free WHOIS/RDAP Privacy Protection",
+          "text": "Most reputable registrars include contact redaction at $0—never pay an extra annual add-on for basic privacy unless a specific ccTLD mandates public entity fields."
+        },
+        {
+          "label": "4. Check Historical Snapshots & Trademark Clearance",
+          "text": "Review prior site history if the name was previously dropped, and run trademark checks alongside our [guide to choosing a domain name](/guides/how-to-choose-a-domain-name/)."
+        },
+        {
+          "label": "5. Validate RFC 1035 Syntax & Readability",
+          "text": "Keep names concise without awkward hyphens or numbers by filtering candidates through [domainname.web.id](https://domainname.web.id/?kw=brand&kw2=name&kw3=ideas)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Watch Out for Proprietary 'Free Domain' Lock-In",
+        "body": "Steer clear of obscure builders offering a 'free domain' where the provider keeps legal registrant ownership, blocks custom DNS records, or charges steep buyout fees if you leave."
+      }
+    },
+    {
+      "anchor": "conclusion-and-decision-matrix",
+      "heading": "7. Conclusion & Practical Decision Matrix",
+      "paragraphs": [
+        "Finding a legitimate free domain name is still possible—just match your expectations to what actually exists today. **Freenom is dead** for new free registrations, leaving **GitHub Student Developer Pack** (for verified students), **$0 platform subdomains** (for learning, docs, and static portfolios), and **annual hosting bundles** (when you genuinely need 12 months of hosting) as the three realistic zero-cost routes.",
+        "Whenever you transition from experimenting to building a real audience, business, or brand, claiming your own low-cost domain with full DNS ownership protects every hour of content and marketing you invest."
+      ],
+      "table": {
+        "caption": "Quick Recommendation Matrix by Project Goal",
+        "headers": ["Project Goal", "Recommended Path", "Why It Works Best"],
+        "rows": [
+          ["Learning web basics & casual blogging", "Blogger or WordPress.com subdomain", "$0 forever, zero card required, automatic HTTPS"],
+          ["Developer portfolio & static docs", "GitHub Pages / Cloudflare Pages / Vercel", "Fast global CDN, Git-native deploys, $0 forever"],
+          ["Enrolled student project", "GitHub Student Pack (.me / .dev / .tech)", "Real TLD free for year one to practice full DNS"],
+          ["Business, SaaS, or commercial brand", "Owned .com / .co.uk / .ca / .au / .io", "Maximum trust, branded email, & portable SEO equity"],
+          ["Tight budget needing full DNS", "Transparent .com / .us / .me registration", "Predictable renewal with complete registrar control"]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Start free while you learn, then lock in a crisp, memorable name on **[domainname.web.id](https://domainname.web.id)** the moment your project is ready to grow."
+      ]
+    }
+  ],
+  "methodologyNote": "Student pack partner extensions, registrar hosting-bundle promotions, and legacy provider statuses (including Freenom's suspension of free registrations in 2023 and 2024 business exit) reflect conditions verified as of November 2026 and remain subject to provider policy changes. Live availability checks on domainname.web.id apply RFC 1035 syntax filtering alongside RDAP-first and secondary NS/DNS queries; availability results do not replace trademark clearance or live checkout/renewal quotes at your chosen registrar.",
+  "faqs": [
+    {
+      "q": "Does Freenom still offer free .tk, .ml, .ga, .cf, or .gq domains?",
+      "a": "No. Freenom stopped accepting new free registrations in March 2023 and exited the domain registration business in 2024. Reliable zero-cost alternatives today are platform subdomains (GitHub Pages, Cloudflare Pages, Blogger) or student programs like the GitHub Student Developer Pack."
+    },
+    {
+      "q": "How can I get a free .com domain legitimately?",
+      "a": "Standalone .com domains are not free permanently, because registries charge wholesale fees. You can get year one waived when bundling an annual hosting plan with select registrars, though you will still pay standard renewal fees starting in year two."
+    },
+    {
+      "q": "What is the difference between a free 1st-year domain and a free subdomain?",
+      "a": "A free 1st-year domain gives you full ownership of a root address like northpine.com for 12 months alongside hosting, after which normal annual renewal applies. A free subdomain like cedarlabs.github.io stays $0 forever, but remains hosted under the platform's own domain."
+    },
+    {
+      "q": "Are free subdomains bad for SEO or Google AdSense?",
+      "a": "Google indexes quality content on major platform subdomains, so they work fine for documentation or learning. However, building long-term authority, user trust, and custom monetization is far easier and safer on a clean root domain you fully own."
+    },
+    {
+      "q": "What is the best low-cost alternative if free domains don't fit my needs?",
+      "a": "Look for a transparent registrar offering low first-year and fair renewal rates on .com, .us, .co.uk, .ca, .au, or .me. Use domainname.web.id to brainstorm short, pronounceable names and check availability live via RDAP and DNS."
+    }
+  ]
+}

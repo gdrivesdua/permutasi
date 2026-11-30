@@ -1,0 +1,250 @@
+{
+  "id": "free-domain-name-guide",
+  "lang": "id",
+  "readingTimeMinutes": 11,
+  "breadcrumbLabel": "Domain Gratis & Alternatifnya",
+  "keyTakeaways": [
+    "Domain gratis masih bisa didapat secara sah lewat GitHub Student Developer Pack (untuk pelajar/mahasiswa), bonus paket hosting tahunan tertentu, atau subdomain gratis permanen seperti GitHub Pages, Cloudflare Pages, dan Blogger.",
+    "Layanan Freenom (.tk, .ml, .ga, .cf, .gq) sudah menghentikan pendaftaran gratis sejak 2023 dan keluar dari bisnis registrar pada 2024—hindari situs pihak ketiga yang mengklaim masih bisa mendaftarkan domain gratis Freenom.",
+    "Sebagian besar promo 'domain gratis' di registrar hanya berlaku pada tahun pertama dengan syarat membeli hosting, sementara biaya perpanjangan tahun kedua sering jauh lebih tinggi daripada harga normal.",
+    "Untuk usaha, UMKM, dan personal branding jangka panjang, memilih ekstensi terjangkau dengan kontrol penuh seperti .my.id, .web.id, .id, atau .com melalui pencarian berbasis pola di domainname.web.id jauh lebih aman daripada bergantung pada domain gratisan."
+  ],
+  "sections": [
+    {
+      "anchor": "apakah-domain-gratis-layak-dicoba",
+      "heading": "1. Pendahuluan: Apakah Domain Gratis Layak Digunakan di Tahun 2026–2027?",
+      "paragraphs": [
+        "Memulai proyek website pertama tidak selalu harus langsung mengeluarkan biaya besar. Bagi mahasiswa yang sedang menyusun tugas akhir, pelajar yang baru belajar HTML dan DNS, freelancer yang ingin memajang portofolio awal, atau pelaku UMKM yang baru menguji ide toko rintisan, mencari **domain gratis** (*free domain name*) adalah langkah masuk yang sangat wajar untuk menekan modal awal.",
+        "Namun sebelum mendaftar, ada satu pembeda mendasar yang wajib dipahami sejak menit pertama: **tidak semua yang berlabel gratis memberi Anda hak kepemilikan yang sama**. Sebagian penyedia hanya menggratiskan biaya registrasi pada **tahun pertama** jika Anda membeli paket hosting tahunan; program pendidikan memberi domain gratis terbatas selama Anda berstatus pelajar aktif; sedangkan platform penerbitan gratis memberi **subdomain** dengan nama platform menempel di belakang alamat Anda.",
+        "Perbedaan itu tampak sepele di awal, padahal dampaknya besar terhadap kendali teknis dan kepercayaan pengunjung. Alamat mandiri seperti `kopinusa.id` atau `pelitapagi.com` berada sepenuhnya di bawah kendali akun registrar Anda, bisa dipindahkan ke server mana saja kapan pun, dan tampil profesional di kartu nama maupun tautan WhatsApp. Sebaliknya, alamat seperti `santairiset.blogspot.com` atau `rakitkode.github.io` terikat pada kebijakan dan identitas platform induknya.",
+        "**Jawaban singkatnya:** Domain gratis tetap layak dipakai untuk belajar, eksperimen kode, proyek sementara, dan portofolio statis tanpa anggaran. Namun begitu Anda mulai membangun reputasi merek, menerima pembayaran pelanggan, atau menargetkan trafik organik jangka panjang, memiliki domain sendiri yang patuh standar [kepatuhan RFC 1035](/id/guides/rfc-1035-domain-compliance/) dan bebas kendali pihak ketiga menjadi investasi yang sulit digantikan."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Bedakan Domain Induk (Root Domain) vs Subdomain Platform",
+        "body": "Jika suatu saat Anda memindahkan website dari Blogger ke WordPress mandiri atau server cloud lain, pemilik domain induk (`kopinusa.id`) tinggal mengarahkan ulang rekaman DNS tanpa kehilangan alamat lama. Sebaliknya, pengguna subdomain (`santairiset.blogspot.com`) tidak bisa membawa alamat itu keluar dari ekosistem penyedianya."
+      }
+    },
+    {
+      "anchor": "tempat-mendapatkan-domain-gratis",
+      "heading": "2. Tempat Mendapatkan Domain Gratis yang Masih Aktif & Legal",
+      "paragraphs": [
+        "Lanskap domain gratis berubah drastis dalam beberapa tahun terakhir karena pengetatan kebijakan anti-spam global dan berakhirnya program subsidi beberapa registri lama. Di bawah ini adalah pemetaan jujur mengenai opsi yang masih benar-benar berjalan per November 2026 beserta syarat dan batasannya masing-masing."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Status Terkini Freenom (.tk, .ml, .ga, .cf, .gq)",
+          "paragraphs": [
+            "Selama bertahun-tahun, **Freenom** menjadi jawaban pertama setiap kali seseorang mencari domain gratis karena menawarkan ekstensi level atas seperti `.tk`, `.ml`, `.ga`, `.cf`, dan `.gq` tanpa biaya registrasi. Banyak pelajar, pengembang hobi, hingga pemilik blog pemula memakainya untuk latihan DNS maupun proyek uji coba.",
+            "Namun situasinya kini sudah berubah total. Layanan pendaftaran domain gratis Freenom berhenti menerima registrasi baru sejak **Maret 2023**, disusul persoalan hukum serta penghentian operasional bisnis registrar mereka pada **2024**. Ekstensi-ekstensi tersebut tidak lagi tersedia melalui skema gratis massal seperti dahulu, dan banyak domain lama di zona tersebut mengalami gangguan atau tidak dapat diperbarui secara normal.",
+            "Karena itu, berhati-hatilah apabila menemukan situs pihak ketiga atau video tutorial lama yang masih menjanjikan registrasi Freenom gratis. Untuk pendaftaran domain baru saat ini, Freenom **tidak lagi direkomendasikan** dan sebaiknya langsung dilewati."
+          ]
+        },
+        {
+          "heading": "2.2 GitHub Student Developer Pack / GitHub Education",
+          "paragraphs": [
+            "Jika Anda berstatus pelajar SMA/SMK atau mahasiswa aktif, program **GitHub Student Developer Pack** di bawah payung GitHub Education tetap menjadi jalur paling tepercaya untuk memperoleh domain tingkat atas (*top-level domain*) secara gratis tanpa kartu kredit yang langsung ditagih di awal.",
+            "Melalui mitra registrar resminya, paket pelajar ini umumnya menawarkan kredit atau pendaftaran gratis tahun pertama pada ekstensi populer bagi pengembang dan kreator—seperti `.me` (lewat Namecheap), pilihan `.live`, `.studio`, `.software`, `.app`, atau `.dev` (lewat Name.com), serta satu domain `.tech` standar selama satu tahun. Daftar mitra dapat berubah mengikuti kebijakan tahunan masing-masing penyedia.",
+            "Alur klaimnya cukup rapi: buat atau masuk ke akun GitHub, ajukan verifikasi di halaman GitHub Education dengan mengunggah bukti status pelajar (kartu mahasiswa atau surat keterangan aktif kuliah serta email kampus jika ada), tunggu persetujuan verifikasi, lalu klaim kode promo dari daftar mitra domain yang tersedia. Ingat bahwa setelah 12 bulan pertama habis, biaya perpanjangan tahun kedua berlaku normal sesuai tarif registrar."
+          ]
+        },
+        {
+          "heading": "2.3 Registrar & Paket Hosting dengan Bonus Domain Gratis Tahun Pertama",
+          "paragraphs": [
+            "Banyak registrar global maupun penyedia hosting lokal Indonesia menawarkan label \"Gratis Domain\" saat Anda membeli layanan hosting atau pembuat website dengan siklus tagihan minimal 1 tahun. Nama-nama besar seperti **GoDaddy** (untuk paket tahunan tertentu dengan ekstensi `.com`, `.net`, `.org`, atau `.xyz`), **Hostinger** (bonus domain tahun pertama pada paket hosting tahunan), maupun registrar dan penyedia hosting lokal di Indonesia yang menyertakan promo `.web.id`, `.my.id`, `.biz.id`, `.or.id`, `.ac.id`, `.sch.id`, `.desa.id`, atau `.co.id` masuk ke kategori ini.",
+            "Skema ini masuk akal **hanya jika Anda memang sudah berencana membeli hosting selama satu tahun penuh**. Dalam praktiknya, biaya domain tersebut sudah disubsidi dari margin paket hosting tahunan. Jika Anda hanya butuh nama domain tanpa menyewa hosting, membeli paket hanya demi mengejar bonus domain justru membuat pengeluaran total lebih mahal.",
+            "Sebelum checkout, periksa empat hal penting: apakah domain gratis hanya berlaku pada tahun pertama, berapa tarif perpanjangan reguler di tahun kedua plus biaya ICANN, apakah ada syarat dokumen resmi (seperti SIUP/NIB atau akta untuk `.co.id` serta surat instansi untuk `.ac.id`/`.sch.id`), dan apakah domain dapat ditransfer bebas ke registrar lain."
+          ]
+        },
+        {
+          "heading": "2.4 Subdomain Gratis Permanen (Blogger, GitHub Pages, Cloudflare Pages, Vercel)",
+          "paragraphs": [
+            "Bila target Anda adalah nol rupiah tanpa kewajiban kartu kredit, tanpa syarat mahasiswa, dan tanpa jebakan biaya perpanjangan tahun kedua, **subdomain gratis dari platform tepercaya** adalah pilihan paling stabil saat ini.",
+            "Anda bisa memakai **Blogger** (`santairiset.blogspot.com`) atau **WordPress.com** untuk menulis blog; **GitHub Pages** (`rakitkode.github.io`) dan **Cloudflare Pages** (`rakitkode.pages.dev`) untuk dokumentasi teknis atau situs statis super cepat; serta **Netlify** (`catatanraya.netlify.app`) atau **Vercel** (`catatanraya.vercel.app`) untuk demo aplikasi web modern.",
+            "Keuntungan utamanya jelas: sertifikat SSL HTTPS dan hosting sudah langsung terpasang gratis. Kekurangannya, nama platform ikut menempel di URL Anda, fitur email kustom (`halo@namabisnis.id`) tidak tersedia, dan Anda tidak memiliki kepemilikan penuh atas domain induknya."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "kelebihan-kekurangan-risiko-domain-gratis",
+      "heading": "3. Kelebihan, Kekurangan, dan Risiko Tersembunyi Domain Gratis",
+      "paragraphs": [
+        "Agar keputusan Anda tidak hanya dipicu kata \"gratis\", penting menimbang sisi positif dan risiko operasional dari masing-masing model layanan. Pada proyek belajar, fleksibilitas tanpa biaya sangat membantu; pada proyek komersial, risiko keterikatan platform bisa jauh lebih mahal daripada harga sewa domain tahunan."
+      ],
+      "bullets": [
+        {
+          "label": "Kelebihan 1 — Nol Biaya Eksperimen",
+          "text": "Ideal untuk mencoba konfigurasi DNS, SSL, tata letak blog, atau menguji minat pasar sebelum mengeluarkan anggaran rutin tahunan."
+        },
+        {
+          "label": "Kelebihan 2 — Paket Lengkap Siap Pakai",
+          "text": "Subdomain dari GitHub Pages, Cloudflare Pages, atau Blogger sudah menyertakan hosting dan HTTPS bawaan sehingga Anda cukup fokus pada konten atau kode."
+        },
+        {
+          "label": "Kelebihan 3 — Cocok untuk Tugas & Demo Sementara",
+          "text": "Untuk tugas kuliah, portofolio awal mahasiswa, atau tautan demo prototipe aplikasi, subdomain atau domain program pelajar sudah lebih dari memadai."
+        },
+        {
+          "label": "Risiko 1 — Kendali & Kepemilikan Terbatas",
+          "text": "Pada subdomain gratis, akun yang melanggar kebijakan atau layanan yang dihentikan membuat alamat web Anda ikut hilang tanpa bisa dipindahkan."
+        },
+        {
+          "label": "Risiko 2 — Kredibilitas Bisnis & Email Profesional",
+          "text": "Calon pembeli cenderung ragu bertransaksi di alamat seperti `warungpelita.blogspot.com` dibanding `warungpelita.id`, dan Anda tidak dapat membuat alamat email `@warungpelita.id`."
+        },
+        {
+          "label": "Risiko 3 — Reputasi Spam & Jebakan Biaya Perpanjangan",
+          "text": "Ekstensi gratisan di masa lalu kerap diblokir filter email atau dicurigai mesin pencari akibat penyalahgunaan spam, sedangkan promo 'gratis tahun pertama' sering melonjak tajam saat tagihan tahun kedua tiba."
+        }
+      ],
+      "table": {
+        "caption": "Perbandingan Skema Domain Gratis vs Subdomain Gratis vs Domain Berbayar Terjangkau",
+        "headers": ["Opsi Skema", "Biaya Tahun ke-1", "Biaya Tahun ke-2+", "Kendali DNS & Migrasi", "Paling Cocok Untuk"],
+        "rows": [
+          ["GitHub Student Pack (.me / .dev / .tech)", "Gratis (syarat verifikasi pelajar)", "Tarif perpanjangan normal registrar", "Penuh selama masa aktif di registrar", "Mahasiswa, developer pemula, & portofolio kode"],
+          ["Bonus Domain Paket Hosting Tahunan", "Gratis (bundling sewa hosting)", "Harga perpanjangan normal + hosting", "Penuh, cek kebijakan kunci transfer awal", "Pemilik website yang memang langsung sewa hosting"],
+          ["Subdomain Platform (Pages / Blogspot)", "Gratis permanen", "Gratis permanen", "Terbatas di ekosistem platform induk", "Belajar, dokumentasi, blog hobi, & demo statis"],
+          ["Domain Terjangkau (.my.id / .web.id / .id)", "Mulai sangat ekonomis", "Transparan & relatif stabil", "Kepemilikan penuh + mudah diarahkan ulang", "UMKM, toko online, freelancer, & brand jangka panjang"]
+        ]
+      }
+    },
+    {
+      "anchor": "kapan-wajib-beralih-ke-domain-berbayar",
+      "heading": "4. Kapan Anda Harus Berhenti Memakai Domain Gratis dan Beralih ke Domain Sendiri?",
+      "paragraphs": [
+        "Tidak ada salahnya memulai proyek pertama dari subdomain gratis. Namun, menunda pembelian domain sendiri ketika proyek sudah mulai serius justru menumpuk biaya migrasi di masa depan—mulai dari mengganti seluruh tautan di media sosial hingga memulihkan pengenalan merek di mesin pencari.",
+        "Pertimbangkan untuk segera mengamankan domain berbayar atas nama Anda sendiri apabila salah satu dari lima kondisi berikut sudah terpenuhi:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Website Mulai Menghasilkan Pendapatan atau Menerima Pesanan",
+          "text": "Saat Anda menjual produk fisik, jasa konsultasi, kelas online, atau membuka pendaftaran berbayar, domain sendiri seperti `kedaibatik.id` membangun rasa aman sebelum calon pembeli mentransfer dana."
+        },
+        {
+          "label": "2. Membutuhkan Email Bisnis Resmi (@namabrand)",
+          "text": "Mengirim penawaran kerja sama atau invoice dari `halo@ruangkarya.id` memberi kesan jauh lebih profesional daripada memakai alamat email pribadi gratis."
+        },
+        {
+          "label": "3. Membangun Aset SEO & Konten Jangka Panjang",
+          "text": "Setiap artikel dan backlink yang terkumpul di domain milik sendiri tetap menjadi aset digital Anda meski suatu saat Anda berganti penyedia hosting. Pelajari dasar arsitektur ini di [Apa Itu Domain Name?](/id/guides/apa-itu-domain-name/)."
+        },
+        {
+          "label": "4. Ingin Memakai Nama Pendek yang Lolos Radio Test",
+          "text": "Alamat yang ringkas tanpa akhiran panjang platform membuat audiens mudah mengetik ulang alamat Anda setelah mendengarnya di podcast, acara komunitas, atau melihatnya di kemasan produk."
+        },
+        {
+          "label": "5. Memerlukan Pengaturan DNS Lengkap & Integrasi Pihak Ketiga",
+          "text": "Verifikasi domain untuk layanan email transaksional, CDN, Cloudflare, maupun pemetaan subdomain kustom membutuhkan akses DNS penuh pada domain induk."
+        }
+      ]
+    },
+    {
+      "anchor": "alternatif-domain-murah-dan-strategi-penamaan",
+      "heading": "5. Alternatif Domain Terjangkau di Indonesia + Cara Menemukan Nama yang Masih Tersedia",
+      "paragraphs": [
+        "Kabar baiknya, beralih dari domain gratis tidak berarti Anda harus membayar mahal. Di ekosistem domain Indonesia (PANDI) maupun global, tersedia ekstensi resmi dengan biaya registrasi dan perpanjangan yang sangat ramah bagi pemula dan UMKM—jauh lebih sehat dibandingkan mengejar ekstensi gratisan yang reputasinya bermasalah.",
+        "Untuk pasar Indonesia, Anda dapat mempertimbangkan `.my.id` (sangat ekonomis untuk situs pribadi, CV online, dan portofolio kreatif seperti `ruangkarya.my.id`), `.web.id` (cocok untuk komunitas maupun blog informatif seperti `carikursus.web.id`), `.biz.id` (dirancang khusus bagi UMKM dan usaha rintisan seperti `warungpelita.biz.id`), serta `.id` atau `.com` ketika Anda membutuhkan otoritas merek maksimal seperti `kopinusa.id` atau `pelitapagi.com`.",
+        "Masalah yang sering membuat pemula kembali tergoda mencari domain gratisan aneh adalah karena nama `.com` atau `.id` incaran pertama mereka sudah diambil orang lain. Padahal, dengan memadukan kata kunci melalui strategi pola di **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)**, Anda bisa menemukan puluhan nama pendek yang masih kosong dan patuh standar RFC 1035 dalam hitungan detik:"
+      ],
+      "bullets": [
+        {
+          "label": "Pronounceable Styles",
+          "text": "Membentuk nama merek baru yang mulus diucapkan lewat pola [Smooth Ending](/id/guide/any-cv/), [Short & Catchy](/id/guide/cv-cv/), maupun [Vowel Bridge](/id/guide/swap-vowel/)—misalnya menghasilkan kandidat seperti `kopinara`, `rakitova`, atau `pelitano`."
+        },
+        {
+          "label": ".COM Availability Strategies",
+          "text": "Menembus kebuntuan ekstensi `.com` dengan [Action Prefix](/id/guide/action-prefix/) (`bukakarya.com`), [Niche Suffix](/id/guide/niche-suffix/) (`kedaibatik.id`), [Modifier Pair](/id/guide/modifier-pair/), maupun [Vowel Drop](/id/guide/vowel-drop/)."
+        },
+        {
+          "label": "Brand & Coinage Strategies",
+          "text": "Merangkai nama bernuansa modern menggunakan [Compound Suffixes](/id/guide/compound-suffix/) (`rakitflow.io`, `studionada.studio`), [Latin/Greek Roots](/id/guide/latin-greek-roots/), serta [Brand Metaphor](/id/guide/brand-metaphor/)."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Uji Kombinasi Kata Kunci Secara Langsung",
+        "body": "Anda dapat langsung mencoba kombinasi kata kunci di generator kami lewat tautan siap pakai seperti [domainname.web.id/?kw=domain&kw2=murah](https://domainname.web.id/?kw=domain&kw2=murah), [domainname.web.id/?kw=my&kw2=id](https://domainname.web.id/?kw=my&kw2=id), atau [domainname.web.id/?kw=nama&kw2=bisnis&kw3=anda](https://domainname.web.id/?kw=nama&kw2=bisnis&kw3=anda) untuk melihat variasi pendek beserta cek ketersediaannya."
+      }
+    },
+    {
+      "anchor": "checklist-sebelum-klaim-atau-beli-domain",
+      "heading": "6. Checklist Wajib Sebelum Mengklaim Promo Gratis atau Membeli Domain Murah",
+      "paragraphs": [
+        "Baik saat Anda hendak mengklaim bonus domain tahun pertama dari paket hosting maupun saat memilih ekstensi hemat seperti `.my.id` dan `.web.id`, pastikan seluruh poin pemeriksaan berikut lolos sebelum melakukan checkout:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Cek Harga Perpanjangan Tahun Kedua (Renewal Rate)",
+          "text": "Jangan terbuai label 'Gratis' atau promo tahun pertama. Bandingkan tarif perpanjangan reguler tahun ke-2+ agar tagihan tahun depan tidak melonjak di luar anggaran."
+        },
+        {
+          "label": "2. Pastikan Kepemilikan Akun & Hak Transfer Domain",
+          "text": "Pastikan domain terdaftar di bawah akun email Anda sendiri (bukan akun agensi atau vendor lepas) dan dapat ditransfer ke registrar lain setelah masa kunci standar 60 hari."
+        },
+        {
+          "label": "3. Verifikasi Privasi WHOIS/RDAP Gratis",
+          "text": "Pastikan penyembunyian data kontak publik WHOIS/RDAP tersedia gratis agar nomor telepon dan email pribadi Anda tidak menjadi sasaran spam."
+        },
+        {
+          "label": "4. Audit Riwayat Domain di Arsip Web & Kepatuhan Merek",
+          "text": "Jika nama tersebut pernah terdaftar sebelumnya, pastikan tidak ada rekam jejak spam, lalu periksa pangkalan data merek PDKI DJKI serta standar [panduan memilih nama domain](/id/guides/how-to-choose-a-domain-name/) sebelum mendaftar."
+        },
+        {
+          "label": "5. Uji Keringkasan & Kepatuhan RFC 1035",
+          "text": "Hindari angka membingungkan atau tanda hubung beruntun hanya demi mengejar kata kunci yang sudah penuh; manfaatkan filter otomatis di [domainname.web.id](https://domainname.web.id/?kw=domain&kw2=gratis&kw3=alternatif)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Waspadai Jebakan 'Domain Gratis' yang Mengunci Kepemilikan",
+        "body": "Hindari layanan tidak dikenal yang menawarkan domain gratis dengan syarat mendaftarkan nama atas nama penyedia, melarang perubahan nameserver DNS, atau membebankan biaya penebusan tinggi jika Anda ingin memindahkan domain."
+      }
+    },
+    {
+      "anchor": "kesimpulan-dan-rekomendasi-praktis",
+      "heading": "7. Kesimpulan & Matriks Rekomendasi Sesuai Kebutuhan Anda",
+      "paragraphs": [
+        "Mendapatkan domain gratis di tahun 2026–2027 masih sangat mungkin dilakukan, asalkan Anda memahami jalur mana yang masih sah dan mana yang sudah tutup. **Freenom sudah tidak lagi aktif** sebagai penyedia registrasi gratis yang bisa diandalkan, sehingga fokus Anda sebaiknya diarahkan pada **GitHub Student Developer Pack** (jika masih berstatus pelajar/mahasiswa), **subdomain gratis permanen** (untuk belajar dan proyek statis), atau **paket bundling hosting tahunan** (bila memang sudah siap menyewa server).",
+        "Namun jika tujuan Anda adalah membangun bisnis, toko online, jasa profesional, atau media konten jangka panjang, berinvestasi pada domain terjangkau dengan kendali penuh seperti `.my.id`, `.web.id`, `.id`, atau `.com` jauh lebih hemat risiko dibandingkan memindahkan seluruh identitas situs di kemudian hari."
+      ],
+      "table": {
+        "caption": "Ringkasan Rekomendasi Pemilihan Domain Berdasarkan Tujuan Proyek",
+        "headers": ["Kebutuhan Proyek", "Pilihan Paling Disarankan", "Alasan Utama"],
+        "rows": [
+          ["Belajar HTML, CSS, & ngeblog pemula", "Blogger / WordPress.com (subdomain)", "Nol biaya, tanpa kartu kredit, langsung aktif dengan HTTPS"],
+          ["Portofolio developer & proyek statis", "GitHub Pages / Cloudflare Pages / Vercel", "Gratis permanen, cepat, dan terintegrasi langsung dengan alur Git"],
+          ["Mahasiswa & pelajar aktif", "GitHub Student Developer Pack (.me / .dev / .tech)", "Dapat domain TLD sungguhan gratis tahun pertama untuk belajar"],
+          ["UMKM, toko online, & brand jangka panjang", "Domain berbayar .id / .com / .biz.id", "Kepemilikan penuh, email profesional, & kepercayaan pelanggan tinggi"],
+          ["Budget sangat terbatas tapi butuh kontrol DNS", ".my.id atau .web.id mandiri", "Harga tahunan sangat terjangkau dengan kendali DNS & transfer penuh"]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Mulailah sesuai tahap proyek Anda: gunakan subdomain gratis ketika masih bereksperimen, lalu kunci nama merek yang ringkas dan mudah diingat di **[domainname.web.id](https://domainname.web.id)** segera setelah proyek Anda siap tumbuh."
+      ]
+    }
+  ],
+  "methodologyNote": "Status program pelajar (GitHub Education), kebijakan bonus domain tahun pertama dari registrar, dan status operasional layanan lama (seperti penutupan pendaftaran gratis Freenom sejak 2023 dan keluarnya dari bisnis domain pada 2024) mengacu pada kondisi terverifikasi per November 2026 dan dapat berubah mengikuti kebijakan penyedia masing-masing. Pengecekan ketersediaan domain di domainname.web.id dilakukan melalui filter sintaks RFC 1035 serta kueri RDAP-first dan verifikasi sekunder NS/DNS; status tersedia tidak menggantikan pemeriksaan merek dagang maupun tarif checkout/perpanjangan aktual di registrar pilihan Anda.",
+  "faqs": [
+    {
+      "q": "Apakah Freenom (.tk, .ml, .ga, .cf, .gq) masih menyediakan domain gratis?",
+      "a": "Tidak. Freenom telah menghentikan pendaftaran domain gratis baru sejak Maret 2023 dan keluar dari bisnis registrasi domain pada 2024. Untuk kebutuhan domain gratis yang aman saat ini, gunakan subdomain resmi (seperti GitHub Pages, Cloudflare Pages, atau Blogger) atau program pelajar seperti GitHub Student Developer Pack."
+    },
+    {
+      "q": "Bagaimana cara mendapatkan domain .com atau TLD sendiri yang benar-benar gratis?",
+      "a": "Domain .com tidak tersedia gratis tanpa syarat selamanya. Cara paling umum untuk mendapatkannya gratis di tahun pertama adalah lewat promo bundling pembelian paket hosting tahunan di registrar resmi, atau bagi pelajar/mahasiswa melalui GitHub Student Developer Pack yang menyediakan ekstensi seperti .me, .dev, .live, .studio, dan .tech selama satu tahun."
+    },
+    {
+      "q": "Apa perbedaan domain gratis tahun pertama dengan subdomain gratis?",
+      "a": "Domain gratis tahun pertama memberi Anda domain induk sendiri (misalnya kopinusa.com) secara gratis pada 12 bulan pertama sebagai bonus hosting, lalu dikenakan biaya perpanjangan normal di tahun kedua. Subdomain gratis (misalnya santairiset.blogspot.com atau rakitkode.github.io) gratis selamanya, tetapi alamat Anda menumpang di bawah domain milik platform."
+    },
+    {
+      "q": "Apakah domain gratis atau subdomain gratis aman untuk SEO dan Google AdSense?",
+      "a": "Subdomain dari platform besar tetap bisa terindeks Google untuk belajar atau dokumentasi, tetapi kontrol teknis, kepercayaan pengguna, dan kemudahan persetujuan monetisasi jangka panjang jauh lebih kuat jika Anda memakai domain TLD milik sendiri yang bersih dari riwayat spam."
+    },
+    {
+      "q": "Apa alternatif domain murah terbaik jika ingin kontrol penuh dengan modal minim?",
+      "a": "Di Indonesia, ekstensi .my.id dan .web.id (atau .biz.id untuk usaha) menawarkan biaya registrasi dan perpanjangan tahunan yang sangat terjangkau sekaligus memberi Anda kepemilikan penuh atas DNS dan email bisnis. Anda dapat mencari variasi nama pendek yang masih tersedia langsung melalui domainname.web.id."
+    }
+  ]
+}

@@ -165,7 +165,7 @@ Seluruh nilai teks di-escape otomatis oleh `scripts/site-builder.mjs` (tulis seb
 | `breadcrumbLabel` | Ya | Label singkat untuk item ke-3 pada breadcrumb (maks ~35–45 karakter). |
 | `keyTakeaways` | Disarankan | Array string berisi 3–5 poin inti temuan/panduan. |
 | `interactiveWidgetNotice` | Opsional | Kotak info khusus untuk artikel kategori `tools`. |
-| `sections` | Ya (min. 1) | Array blok isi artikel (`heading`, `anchor`, `paragraphs`, `bullets`, `callout`, `table`, `codeBlock`, `subsections`). |
+| `sections` | Ya (min. 1) | Array blok isi artikel (`heading`, `anchor`, `paragraphs`, `bullets`, `callout`, `table`, `paragraphsAfterTable`, `codeBlock`, `subsections`). |
 | `methodologyNote` | Disarankan | Catatan transparansi sumber data, periode `checked_at`, dan batasan klaim. |
 | `faqs` | Disarankan | Array `{ "q": "...", "a": "..." }`. Jika minimal 2 item, otomatis dirender menjadi Schema.org `FAQPage`. |
 
@@ -194,6 +194,9 @@ Seluruh nilai teks di-escape otomatis oleh `scripts/site-builder.mjs` (tulis seb
       ["Baris 1A", "Baris 1B", "Baris 1C"]
     ]
   },
+  "paragraphsAfterTable": [
+    "Paragraf penjelasan lanjutan tepat setelah tabel penutup H2..."
+  ],
   "codeBlock": {
     "caption": "Contoh Query / Rumus (opsional)",
     "code": "SELECT extension, COUNT(*) FROM available_domains GROUP BY extension;"
@@ -202,7 +205,10 @@ Seluruh nilai teks di-escape otomatis oleh `scripts/site-builder.mjs` (tulis seb
     {
       "heading": "1.1 Sub-bagian (Dirender sebagai <h3>)",
       "paragraphs": ["Uraian mendalam sub-bagian..."],
-      "bullets": ["Poin pendukung 1", "Poin pendukung 2"]
+      "bullets": [
+        "Poin pendukung polos",
+        { "label": "Label Tebal", "text": "Poin berlabel di dalam sub-bagian (aman dirender tanpa [object Object])." }
+      ]
     }
   ]
 }
@@ -212,21 +218,26 @@ Seluruh nilai teks di-escape otomatis oleh `scripts/site-builder.mjs` (tulis seb
 
 ## 4. Standar SEO On-Page & Lokalisasi 8 Bahasa
 
-1. **Panjang Karakter Meta**:
-   - `title`: 40–62 karakter agar tidak terpotong di SERP.
+1. **Panjang Karakter Meta & Aturan Slug**:
+   - `title`: 40–60 karakter (maks. 60 karakter) agar tidak terpotong di SERP.
    - `metaDesc`: 115–155 karakter, sebutkan nilai unik (data/metodologi/studi kasus).
-   - `slug`: gunakan huruf kecil ASCII + tanda hubung (`^[a-z0-9]+(?:-[a-z0-9]+)*$`), maksimal 4–6 kata.
-2. **Transkreasi Nyata (Bukan Terjemahan Kaku)**:
+   - `slug`: gunakan huruf kecil ASCII + tanda hubung (`^[a-z0-9]+(?:-[a-z0-9]+)*$`), maksimal 4–6 kata. Untuk artikel pillar multibahasa terbaru (`how-to-choose-a-domain-name`, `free-domain-name-guide`, `how-to-buy-a-domain-name`), **Bahasa Indonesia (`id`), Inggris (`en`), Rusia (`ru`), dan Jepang (`ja`)** memakai slug bahasa Inggris yang ringkas, sedangkan `es`, `pt`, `fr`, dan `de` boleh memakai slug ASCII lokal lewat `slugByLang`.
+2. **Transkreasi Nyata, Anti-Duplikasi SLD & Isolasi Ekstensi Regional**:
    - Jangan menerjemahkan istilah teknis secara harfiah jika istilah aslinya lebih lazim dipakai praktisi lokal (contoh: tetap pertahankan *Radio Test*, *Exact Match Domain (EMD)*, *ccTLD*, *RDAP*, lalu beri penjelasan lokal).
-   - Sesuaikan contoh domain dan ekstensi per pasar bahasa:
-     - `id`: sorot `.id`, `.co.id`, `.my.id`, `.web.id` di samping `.com`.
-     - `de`: sorot `.de`, `.at`, `.ch`.
-     - `es`: sorot `.es`, `.mx`, `.ar`.
-     - `pt`: sorot `.pt`, `.com.br`.
-     - `fr`: sorot `.fr`, `.be`, `.ch`.
-     - `ru`: sorot `.ru`, `.su`.
-     - `ja`: sorot `.jp`, `.co.jp`.
-3. **Aturan Ketat Bahasa Belum Terjemah**:
+   - **Anti-duplikasi contoh SLD**: setiap versi bahasa wajib memakai contoh nama merek/SLD fiktif yang khas secara budaya dan **tidak boleh memakai SLD yang sama persis antarbahasa**.
+   - **Isolasi ccTLD regional**: ekstensi global (`.com`, `.net`, `.org`, `.io`, `.ai`, `.co`) boleh dipakai lintas bahasa, tetapi ccTLD regional hanya boleh dicontohkan pada pasar bahasanya masing-masing (tidak saling tumpang-tindih):
+     - `en`: `.co.uk`, `.ca`, `.au`, `.us` (di samping `.com`/gTLD).
+     - `id`: `.id`, `.co.id`, `.my.id`, `.web.id`.
+     - `de`: `.de`, `.at`.
+     - `es`: `.es`, `.mx`, `.ar`.
+     - `pt`: `.pt`, `.com.br`.
+     - `fr`: `.fr`, `.be`.
+     - `ru`: `.ru`, `.su`.
+     - `ja`: `.jp`, `.co.jp`.
+3. **Disiplin Tautan Internal vs Eksternal**:
+   - Jangan menyisipkan tautan eksternal keluar `domainname.web.id` kecuali benar-benar tak terhindarkan; sebutkan nama penyedia pihak ketiga (registrar/platform) dalam teks biasa/tebal agar tidak mengalirkan *link juice* keluar situs.
+   - Maksimalkan tautan internal lokal menuju generator utama (`/` atau `/<lang>/?kw=...`), panduan teknis (`/guides/rfc-1035-domain-compliance/`), artikel terkait, serta halaman playbook `/guide/<preset>/`.
+4. **Aturan Ketat Bahasa Belum Terjemah**:
    - Dilarang keras mengisi `id.json` dengan teks bahasa Inggris lalu menyetel `"published": true`.
    - Saat artikel baru hanya terbit di `en` dan `id`, `site-builder.mjs` otomatis hanya mengeluarkan tag `hreflang` dan entri `sitemap.xml` untuk `en` dan `id`, serta mengarahkan language switcher bahasa lain ke halaman hub kategori (`/es/guides/`, dll.) agar tidak pernah memunculkan halaman `404`.
 
@@ -265,4 +276,7 @@ Bagian ini merangkum pembaruan teknis rendering dan estetika tampilan baca halam
    - Halaman **Database D1** (`/admin-data/`) memisahkan kolom **`SLD`** (SLD murni yang tertaut eksternal ke halaman depan `/?kw=...&kw2=...&kw3=...` untuk mengecek ketersediaan keyword), **`Ext TLD`**, dan **`Len`** di tabel kurasi, menyediakan **pemilih Kolom Export (`20 kolom`)** dengan preset *Semua*, *Sesuai Tabel*, dan *Ringkas (SLD + Ext + Len + Skor)*, serta 4 tombol ringkas (**To CSV**, **To XLS**, **To JSON**, **To MD Table**)—di mana **To MD Table** (`GET /api/admin-data/export?format=md`) menghasilkan tabel pipe GFM siap salin ke modal `+Tabel Dalam Paragraf (MD)` di Article Studio.
 7. **Navigasi Hamburger Mobile Terstruktur pada Halaman Hub, Artikel, Guide, & FAQ (`templates/*.html` + `scripts/site-builder.mjs`)**:
    - Seluruh halaman hub (`/guides/`, `/research/`, `/tools/` beserta edisi bahasa `/<lang>/.../`), halaman baca artikel (`templates/article.html`), `/guide/`, 192 halaman playbook preset (`templates/guide-preset.html`), dan `/faq.html` kini menampilkan tombol hamburger mobile (`#mobileMenuBtn`, `md:hidden`), backdrop (`#mobilePageBackdrop`), serta drawer slide-down terstruktur 3 grup (`Workspace` untuk Generator/Guide/FAQ, kartu sorotan *Articles / Research / Tools* dengan subjudul deskriptif 8 bahasa dan status `aria-current="page"` pada bagian aktif, serta tautan *Information*), lengkap dengan toggle ikon dan dukungan tutup via `Escape`.
+8. **Dukungan Penuh Sub-Bagian Berlabel (`subsections[].bullets`), `paragraphsAfterTable`, & Standar Artikel Pillar (`scripts/site-builder.mjs` + `lib/article-schema.js` + `admin-articles.html`)**:
+   - Menyeragamkan rendering dan normalisasi daftar poin lewat `renderBulletItemsHtml` (`scripts/site-builder.mjs`), `normalizeBulletList` (`lib/article-schema.js`), dan `admin-articles.html` sehingga item objek `{ label, text }` di dalam `subsections[].bullets` (termasuk penghitungan kata dan pratinjau editor) selalu dirender rapi sebagai **Label:** Penjelasan tanpa bug `[object Object]`.
+   - Menambahkan rendering `paragraphsAfterTable` di `renderArticleSectionsHtml` serta memperketat kepatuhan struktur artikel pillar (`>= 6` bagian H2 agar jarak antar-slot AdSense `slot1`–`slot4` tetap proporsional dan nyaman dibaca, seperti pada pillar 8 bahasa `free-domain-name-guide` dan `how-to-buy-a-domain-name`).
 

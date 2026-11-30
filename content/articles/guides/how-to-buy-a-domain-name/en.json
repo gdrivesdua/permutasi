@@ -1,0 +1,317 @@
+{
+  "id": "how-to-buy-a-domain-name",
+  "lang": "en",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "How to Buy a Domain Name",
+  "keyTakeaways": [
+    "Registering a domain for 1 year at a transparent registrar is plenty to start; remember a domain is only your web address—you still connect hosting or a site builder for pages to go live.",
+    "Before paying, validate RFC 1035 syntax, clear trademark conflicts, and check live RDAP/DNS availability on domainname.web.id so you do not settle for awkward hyphens or numbers.",
+    "Avoid renewal traps: a $0.99 or $4.99 first-year promo often jumps to $18–$22+ in year two, so always compare multi-year renewal rates and free WHOIS privacy upfront.",
+    "Immediately after checkout, click the ICANN contact verification link to avoid suspension, point your nameservers or DNS records, and turn on 2FA and registrar transfer lock."
+  ],
+  "sections": [
+    {
+      "anchor": "introduction-buying-a-domain",
+      "heading": "1. Introduction: What You Need to Know Before Buying a Domain Name",
+      "paragraphs": [
+        "Want to launch your own website without overpaying or getting lost in registrar upsells? Buying a domain name is straightforward once you know the exact sequence—even if you have never built a website before.",
+        "A domain name is the human-readable address visitors type into a browser—such as `brightmeadow.com` or `harborcraft.co.uk`—to reach your site. Owning your own domain gives you independent brand identity, memorable word-of-mouth sharing, and custom business email.",
+        "Before reaching for a payment card, keep one rule in mind: **buying a domain does not automatically put a website online**. A domain acts like your street address, while your pages and media live on **web hosting** or a website builder. You can register a domain first and connect it to any host later—even from a completely separate provider.",
+        "This step-by-step guide walks you through pre-purchase preparation, choosing the right registrar, navigating checkout add-ons safely, completing mandatory post-purchase setup (ICANN email verification, nameservers, and privacy), and avoiding common renewal traps."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "You Do Not Need to Buy Domain and Hosting Together",
+        "body": "Keeping your domain at a specialist registrar and hosting your site on a cloud VPS, managed storefront, or static edge network gives you maximum flexibility. Updating nameservers or DNS records connects them cleanly."
+      }
+    },
+    {
+      "anchor": "preparation-before-buying",
+      "heading": "2. Four Things to Prepare Before Buying a Domain",
+      "paragraphs": [
+        "Spending fifteen minutes preparing before opening a registrar cart prevents typos, unnecessary add-on fees, and costly rebrands later."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Brainstorm & Verify an Available Domain Name",
+          "paragraphs": [
+            "Use your company or product name for business sites, or a short, clear phrase for personal blogs and portfolios. Make sure your candidate follows [RFC 1035 syntax compliance](/guides/rfc-1035-domain-compliance/) (lowercase `a-z`, digits `0-9`, and internal hyphens only), passes the spoken Radio Test, and clears trademark databases.",
+            "If your first pick like `summitgrid.com` is already taken, skip awkward hyphens and use structured word patterns inside our **[Domain Name Generator (domainname.web.id)](https://domainname.web.id)** to uncover available alternatives:"
+          ],
+          "bullets": [
+            {
+              "label": "Pronounceable Styles",
+              "text": "Build smooth, original names through [Smooth Ending](/guide/any-cv/), [Short & Catchy](/guide/cv-cv/), and [Vowel Bridge](/guide/swap-vowel/) so listeners spell your URL on the first try."
+            },
+            {
+              "label": ".COM Availability Strategies",
+              "text": "Unlock open `.com` combinations via [Action Prefix](/guide/action-prefix/) (`trybrightmeadow.com`), [Niche Suffix](/guide/niche-suffix/) (`harborlab.co`), [Modifier Pair](/guide/modifier-pair/), [Double-Letter Twist](/guide/double-twist/), and [Vowel Drop](/guide/vowel-drop/)."
+            },
+            {
+              "label": "Brand & Coinage Strategies",
+              "text": "Craft distinctive startup names with [Compound Suffixes](/guide/compound-suffix/), [Latin/Greek Roots](/guide/latin-greek-roots/), [Alliteration](/guide/alliteration-match/), and [Brand Metaphor](/guide/brand-metaphor/)."
+            }
+          ]
+        },
+        {
+          "heading": "2.2 Pick the Right Extension (TLD)",
+          "paragraphs": [
+            "Your extension (*Top-Level Domain*) sits after the final dot. While `.com` remains the global default for commercial recognition, regional extensions like `.co.uk`, `.ca`, `.au`, and `.us` signal local trust—and tech extensions like `.io` or `.ai` fit software startups."
+          ]
+        },
+        {
+          "heading": "2.3 Prepare a Personal Email & Payment Method",
+          "paragraphs": [
+            "Registrars send account logins, payment receipts, mandatory ICANN registrant verification links, and expiration reminders to your account email. Always use a long-term personal or company admin email you directly control—never a disposable inbox or a third-party freelancer's account—along with a card or supported digital wallet."
+          ]
+        },
+        {
+          "heading": "2.4 Plan a Multi-Year Budget",
+          "paragraphs": [
+            "Judge domain pricing by standard annual renewals rather than headline discounts. A `.com` promo of **$4.99** in year one followed by **$18.99** in years two and three adds up to **$42.97** over three years. Check the standard renewal schedule before adding anything to cart."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Quick Guide to Choosing Common Domain Extensions",
+        "headers": ["Extension", "Best Used For", "Eligibility & Notes"],
+        "rows": [
+          [".com", "Global businesses, SaaS, blogs, e-commerce", "Open worldwide; strongest general recognition"],
+          [".net / .org", "Infrastructure/networks (.net) & nonprofits (.org)", "Open worldwide; trusted established alternatives"],
+          [".co.uk / .ca / .au / .us", "Targeted regional brands (UK, Canada, Australia, US)", "May require local residency or nexus presence depending on registry"],
+          [".io / .ai / .co", "Developer tools, AI products, modern startups", "Higher wholesale registration and renewal costs than standard .com"],
+          [".info / .me", "Knowledge hubs (.info) & personal portfolios (.me)", "Affordable entry pricing; verify standard renewal rate"]
+        ]
+      }
+    },
+    {
+      "anchor": "choosing-the-right-registrar",
+      "heading": "3. Choosing a Trustworthy Domain Registrar",
+      "paragraphs": [
+        "A domain registrar is an ICANN-accredited (or registry-authorized) company where you register names, manage DNS records, and handle renewals. Compare these core options before buying:"
+      ],
+      "bullets": [
+        {
+          "label": "Porkbun & Namecheap (Retail Specialists)",
+          "text": "Popular among indie makers and small businesses for intuitive DNS dashboards, transparent pricing, and free WHOIS privacy protection on eligible extensions."
+        },
+        {
+          "label": "Cloudflare Registrar (At-Cost Wholesale)",
+          "text": "Charges exact registry wholesale plus ICANN fees with zero retail markup. Note the trade-off: domains registered at Cloudflare must use Cloudflare's nameservers rather than external host nameservers."
+        },
+        {
+          "label": "GoDaddy (Large Mass-Market Registrar)",
+          "text": "Offers broad extension availability and frequent first-year promos, though checkout flows promote numerous upsells and standard renewals typically cost more."
+        },
+        {
+          "label": "Regional Accredited Registrars",
+          "text": "Helpful when purchasing residency-restricted regional extensions (such as `.ca` or `.au`) requiring local billing currency or country-specific verification."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Six Things to Check Before Picking a Registrar",
+        "body": "Always evaluate: (1) year-two+ renewal rates, (2) clean DNS record management, (3) free WHOIS/RDAP privacy redaction, (4) straightforward outbound transfer policies without exit fees, (5) hardware/app **2FA security**, and (6) responsive support."
+      }
+    },
+    {
+      "anchor": "step-by-step-buying-process",
+      "heading": "4. Step-by-Step Guide to Buying Your Domain",
+      "paragraphs": [
+        "Regardless of which registrar dashboard you choose, completing a domain purchase comes down to four straightforward steps."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Search Availability & Read Status Labels",
+          "paragraphs": [
+            "Shortlist available candidates first using real-time RDAP/DNS checks at **[domainname.web.id](https://domainname.web.id/?kw=bright&kw2=meadow)**, then type your final pick like `brightmeadow.com` into your chosen registrar's search bar. You will see one of three statuses:"
+          ],
+          "bullets": [
+            {
+              "label": "Available",
+              "text": "Unregistered and ready to buy at the standard annual registration fee."
+            },
+            {
+              "label": "Taken",
+              "text": "Already registered by someone else; pivot to a clean modifier, coinage strategy, or trusted regional TLD."
+            },
+            {
+              "label": "Premium",
+              "text": "Listed for resale or tiered at hundreds to thousands of dollars—rarely necessary for a new project."
+            }
+          ]
+        },
+        {
+          "heading": "4.2 Select Registration Length (1 Year vs. Multi-Year)",
+          "paragraphs": [
+            "For beginners testing a new idea, buying **1 year** keeps upfront risk minimal. Once a brand is established, locking in 2–5 years reduces annual billing chores—though multi-year registration still requires eventual renewal rather than permanent ownership."
+          ]
+        },
+        {
+          "heading": "4.3 Review Checkout Add-Ons Carefully",
+          "paragraphs": [
+            "Checkout screens often pre-select or highlight paid extras. Keep only what you actually need:"
+          ],
+          "bullets": [
+            {
+              "label": "WHOIS / RDAP Privacy",
+              "text": "Hides your personal contact fields from public lookup databases; most reputable registrars include this free on eligible TLDs."
+            },
+            {
+              "label": "Custom Business Email",
+              "text": "Addresses like `hello@oakridgeco.com` can be configured later through dedicated email hosts or forwarding—you don't need to buy it at checkout."
+            },
+            {
+              "label": "Web Hosting & SSL Certificates",
+              "text": "Skip bundled SSL certificates and unwanted shared hosting if you plan to deploy on static hosts (Cloudflare Pages, GitHub Pages) or separate cloud hosts that provide **free Let's Encrypt SSL**."
+            }
+          ]
+        },
+        {
+          "heading": "4.4 Verify Spelling & Complete Payment",
+          "paragraphs": [
+            "Read every letter of your domain twice before submitting payment. Registering a typo like `clearstrem.com` instead of `clearstream.com` generally cannot be edited or refunded once committed to the central registry. Confirm registrant details, apply any valid coupon, and complete checkout."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Recommended Registration Term by Project Stage",
+        "headers": ["Registration Term", "Best Fit", "Practical Note"],
+        "rows": [
+          ["1 Year", "First-time builders, MVPs, side projects", "Lowest upfront commitment while validating"],
+          ["2 Years", "Growing blogs, newsletters, service sites", "Reduces annual renewal tasks"],
+          ["3–5 Years", "Established businesses & flagship brands", "Still requires renewal before expiration date"]
+        ]
+      }
+    },
+    {
+      "anchor": "post-purchase-setup",
+      "heading": "5. After You Buy: 4 Essential Setup Steps Before Going Live",
+      "paragraphs": [
+        "Checkout isn't the finish line. Complete these four quick tasks inside your registrar dashboard so your domain stays active, protected, and connected."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Verify Your Registrant Email (ICANN Policy)",
+          "paragraphs": [
+            "Check your inbox and spam folder right after purchase for a verification email from your registrar. Under ICANN rules for gTLDs (`.com`, `.net`, `.org`), failing to confirm your contact email within roughly 15 days can place your domain on **clientHold suspension**, taking your site offline until verified."
+          ]
+        },
+        {
+          "heading": "5.2 Point Nameservers or DNS Records",
+          "paragraphs": [
+            "Nameservers tell global DNS resolvers where your domain's zone records live. Open **Domain Management → Nameservers → Custom Nameservers** and paste the pair provided by your web host (or keep default registrar DNS and add `A` / `CNAME` records if connecting to a static platform). DNS propagation usually begins within minutes and completes globally within 24–48 hours."
+          ]
+        },
+        {
+          "heading": "5.3 Confirm Privacy & Registrar Transfer Lock",
+          "paragraphs": [
+            "Verify that WHOIS privacy is enabled where supported, ensure **Transfer Lock (`clientTransferProhibited`)** is switched on to block unauthorized transfers, and enable app-based **2FA** on your registrar login."
+          ]
+        },
+        {
+          "heading": "5.4 Connect Your Website Platform & Enable HTTPS",
+          "paragraphs": [
+            "Add your new domain inside your web host, WordPress dashboard, or static edge host, issue a free SSL certificate, and confirm `https://` loads cleanly. If you want a deeper refresher on how DNS and domains interact behind the scenes, read [What Is a Domain Name?](/guides/what-is-a-domain-name/)."
+          ]
+        }
+      ],
+      "codeBlock": {
+        "caption": "Example Custom Nameserver Format (Replace with your host's actual values)",
+        "code": "ns1.yourhost-example.example\nns2.yourhost-example.example"
+      }
+    },
+    {
+      "anchor": "hidden-costs-and-renewal-traps",
+      "heading": "6. Domain Pricing Pitfalls & How to Avoid the Renewal Trap",
+      "paragraphs": [
+        "A domain is an annual lease from the registry, not a one-time purchase. Many beginners get caught off guard in year two by the **renewal trap**—steep standard fees hidden behind flashy first-year promos."
+      ],
+      "subsections": [
+        {
+          "heading": "6.1 Registration Promo vs. Multi-Year Cost Simulation",
+          "paragraphs": [
+            "Suppose a registrar advertises a `.com` domain for **$4.99** in year one, then charges **$19.99/year** for renewals in years two and three. Your 3-year total is **$44.97**—higher than paying a steady **$11–$12/year** at a transparent no-markup registrar from day one."
+          ]
+        },
+        {
+          "heading": "6.2 Other Lifecycle Fees (Transfer, Restore & Redemption)",
+          "paragraphs": [
+            "Beyond annual renewals, check transfer fees (which typically include a 1-year extension), privacy fees (if not free), and steep redemption recovery charges if a domain lapses past its grace period."
+          ]
+        },
+        {
+          "heading": "6.3 Managing Auto-Renewal & Avoiding Expiration",
+          "paragraphs": [
+            "Keeping **Auto-Renewal** enabled with an up-to-date card prevents accidental downtime. If you disable auto-renew, set calendar reminders at 60 and 30 days prior to expiration: once an expired gTLD enters the **redemption period**, recovery fees can climb to $80–$150+ before the name is dropped back to the public pool."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "3-Year Domain Cost Simulation & Lifecycle Fee Overview",
+        "headers": ["Fee Type", "Typical Range / Example", "Smart Buyer Tip"],
+        "rows": [
+          ["Year 1 Promo Registration", "$0.99 – $11.99", "Always check the standard non-promo rate beside it"],
+          ["Year 2+ Annual Renewal", "$10.50 – $22.99 / yr", "Compare 3-year total cost across registrars before buying"],
+          ["Registrar Transfer", "~1 year renewal fee (+1 yr added)", "Transfer at least 30 days before expiry with EPP/Auth code"],
+          ["Redemption / Restore Fee", "$80 – $200+", "Never let a valuable domain lapse past its grace window"],
+          ["WHOIS/RDAP Privacy", "$0 (Included free at top registrars)", "Avoid registrars charging $10+/yr extra for basic redaction"]
+        ]
+      },
+      "callout": {
+        "tone": "warning",
+        "title": "6 Quick Rules to Dodge the Renewal Trap",
+        "body": "1) Compare year-two renewal prices before checkout; 2) Check ICANN fees and local taxes in the final total; 3) Uncheck unnecessary add-ons; 4) Track expiration dates on your calendar; 5) Keep your billing email active; 6) If you only need a zero-cost sandbox while learning, compare options in [Free Domain Names & Alternatives](/guides/free-domain-name-guide/)."
+      }
+    },
+    {
+      "anchor": "conclusion-and-checklist",
+      "heading": "7. Conclusion & Pre-Launch Domain Buyer Checklist",
+      "paragraphs": [
+        "Buying your first domain name takes just a few minutes when you follow a disciplined checklist: brainstorm a concise, RFC 1035-clean name, pick `.com` or a relevant regional extension, register through a transparent registrar with free privacy, and verify your email plus DNS immediately afterward.",
+        "Before finalizing your purchase, double-check branding fundamentals in [How to Choose a Good Domain Name](/guides/how-to-choose-a-domain-name/) so your chosen address serves your project for years to come."
+      ],
+      "bullets": [
+        {
+          "label": "1. Spelling & Live Availability Confirmed",
+          "text": "Double-check every character and verify availability live on **[domainname.web.id](https://domainname.web.id)** before entering payment details."
+        },
+        {
+          "label": "2. Multi-Year Renewal Pricing Verified",
+          "text": "Confirm year-two renewal rates, ICANN fees, and free privacy protection before checkout."
+        },
+        {
+          "label": "3. Direct Account Ownership & 2FA Enabled",
+          "text": "Register under your own email address—never an agency or contractor's personal login—and protect it with 2FA."
+        },
+        {
+          "label": "4. ICANN Email Confirmed & DNS Connected",
+          "text": "Click the verification email right away and point nameservers or DNS records to your live website host."
+        }
+      ]
+    }
+  ],
+  "methodologyNote": "Domain registration workflows, ICANN gTLD contact verification procedures, and Cloudflare Registrar nameserver policies reflect conditions verified as of November 2026 and remain subject to registry and registrar policy updates. Live checks on domainname.web.id combine RFC 1035 syntax filtering with RDAP-first and secondary NS/DNS queries; always verify final checkout quotes, renewal rates, and regional ccTLD eligibility directly at your chosen registrar.",
+  "faqs": [
+    {
+      "q": "Does buying a domain name automatically make my website live?",
+      "a": "No. A domain is only your web address. You still need to point it to web hosting, a cloud server, or a static site platform/builder to store and display your web pages."
+    },
+    {
+      "q": "How much does it cost to buy a domain name?",
+      "a": "Standard .com domains typically cost $10–$15/year at transparent registrars (first-year promos can be under $5, while renewals range from $11 to $22+/year). Specialized extensions like .io or .ai usually cost more annually."
+    },
+    {
+      "q": "Do I have to buy my domain and web hosting from the same company?",
+      "a": "No. Many site owners register domains at a specialist registrar and connect them via nameservers or DNS A/CNAME records to an independent hosting provider or static edge host."
+    },
+    {
+      "q": "What happens if I forget to verify my email after buying a domain?",
+      "a": "Under ICANN rules for generic extensions such as .com, .net, and .org, failing to click the registrant verification email within roughly 15 days can temporarily suspend your domain until verification is completed."
+    },
+    {
+      "q": "What should I do if my preferred domain name is already taken?",
+      "a": "Avoid adding clumsy numbers or hyphens. Use the Domain Name Generator at domainname.web.id with strategies like Action Prefix, Niche Suffix, or Smooth Ending to uncover short, brandable alternatives that are available now."
+    }
+  ]
+}

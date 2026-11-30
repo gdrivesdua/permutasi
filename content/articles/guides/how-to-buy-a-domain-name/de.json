@@ -1,0 +1,317 @@
+{
+  "id": "how-to-buy-a-domain-name",
+  "lang": "de",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "Domain Kaufen Anleitung",
+  "keyTakeaways": [
+    "Für den Start genügt eine Domain-Registrierung für 1 Jahr bei einem transparenten Registrar; denken Sie daran, dass eine Domain nur Ihre Webadresse ist und zusätzlich Hosting oder ein Website-Baukasten nötig ist.",
+    "Prüfen Sie vor dem Kauf die RFC-1035-Syntax, mögliche Markenkonflikte sowie die Live-Verfügbarkeit auf domainname.web.id/de/, damit Sie keine unhandlichen Bindestriche oder Zahlen wählen.",
+    "Vorsicht vor der Verlängerungsfalle: Ein 0,99-€-Lockangebot im ersten Jahr steigt im zweiten Jahr oft auf 15–22 €; vergleichen Sie immer den 3-Jahres-Gesamtpreis inklusive kostenlosem Datenschutz.",
+    "Bestätigen Sie direkt nach dem Kauf den ICANN-Verifizierungslink, hinterlegen Sie Ihre Nameserver oder DNS-Einträge und aktivieren Sie Transfersperre sowie 2FA."
+  ],
+  "sections": [
+    {
+      "anchor": "einstieg-domain-kaufen",
+      "heading": "1. Einführung: Was Sie vor dem Domain-Kauf wissen sollten",
+      "paragraphs": [
+        "Sie möchten eine eigene Website starten und fragen sich, wie Sie eine Domain Schritt für Schritt kaufen, ohne zu viel zu bezahlen oder unnötige Zusatzpakete abzuschließen? Wenn Sie den richtigen Ablauf kennen, ist die Registrierung in wenigen Minuten erledigt.",
+        "Eine Domain ist die einprägsame Internetadresse, die Besucher in den Browser eintippen—zum Beispiel `alpenfunk.com` oder `werkstattklar.de`—um Ihr Projekt aufzurufen. Eine eigene Domain sorgt für einen professionellen Auftritt, bleibt leichter im Gedächtnis und ermöglicht eigene E-Mail-Adressen.",
+        "Eine wichtige Grundregel gleich zu Beginn: **Der Kauf einer Domain schaltet noch keine fertige Website online**. Die Domain ist wie das Türschild Ihres Geschäfts, während Ihre Inhalte, Texte und Bilder auf einem **Webhosting** oder Website-System liegen. Sie können die Domain problemlos getrennt kaufen und später über DNS-Einträge mit jedem beliebigen Hoster verknüpfen.",
+        "Diese Anleitung begleitet Sie durch die Vorbereitung, die Wahl eines seriösen Registrars, den Bestellvorgang ohne Zusatzkosten-Fallen, die Pflichtschritte nach dem Kauf (ICANN-E-Mail-Bestätigung, Nameserver, Schutz) sowie typische Preis- und Verlängerungsfallen."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domain und Hosting müssen nicht vom selben Anbieter stammen",
+        "body": "Wer Domain-Registrierung und Webhosting trennt, bleibt maximal flexibel. Ein Wechsel des Hosters gelingt später jederzeit innerhalb weniger Stunden durch Anpassen der Nameserver oder DNS-Records."
+      }
+    },
+    {
+      "anchor": "vorbereitung-vor-dem-kauf",
+      "heading": "2. Vier Vorbereitungen vor dem Domain-Kauf",
+      "paragraphs": [
+        "Fünfzehn Minuten Vorbereitung vor dem Checkout verhindern Tippfehler, teure Zusatzoptionen und einen späteren Markenwechsel."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Verfügbaren Domainnamen finden und prüfen",
+          "paragraphs": [
+            "Wählen Sie für Unternehmen den Marken- oder Firmennamen, für Blogs oder Portfolios einen kurzen, klaren Begriff. Achten Sie auf die [RFC-1035-Konformität](/de/guides/rfc-1035-domain-compliance/) (nur Kleinbuchstaben `a-z`, Ziffern `0-9` und Bindestriche in der Mitte), klare Verständlichkeit beim Aussprechen und Freiheit von Markenrechten.",
+            "Ist Ihr Wunschkandidat wie `nordlichtweb.com` bereits vergeben, greifen Sie nicht zu Verlegenheits-Bindestrichen, sondern kombinieren Sie gezielte Muster im **[Domain Name Generator (domainname.web.id/de/)](https://domainname.web.id/de/)** :"
+          ],
+          "bullets": [
+            {
+              "label": "Aussprechbare Stile",
+              "text": "Entwickeln Sie klangvolle Ideen mit [Weiche Endung](/de/guide/any-cv/), [Kurz & Einprägsam](/de/guide/cv-cv/) und [Vokal-Brücke](/de/guide/swap-vowel/), die Zuhörer sofort richtig buchstabieren."
+            },
+            {
+              "label": ".COM-Verfügbarkeitsstrategien",
+              "text": "Finden Sie freie `.com`-Varianten über [Aktions-Präfix](/de/guide/action-prefix/) (`startealpen.com`), [Nischen-Suffix](/de/guide/niche-suffix/) (`hafenlab.co`), [Modifikator-Paar](/de/guide/modifier-pair/) und [Vokal-Kürzung](/de/guide/vowel-drop/)."
+            },
+            {
+              "label": "Marken- & Neuschöpfungs-Strategien",
+              "text": "Gestalten Sie eigenständige Brand-Namen durch [Kombinations-Suffixe](/de/guide/compound-suffix/), [Latein/Griechisch-Wurzeln](/de/guide/latin-greek-roots/), [Alliteration](/de/guide/alliteration-match/) und [Marken-Metapher](/de/guide/brand-metaphor/)."
+            }
+          ]
+        },
+        {
+          "heading": "2.2 Die passende Domain-Endung (.com, .de, .at) wählen",
+          "paragraphs": [
+            "Die Endung (*Top-Level-Domain*) bestimmt die regionale oder fachliche Wahrnehmung. `.com` ist weltweit der unangefochtene Standard, während `.de` (DENIC) oder `.at` im deutschsprachigen Raum sofort Vertrauen und lokale Relevanz signalisieren."
+          ]
+        },
+        {
+          "heading": "2.3 Eigene E-Mail-Adresse und Zahlungsmittel bereithalten",
+          "paragraphs": [
+            "Rechnungen, Verlängerungshinweise und die verpflichtende ICANN-Kontaktbestätigung gehen an Ihre Account-E-Mail. Verwenden Sie unbedingt eine dauerhafte Adresse unter Ihrer eigenen Kontrolle—niemals eine Wegwerfadresse oder die E-Mail einer Agentur—sowie eine gültige Zahlungsart."
+          ]
+        },
+        {
+          "heading": "2.4 Mehrjahresbudget realistisch planen",
+          "paragraphs": [
+            "Bewerten Sie Angebote anhand des regulären Verlängerungspreises, nicht anhand des Lockrabatts. Kostet eine `.com`-Domain im ersten Jahr **1,99 €** und in Jahr zwei und drei jeweils **19,99 €**, zahlen Sie in drei Jahren **41,97 €**. Ein Blick auf die Preisliste schützt vor Überraschungen."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Kurzübersicht gängiger Domain-Endungen im DACH-Raum",
+        "headers": ["Endung", "Optimal Geeignet Für", "Besonderheiten & Hinweise"],
+        "rows": [
+          [".com", "Unternehmen, SaaS, Shops, internationale Websites", "Weltweit offen; stärkste globale Bekanntheit"],
+          [".net / .org", "Netzwerk-Dienste (.net) & Vereine/Organisationen (.org)", "Weltweit offen; bewährte Alternativen zum .com"],
+          [".de / .at", "Zielgruppen in Deutschland bzw. Österreich", ".de erfordert meist eine Erreichbarkeitsadresse gemäß DENIC-Regeln"],
+          [".io / .co", "Tech-Startups, Entwickler-Tools, digitale Produkte", "Deutlich höhere Jahresgebühren als .com oder .de"],
+          [".info / .me", "Wissensportale (.info) und persönliche Websites (.me)", "Günstiger Einstieg; reguläre Verlängerungskosten prüfen"]
+        ]
+      }
+    },
+    {
+      "anchor": "richtigen-registrar-auswaehlen",
+      "heading": "3. Einen seriösen Domain-Registrar auswählen",
+      "paragraphs": [
+        "Ein Registrar ist ein von der ICANN bzw. DENIC zugelassener Anbieter, bei dem Sie Ihre Domain registrieren, DNS-Einträge verwalten und jährliche Verlängerungen begleichen. Diese Hauptgruppen stehen zur Wahl:"
+      ],
+      "bullets": [
+        {
+          "label": "INWX, IONOS & STRATO (Bekannte Anbieter im DACH-Raum)",
+          "text": "Sehr etabliert für `.de`, `.at` und `.com` mit deutschsprachigem Support und direkter DENIC-Anbindung—achten Sie bei Komplettpaketen jedoch auf die Preise nach dem ersten Vertragsjahr."
+        },
+        {
+          "label": "Porkbun & Namecheap (Internationale Domain-Spezialisten)",
+          "text": "Beliebt durch übersichtliche DNS-Oberflächen, faire Verlängerungspreise und kostenlosen WHOIS-Schutz für berechtigte gTLDs."
+        },
+        {
+          "label": "Cloudflare Registrar (Einkaufspreis ohne Aufschlag)",
+          "text": "Berechnet exakt den Großhandelspreis der Vergabestelle plus ICANN-Gebühr. Wichtige Einschränkung: Domains bei Cloudflare müssen zwingend die Cloudflare-Nameserver nutzen."
+        },
+        {
+          "label": "GoDaddy (Großer Massenmarkt-Anbieter)",
+          "text": "Bietet häufig günstige Einstiegsrabatte, blendet im Bestellprozess aber zahlreiche kostenpflichtige Zusatzpakete ein und verlangt höhere Verlängerungspreise."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "6 Prüfpunkte vor der Registrar-Wahl",
+        "body": "Kontrollieren Sie vorab: (1) regulären Verlängerungspreis ab Jahr 2, (2) klaren DNS-Editor, (3) kostenlosen Datenschutz (DSGVO/WHOIS-Redaktion), (4) einfachen **AuthInfo-Code**-Export ohne Zusatzgebühr, (5) **2FA**-Sicherheit und (6) zuverlässigen Support."
+      }
+    },
+    {
+      "anchor": "schritt-fuer-schritt-kaufen",
+      "heading": "4. Schritt-für-Schritt-Anleitung: So kaufen Sie Ihre Domain",
+      "paragraphs": [
+        "Unabhängig vom gewählten Anbieter läuft der eigentliche Domain-Kauf stets in vier klaren Schritten ab."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Verfügbarkeit suchen und Status richtig lesen",
+          "paragraphs": [
+            "Prüfen Sie geeignete Namen zunächst per Live-RDAP/DNS-Check auf **[domainname.web.id/de/](https://domainname.web.id/de/?kw=alpen&kw2=funk)** und geben Sie Ihren Favoriten wie `alpenfunk.com` in die Suche des Registrars ein. Sie sehen einen von drei Hinweisen:"
+          ],
+          "bullets": [
+            {
+              "label": "Frei / Verfügbar",
+              "text": "Die Domain ist unregistriert und zum regulären Jahrespreis sofort buchbar."
+            },
+            {
+              "label": "Vergeben",
+              "text": "Bereits registriert; weichen Sie auf einen sauberen Zusatzbegriff oder eine regionale Endung aus."
+            },
+            {
+              "label": "Premium-Domain",
+              "text": "Vom aktuellen Inhaber oder der Registry für Hunderte bis Tausende Euro angeboten—für neue Projekte fast nie nötig."
+            }
+          ]
+        },
+        {
+          "heading": "4.2 Laufzeit festlegen (1 Jahr vs. Mehrjahres-Registrierung)",
+          "paragraphs": [
+            "Für erste Projekte und Testideen hält **1 Jahr** das finanzielle Risiko gering. Sobald sich Ihre Marke bewährt, spart eine Laufzeit von 2–5 Jahren jährliche Zahlungsabwicklungen—endet aber weiterhin mit einer Verlängerung."
+          ]
+        },
+        {
+          "heading": "4.3 Zusatzoptionen im Warenkorb kritisch prüfen",
+          "paragraphs": [
+            "Viele Bestellstrecken markieren kostenpflichtige Extras vorab. Behalten Sie nur das, was wirklich notwendig ist:"
+          ],
+          "bullets": [
+            {
+              "label": "WHOIS-Datenschutz",
+              "text": "Verbirgt private Kontaktdaten in öffentlichen Verzeichnissen; bei seriösen Registraren (und unter DSGVO für EU-Privatpersonen) meist bereits kostenlos inklusive."
+            },
+            {
+              "label": "Eigene E-Mail-Postfächer",
+              "text": "Adressen wie `kontakt@federstark.com` lassen sich später jederzeit bei spezialisierten Mail-Hostern oder per Weiterleitung einrichten."
+            },
+            {
+              "label": "Webhosting & kostenpflichtige SSL-Zertifikate",
+              "text": "Verzichten Sie auf bezahlte SSL-Zertifikate im Warenkorb, wenn Ihr Hosting oder Ihre statische Plattform ohnehin **kostenloses Let's Encrypt SSL** liefert."
+            }
+          ]
+        },
+        {
+          "heading": "4.4 Schreibweise kontrollieren und Kauf abschließen",
+          "paragraphs": [
+            "Lesen Sie jeden einzelnen Buchstaben zweimal gegen. Ein Tippfehler wie `stenpfad.com` statt `sternpfad.com` lässt sich nach Übermittlung an die zentrale Vergabestelle in der Regel weder korrigieren noch stornieren. Prüfen Sie die Inhaberdaten und schließen Sie die Zahlung ab."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Empfohlene Registrierungsdauer nach Projektphase",
+        "headers": ["Laufzeit", "Ideal Für", "Praxis-Hinweis"],
+        "rows": [
+          ["1 Jahr", "Einsteiger, Prototypen, Nebenprojekte", "Minimaler Kapitaleinsatz zum Testen"],
+          ["2 Jahre", "Wachsende Blogs, Dienstleister, Shops", "Weniger jährlicher Verwaltungsaufwand"],
+          ["3–5 Jahre", "Etablierte Firmen & Hauptmarken", "Verlängerung vor Ablauf bleibt dennoch Pflicht"]
+        ]
+      }
+    },
+    {
+      "anchor": "einrichtung-nach-dem-kauf",
+      "heading": "5. Nach dem Kauf: 4 wichtige Schritte vor dem Website-Start",
+      "paragraphs": [
+        "Mit dem Klick auf „Kaufen“ ist die Arbeit noch nicht komplett. Erledigen Sie diese vier kurzen Einstellungen im Registrar-Konto, damit Ihre Domain sicher aktiv bleibt."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Inhaber-E-Mail bestätigen (ICANN-Pflicht)",
+          "paragraphs": [
+            "Prüfen Sie direkt nach dem Kauf Ihr Postfach inklusive Spam-Ordner. Bei generischen Endungen (`.com`, `.net`, `.org`) verlangt die ICANN eine Bestätigung innerhalb von rund 15 Tagen. Bleibt der Klick aus, wird die Domain auf **`clientHold`** gesetzt und ist offline."
+          ]
+        },
+        {
+          "heading": "5.2 Nameserver oder DNS-Einträge hinterlegen",
+          "paragraphs": [
+            "Nameserver teilen dem weltweiten DNS mit, wo Ihre DNS-Zone verwaltet wird. Öffnen Sie **Domainverwaltung → Nameserver → Eigene Nameserver** und tragen Sie die Angaben Ihres Webhosters ein (oder ergänzen Sie `A`- bzw. `CNAME`-Records direkt beim Registrar). Änderungen greifen oft in wenigen Minuten und sind weltweit meist binnen 24–48 Stunden vollständig sichtbar."
+          ]
+        },
+        {
+          "heading": "5.3 Transfersperre und 2FA aktivieren",
+          "paragraphs": [
+            "Stellen Sie sicher, dass die Transfersperre (**Transfer Lock / `clientTransferProhibited`**) für gTLDs aktiv ist, prüfen Sie die Datenschutzeinstellungen und sichern Sie das Konto mit App-basierter **2FA**."
+          ]
+        },
+        {
+          "heading": "5.4 Domain mit Website verbinden und HTTPS aktivieren",
+          "paragraphs": [
+            "Fügen Sie Ihre neue Domain im Hosting-Panel oder CMS hinzu, aktivieren Sie kostenloses SSL und prüfen Sie `https://`. Wenn Sie verstehen möchten, wie DNS im Hintergrund auflöst, lesen Sie [Was ist eine Domain?](/de/guides/what-is-a-domain-name/)."
+          ]
+        }
+      ],
+      "codeBlock": {
+        "caption": "Beispielformat für benutzerdefinierte Nameserver (durch Werte Ihres Hosters ersetzen)",
+        "code": "ns1.meinhoster-beispiel.example\nns2.meinhoster-beispiel.example"
+      }
+    },
+    {
+      "anchor": "versteckte-kosten-und-verlaengerungsfalle",
+      "heading": "6. Versteckte Domain-Kosten und die Verlängerungsfalle vermeiden",
+      "paragraphs": [
+        "Eine Domain wird nicht endgültig erworben, sondern jährlich von der Vergabestelle gemietet. Viele Einsteiger erleben im zweiten Jahr eine unangenehme Überraschung durch den Wechsel vom Aktionspreis zum Normaltarif."
+      ],
+      "subsections": [
+        {
+          "heading": "6.1 Aktionspreis vs. 3-Jahres-Gesamtkosten",
+          "paragraphs": [
+            "Wird eine `.com`-Domain für **0,99 €** im ersten Jahr angeboten und verlängert sich danach zu **22,99 €/Jahr**, kostet Sie die Domain über drei Jahre **46,97 €**—deutlich mehr als ein faires Dauerangebot von rund **11–13 €/Jahr**."
+          ]
+        },
+        {
+          "heading": "6.2 Weitere Kostenfaktoren (Umzug, Zusatzdienste, Wiederherstellung)",
+          "paragraphs": [
+            "Prüfen Sie neben dem Verlängerungspreis auch die Transfergebühr zu einem neuen Anbieter (beinhaltet meist +1 Jahr Laufzeit), eventuelle Gebühren für WHOIS-Schutz sowie hohe Wiederherstellungskosten bei abgelaufenen Domains."
+          ]
+        },
+        {
+          "heading": "6.3 Automatische Verlängerung richtig verwalten",
+          "paragraphs": [
+            "Lassen Sie bei wichtigen Domains **Auto-Renewal** mit aktuellem Zahlungsmittel aktiv. Bei manueller Verlängerung helfen Erinnerungen 60 und 30 Tage vor Ablauf: Rutscht eine abgelaufene gTLD-Domain in die **Redemption Period**, fallen oft 80 bis 150 €+ Gebühr für die Rettung an."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Übersicht typischer Domain-Kosten über den gesamten Lebenszyklus",
+        "headers": ["Gebührenart", "Übliche Spanne", "Praxis-Tipp"],
+        "rows": [
+          ["Jahr-1-Aktionspreis", "0,99 € – 12 €", "Immer den regulären Preis daneben vergleichen"],
+          ["Verlängerung ab Jahr 2", "10 € – 23 € / Jahr", "Gesamtkosten für 3 Jahre vor dem Kauf ausrechnen"],
+          ["Provider-Umzug (Transfer)", "~1 Jahresgebühr (+1 Jahr)", "Mit AuthInfo-Code spätestens 30 Tage vor Ablauf starten"],
+          ["Wiederherstellung (Redemption)", "80 € – 200 €+", "Wichtige Marken-Domains niemals verfallen lassen"],
+          ["WHOIS-Schutz", "0 € bei fairen Registraren", "Aufpreise von 10 €+/Jahr vermeiden"]
+        ]
+      },
+      "callout": {
+        "tone": "warning",
+        "title": "6 Regeln gegen teure Domain-Überraschungen",
+        "body": "1) Verlängerungspreis ab Jahr 2 prüfen; 2) MwSt. und ICANN-Gebühren im Endpreis checken; 3) unnötige Zusatzpakete abwählen; 4) Ablaufdatum im Kalender notieren; 5) Rechnungs-E-Mail aktuell halten; 6) falls Sie nur kostenlos testen möchten, vergleichen Sie die Optionen in [Kostenlose Domain: Anbieter, Vorteile & Risiken](/de/guides/kostenlose-domain-erstellen-guide/)."
+      }
+    },
+    {
+      "anchor": "fazit-und-checkliste",
+      "heading": "7. Fazit & Checkliste vor dem endgültigen Kauf",
+      "paragraphs": [
+        "Eine eigene Domain zu kaufen dauert nur wenige Minuten, wenn Sie systematisch vorgehen: einen kurzen, RFC-1035-sauberen Namen wählen, die passende Endung (`.com` oder `.de`) bestimmen, einen transparenten Registrar ohne versteckte Verlängerungsgebühren nutzen und E-Mail sowie DNS sofort einrichten.",
+        "Überprüfen Sie vor der Bestellung abschließend Ihre Namenswahl anhand unseres Leitfadens [Guten Domainnamen wählen](/de/guides/domain-namen-richtig-waehlen/)."
+      ],
+      "bullets": [
+        {
+          "label": "1. Schreibweise & Live-Verfügbarkeit bestätigt",
+          "text": "Jeden Buchstaben prüfen und die Registrierbarkeit live auf **[domainname.web.id/de/](https://domainname.web.id/de/)** testen."
+        },
+        {
+          "label": "2. Mehrjahres- und Verlängerungspreise geprüft",
+          "text": "Folgekosten ab Jahr 2, Steuern und enthaltenen Datenschutz vorab geklärt."
+        },
+        {
+          "label": "3. Direkte Inhaberschaft & 2FA aktiv",
+          "text": "Immer auf Ihre eigene E-Mail-Adresse registrieren—nie über fremde Konten—und per 2FA schützen."
+        },
+        {
+          "label": "4. ICANN-E-Mail bestätigt & DNS verknüpft",
+          "text": "Bestätigungslink direkt anklicken und Nameserver bzw. DNS-Einträge auf Ihren Hoster richten."
+        }
+      ]
+    }
+  ],
+  "methodologyNote": "Registrierungsabläufe, ICANN-Kontaktverifizierung für gTLDs, DENIC-Grundsätze für .de sowie Nameserver-Vorgaben von Cloudflare Registrar entsprechen dem Stand November 2026 und können durch Registry- oder Registrar-Regeln aktualisiert werden. Live-Abfragen auf domainname.web.id kombinieren RFC-1035-Prüfung mit RDAP-vorrangigen und sekundären NS/DNS-Abfragen; maßgeblich sind stets Endpreis und Vergabebedingungen im Checkout Ihres Registrars.",
+  "faqs": [
+    {
+      "q": "Ist meine Website sofort online, wenn ich eine Domain kaufe?",
+      "a": "Nein. Eine Domain ist nur Ihre Adresse. Damit Seiten sichtbar werden, müssen Sie die Domain per Nameserver oder DNS mit einem Webhosting, Server oder Website-Baukasten verbinden."
+    },
+    {
+      "q": "Wie viel kostet eine Domain pro Jahr?",
+      "a": "Normale .com- oder .de-Domains kosten bei transparenten Registraren meist 8 bis 15 € pro Jahr (Einstiegsrabatte liegen teils unter 5 €, reguläre Verlängerungen zwischen 10 und 23 €). Spezialendungen wie .io kosten deutlich mehr."
+    },
+    {
+      "q": "Muss ich Domain und Hosting beim selben Anbieter kaufen?",
+      "a": "Nein. Viele Betreiber registrieren Domains bei einem spezialisierten Registrar und verbinden sie per DNS mit einem unabhängigen Hoster."
+    },
+    {
+      "q": "Was passiert, wenn ich die E-Mail nach dem Domain-Kauf nicht bestätige?",
+      "a": "Bei generischen Endungen wie .com, .net und .org verlangt die ICANN eine Bestätigung innerhalb von etwa 15 Tagen; andernfalls wird die Domain vorübergehend auf clientHold gesetzt und deaktiviert."
+    },
+    {
+      "q": "Was tun, wenn meine Wunschdomain bereits vergeben ist?",
+      "a": "Vermeiden Sie notdürftige Zahlen oder Bindestriche. Nutzen Sie den Domain-Generator auf domainname.web.id/de/ mit Mustern wie Aktions-Präfix, Nischen-Suffix oder Weiche Endung für freie, markenstarke Alternativen."
+    }
+  ]
+}

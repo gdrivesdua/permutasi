@@ -1,0 +1,317 @@
+{
+  "id": "how-to-buy-a-domain-name",
+  "lang": "fr",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "Acheter un Nom de Domaine",
+  "keyTakeaways": [
+    "Pour démarrer, un enregistrement d'un an chez un registrar transparent suffit ; n'oubliez pas que le domaine n'est que votre adresse Web et qu'il vous faudra ensuite un hébergement ou un éditeur de site.",
+    "Avant de payer, validez la syntaxe RFC 1035, vérifiez l'absence de conflit de marque et testez la disponibilité en direct sur domainname.web.id/fr/ afin d'éviter tirets ou chiffres maladroits.",
+    "Déjouez le piège du renouvellement : une promo à 1 € ou 4 € la première année passe souvent à 16–22 € dès la deuxième année ; comparez toujours le coût sur 3 ans et la confidentialité WHOIS gratuite.",
+    "Dès le paiement validé, cliquez sur le lien de vérification ICANN pour éviter toute suspension, configurez vos serveurs DNS (nameservers) et activez la double authentification (2FA)."
+  ],
+  "sections": [
+    {
+      "anchor": "introduction-acheter-domaine",
+      "heading": "1. Introduction : ce qu'il faut savoir avant d'acheter un nom de domaine",
+      "paragraphs": [
+        "Vous souhaitez lancer votre premier site Internet sans payer d'options inutiles ni vous perdre dans des écrans techniques ? Acheter un nom de domaine est une démarche simple à condition de respecter le bon ordre des étapes.",
+        "Un nom de domaine correspond à l'adresse lisible que vos visiteurs saisissent dans leur navigateur—par exemple `eclatnumerique.com` ou `boutiqueclair.fr`—pour accéder à votre site. Disposer de votre propre domaine renforce votre crédibilité professionnelle, facilite le bouche-à-oreille et permet de créer des adresses e-mail personnalisées.",
+        "Gardez toutefois une règle essentielle à l'esprit avant de sortir votre carte bancaire : **acheter un nom de domaine ne met pas automatiquement votre site en ligne**. Le domaine joue le rôle d'adresse postale, tandis que vos pages et images sont stockées sur un **hébergement Web** ou une plateforme de création de site. Vous pouvez enregistrer votre domaine dès aujourd'hui et le raccorder plus tard à n'importe quel hébergeur indépendant.",
+        "Ce guide pas à pas couvre la préparation préalable, le choix d'un registrar fiable, les vérifications au moment du paiement, les réglages obligatoires après achat (validation e-mail ICANN, DNS, sécurité) et les frais cachés à anticiper."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domaine et hébergement peuvent rester séparés",
+        "body": "Enregistrer votre nom de domaine chez un bureau d'enregistrement spécialisé et héberger vos fichiers sur un serveur cloud, un hébergement géré ou un réseau statique offre une liberté totale. Il suffit ensuite de relier les deux via les serveurs DNS."
+      }
+    },
+    {
+      "anchor": "preparation-avant-achat",
+      "heading": "2. Quatre vérifications à faire avant d'acheter votre domaine",
+      "paragraphs": [
+        "Prendre quinze minutes de recul avant d'ouvrir votre panier évite les fautes de frappe définitives, les options payantes superflues et les changements de nom coûteux."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Trouver et vérifier un nom disponible",
+          "paragraphs": [
+            "Privilégiez le nom de votre entreprise ou projet pour une activité commerciale, ou une expression courte pour un blog ou portfolio. Assurez-vous que votre idée respecte [la norme technique RFC 1035](/fr/guides/rfc-1035-domain-compliance/) (lettres `a-z`, chiffres `0-9` et tirets internes uniquement), soit simple à épeler à l'oral et reste libre de droits de marque.",
+            "Si votre premier choix comme `ateliernord.com` est déjà pris, n'ajoutez pas de tirets ni de chiffres au hasard : explorez nos formules structurées dans le **[Générateur de Noms de Domaine (domainname.web.id/fr/)](https://domainname.web.id/fr/)** :"
+          ],
+          "bullets": [
+            {
+              "label": "Styles Prononçables",
+              "text": "Composez des noms fluides avec [Terminaison Douce](/fr/guide/any-cv/), [Court & Accrocheur](/fr/guide/cv-cv/) et [Pont Vocalique](/fr/guide/swap-vowel/) pour que votre adresse soit comprise du premier coup."
+            },
+            {
+              "label": "Stratégies de Disponibilité .COM",
+              "text": "Débloquez des `.com` libres grâce à [Préfixe d'Action](/fr/guide/action-prefix/) (`lanceatelier.com`), [Suffixe de Niche](/fr/guide/niche-suffix/) (`atelierhub.co`), [Paire Modificateur](/fr/guide/modifier-pair/) et [Suppression de Voyelles](/fr/guide/vowel-drop/)."
+            },
+            {
+              "label": "Stratégies Marque & Néologisme",
+              "text": "Forgez une identité originale via [Suffixes Composés](/fr/guide/compound-suffix/), [Racines Latines/Grecques](/fr/guide/latin-greek-roots/), [Allitération](/fr/guide/alliteration-match/) et [Métaphore de Marque](/fr/guide/brand-metaphor/)."
+            }
+          ]
+        },
+        {
+          "heading": "2.2 Choisir l'extension adaptée (.com, .fr, .be)",
+          "paragraphs": [
+            "L'extension (*Top-Level Domain*) située après le point indique votre ancrage. Le `.com` demeure le réflexe universel pour rayonner à l'international, tandis que `.fr` (géré par l'AFNIC) ou `.be` instaurent une forte confiance locale auprès du public francophone européen."
+          ]
+        },
+        {
+          "heading": "2.3 Préparer une adresse e-mail durable et un moyen de paiement",
+          "paragraphs": [
+            "Votre registrar enverra à l'adresse associée au compte vos factures, rappels d'expiration et le lien impératif de validation ICANN. Utilisez toujours votre propre boîte e-mail pérenne—jamais une adresse jetable ni le compte personnel d'un prestataire—avec une carte bancaire ou un portefeuille accepté."
+          ]
+        },
+        {
+          "heading": "2.4 Évaluer le budget sur 2 à 3 ans",
+          "paragraphs": [
+            "Ne vous fiez pas uniquement au tarif d'appel. Un `.com` affiché à **3,99 €** la première année puis renouvelé à **18,99 €/an** représente **41,97 €** sur trois ans. Consultez la grille de renouvellement avant toute commande."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Repères pour choisir parmi les extensions de domaine courantes",
+        "headers": ["Extension", "Usage Recommandé", "Conditions & Remarques"],
+        "rows": [
+          [".com", "Entreprises, e-commerce, projets internationaux", "Ouvert à tous ; notoriété universelle maximale"],
+          [".net / .org", "Services techniques (.net) & associations (.org)", "Ouverts à tous ; alternatives fiables si le .com est pris"],
+          [".fr / .be", "Marques ciblant la France ou la Belgique", "Le .fr requiert une adresse en UE/EEE selon les règles AFNIC"],
+          [".io / .co", "Startups SaaS, outils numériques, produits tech", "Tarif annuel nettement plus élevé qu'un .com standard"],
+          [".info / .me", "Guides documentaires (.info) et sites personnels (.me)", "Prix d'entrée attractif ; vérifiez le renouvellement"]
+        ]
+      }
+    },
+    {
+      "anchor": "choisir-registrar-fiable",
+      "heading": "3. Comment choisir un bureau d'enregistrement (registrar) fiable",
+      "paragraphs": [
+        "Un registrar est une société accréditée par l'ICANN ou le registre national qui gère l'inscription, les zones DNS et le renouvellement de vos domaines. Comparez les quatre profils suivants :"
+      ],
+      "bullets": [
+        {
+          "label": "OVHcloud & Gandi (Acteurs européens reconnus)",
+          "text": "Références historiques en France pour enregistrer du `.fr`, `.be` ou `.com` avec support francophone, facturation en euros et conformité européenne."
+        },
+        {
+          "label": "Namecheap & Porkbun (Spécialistes internationaux)",
+          "text": "Appréciés pour leur interface DNS claire, leurs tarifs transparents et la confidentialité WHOIS offerte gratuitement sur les extensions éligibles."
+        },
+        {
+          "label": "Cloudflare Registrar (Tarif coûtant)",
+          "text": "Facture exactement le prix de gros du registre sans marge commerciale. Contrepartie importante : les domaines enregistrés chez Cloudflare doivent obligatoirement conserver les serveurs DNS Cloudflare."
+        },
+        {
+          "label": "Grands registrars grand public (ex. GoDaddy)",
+          "text": "Proposent de fortes promotions d'entrée, mais multiplient les options pré-cochées au panier et affichent des renouvellements plus coûteux dès la deuxième année."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "6 critères essentiels pour comparer un registrar",
+        "body": "Contrôlez systématiquement : (1) le prix de renouvellement dès l'an 2, (2) la simplicité de gestion DNS, (3) la protection WHOIS/RDAP gratuite, (4) l'absence de frais pour un transfert sortant, (5) l'activation de la **2FA** par application, et (6) la réactivité du support."
+      }
+    },
+    {
+      "anchor": "etapes-achat-domaine",
+      "heading": "4. Étapes concrètes pour acheter votre nom de domaine",
+      "paragraphs": [
+        "Quel que soit le prestataire choisi, l'achat proprement dit suit quatre étapes identiques."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Rechercher la disponibilité et lire les statuts",
+          "paragraphs": [
+            "Pré-filtrez vos idées en temps réel via RDAP/DNS sur **[domainname.web.id/fr/](https://domainname.web.id/fr/?kw=eclat&kw2=numerique)**, puis saisissez votre choix final comme `eclatnumerique.com` chez le registrar. Trois statuts peuvent apparaître :"
+          ],
+          "bullets": [
+            {
+              "label": "Disponible",
+              "text": "Le nom est libre et peut être enregistré immédiatement au tarif standard annuel."
+            },
+            {
+              "label": "Déjà pris (Indisponible)",
+              "text": "Quelqu'un détient déjà ce domaine ; basculez vers une stratégie de modificateur propre ou une extension locale."
+            },
+            {
+              "label": "Premium",
+              "text": "Nom mis en revente à plusieurs centaines ou milliers d'euros—inutile pour lancer un nouveau site."
+            }
+          ]
+        },
+        {
+          "heading": "4.2 Sélectionner la durée (1 an ou plusieurs années)",
+          "paragraphs": [
+            "Pour un premier projet ou un test d'activité, **1 an** limite l'engagement financier. Pour une marque déjà lancée, réserver sur 2 à 5 ans réduit les démarches administratives annuelles—sans pour autant supprimer l'obligation de renouveler avant l'échéance."
+          ]
+        },
+        {
+          "heading": "4.3 Trier les options ajoutées au panier",
+          "paragraphs": [
+            "Soyez vigilant lors du récapitulatif : décochez les modules superflus et ne conservez que l'essentiel :"
+          ],
+          "bullets": [
+            {
+              "label": "Protection WHOIS / Confidentialité",
+              "text": "Masque vos coordonnées personnelles dans les annuaires publics ; privilégiez un registrar qui l'inclut gratuitement (ou applique la rédaction RGPD)."
+            },
+            {
+              "label": "Messagerie professionnelle",
+              "text": "Une adresse comme `bonjour@rivageweb.com` peut être ajoutée plus tard via un hébergeur dédié ou une redirection ; inutile de l'acheter dans le tunnel."
+            },
+            {
+              "label": "Hébergement Web & certificats SSL payants",
+              "text": "Ignorez les certificats SSL vendus en supplément si votre futur hébergeur ou plateforme statique délivre déjà **Let's Encrypt gratuit**."
+            }
+          ]
+        },
+        {
+          "heading": "4.4 Relire l'orthographe et finaliser le paiement",
+          "paragraphs": [
+            "Vérifiez chaque lettre deux fois avant de valider. Acheter par erreur `pharbleu.com` au lieu de `pharebleu.com` est généralement irréversible et non remboursable une fois transmis au registre central. Validez vos coordonnées de titulaire et réglez la commande."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Quelle durée d'enregistrement choisir selon votre projet",
+        "headers": ["Durée", "Profil Adapté", "Conseil Pratique"],
+        "rows": [
+          ["1 an", "Débutants, prototypes, nouveaux blogs", "Investissement minimal pour valider l'idée"],
+          ["2 ans", "Sites vitrines et boutiques en croissance", "Évite un renouvellement dès l'année suivante"],
+          ["3 à 5 ans", "Entreprises établies et marques principales", "Pensez tout de même à surveiller la date d'expiration"]
+        ]
+      }
+    },
+    {
+      "anchor": "configuration-apres-achat",
+      "heading": "5. Après l'achat : 4 actions indispensables avant la mise en ligne",
+      "paragraphs": [
+        "Le paiement validé ne marque pas la fin de la configuration. Effectuez ces quatre vérifications dans votre espace client pour éviter une coupure ou un détournement."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Valider votre adresse e-mail titulaire (règle ICANN)",
+          "paragraphs": [
+            "Ouvrez immédiatement votre boîte de réception (et vos spams) pour cliquer sur le lien envoyé par le registrar. Pour les extensions génériques (`.com`, `.net`, `.org`), l'ICANN impose de confirmer votre e-mail sous environ 15 jours, faute de quoi le domaine passe en statut **`clientHold`** et cesse de fonctionner."
+          ]
+        },
+        {
+          "heading": "5.2 Configurer les serveurs DNS (nameservers) ou enregistrements",
+          "paragraphs": [
+            "Les nameservers indiquent à Internet quel serveur détient votre zone DNS. Rendez-vous dans **Gestion DNS → Serveurs DNS personnalisés** pour renseigner ceux de votre hébergeur (ou ajoutez directement des enregistrements `A` / `CNAME` pour un site statique). La propagation DNS démarre en quelques minutes et se stabilise mondialement sous 24 à 48 heures."
+          ]
+        },
+        {
+          "heading": "5.3 Vérifier la confidentialité et le verrou de transfert",
+          "paragraphs": [
+            "Contrôlez que le verrouillage de transfert (**Transfer Lock / `clientTransferProhibited`**) est actif afin d'empêcher tout transfert non autorisé, vérifiez la confidentialité WHOIS/RGPD et activez la **double authentification (2FA)** sur le compte registrar."
+          ]
+        },
+        {
+          "heading": "5.4 Connecter votre site Web et activer le HTTPS",
+          "paragraphs": [
+            "Ajoutez le domaine dans le tableau de bord de votre hébergeur ou CMS, générez un certificat SSL gratuit et vérifiez le chargement en `https://`. Pour approfondir le rôle du DNS derrière votre adresse, consultez [Qu'est-ce qu'un nom de domaine ?](/fr/guides/what-is-a-domain-name/)."
+          ]
+        }
+      ],
+      "codeBlock": {
+        "caption": "Exemple de paire de nameservers personnalisés (à remplacer par ceux de votre hébergeur)",
+        "code": "ns1.monhebergeur-exemple.example\nns2.monhebergeur-exemple.example"
+      }
+    },
+    {
+      "anchor": "couts-caches-et-pieges-renouvellement",
+      "heading": "6. Frais cachés et pièges de renouvellement à éviter",
+      "paragraphs": [
+        "Un nom de domaine correspond à une location annuelle auprès du registre, jamais à un achat définitif à vie. Le piège le plus courant survient à la fin de la première année."
+      ],
+      "subsections": [
+        {
+          "heading": "6.1 Tarif promotionnel vs coût total sur 3 ans",
+          "paragraphs": [
+            "Un `.com` proposé à **1,99 €** la première année puis facturé **21,99 €/an** ensuite coûte **45,97 €** sur 3 ans—soit davantage qu'un registrar transparent à **11–13 €/an** fixes dès le départ."
+          ]
+        },
+        {
+          "heading": "6.2 Frais annexes : transfert, options et rédemption",
+          "paragraphs": [
+            "Au-delà du renouvellement annuel, anticipez le tarif de transfert entrant (qui prolonge généralement d'un an), d'éventuels frais WHOIS payants sur certains registrars, et surtout les pénalités de récupération si le domaine expire."
+          ]
+        },
+        {
+          "heading": "6.3 Gérer le renouvellement automatique sans risque",
+          "paragraphs": [
+            "Activer le **renouvellement automatique** avec une carte à jour protège contre l'oubli. Si vous préférez renouveler manuellement, programmez des rappels 60 et 30 jours avant l'échéance : passé le délai de grâce, un domaine en **période de rédemption** entraîne souvent 80 à 150 €+ de frais de restauration avant de redevenir public."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Vue d'ensemble des coûts sur le cycle de vie d'un domaine",
+        "headers": ["Poste de Dépense", "Fourchette Indicative", "Réflexe de Prudence"],
+        "rows": [
+          ["Promo Année 1", "1 € – 12 €", "Vérifiez toujours le tarif standard affiché à côté"],
+          ["Renouvellement Année 2+", "10 € – 22 € / an", "Comparez le coût cumulé sur 3 ans avant achat"],
+          ["Transfert de registrar", "~1 an de renouvellement (+1 an)", "Initiez le transfert avec code Auth 30 jours avant expiration"],
+          ["Restauration (Rédemption)", "80 € – 200 €+", "Ne laissez jamais un domaine stratégique expirer"],
+          ["Confidentialité WHOIS", "0 € chez les registrars transparents", "Évitez les suppléments annuels pour le masquage de base"]
+        ]
+      },
+      "callout": {
+        "tone": "warning",
+        "title": "6 réflexes pour éviter la facture surprise au renouvellement",
+        "body": "1) Vérifiez le prix de renouvellement avant paiement ; 2) Contrôlez TVA et frais ICANN au récapitulatif ; 3) Décochez les options inutiles ; 4) Notez la date d'échéance ; 5) Gardez votre e-mail de facturation actif ; 6) Pour un simple bac à sable gratuit pendant vos tests, comparez les options dans [Nom de Domaine Gratuit : Où l'Obtenir & Risques](/fr/guides/nom-de-domaine-gratuit-guide/)."
+      }
+    },
+    {
+      "anchor": "conclusion-et-checklist-acheteur",
+      "heading": "7. Conclusion & checklist finale avant l'achat",
+      "paragraphs": [
+        "Acheter un nom de domaine ne prend que quelques minutes dès lors que vous validez quatre fondamentaux : un nom court conforme à la norme RFC 1035, l'extension adaptée (`.com` ou `.fr`), un registrar honnête sans frais cachés et la confirmation immédiate de votre e-mail et de vos DNS.",
+        "Avant de valider votre panier, passez une dernière fois en revue les principes de mémorisation dans [Comment Choisir un Bon Nom de Domaine](/fr/guides/choisir-un-nom-de-domaine/) pour partir sur des bases solides."
+      ],
+      "bullets": [
+        {
+          "label": "1. Orthographe et disponibilité vérifiées en direct",
+          "text": "Relisez chaque caractère et confirmez la disponibilité via **[domainname.web.id/fr/](https://domainname.web.id/fr/)** avant de payer."
+        },
+        {
+          "label": "2. Tarif de renouvellement et frais contrôlés",
+          "text": "Validez le tarif de l'année 2, la TVA et l'inclusion gratuite de la confidentialité WHOIS/RGPD."
+        },
+        {
+          "label": "3. Propriété directe et 2FA activée",
+          "text": "Enregistrez le domaine sous votre propre adresse e-mail (jamais celle d'un tiers) avec double authentification active."
+        },
+        {
+          "label": "4. E-mail ICANN validé et DNS reliés",
+          "text": "Cliquez sur le lien de confirmation dès réception et pointez vos nameservers ou enregistrements DNS vers votre site."
+        }
+      ]
+    }
+  ],
+  "methodologyNote": "Les parcours d'achat, règles de vérification e-mail ICANN pour les gTLD, modalités AFNIC du .fr et restrictions de serveurs DNS Cloudflare Registrar correspondent aux pratiques vérifiées en novembre 2026 et restent susceptibles d'évoluer selon les registres. Les vérifications sur domainname.web.id associent filtrage RFC 1035 et requêtes RDAP prioritaires puis NS/DNS secondaires ; contrôlez toujours le montant exact et l'éligibilité ccTLD au moment du paiement.",
+  "faqs": [
+    {
+      "q": "Acheter un nom de domaine suffit-il pour mettre un site en ligne ?",
+      "a": "Non. Le nom de domaine n'est que votre adresse Web. Vous devez ensuite le relier à un hébergement Web, un serveur ou une plateforme de création de site pour afficher vos pages."
+    },
+    {
+      "q": "Combien coûte l'achat d'un nom de domaine par an ?",
+      "a": "Un domaine .com ou .fr standard coûte généralement entre 8 € et 15 €/an chez un registrar transparent (certaines promos d'entrée sont inférieures à 5 €, puis le renouvellement s'établit entre 10 € et 22 €). Les extensions spécialisées comme .io coûtent plus cher."
+    },
+    {
+      "q": "Faut-il acheter le domaine et l'hébergement chez le même prestataire ?",
+      "a": "Non. Il est tout à fait courant et souvent conseillé de gérer son domaine chez un registrar spécialisé et de le connecter via DNS à un hébergeur indépendant."
+    },
+    {
+      "q": "Que se passe-t-il si j'oublie de valider l'e-mail ICANN après l'achat ?",
+      "a": "Pour les extensions génériques comme .com, .net ou .org, ne pas cliquer sur le lien de confirmation sous une quinzaine de jours entraîne la suspension temporaire du domaine jusqu'à validation."
+    },
+    {
+      "q": "Que faire si le nom de domaine que je veux est déjà pris ?",
+      "a": "Évitez les chiffres ou tirets bricolés. Utilisez le générateur domainname.web.id/fr/ et ses stratégies comme Préfixe d'Action, Suffixe de Niche ou Terminaison Douce pour trouver des variantes courtes disponibles."
+    }
+  ]
+}

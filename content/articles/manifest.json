@@ -7,6 +7,191 @@
   ],
   "articles": [
     {
+      "id": "how-to-buy-a-domain-name",
+      "section": "guides",
+      "defaultSlug": "how-to-buy-a-domain-name",
+      "slugByLang": {
+        "es": "como-comprar-un-nombre-de-dominio",
+        "pt": "como-comprar-um-nome-de-dominio",
+        "fr": "comment-acheter-un-nom-de-domaine",
+        "de": "domain-kaufen-anleitung"
+      },
+      "articleType": "Article",
+      "isPillar": true,
+      "changefreq": "monthly",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "name": "Domain Name Editorial",
+        "role": "Domain Naming & On-Page SEO Research",
+        "url": "/about.html"
+      },
+      "relatedIds": [
+        "how-to-choose-a-domain-name",
+        "free-domain-name-guide",
+        "what-is-a-domain-name",
+        "rfc-1035-domain-compliance"
+      ],
+      "locales": {
+        "id": {
+          "published": true,
+          "title": "Cara Beli Domain Name: Panduan Lengkap Pemula (2027)",
+          "metaDesc": "Bingung cara beli domain name? Pelajari persiapan, pilih registrar, verifikasi ICANN, DNS, hingga jebakan biaya perpanjangan step-by-step.",
+          "keywords": "cara beli domain name, beli domain website, cara membeli domain, daftar nama domain, registrar domain, biaya perpanjangan domain",
+          "h1": "Cara Beli Domain Name: Panduan Step-by-Step untuk Pemula (2027)",
+          "excerpt": "Panduan langkah demi langkah membeli domain name tanpa terjebak add-on mahal: mulai dari persiapan nama RFC 1035, memilih registrar, checkout aman, verifikasi ICANN & DNS, hingga menghindari jebakan biaya perpanjangan."
+        },
+        "en": {
+          "published": true,
+          "title": "How to Buy a Domain Name: Step-by-Step Guide (2027)",
+          "metaDesc": "Learn how to buy a domain name step by step: prep checklist, picking a registrar, ICANN verification, DNS setup, and avoiding renewal traps.",
+          "keywords": "how to buy a domain name, buy a domain, domain registrar guide, domain renewal cost, icann verification, setup nameservers",
+          "h1": "How to Buy a Domain Name: A Step-by-Step Guide for Beginners (2027)",
+          "excerpt": "Everything beginners need to buy a domain name cleanly—pre-purchase checks, comparing transparent registrars, skipping unwanted checkout add-ons, completing ICANN & DNS setup, and dodging year-two renewal traps."
+        },
+        "es": {
+          "published": true,
+          "title": "Cómo Comprar un Dominio Paso a Paso: Guía 2027",
+          "metaDesc": "Aprende cómo comprar un dominio paso a paso: preparación, elegir registrador, verificación ICANN, DNS y trucos para evitar renovaciones caras.",
+          "keywords": "cómo comprar un nombre de dominio, comprar dominio web, registrador de dominios, verificación icann, configurar dns, renovación dominio",
+          "h1": "Cómo Comprar un Nombre de Dominio: Guía Paso a Paso para Principiantes (2027)",
+          "excerpt": "Guía práctica para comprar tu primer dominio sin sobrecostos: preparación del nombre, selección de registrador transparente, limpieza del carrito, verificación ICANN/DNS y prevención de tarifas ocultas al renovar."
+        },
+        "pt": {
+          "published": true,
+          "title": "Como Comprar um Domínio Passo a Passo: Guia 2027",
+          "metaDesc": "Aprenda como comprar um domínio passo a passo: preparação, escolha do registrador, verificação ICANN, DNS e como fugir de renovações caras.",
+          "keywords": "como comprar um nome de domínio, comprar domínio, registrador de domínios, verificação icann, configurar dns, renovação domínio",
+          "h1": "Como Comprar um Nome de Domínio: Guia Passo a Passo para Iniciantes (2027)",
+          "excerpt": "Passo a passo completo para registrar seu domínio com segurança: preparação pré-compra, escolha do registrador, extras para recusar no checkout, ativação no registro/DNS e proteção contra renovações caras."
+        },
+        "fr": {
+          "published": true,
+          "title": "Comment Acheter un Nom de Domaine : Guide Étape par Étape",
+          "metaDesc": "Apprenez comment acheter un nom de domaine : préparation, choix du registrar, validation ICANN, réglages DNS et pièges de renouvellement.",
+          "keywords": "comment acheter un nom de domaine, acheter un domaine, choisir un registrar, vérification icann, configurer dns, renouvellement domaine",
+          "h1": "Comment Acheter un Nom de Domaine : Le Guide Étape par Étape (2027)",
+          "excerpt": "Guide complet pour acheter un nom de domaine sans mauvaises surprises : préparation du nom, choix d'un registrar transparent, options inutiles à décocher, validation ICANN/DNS et maîtrise du coût de renouvellement."
+        },
+        "de": {
+          "published": true,
+          "title": "Domain kaufen: Schritt-für-Schritt-Anleitung (2027)",
+          "metaDesc": "So kaufen Sie Ihre Wunschdomain Schritt für Schritt: Vorbereitung, Registrar-Wahl, ICANN-Bestätigung, DNS-Setup und Kostenfallen vermeiden.",
+          "keywords": "domain kaufen anleitung, wunschdomain registrieren, domain registrar vergleich, icann bestätigung, nameserver einrichten, verlängerungskosten",
+          "h1": "Domain kaufen: Die Schritt-für-Schritt-Anleitung für Einsteiger (2027)",
+          "excerpt": "Verständliche Anleitung vom ersten Namenscheck bis zur fertigen DNS-Verbindung: Vorbereitung, seriöse Registrare vergleichen, unnötige Warenkorb-Extras abwählen, ICANN-Verifizierung abschließen und Kostenfallen meiden."
+        },
+        "ru": {
+          "published": true,
+          "title": "Как купить домен для сайта: пошаговый гид (2027)",
+          "metaDesc": "Узнайте, как купить доменное имя шаг за шагом: подготовка, выбор регистратора, подтверждение почты, настройка DNS и защита от переплат.",
+          "keywords": "как купить домен, купить доменное имя, выбор регистратора доменов, настройка dns, продление домена, регистрация домена",
+          "h1": "Как купить доменное имя для сайта: пошаговое руководство для новичков (2027)",
+          "excerpt": "Подробная инструкция по покупке домена без переплат: проверка имени по RFC 1035, выбор надёжного регистратора, отказ от лишних опций в корзине, подтверждение почты ICANN/DNS и защита от дорогого продления."
+        },
+        "ja": {
+          "published": true,
+          "title": "ドメインの買い方・購入手順｜初心者向け完全ガイド（2027）",
+          "metaDesc": "初めてでも失敗しないドメインの買い方を手順ごとに解説。事前準備、レジストラ比較、ICANN認証やDNS設定、2年目以降の更新料トラップ対策まで網羅します。",
+          "keywords": "ドメイン 買い方, ドメイン 購入 手順, 独自ドメイン 取得, レジストラ 選び方, ネームサーバー 設定, ドメイン 更新料",
+          "h1": "ドメインの買い方・購入手順：初心者でも失敗しない完全ガイド（2027年版）",
+          "excerpt": "独自ドメインの購入手順を基礎から整理。RFC 1035に合う名前の事前準備、レジストラの比較ポイント、決済時の不要オプションの見分け方、購入後のICANN認証・DNS接続、更新料トラップ対策まで網羅します。"
+        }
+      }
+    },
+    {
+      "id": "free-domain-name-guide",
+      "section": "guides",
+      "defaultSlug": "free-domain-name-guide",
+      "slugByLang": {
+        "es": "dominio-gratis-como-conseguir",
+        "pt": "dominio-gratis-como-conseguir",
+        "fr": "nom-de-domaine-gratuit-guide",
+        "de": "kostenlose-domain-erstellen-guide"
+      },
+      "articleType": "Article",
+      "isPillar": true,
+      "changefreq": "monthly",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "name": "Domain Name Editorial",
+        "role": "Domain Naming & On-Page SEO Research",
+        "url": "/about.html"
+      },
+      "relatedIds": [
+        "how-to-choose-a-domain-name",
+        "what-is-a-domain-name",
+        "rfc-1035-domain-compliance"
+      ],
+      "locales": {
+        "id": {
+          "published": true,
+          "title": "Domain Gratis: Tempat Dapat, Kelebihan & Risiko (2027)",
+          "metaDesc": "Ingin domain gratis? Cek daftar tempat terbaik dapat free domain name, status Freenom, cara klaim, risiko, dan alternatif hemat.",
+          "keywords": "domain gratis, free domain name, cara dapat domain gratis, subdomain gratis, freenom, alternatif domain murah",
+          "h1": "Domain Gratis: Tempat Dapat Free Domain Name, Kelebihan & Risikonya (2027)",
+          "excerpt": "Panduan lengkap tempat mendapatkan free domain name yang masih aktif (GitHub Student Pack, subdomain gratis selamanya, paket hosting tahun pertama), status tutup Freenom, analisis risiko, dan alternatif domain hemat."
+        },
+        "en": {
+          "published": true,
+          "title": "Free Domain Names: Where to Get One, Pros & Risks (2027)",
+          "metaDesc": "Looking for a free domain name? See active free options, Freenom's shutdown, student packs, hidden renewal risks, and affordable brand alternatives.",
+          "keywords": "free domain name, how to get a free domain, free subdomain, github student pack domain, freenom alternative, cheap domain alternative",
+          "h1": "Free Domain Names: Where to Get One Legitimately, Pros & Risks (2027)",
+          "excerpt": "An honest guide to active free domain options (GitHub Student Pack, $0 platform subdomains, hosting year-one bundles), Freenom's exit, renewal traps, and how to find affordable owned alternatives."
+        },
+        "es": {
+          "published": true,
+          "title": "Dominios Gratis: Dónde Conseguirlos, Ventajas y Riesgos",
+          "metaDesc": "¿Buscas un dominio gratis? Descubre opciones activas reales, el fin de Freenom, riesgos de renovación y alternativas económicas para tu marca.",
+          "keywords": "dominio gratis, conseguir dominio gratis, subdominio gratis, github student pack dominio, alternativa freenom, dominio económico",
+          "h1": "Dominios Gratis: Dónde Conseguir Uno Real, Ventajas y Riesgos (2027)",
+          "excerpt": "Guía práctica sobre las vías reales para conseguir un dominio gratuito hoy (GitHub Student Pack, subdominios $0 de plataforma, paquetes anuales), el cierre de Freenom, riesgos ocultos y alternativas económicas."
+        },
+        "pt": {
+          "published": true,
+          "title": "Domínio Grátis: Onde Conseguir, Prós, Contras e Riscos",
+          "metaDesc": "Quer um domínio grátis? Veja opções ativas hoje, o fim do Freenom, pacotes para estudantes, riscos ocultos de renovação e alternativas acessíveis.",
+          "keywords": "domínio grátis, como conseguir domínio grátis, subdomínio grátis, github student pack, alternativa freenom, domínio barato",
+          "h1": "Domínio Grátis: Onde Conseguir de Verdade, Prós e Riscos (2027)",
+          "excerpt": "Guia honesto com os caminhos ativos para ter um domínio grátis (GitHub Student Pack, subdomínios $0 vitalícios e combos de hospedagem), o fim do Freenom, armadilhas de renovação e alternativas próprias."
+        },
+        "fr": {
+          "published": true,
+          "title": "Nom de Domaine Gratuit : Où l’Obtenir & Risques (2027)",
+          "metaDesc": "Besoin d’un nom de domaine gratuit ? Solutions actives, fin de Freenom, packs étudiants, risques de renouvellement et alternatives abordables.",
+          "keywords": "nom de domaine gratuit, obtenir domaine gratuit, sous-domaine gratuit, github student pack, alternative freenom, domaine pas cher",
+          "h1": "Nom de Domaine Gratuit : Où l’Obtenir Légitimement, Atouts et Risques (2027)",
+          "excerpt": "Tour d’horizon des solutions gratuites actives (GitHub Student Pack, sous-domaines à vie, offres avec hébergement annuel), fin de Freenom, pièges au renouvellement et pistes abordables pour votre marque."
+        },
+        "de": {
+          "published": true,
+          "title": "Kostenlose Domain: Anbieter, Vorteile & Risiken (2027)",
+          "metaDesc": "Kostenlose Domain gesucht? Entdecken Sie aktive Angebote, das Freenom-Aus, Studentenpakete, versteckte Verlängerungskosten und günstige Alternativen.",
+          "keywords": "kostenlose domain, gratis domain erstellen, kostenlose subdomain, github student pack, freenom alternative, günstige domain",
+          "h1": "Kostenlose Domain: Seriöse Anbieter, Vorteile und versteckte Risiken (2027)",
+          "excerpt": "Praxisratgeber zu funktionierenden Gratis-Optionen (GitHub Student Pack, dauerhafte Subdomains, Hosting-Pakete), dem Ende von Freenom, Verlängerungsfallen und günstigen Alternativen mit voller Kontrolle."
+        },
+        "ru": {
+          "published": true,
+          "title": "Бесплатный домен: где получить, плюсы и риски (2027)",
+          "metaDesc": "Ищете бесплатный домен? Узнайте актуальные способы получения, статус Freenom, скрытые риски продления и доступные альтернативы для вашего бренда.",
+          "keywords": "бесплатный домен, где получить домен бесплатно, бесплатный поддомен, github student pack, альтернатива freenom, недорогой домен",
+          "h1": "Бесплатный домен: где получить легально, плюсы, минусы и риски (2027)",
+          "excerpt": "Подробный разбор рабочих бесплатных решений (GitHub Student Pack, вечные поддомены, годовые пакеты хостинга), ухода Freenom, ловушек продления и недорогих собственных доменов."
+        },
+        "ja": {
+          "published": true,
+          "title": "無料ドメインの取得方法｜使えるサービスと注意点・代替案",
+          "metaDesc": "無料ドメインを取得できる有効な方法、Freenom終了の最新状況、学割や更新料の落とし穴、低コストな独自ドメインの選び方まで初心者向けに解説します。",
+          "keywords": "無料ドメイン, ドメイン 無料 取得, 無料サブドメイン, github student pack, freenom 終了, 格安ドメイン",
+          "h1": "無料ドメインの取得方法：使えるサービス、メリット・リスクと代替案（2027年版）",
+          "excerpt": "GitHub Student Pack や永年無料サブドメイン、年間サーバー特典の実態から、Freenom終了後の注意点、2年目更新料の落とし穴、低コストで独自ドメインを確保する方法まで網羅します。"
+        }
+      }
+    },
+    {
       "id": "how-to-choose-a-domain-name",
       "section": "guides",
       "defaultSlug": "how-to-choose-a-domain-name",

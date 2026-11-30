@@ -1,0 +1,317 @@
+{
+  "id": "how-to-buy-a-domain-name",
+  "lang": "es",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "Cómo Comprar un Dominio",
+  "keyTakeaways": [
+    "Para empezar basta registrar tu dominio por 1 año en un registrador transparente; recuerda que el dominio es solo la dirección y aún necesitarás hosting o una plataforma web para publicar contenido.",
+    "Antes de pagar, valida la sintaxis RFC 1035, revisa conflictos de marca y comprueba la disponibilidad en vivo en domainname.web.id/es/ para evitar guiones o cifras innecesarias.",
+    "Evita la trampa de renovación: una oferta de €1–€5 el primer año suele subir a €15–€20+ en el año dos, así que compara siempre el costo total de varios años y la privacidad WHOIS gratuita.",
+    "Justo tras el pago, confirma el correo de verificación de ICANN para evitar suspensiones, apunta tus nameservers o registros DNS y activa el bloqueo de transferencia con 2FA."
+  ],
+  "sections": [
+    {
+      "anchor": "introduccion-comprar-dominio",
+      "heading": "1. Introducción: Qué debes saber antes de comprar un dominio",
+      "paragraphs": [
+        "¿Quieres lanzar tu propio proyecto web y aún tienes dudas sobre cómo comprar un nombre de dominio paso a paso? Aunque nunca hayas configurado un sitio, el proceso es sencillo si sigues el orden correcto y evitas compras innecesarias en el carrito.",
+        "Un dominio es la dirección legible que las personas escriben en el navegador—por ejemplo `tecnoalba.com` o `tiendabrava.es`—para llegar a tu página. Tener dominio propio aporta credibilidad comercial, facilita que te recuerden y permite crear correos corporativos profesionales.",
+        "Conviene aclarar algo fundamental desde el principio: **comprar un dominio no pone tu web online automáticamente**. El dominio funciona como el cartel de dirección de un local, mientras que los archivos, textos e imágenes viven en un **alojamiento web (hosting)** o creador de sitios. Puedes registrar el dominio hoy y conectarlo después al proveedor que prefieras, incluso en empresas distintas.",
+        "En esta guía práctica recorreremos la preparación previa, cómo elegir registrador sin sorpresas, cada paso del checkout, la configuración obligatoria posterior (verificación de correo, DNS y privacidad) y cómo esquivar las trampas de renovación."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Dominio y hosting no tienen por qué comprarse juntos",
+        "body": "Registrar el dominio en un proveedor especializado y alojar la web en un hosting aparte, un VPS o una red estática te da libertad total. Solo necesitas actualizar los nameservers o registros DNS para unirlos."
+      }
+    },
+    {
+      "anchor": "preparacion-antes-de-comprar",
+      "heading": "2. Preparación previa antes de comprar tu dominio",
+      "paragraphs": [
+        "Dedicar quince minutos antes de abrir la pasarela de pago evita errores tipográficos irreversibles, cargos extra ocultos y cambios de marca costosos."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Define y valida un nombre disponible",
+          "paragraphs": [
+            "Usa el nombre de tu marca o empresa para proyectos comerciales, o un término breve y claro para blogs y portafolios. Verifica que cumpla el [estándar técnico RFC 1035](/es/guides/rfc-1035-domain-compliance/) (solo letras `a-z`, números `0-9` y guiones internos), suene limpio al decirlo en voz alta y no choque con marcas registradas.",
+            "Si tu primera idea como `cumbresur.com` ya tiene dueño, evita forzar guiones y combina palabras clave en nuestro **[Generador de Nombres de Dominio (domainname.web.id/es/)](https://domainname.web.id/es/)** con tres grupos de estrategias:"
+          ],
+          "bullets": [
+            {
+              "label": "Estilos Pronunciables",
+              "text": "Crea nombres fluidos mediante [Terminación Suave](/es/guide/any-cv/), [Corto y Pegadizo](/es/guide/cv-cv/) y [Puente Vocálico](/es/guide/swap-vowel/) fáciles de escribir al oído."
+            },
+            {
+              "label": "Estrategias de Disponibilidad .COM",
+              "text": "Desbloquea combinaciones libres en `.com` con [Prefijo de Acción](/es/guide/action-prefix/) (`creaestudio.com`), [Sufijo de Nicho](/es/guide/niche-suffix/) (`farolab.co`), [Par Modificador](/es/guide/modifier-pair/) y [Eliminación de Vocales](/es/guide/vowel-drop/)."
+            },
+            {
+              "label": "Estrategias de Marca y Acuñación",
+              "text": "Diseña identidades modernas usando [Sufijos Compuestos](/es/guide/compound-suffix/), [Raíces Latinas y Griegas](/es/guide/latin-greek-roots/), [Aliteración](/es/guide/alliteration-match/) y [Metáfora de Marca](/es/guide/brand-metaphor/)."
+            }
+          ]
+        },
+        {
+          "heading": "2.2 Elige la extensión adecuada (.com, .es, .mx, .ar)",
+          "paragraphs": [
+            "La extensión (*Top-Level Domain*) define el alcance geográfico y la percepción de tu proyecto. `.com` es la referencia universal para marcas internacionales, mientras que `.es`, `.mx` o `.com.ar` refuerzan la confianza local en su respectivo país."
+          ]
+        },
+        {
+          "heading": "2.3 Prepara un correo propio y método de pago",
+          "paragraphs": [
+            "El registrador enviará facturas, avisos de caducidad y el enlace obligatorio de verificación ICANN al correo de tu cuenta. Usa siempre una dirección estable bajo tu control directo—nunca correos temporales ni cuentas de terceros—junto a tarjeta, PayPal o método local admitido."
+          ]
+        },
+        {
+          "heading": "2.4 Calcula el presupuesto real a 2–3 años",
+          "paragraphs": [
+            "No evalúes el precio solo por el descuento de bienvenida. Si un `.com` cuesta **€2** el primer año pero renueva a **€18** en los años dos y tres, tu gasto real en 3 años suma **€38**. Comprobar la tarifa de renovación te evita sorpresas."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Guía rápida de extensiones de dominio habituales en español",
+        "headers": ["Extensión", "Uso Principal", "Requisitos y Notas"],
+        "rows": [
+          [".com", "Negocios generales, tiendas online, proyectos globales", "Registro abierto mundial; máxima familiaridad"],
+          [".net / .org", "Tecnología/redes (.net) y organizaciones (.org)", "Registro abierto; alternativa sólida si .com está ocupado"],
+          [".es / .mx / .com.ar", "Negocios orientados a España, México o Argentina", "Cada registro nacional aplica sus propias normas y tarifas"],
+          [".io / .co", "Startups SaaS, apps y proyectos tecnológicos", "Costo anual superior al .com estándar"],
+          [".info / .me", "Portales informativos (.info) y marca personal (.me)", "Buen precio de entrada; revisa la renovación anual"]
+        ]
+      }
+    },
+    {
+      "anchor": "elegir-mejor-registrador",
+      "heading": "3. Cómo elegir un buen registrador de dominios",
+      "paragraphs": [
+        "El registrador es la empresa acreditada donde inscribes el dominio, gestionas su zona DNS y pagas las renovaciones. Estos son los perfiles principales:"
+      ],
+      "bullets": [
+        {
+          "label": "Namecheap y Porkbun (Especialistas internacionales)",
+          "text": "Muy valorados por su panel DNS claro, catálogo amplio de extensiones y privacidad WHOIS incluida sin costo extra en la mayoría de gTLD."
+        },
+        {
+          "label": "Cloudflare Registrar (Precio de costo)",
+          "text": "Cobra exactamente la tarifa mayorista del registro más tasas ICANN sin margen adicional. Ten en cuenta que exige usar obligatoriamente los nameservers de Cloudflare."
+        },
+        {
+          "label": "GoDaddy (Registrador masivo)",
+          "text": "Destaca por ofertas agresivas de primer año y gran variedad de TLD, aunque su carrito añade extras frecuentes y renovaciones más elevadas."
+        },
+        {
+          "label": "Registradores locales (DonDominio, Hostinger local)",
+          "text": "Ideales para gestionar dominios territoriales como `.es`, `.mx` o `.ar` con soporte en español y facturación local."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "6 criterios clave al comparar registradores",
+        "body": "Revisa siempre: (1) tarifa regular de renovación, (2) facilidad del editor DNS, (3) privacidad WHOIS/RDAP gratuita, (4) libertad para transferir el dominio sin trabas, (5) autenticación en dos pasos (**2FA**), y (6) soporte técnico ágil."
+      }
+    },
+    {
+      "anchor": "pasos-para-comprar-dominio",
+      "heading": "4. Pasos para comprar tu dominio hasta completar el pago",
+      "paragraphs": [
+        "Aunque cada proveedor cambia el diseño de su interfaz, todo proceso de registro consta de cuatro pasos claros."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Buscar disponibilidad e interpretar resultados",
+          "paragraphs": [
+            "Filtra primero opciones disponibles en **[domainname.web.id/es/](https://domainname.web.id/es/?kw=nube&kw2=clara)** y luego escribe tu candidato elegido, como `nubeclara.com`, en el buscador del registrador. Verás tres posibles estados:"
+          ],
+          "bullets": [
+            {
+              "label": "Disponible (Available)",
+              "text": "Libre para registrar al precio estándar del año inicial."
+            },
+            {
+              "label": "Ocupado (Taken)",
+              "text": "Pertenece a otro titular; prueba prefijos, sufijos de nicho o una extensión territorial."
+            },
+            {
+              "label": "Dominio Premium",
+              "text": "Se revende a un precio especial elevado que rara vez necesita un proyecto nuevo."
+            }
+          ]
+        },
+        {
+          "heading": "4.2 Elegir período de registro (1 año o varios años)",
+          "paragraphs": [
+            "Para comenzar y validar una idea basta contratar **1 año**. Si ya tienes una marca consolidada y quieres evitar renovaciones anuales frecuentes, puedes registrar 2 a 5 años por adelantado, recordando que igual deberás renovarlo al vencer."
+          ]
+        },
+        {
+          "heading": "4.3 Revisar servicios adicionales (Add-ons) sin gastar de más",
+          "paragraphs": [
+            "Antes de pagar aparecerán complementos marcados o sugeridos. Conserva solo lo imprescindible:"
+          ],
+          "bullets": [
+            {
+              "label": "Privacidad WHOIS / RDAP",
+              "text": "Oculta tus datos personales en consultas públicas; la mayoría de buenos registradores ya la incluyen gratis."
+            },
+            {
+              "label": "Correo corporativo",
+              "text": "Direcciones como `hola@farodigital.es` pueden configurarse más adelante sin necesidad de pagar paquetes extra en el registro."
+            },
+            {
+              "label": "Hosting y Certificados SSL",
+              "text": "No compres certificados SSL aparte si tu hosting o plataforma estática (Cloudflare Pages, GitHub Pages) ya incluye **SSL gratuito (Let's Encrypt)**."
+            }
+          ]
+        },
+        {
+          "heading": "4.4 Revisar ortografía y finalizar el pago",
+          "paragraphs": [
+            "Comprueba letra por letra el nombre antes de pagar. Comprar por error `rutasol.net` en lugar de `rutasol.com` o equivocarse en una vocal casi nunca admite reembolso tras quedar inscrito en el registro central."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Duración de registro recomendada según la etapa del proyecto",
+        "headers": ["Duración", "Recomendado Para", "Observación"],
+        "rows": [
+          ["1 año", "Principiantes, proyectos de prueba, MVP", "Menor inversión inicial mientras validas"],
+          ["2 años", "Blogs y tiendas con tráfico constante", "Menos trámites de renovación"],
+          ["3–5 años", "Empresas consolidadas y marcas principales", "Requiere igualmente renovación al vencer"]
+        ]
+      }
+    },
+    {
+      "anchor": "que-hacer-despues-de-comprar",
+      "heading": "5. Qué hacer justo después de comprar el dominio",
+      "paragraphs": [
+        "Completar el pago es solo la mitad del camino. Realiza estas cuatro tareas en tu panel para que el dominio no se suspenda y funcione con tu web."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Verificar tu correo electrónico (Norma ICANN)",
+          "paragraphs": [
+            "Abre el mensaje de confirmación del registrador (revisa también la carpeta de spam). Según la normativa ICANN para gTLD (`.com`, `.net`, `.org`), no pulsar el enlace de verificación en unos 15 días provoca la suspensión temporal del dominio hasta validarlo."
+          ]
+        },
+        {
+          "heading": "5.2 Configurar Nameservers o registros DNS",
+          "paragraphs": [
+            "Entra en **Gestión de Dominios → Nameservers → Personalizados** para pegar los dos servidores DNS de tu proveedor de hosting, o mantén el DNS del registrador si vas a enlazar mediante registros `A` y `CNAME`. La propagación DNS suele reflejarse en minutos y estabilizarse globalmente entre 24 y 48 horas."
+          ]
+        },
+        {
+          "heading": "5.3 Confirmar privacidad y bloqueo de transferencia",
+          "paragraphs": [
+            "Verifica que la privacidad de datos esté activa cuando proceda, mantén activado el bloqueo de transferencia (`clientTransferProhibited`) y protege tu cuenta con **2FA**."
+          ]
+        },
+        {
+          "heading": "5.4 Enlazar el dominio a tu web y activar HTTPS",
+          "paragraphs": [
+            "Añade el dominio dentro de tu panel de hosting, WordPress o plataforma estática y genera el certificado SSL para cargar con `https://`. Si quieres repasar cómo traduce DNS los nombres a servidores, consulta [¿Qué es un nombre de dominio?](/es/guides/what-is-a-domain-name/)."
+          ]
+        }
+      ],
+      "codeBlock": {
+        "caption": "Ejemplo de formato de Nameservers personalizados (usa los de tu hosting)",
+        "code": "ns1.alojamiento-ejemplo.example\nns2.alojamiento-ejemplo.example"
+      }
+    },
+    {
+      "anchor": "costos-ocultos-y-trampa-renovacion",
+      "heading": "6. Costos del dominio que debes vigilar (Renewal Trap)",
+      "paragraphs": [
+        "Muchos compradores novatos caen en la **trampa de renovación**: ofertas iniciales muy llamativas cuyo precio estándar a partir del segundo año duplica o triplica el costo previsto."
+      ],
+      "subsections": [
+        {
+          "heading": "6.1 Simulación de precio promocional vs. renovación (3 años)",
+          "paragraphs": [
+            "Si pagas **€2** el primer año pero cada renovación cuesta **€18**, al cabo de 3 años habrás pagado **€38**—más que registrando desde el inicio en un proveedor sin sobreprecio de €10–€12 anuales."
+          ]
+        },
+        {
+          "heading": "6.2 Otras tarifas posibles: transferencia, restauración y privacidad",
+          "paragraphs": [
+            "Ten presentes las tarifas de transferencia saliente (que suelen sumar 1 año extra de vigencia), los posibles cobros de privacidad en registradores tradicionales y los costos elevados de recuperación (*redemption*) si dejas caducar el dominio."
+          ]
+        },
+        {
+          "heading": "6.3 Uso prudente del Auto-Renewal y vencimientos",
+          "paragraphs": [
+            "La renovación automática evita caídas inesperadas de tu web y correo, siempre que revises la tarifa vigente con antelación. Si prefieres renovar manualmente, agenda alertas 30 días antes del vencimiento para no entrar en período de redención."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Simulación de gasto a 3 años y tarifas del ciclo de vida del dominio",
+        "headers": ["Concepto", "Rango / Ejemplo Habitual", "Consejo Práctico"],
+        "rows": [
+          ["Alta Año 1 (Promo)", "€1 – €11", "Comprueba siempre la tarifa normal sin descuento"],
+          ["Renovación Año 2 y 3", "€11 – €20+ / año", "Compara el costo acumulado a 3 años antes de comprar"],
+          ["Transferencia", "Equivale a 1 año de renovación (+1 año)", "Iníciala al menos 30 días antes de caducar con código EPP"],
+          ["Redemption / Rescate", "€70 – €180+", "No dejes vencer un dominio importante tras el período de gracia"],
+          ["Privacidad WHOIS/RDAP", "€0 en registradores modernos", "Evita recargos anuales por ocultar datos básicos"]
+        ]
+      },
+      "callout": {
+        "tone": "warning",
+        "title": "6 consejos rápidos contra la trampa de renovación",
+        "body": "1) Revisa el precio del año 2 antes de pagar; 2) Verifica impuestos y tasas ICANN en el total final; 3) Desmarca add-ons innecesarios; 4) Anota la fecha de expiración; 5) Mantén tu correo de facturación al día; 6) Si solo quieres practicar sin gastar, revisa [Dominios Gratis y Alternativas](/es/guides/dominio-gratis-como-conseguir/)."
+      }
+    },
+    {
+      "anchor": "conclusion-checklist-compra",
+      "heading": "7. Conclusión y checklist final antes de registrar",
+      "paragraphs": [
+        "Comprar un dominio por primera vez es rápido cuando conoces las reglas del juego: prepara un nombre breve y claro, escoge la extensión adecuada, compara precios reales de renovación, revisa tu correo de verificación ICANN al instante y conecta tu DNS sin prisas.",
+        "Si quieres pulir tu elección de marca antes de pasar por caja, repasa también nuestra guía sobre [Cómo elegir un nombre de dominio](/es/guides/como-elegir-nombre-de-dominio/)."
+      ],
+      "bullets": [
+        {
+          "label": "1. Ortografía y disponibilidad comprobadas",
+          "text": "Valida letra por letra y comprueba el estado en vivo en **[domainname.web.id/es/](https://domainname.web.id/es/)** antes de pagar."
+        },
+        {
+          "label": "2. Tarifa real del año 2 verificada",
+          "text": "Confirma renovación, tasas e inclusión gratuita de privacidad WHOIS antes de confirmar."
+        },
+        {
+          "label": "3. Propiedad directa en tu cuenta con 2FA",
+          "text": "Registra siempre con tu propio correo y nunca bajo cuentas de terceros."
+        },
+        {
+          "label": "4. Verificación ICANN y DNS completados",
+          "text": "Confirma el enlace enviado a tu correo y apunta los nameservers o registros DNS hacia tu servidor."
+        }
+      ]
+    }
+  ],
+  "methodologyNote": "Los flujos de registro, las reglas de verificación de contacto ICANN para gTLD y la política de nameservers de Cloudflare Registrar corresponden a condiciones verificadas a noviembre de 2026 y pueden variar según cada proveedor o registro nacional. Las consultas en vivo de domainname.web.id combinan validación RFC 1035 con verificaciones RDAP y DNS/NS; confirma siempre precios finales, impuestos y requisitos territoriales directamente en tu registrador.",
+  "faqs": [
+    {
+      "q": "¿Comprar un dominio significa que mi web ya está publicada en internet?",
+      "a": "No. El dominio es únicamente la dirección web. Todavía necesitas conectarlo a un servicio de hosting, servidor o creador de sitios para que los visitantes vean tu página."
+    },
+    {
+      "q": "¿Cuánto cuesta comprar un dominio web para empezar?",
+      "a": "Un dominio .com estándar ronda €10–€15 anuales en registradores transparentes (las promociones iniciales pueden bajar de €5, pero la renovación suele situarse entre €12 y €20+). Extensiones como .es o .mx varían según el registro nacional."
+    },
+    {
+      "q": "¿Es obligatorio comprar el dominio y el hosting en la misma empresa?",
+      "a": "No. Puedes registrar tu dominio en un registrador y enlazarlo mediante nameservers o registros A/CNAME hacia un hosting o plataforma estática de otra compañía."
+    },
+    {
+      "q": "¿Qué ocurre si olvido verificar mi correo tras comprar un dominio?",
+      "a": "En extensiones genéricas reguladas por ICANN (.com, .net, .org), si no pulsas el enlace de verificación en unos 15 días el dominio puede quedar suspendido temporalmente hasta completar la validación."
+    },
+    {
+      "q": "¿Qué hago si el nombre de dominio que quería ya está ocupado?",
+      "a": "Evita rellenar el nombre con guiones o números forzados. Usa el Generador de Dominios de domainname.web.id/es/ con fórmulas como Prefijo de Acción, Sufijo de Nicho o Terminación Suave para hallar variantes cortas disponibles."
+    }
+  ]
+}
