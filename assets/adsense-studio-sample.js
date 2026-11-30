@@ -6,6 +6,187 @@
 
   var SAMPLES = [
     {
+      id: 'domain-authority-guide',
+      sectionLabel: 'Artikel & Panduan',
+      lang: 'id',
+      liveUrl: '/id/guides/domain-authority-guide/',
+      h1: 'Domain Authority: Apa Itu, Cara Cek & Meningkatkannya untuk SEO (2027)',
+      excerpt: 'Panduan lengkap memahami Domain Authority (DA) dari Moz: makna skala 1–100, beda DA vs PA vs Domain Rating (DR), cara mengecek skor gratis, faktor penentu, dan empat strategi aman membangun otoritas website.',
+      author: 'Domain Name Editorial',
+      datePublished: '2026-11-29',
+      dateModified: '2026-11-29',
+      readingTimeMinutes: 14,
+      datasetMeta: '',
+      keyTakeaways: [
+        'Domain Authority (DA) adalah skor prediksi berskala 1–100 buatan Moz untuk memperkirakan kekuatan kompetitif suatu domain di SERP berdasarkan profil backlink.',
+        'DA bukan faktor ranking resmi Google—website ber-DA lebih rendah tetap bisa mengungguli domain ber-DA tinggi jika kontennya lebih relevan, mendalam, dan sesuai search intent.',
+        'Berbeda dari Page Authority (kekuatan satu halaman) dan Domain Rating Ahrefs (berbasis indeks tautan Ahrefs), nilai DA tidak boleh dibandingkan lintas alat secara mentah.',
+        'Kenaikan DA yang berkelanjutan bertumpu pada empat pilar: backlink editorial yang relevan, struktur internal linking (topical cluster), konten orisinal layak kutip, dan kesehatan teknis website.'
+      ],
+      sections: [
+        {
+          anchor: 'pendahuluan-domain-authority',
+          heading: '1. Pendahuluan: Mengapa Domain Authority Penting Dipahami di SEO?',
+          paragraphs: [
+            'Saat mempelajari SEO, kamu hampir pasti pernah mendengar istilah **Domain Authority (DA)**. Metrik ini populer dipakai praktisi digital marketing dan pemilik website untuk menilai seberapa kuat profil tautan sebuah domain dibanding pesaingnya.',
+            'Banyak pemilik situs pemula menganggap skor DA tinggi otomatis menjamin posisi puncak di halaman pertama Google. Faktanya, **Domain Authority bukan sinyal peringkat resmi milik Google**, melainkan metrik pihak ketiga untuk menganalisis daya saing relatif suatu domain.'
+          ],
+          callout: {
+            tone: 'info',
+            title: 'DA Adalah Alat Pembanding, Bukan Target Tunggal SEO',
+            body: 'Gunakan Domain Authority sebagai kompas kompetitif antar-website dalam niche yang sama. Keberhasilan SEO nyata tetap diukur dari pertumbuhan trafik organik, konversi bisnis, dan kepuasan pembaca.'
+          }
+        },
+        {
+          anchor: 'apa-itu-domain-authority',
+          heading: '2. Apa Itu Domain Authority? Definisi & Skala Skor 1–100',
+          paragraphs: [
+            'Untuk memanfaatkan metrik ini secara tepat, pahami lebih dulu cara Moz merancang perhitungan skor serta mengapa kenaikan di angka tinggi jauh lebih berat daripada di angka awal.'
+          ],
+          subsections: [
+            {
+              heading: '2.1 Pengertian Domain Authority Menurut Moz',
+              paragraphs: [
+                'Domain Authority (DA) adalah metrik prediksi peringkat mesin pencari yang dikembangkan oleh **Moz** untuk memperkirakan kemampuan sebuah domain bersaing di hasil pencarian (*SERP*). Penilaiannya berpusat pada kualitas dan keragaman profil backlink yang mengarah ke domain tersebut.'
+              ]
+            },
+            {
+              heading: '2.2 Skala Logaritmik Domain Authority (1–100)',
+              paragraphs: [
+                'Domain Authority berjalan pada **skala logaritmik 1 hingga 100**. Artinya, tingkat kesulitan kenaikan tidak bersifat linear: menaikkan DA dari 10 ke 20 jauh lebih cepat dicapai dibandingkan mendongkrak skor dari 70 menuju 80, karena poin tinggi menuntut tautan editorial dari situs-situs berotoritas besar.'
+              ]
+            }
+          ],
+          table: {
+            caption: 'Panduan Ilustratif Membaca Rentang Skor Domain Authority (1–100)',
+            headers: ['Skor DA', 'Interpretasi Umum', 'Konteks Praktis di Niche Lokal'],
+            rows: [
+              ['1–10', 'Domain baru atau profil backlink masih sangat minim', 'Wajar untuk proyek baru diluncurkan; fokus pada fondasi konten'],
+              ['11–20', 'Website mulai mengumpulkan tautan dan pengenalan awal', 'Sudah cukup kompetitif untuk kata kunci spesifik/long-tail'],
+              ['21–30', 'Profil backlink bertumbuh sehat', 'Umum dimiliki blog niche dan bisnis UMKM yang konsisten'],
+              ['31–40', 'Otoritas relatif menengah', 'Punya rekam jejak kutipan editorial di industrinya'],
+              ['41–60', 'Otoritas kuat dibanding mayoritas website biasa', 'Media niche mapan, startup berkembang, dan brand nasional'],
+              ['61–80', 'Otoritas relatif tinggi', 'Portal berita besar, universitas, dan merek lintas negara'],
+              ['81–100', 'Otoritas sangat tinggi (elite web)', 'Platform teknologi raksasa dan institusi global']
+            ]
+          },
+          paragraphsAfterTable: [
+            'Rentang di atas bersifat panduan ilustratif—bukan kategori kaku dari Moz. Situs dengan DA 20 di topik yang terfokus sering lebih mudah memuncaki kata kunci komersial daripada situs umum ber-DA 55 yang pembahasannya melebar.'
+          ]
+        },
+        {
+          anchor: 'perbedaan-da-pa-dr-as',
+          heading: '3. Perbedaan Domain Authority (DA) vs PA vs Domain Rating (DR)',
+          paragraphs: [
+            'Dalam analisis SEO sehari-hari, banyak pemula mencampuradukkan istilah **Domain Authority (DA)**, **Page Authority (PA)**, **Domain Rating (DR)**, dan **Authority Score (AS)**. Meski sama-sama berskala 1–100, cakupan objek dan rumus tiap penyedia berbeda.'
+          ],
+          table: {
+            caption: 'Perbandingan Metrik Otoritas SEO Populer Lintas Penyedia',
+            headers: ['Metrik', 'Penyedia Tools', 'Fokus Penilaian & Sinyal Utama'],
+            rows: [
+              ['Domain Authority (DA)', 'Moz', 'Kekuatan relatif seluruh domain berdasarkan kualitas & jumlah tautan di indeks Moz'],
+              ['Page Authority (PA)', 'Moz', 'Potensi daya saing satu URL halaman spesifik di hasil pencarian'],
+              ['Domain Rating (DR)', 'Ahrefs', 'Kekuatan profil backlink domain dibanding semua domain di basis data Ahrefs'],
+              ['Authority Score (AS)', 'Semrush', 'Skor komposit gabungan kekuatan backlink, estimasi trafik organik, dan sinyal spam']
+            ]
+          }
+        },
+        {
+          anchor: 'cara-cek-domain-authority',
+          heading: '4. Cara Cek Domain Authority & Membaca Data Kompetitor',
+          paragraphs: [
+            'Pemeriksaan skor otoritas domain bisa dilakukan secara gratis (dengan kuota harian) maupun berbayar melalui beberapa platform riset SEO tepercaya. Gunakan minimal satu alat secara konsisten agar progres antarbulan terukur adil.'
+          ],
+          subsections: [
+            {
+              heading: '4.1 Pilihan Tools Gratis & Berbayar untuk Mengecek DA',
+              paragraphs: [
+                'Berikut empat alat yang paling lazim dipakai praktisi SEO untuk mengecek skor otoritas dan membedah profil tautan:'
+              ],
+              bullets: [
+                {
+                  label: 'Moz Link Explorer',
+                  text: 'Sumber resmi untuk melihat skor DA dan PA secara langsung, lengkap dengan jumlah *referring domains*, *inbound links*, serta *spam score*.'
+                },
+                {
+                  label: 'Ahrefs Website Authority Checker',
+                  text: 'Menampilkan metrik pembanding Domain Rating (DR), total backlink, serta jumlah domain perujuk unik secara cepat tanpa perlu memasang perangkat lunak tambahan.'
+                },
+                {
+                  label: 'Semrush Authority Score',
+                  text: 'Membantu menilai kesehatan otoritas domain sekaligus memantau tren pertumbuhan backlink dan potensi tautan berisiko saat meneliti pesaing.'
+                },
+                {
+                  label: 'Ekstensi Browser MozBar',
+                  text: 'Menampilkan ringkasan DA dan PA langsung di halaman hasil pencarian atau saat membuka website kompetitor sehingga riset awal terasa jauh lebih ringkas.'
+                }
+              ]
+            }
+          ]
+        },
+        {
+          anchor: 'faktor-penentu-domain-authority',
+          heading: '5. Enam Faktor Utama yang Memengaruhi Domain Authority',
+          paragraphs: [
+            'Moz melatih model *machine learning* untuk memperhitungkan sinyal profil tautan saat menentukan DA. Memahami faktor pembentuknya membantu kamu memprioritaskan usaha optimasi di tempat yang berdampak:'
+          ],
+          bullets: [
+            {
+              label: '1. Kualitas dan Relevansi Backlink',
+              text: 'Satu tautan editorial dari media teknologi atau blog industri kredibel yang relevan jauh lebih bermakna daripada puluhan tautan acak dari situs direktori tak bertopik.'
+            },
+            {
+              label: '2. Jumlah Referring Domains Unik',
+              text: 'Mendapat 25 tautan dari 25 domain berbeda jauh lebih bernilai bagi keragaman otoritas daripada 25 tautan yang seluruhnya berasal dari satu situs yang sama.'
+            },
+            {
+              label: '3. Kekuatan Domain Pemberi Tautan',
+              text: 'Tautan masuk dari situs mapan yang juga memiliki profil tautan sehat mengirim sinyal bobot lebih kuat, asalkan konteks halamannya tetap alami.'
+            }
+          ]
+        },
+        {
+          anchor: 'durasi-kesalahan-dan-kesimpulan',
+          heading: '6. Berapa Lama DA Naik, Kesalahan Umum & Checklist Aksi',
+          paragraphs: [
+            'Pertumbuhan Domain Authority membutuhkan waktu dan konsistensi, sehingga pemantauan yang sehat lebih berfokus pada progres trafik dan tautan nyata daripada mengecek skor setiap hari.'
+          ],
+          callout: {
+            tone: 'warning',
+            title: 'Fokus pada Otoritas Nyata, Bukan Sekadar Angka',
+            body: 'Google menegaskan bahwa konten yang andal, orisinal, dan bermanfaat bagi manusia adalah fondasi peringkat jangka panjang. Bangun kepercayaan merek lewat kualitas isi dan nama domain yang kredibel terlebih dahulu.'
+          }
+        }
+      ],
+      methodologyNote: 'Domain Authority (DA) dan Page Authority (PA) merupakan metrik proprietary milik Moz, Domain Rating (DR) milik Ahrefs, dan Authority Score milik Semrush. Penjelasan cara kerja metrik pihak ketiga serta prinsip konten mengutamakan pengguna (people-first content) disusun dan diverifikasi per November 2026.',
+      faqs: [
+        {
+          q: 'Apa itu Domain Authority?',
+          a: 'Domain Authority (DA) adalah metrik buatan Moz berskala 1–100 untuk memprediksi potensi kemampuan sebuah domain bersaing di hasil pencarian (SERP), yang terutama dinilai berdasarkan jumlah dan kualitas profil backlink domain.'
+        },
+        {
+          q: 'Apakah Domain Authority memengaruhi ranking Google secara langsung?',
+          a: 'Tidak secara langsung. Domain Authority bukan faktor ranking resmi Google. Skor ini merupakan metrik pihak ketiga untuk membantu analisis dan perbandingan kekuatan domain relatif terhadap kompetitor.'
+        },
+        {
+          q: 'Apa perbedaan DA dan DR?',
+          a: 'DA (Domain Authority) dikembangkan oleh Moz sedangkan DR (Domain Rating) dikembangkan oleh Ahrefs. Keduanya memakai basis data backlink dan model penghitungan berbeda, sehingga angkanya tidak bisa dibandingkan secara langsung.'
+        }
+      ],
+      relatedCards: [
+        {
+          sectionLabel: 'Artikel & Panduan',
+          title: 'Cara Memilih Nama Domain yang Bagus & Brandable untuk Website (2027)',
+          desc: 'Panduan lengkap memilih nama domain dari nol agar mudah diingat, sesuai merek, dan siap untuk SEO.'
+        },
+        {
+          sectionLabel: 'Artikel & Panduan',
+          title: 'Cara Beli Domain Name Step-by-Step untuk Pemula (2027)',
+          desc: 'Panduan membeli nama domain sendiri dari riset kandidat, memilih registrar, pengaturan DNS, hingga aktivasi SSL.'
+        }
+      ]
+    },
+    {
       id: '40-domain-toko-shop-terkurasi-untuk-toko-shop-kios-online-analisis-skor-ekstensi',
       sectionLabel: 'Artikel & Panduan',
       lang: 'id',

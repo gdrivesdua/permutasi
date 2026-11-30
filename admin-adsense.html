@@ -30,6 +30,7 @@
             --art-scale-bullets: 1;
             --art-scale-callout: 1;
             --art-scale-table: 1;
+            --art-scale-code: 1;
             --art-scale-methodology: 1;
             --art-scale-faq: 1;
             --art-scale-related: 1;
@@ -74,12 +75,23 @@
             font-size: calc(1rem * var(--part-scale));
             line-height: 1.75;
         }
+        #previewArticleSheet [data-font-part="prose"] h3 {
+            font-size: calc(1.125rem * var(--part-scale));
+            line-height: 1.4;
+        }
         #previewArticleSheet [data-font-part="prose"] .article-bullets,
         #previewArticleSheet [data-font-part="prose"] ul,
         #previewArticleSheet [data-font-part="prose"] ol,
         #previewArticleSheet [data-font-part="prose"] li {
             font-size: calc(0.95rem * var(--part-scale));
             line-height: 1.7;
+        }
+        #previewArticleSheet [data-font-part="code"] {
+            --part-scale: calc(var(--art-scale-code, 1) * var(--article-font-scale, 1));
+        }
+        #previewArticleSheet [data-font-part="code"] pre,
+        #previewArticleSheet [data-font-part="code"] p {
+            font-size: calc(0.75rem * var(--part-scale));
         }
         #previewArticleSheet [data-font-part="callout"] {
             --part-scale: calc(var(--art-scale-callout, 1) * var(--article-font-scale, 1));
@@ -166,7 +178,7 @@
                 <a href="/public/doku.adsense.html" target="_blank" rel="noopener" class="px-2.5 py-1.5 text-xs font-medium rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 transition-colors whitespace-nowrap shrink-0">
                     Panduan AdSense
                 </a>
-                <a id="openLiveSampleLink" href="/id/guides/pola-nama-domain-toko-shop-paling-mudah-diingat-studi-data-nama-domain-yang-masih-tersedia/" target="_blank" rel="noopener" class="hidden sm:inline-flex px-2.5 py-1.5 text-xs font-medium rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 transition-colors whitespace-nowrap shrink-0">
+                <a id="openLiveSampleLink" href="/id/guides/domain-authority-guide/" target="_blank" rel="noopener" class="hidden sm:inline-flex px-2.5 py-1.5 text-xs font-medium rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 transition-colors whitespace-nowrap shrink-0">
                     Artikel Live
                 </a>
                 <button id="saveConfigBtn" type="button" class="hidden px-3.5 py-1.5 text-xs sm:text-sm font-semibold rounded-lg bg-blue-600 hover:bg-blue-700 text-white transition-colors whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600">
@@ -245,7 +257,7 @@
                 <div class="space-y-1">
                     <h1 class="text-lg font-bold text-slate-900">Studio Layout &amp; AdSense Multi-Halaman</h1>
                     <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                        Atur penempatan AdSense untuk <strong>Artikel</strong>, <strong>Front Page (8 bahasa)</strong>, <strong>/guide.html</strong>, dan <strong>/faq.html</strong>. Slot tanpa kode aktif otomatis tersembunyi di situs publik.
+                        Atur penempatan AdSense untuk <strong>Artikel (8 bahasa)</strong>, <strong>Front Page (8 bahasa)</strong>, <strong>/guide/ (+24 preset)</strong>, dan <strong>/faq.html</strong>. Slot tanpa kode aktif otomatis tersembunyi di situs publik.
                     </p>
                 </div>
 
@@ -269,12 +281,12 @@
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-100">
-                    <div id="articleSelectWrap">
+                    <div id="articleSelectWrap" class="sm:col-span-2">
                         <label for="sampleArticleSelect" class="block text-xs font-semibold text-slate-700 mb-1">Artikel Pratinjau</label>
                         <select id="sampleArticleSelect" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-slate-200 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-600">
                         </select>
                     </div>
-                    <div id="multilingualLangWrap" class="hidden">
+                    <div id="multilingualLangWrap">
                         <label for="previewLangSelect" class="block text-xs font-semibold text-slate-700 mb-1">Bahasa Pratinjau (8 Edisi)</label>
                         <select id="previewLangSelect" class="w-full px-3 py-2 text-xs sm:text-sm rounded-lg border border-slate-200 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-600">
                             <option value="id">Indonesia (ID)</option>
@@ -437,7 +449,7 @@
 
     <script src="/assets/article-markdown.js?v=20261127c"></script>
     <script src="/assets/adsense-slots.js?v=20261127c"></script>
-    <script src="/assets/adsense-studio-sample.js?v=20261127c"></script>
+    <script src="/assets/adsense-studio-sample.js?v=20261129a"></script>
     <script>
         (function () {
             'use strict';
@@ -478,14 +490,14 @@
             };
 
             var GUIDE_PREVIEW_COPY = {
-                en: { kicker: 'Guide · /guide.html', h1: 'Domain Naming Best Practices & Extension Strategy', intro: 'How to pick concise, pronounceable, RFC 1035 compliant domain names across gTLDs, ccTLDs, and niche TLDs.', s1: '5-Step Tool Usage & Keyword Strategy', s2: 'Extension Strategy (gTLDs / ccTLDs / nTLDs) & Bad vs Good Examples', liveUrl: '/guide.html' },
-                id: { kicker: 'Panduan · /id/guide.html', h1: 'Panduan & Strategi Penamaan Domain Terbaik', intro: 'Cara memilih nama domain singkat, mudah diucapkan, dan sesuai standar RFC 1035 untuk merek Anda.', s1: 'Panduan 5 Langkah & Strategi Kata Kunci', s2: 'Strategi Ekstensi (.com, .id, .ai) & Contoh Buruk vs Baik', liveUrl: '/id/guide.html' },
-                es: { kicker: 'Guía · /es/guide.html', h1: 'Mejores Prácticas y Estrategia de Nombres de Dominio', intro: 'Cómo elegir dominios cortos, fáciles de pronunciar y compatibles con RFC 1035.', s1: 'Guía de 5 Pasos y Estrategia de Palabras Clave', s2: 'Estrategia de Extensiones y Ejemplos Reales', liveUrl: '/es/guide.html' },
-                pt: { kicker: 'Guia · /pt/guide.html', h1: 'Boas Prácticas e Estratégia de Nomes de Domínio', intro: 'Como escolher domínios curtos, fáceis de pronunciar e compatíveis com RFC 1035.', s1: 'Guia em 5 Passos e Estratégia de Palavras-Chave', s2: 'Estratégia de Extensões e Exemplos', liveUrl: '/pt/guide.html' },
-                fr: { kicker: 'Guide · /fr/guide.html', h1: 'Bonnes Pratiques et Stratégie de Noms de Domaine', intro: 'Comment choisir des domaines courts, mémorables et conformes à la norme RFC 1035.', s1: 'Guide en 5 Étapes & Stratégie Mots-Clés', s2: 'Stratégie d’Extensions & Exemples', liveUrl: '/fr/guide.html' },
-                de: { kicker: 'Leitfaden · /de/guide.html', h1: 'Domain-Naming Best Practices & Endungsstrategie', intro: 'So wählen Sie kurze, aussprechbare und RFC 1035-konforme Domainnamen aus.', s1: '5-Schritte-Anleitung & Keyword-Strategie', s2: 'Endungsstrategie & Gute vs. Schlechte Beispiele', liveUrl: '/de/guide.html' },
-                ru: { kicker: 'Руководство · /ru/guide.html', h1: 'Лучшие практики и стратегия выбора домена', intro: 'Как выбирать короткие, запоминающиеся домены по стандарту RFC 1035.', s1: '5 шагов работы и стратегия ключевых слов', s2: 'Выбор доменной зоны и разбор примеров', liveUrl: '/ru/guide.html' },
-                ja: { kicker: 'ガイド · /ja/guide.html', h1: 'ドメイン命名のベストプラクティスと戦略', intro: '短く覚えやすく、RFC 1035準拠のドメイン名を選ぶための実践ガイド。', s1: '5ステップの使い方とキーワード戦略', s2: 'TLD戦略（gTLD / ccTLD）と良い例・悪い例', liveUrl: '/ja/guide.html' }
+                en: { kicker: 'Guide · /guide/', h1: 'Domain Naming Best Practices & Extension Strategy', intro: 'How to pick concise, pronounceable, RFC 1035 compliant domain names across gTLDs, ccTLDs, and niche TLDs.', s1: '5-Step Tool Usage & Keyword Strategy', s2: 'Extension Strategy (gTLDs / ccTLDs / nTLDs) & Bad vs Good Examples', liveUrl: '/guide/' },
+                id: { kicker: 'Panduan · /id/guide/', h1: 'Panduan & Strategi Penamaan Domain Terbaik', intro: 'Cara memilih nama domain singkat, mudah diucapkan, dan sesuai standar RFC 1035 untuk merek Anda.', s1: 'Panduan 5 Langkah & Strategi Kata Kunci', s2: 'Strategi Ekstensi (.com, .id, .ai) & Contoh Buruk vs Baik', liveUrl: '/id/guide/' },
+                es: { kicker: 'Guía · /es/guide/', h1: 'Mejores Prácticas y Estrategia de Nombres de Dominio', intro: 'Cómo elegir dominios cortos, fáciles de pronunciar y compatibles con RFC 1035.', s1: 'Guía de 5 Pasos y Estrategia de Palabras Clave', s2: 'Estrategia de Extensiones y Ejemplos Reales', liveUrl: '/es/guide/' },
+                pt: { kicker: 'Guia · /pt/guide/', h1: 'Boas Prácticas e Estratégia de Nomes de Domínio', intro: 'Como escolher domínios curtos, fáceis de pronunciar e compatíveis com RFC 1035.', s1: 'Guia em 5 Passos e Estratégia de Palavras-Chave', s2: 'Estratégia de Extensões e Exemplos', liveUrl: '/pt/guide/' },
+                fr: { kicker: 'Guide · /fr/guide/', h1: 'Bonnes Pratiques et Stratégie de Noms de Domaine', intro: 'Comment choisir des domaines courts, mémorables et conformes à la norme RFC 1035.', s1: 'Guide en 5 Étapes & Stratégie Mots-Clés', s2: 'Stratégie d’Extensions & Exemples', liveUrl: '/fr/guide/' },
+                de: { kicker: 'Leitfaden · /de/guide/', h1: 'Domain-Naming Best Practices & Endungsstrategie', intro: 'So wählen Sie kurze, aussprechbare und RFC 1035-konforme Domainnamen aus.', s1: '5-Schritte-Anleitung & Keyword-Strategie', s2: 'Endungsstrategie & Gute vs. Schlechte Beispiele', liveUrl: '/de/guide/' },
+                ru: { kicker: 'Руководство · /ru/guide/', h1: 'Лучшие практики и стратегия выбора домена', intro: 'Как выбирать короткие, запоминающиеся домены по стандарту RFC 1035.', s1: '5 шагов работы и стратегия ключевых слов', s2: 'Выбор доменной зоны и разбор примеров', liveUrl: '/ru/guide/' },
+                ja: { kicker: 'ガイド · /ja/guide/', h1: 'ドメイン命名のベストプラクティスと戦略', intro: '短く覚えやすく、RFC 1035準拠のドメイン名を選ぶための実践ガイド。', s1: '5ステップの使い方とキーワード戦略', s2: 'TLD戦略（gTLD / ccTLD）と良い例・悪い例', liveUrl: '/ja/guide/' }
             };
 
             var FAQ_PREVIEW_COPY = {
@@ -499,11 +511,29 @@
                 ja: { kicker: 'FAQ · /ja/faq.html', h1: 'ドメイン命名に関するよくある質問', sub: 'RFC 1035規格、ハイフンの有無、空き状況確認についての回答。', q1: 'RFC 1035に準拠したドメイン名の条件とは？', q2: 'ハイフン（-）は使ったほうがよいですか？', liveUrl: '/ja/faq.html' }
             };
 
+            var EDITORIAL_PREVIEW_LABELS = {
+                en: { keyTakeaways: 'Key Takeaways', toc: 'Table of Contents', methodology: 'Methodology & Data Transparency', faq: 'Frequently Asked Questions', related: 'Related Articles & Research', updated: 'Updated', readMin: 'min read' },
+                id: { keyTakeaways: 'Ringkasan Utama', toc: 'Daftar Isi', methodology: 'Catatan Metodologi & Transparansi', faq: 'FAQ Artikel', related: 'Artikel & Riset Terkait', updated: 'Diperbarui', readMin: 'menit baca' },
+                es: { keyTakeaways: 'Puntos Clave', toc: 'Índice de Contenidos', methodology: 'Nota Metodológica y Transparencia', faq: 'Preguntas Frecuentes', related: 'Artículos Relacionados', updated: 'Actualizado', readMin: 'min de lectura' },
+                pt: { keyTakeaways: 'Principais Conclusões', toc: 'Índice', methodology: 'Nota Metodológica e Transparência', faq: 'Perguntas Frequentes', related: 'Artigos Relacionados', updated: 'Atualizado', readMin: 'min de leitura' },
+                fr: { keyTakeaways: 'Points Clés à Retenir', toc: 'Sommaire', methodology: 'Méthodologie & Transparence', faq: 'Questions Fréquentes', related: 'Articles Associés', updated: 'Mis à jour', readMin: 'min de lecture' },
+                de: { keyTakeaways: 'Wichtigste Erkenntnisse', toc: 'Inhaltsverzeichnis', methodology: 'Methodik & Datentransparenz', faq: 'Häufige Fragen', related: 'Weiterführende Artikel', updated: 'Aktualisiert', readMin: 'Min. Lesezeit' },
+                ru: { keyTakeaways: 'Ключевые выводы', toc: 'Содержание', methodology: 'Методология и прозрачность данных', faq: 'Частые вопросы', related: 'Похожие статьи', updated: 'Обновлено', readMin: 'мин чтения' },
+                ja: { keyTakeaways: 'この記事の要点', toc: '目次', methodology: '調査手法と透明性について', faq: 'よくある質問（FAQ）', related: '関連記事・リサーチ', updated: '更新日', readMin: '分で読めます' }
+            };
+
             var state = {
                 activePageGroup: 'article',
                 previewLang: 'id',
                 device: 'desktop',
                 selectedSampleId: samples[0] ? samples[0].id : '',
+                userPickedSample: false,
+                liveManifest: null,
+                liveHubs: null,
+                articleContentCache: {},
+                articleLoadingKey: '',
+                articleLoadError: '',
+                articleLoadSeq: 0,
                 globalPublisherId: '',
                 applyPreviewToSite: true,
                 slot5DismissedInPreview: false,
@@ -595,6 +625,67 @@
                 });
             }
 
+            function getLiveArticleMeta(articleId) {
+                if (!state.liveManifest || !Array.isArray(state.liveManifest.articles)) return null;
+                return state.liveManifest.articles.find(function (a) { return a && a.id === articleId; }) || null;
+            }
+
+            function getPublishedLangsForArticle(articleMeta) {
+                if (!articleMeta || !articleMeta.locales) return [];
+                var ordered = ['id', 'en', 'es', 'pt', 'fr', 'de', 'ru', 'ja'];
+                return ordered.filter(function (lc) {
+                    return Boolean(articleMeta.locales[lc] && articleMeta.locales[lc].published === true);
+                });
+            }
+
+            function resolvePublishedLangForArticle(articleMeta, preferredLang) {
+                var published = getPublishedLangsForArticle(articleMeta);
+                if (published.length === 0) return preferredLang || 'id';
+                if (published.indexOf(preferredLang) !== -1) return preferredLang;
+                if (published.indexOf('id') !== -1) return 'id';
+                if (published.indexOf('en') !== -1) return 'en';
+                return published[0];
+            }
+
+            function syncPreviewLangOptionsForActiveTab() {
+                if (!els.previewLangSelect) return;
+                var isArticle = state.activePageGroup === 'article';
+                var meta = isArticle ? getLiveArticleMeta(state.selectedSampleId) : null;
+                var published = meta ? getPublishedLangsForArticle(meta) : null;
+                var opts = Array.prototype.slice.call(els.previewLangSelect.options || []);
+                opts.forEach(function (opt) {
+                    var lc = opt.value;
+                    var baseLabel = LANG_LABELS[lc] || lc.toUpperCase();
+                    if (isArticle && meta && published && published.length > 0) {
+                        var isPub = published.indexOf(lc) !== -1;
+                        opt.disabled = !isPub;
+                        opt.textContent = isPub ? baseLabel : (baseLabel + ' (Belum terbit)');
+                    } else if (isArticle && !meta) {
+                        var sampleObj = samples.find(function (s) { return s.id === state.selectedSampleId; });
+                        var sampleLang = sampleObj && sampleObj.lang ? sampleObj.lang : 'id';
+                        opt.disabled = lc !== sampleLang;
+                        opt.textContent = (lc === sampleLang) ? baseLabel : (baseLabel + ' (Sampel offline)');
+                    } else {
+                        opt.disabled = false;
+                        opt.textContent = baseLabel;
+                    }
+                });
+                if (isArticle && meta) {
+                    var nextLang = resolvePublishedLangForArticle(meta, state.previewLang);
+                    if (nextLang !== state.previewLang) {
+                        state.previewLang = nextLang;
+                    }
+                    els.previewLangSelect.value = state.previewLang;
+                } else if (isArticle && !meta) {
+                    var sObj = samples.find(function (s) { return s.id === state.selectedSampleId; });
+                    var sLang = (sObj && sObj.lang) || 'id';
+                    state.previewLang = sLang;
+                    els.previewLangSelect.value = sLang;
+                } else {
+                    els.previewLangSelect.value = state.previewLang;
+                }
+            }
+
             function syncPageGroupUi() {
                 var group = state.activePageGroup;
                 var tabBtns = els.pageGroupTabs.querySelectorAll('[data-page-group]');
@@ -608,21 +699,22 @@
 
                 var isArticle = group === 'article';
                 els.articleSelectWrap.classList.toggle('hidden', !isArticle);
-                els.multilingualLangWrap.classList.toggle('hidden', isArticle);
+                els.multilingualLangWrap.classList.remove('hidden');
                 els.fontSectionPanel.classList.toggle('hidden', !isArticle);
+                syncPreviewLangOptionsForActiveTab();
 
                 if (group === 'home') {
                     els.slotSectionHeading.textContent = 'Slot AdSense Front Page (8 Bahasa)';
                     els.slotSectionSub.textContent = 'Mengatur penempatan iklan di halaman utama / hingga /ja/ beserta opsi override per bahasa.';
                 } else if (group === 'guide') {
-                    els.slotSectionHeading.textContent = 'Slot AdSense Halaman /guide.html (8 Bahasa)';
-                    els.slotSectionSub.textContent = 'Mengatur slot pertengahan & pasca-konten untuk /guide.html dan seluruh edisi bahasanya.';
+                    els.slotSectionHeading.textContent = 'Slot AdSense Halaman /guide/ (8 Bahasa)';
+                    els.slotSectionSub.textContent = 'Mengatur slot pertengahan & pasca-konten untuk /guide/ dan 24 halaman playbook preset.';
                 } else if (group === 'faq') {
                     els.slotSectionHeading.textContent = 'Slot AdSense Halaman /faq.html (8 Bahasa)';
                     els.slotSectionSub.textContent = 'Mengatur penempatan iklan setelah daftar akordeon FAQ di /faq.html dan 7 bahasa lainnya.';
                 } else {
                     els.slotSectionHeading.textContent = 'Konfigurasi 5 Slot AdSense Artikel';
-                    els.slotSectionSub.textContent = 'Atur kode AdSense atau mode simulasi, ukuran Desktop/Mobile, status aktif, dan margin minimal 20–24px.';
+                    els.slotSectionSub.textContent = 'Atur kode AdSense atau mode simulasi, ukuran Desktop/Mobile, status aktif, override per bahasa, dan margin minimal 20–24px.';
                 }
 
                 var visible = getVisibleSlots();
@@ -823,7 +915,7 @@
 
                 visibleSlots.forEach(function (slot, index) {
                     var isOpen = Boolean(state.expandedSlotMap[slot.id]);
-                    var isMultilingualGroup = (slot.pageGroup || 'article') !== 'article';
+                    var isMultilingualGroup = true;
                     var langScope = isMultilingualGroup ? (state.slotLangEditScope[slot.id] || 'default') : 'default';
                     var overrideObj = (langScope !== 'default' && slot.langOverrides) ? slot.langOverrides[langScope] : null;
                     var activeEditTarget = overrideObj || slot;
@@ -943,8 +1035,8 @@
                                 state.slotLangEditScope[slot.id] = scopeSel.value;
                                 if (scopeSel.value !== 'default') {
                                     state.previewLang = scopeSel.value;
-                                    els.previewLangSelect.value = scopeSel.value;
                                 }
+                                syncPreviewLangOptionsForActiveTab();
                                 renderSlotForms();
                                 renderActivePagePreview();
                             });
@@ -1492,8 +1584,10 @@
                 return wrapper;
             }
 
-            function renderSlot5Overlay() {
-                var slot5 = state.slots.find(function (s) { return s.id === 'slot5'; });
+            function renderSlot5Overlay(langCode) {
+                var baseSlot5 = state.slots.find(function (s) { return s.id === 'slot5'; });
+                var effectiveLang = langCode || state.previewLang || 'id';
+                var slot5 = (baseSlot5 && slotsApi.resolveSlotForLang) ? slotsApi.resolveSlotForLang(baseSlot5, effectiveLang) : baseSlot5;
                 if (state.activePageGroup !== 'article' || !slot5 || !slot5.enabled) {
                     els.previewSlot5Overlay.classList.add('hidden');
                     els.restoreSlot5Btn.classList.add('hidden');
@@ -1529,7 +1623,8 @@
 
                 var lbl = document.createElement('span');
                 lbl.className = 'text-[11px] font-mono text-slate-600 truncate tabular-nums';
-                lbl.textContent = (hasLive ? 'Live Anchor ' + parsed.adSlot : 'Slot 5 Anchor Ad') + ' · ' + (state.device === 'mobile' ? 'Mobile ' : 'Desktop ') + spec.id;
+                var ovBadge = slot5.activeLangOverride ? ' [' + slot5.activeLangOverride.toUpperCase() + ']' : '';
+                lbl.textContent = (hasLive ? 'Live Anchor ' + parsed.adSlot : 'Slot 5 Anchor Ad') + ovBadge + ' · ' + (state.device === 'mobile' ? 'Mobile ' : 'Desktop ') + spec.id;
                 box.appendChild(lbl);
 
                 var closeBtn = document.createElement('button');
@@ -1539,7 +1634,7 @@
                 closeBtn.className = 'min-h-[36px] min-w-[36px] rounded-lg border border-slate-200 bg-white text-slate-600 hover:bg-slate-100 hover:text-slate-900 text-sm font-bold shrink-0';
                 closeBtn.addEventListener('click', function () {
                     state.slot5DismissedInPreview = true;
-                    renderSlot5Overlay();
+                    renderSlot5Overlay(effectiveLang);
                 });
 
                 row.appendChild(box);
@@ -1668,7 +1763,7 @@
             function applyDeviceFrameGeometry() {
                 var visible = getVisibleSlots();
                 var activeCount = visible.filter(function (s) {
-                    var resolved = state.activePageGroup === 'article' ? s : slotsApi.resolveSlotForLang(s, state.previewLang);
+                    var resolved = slotsApi.resolveSlotForLang(s, state.previewLang);
                     return resolved && resolved.enabled !== false;
                 }).length;
                 els.activeSlotCountReadout.textContent = activeCount + '/' + visible.length + ' slot aktif';
@@ -1824,10 +1919,143 @@
                 renderSlot5Overlay();
             }
 
-            function renderArticlePreview() {
-                var article = samples.find(function (a) { return a.id === state.selectedSampleId; }) || samples[0];
-                if (!article) return;
+            function getLiveSectionLabel(sectionKey, langCode) {
+                var secLabels = state.liveHubs && state.liveHubs.sections && state.liveHubs.sections[sectionKey];
+                var langInfo = secLabels && (secLabels[langCode] || secLabels.en || secLabels.id);
+                if (langInfo && langInfo.label) return langInfo.label;
+                if (sectionKey === 'research') return langCode === 'id' ? 'Riset Data' : 'Research';
+                if (sectionKey === 'tools') return langCode === 'id' ? 'Alat' : 'Tools';
+                return langCode === 'id' ? 'Artikel & Panduan' : 'Articles & Guides';
+            }
 
+            function buildArticleUrl(articleMeta, langCode) {
+                if (!articleMeta) return '/';
+                var slug = (articleMeta.slugByLang && articleMeta.slugByLang[langCode]) || articleMeta.defaultSlug || articleMeta.id;
+                return (langCode === 'en' ? '/' : '/' + langCode + '/') + articleMeta.section + '/' + slug + '/';
+            }
+
+            function normalizeLiveArticleForPreview(articleMeta, langCode, contentJson) {
+                var localeMeta = (articleMeta.locales && articleMeta.locales[langCode]) || {};
+                var relatedCards = (Array.isArray(articleMeta.relatedIds) ? articleMeta.relatedIds : [])
+                    .map(function (relId) {
+                        var relMeta = getLiveArticleMeta(relId);
+                        if (!relMeta || !relMeta.locales || !relMeta.locales[langCode] || relMeta.locales[langCode].published !== true) return null;
+                        var rm = relMeta.locales[langCode];
+                        return {
+                            sectionLabel: getLiveSectionLabel(relMeta.section, langCode),
+                            title: rm.h1 || rm.title || relId,
+                            desc: rm.excerpt || rm.metaDesc || ''
+                        };
+                    })
+                    .filter(Boolean);
+
+                var snap = articleMeta.dataSnapshot && articleMeta.dataSnapshot.sampleSize
+                    ? ((articleMeta.dataSnapshot.table || 'available_domains') + ' · N=' + Number(articleMeta.dataSnapshot.sampleSize).toLocaleString('en-US') + (articleMeta.dataSnapshot.dateRange ? ' · ' + articleMeta.dataSnapshot.dateRange : ''))
+                    : '';
+
+                return {
+                    id: articleMeta.id,
+                    lang: langCode,
+                    sectionLabel: getLiveSectionLabel(articleMeta.section, langCode),
+                    liveUrl: buildArticleUrl(articleMeta, langCode),
+                    h1: localeMeta.h1 || localeMeta.title || articleMeta.id,
+                    excerpt: localeMeta.excerpt || localeMeta.metaDesc || '',
+                    author: (articleMeta.author && articleMeta.author.name) || 'Domain Name Editorial',
+                    datePublished: articleMeta.datePublished || '',
+                    dateModified: articleMeta.dateModified || articleMeta.datePublished || '',
+                    readingTimeMinutes: (contentJson && contentJson.readingTimeMinutes) || 6,
+                    datasetMeta: snap,
+                    interactiveWidgetNotice: (contentJson && contentJson.interactiveWidgetNotice) || '',
+                    keyTakeaways: (contentJson && Array.isArray(contentJson.keyTakeaways)) ? contentJson.keyTakeaways : [],
+                    sections: (contentJson && Array.isArray(contentJson.sections)) ? contentJson.sections : [],
+                    methodologyNote: (contentJson && contentJson.methodologyNote) || '',
+                    faqs: (contentJson && Array.isArray(contentJson.faqs)) ? contentJson.faqs : [],
+                    relatedCards: relatedCards
+                };
+            }
+
+            async function ensureLiveArticleLoaded(articleId, langCode) {
+                var cacheKey = articleId + ':' + langCode;
+                if (state.articleContentCache[cacheKey]) {
+                    return state.articleContentCache[cacheKey];
+                }
+                var seq = ++state.articleLoadSeq;
+                state.articleLoadingKey = cacheKey;
+                state.articleLoadError = '';
+                renderActivePagePreview();
+                try {
+                    var res = await authApiFetch('/api/articles?id=' + encodeURIComponent(articleId) + '&lang=' + encodeURIComponent(langCode));
+                    if (res && res.ok && res.article && res.content) {
+                        var normalized = normalizeLiveArticleForPreview(res.article, res.lang || langCode, res.content);
+                        state.articleContentCache[cacheKey] = normalized;
+                    } else {
+                        state.articleLoadError = 'Konten JSON artikel belum tersedia untuk bahasa ' + langCode.toUpperCase() + '.';
+                    }
+                } catch (err) {
+                    state.articleLoadError = (err && err.message) || 'Gagal memuat isi artikel dari server.';
+                } finally {
+                    if (seq === state.articleLoadSeq) {
+                        state.articleLoadingKey = '';
+                        renderActivePagePreview();
+                    }
+                }
+                return state.articleContentCache[cacheKey] || null;
+            }
+
+            function renderBulletsListSafe(bullets, extraClass) {
+                var ul = document.createElement('ul');
+                ul.className = 'article-bullets list-disc pl-5 text-slate-700 ' + (extraClass || 'space-y-2');
+                bullets.forEach(function (b) {
+                    var li = document.createElement('li');
+                    if (b && typeof b === 'object' && b.label) {
+                        var strong = document.createElement('strong');
+                        strong.className = 'text-slate-900';
+                        strong.textContent = b.label + ': ';
+                        li.appendChild(strong);
+                        appendInlineMarkdownSafe(li, b.text || '');
+                    } else {
+                        appendInlineMarkdownSafe(li, b);
+                    }
+                    ul.appendChild(li);
+                });
+                return ul;
+            }
+
+            function renderArticlePreview() {
+                var liveMeta = getLiveArticleMeta(state.selectedSampleId);
+                var articleLang = liveMeta ? resolvePublishedLangForArticle(liveMeta, state.previewLang) : state.previewLang;
+                var cacheKey = liveMeta ? (liveMeta.id + ':' + articleLang) : '';
+                var article = (cacheKey && state.articleContentCache[cacheKey])
+                    || samples.find(function (a) { return a.id === state.selectedSampleId; });
+
+                if (liveMeta && !state.articleContentCache[cacheKey]) {
+                    var liveUrlPending = buildArticleUrl(liveMeta, articleLang);
+                    els.previewDeviceUrlHint.textContent = liveUrlPending;
+                    els.openLiveSampleLink.href = liveUrlPending;
+                    if (state.articleLoadingKey !== cacheKey && !state.articleLoadError) {
+                        ensureLiveArticleLoaded(liveMeta.id, articleLang);
+                    }
+                    if (!article) {
+                        var sheetPending = els.previewArticleSheet;
+                        sheetPending.textContent = '';
+                        var boxPending = document.createElement('div');
+                        boxPending.className = state.articleLoadError
+                            ? 'rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs text-amber-800'
+                            : 'rounded-xl border border-slate-200 bg-slate-50 p-5 text-xs text-slate-600';
+                        boxPending.textContent = state.articleLoadError || ('Memuat isi artikel "' + liveMeta.id + '" (' + articleLang.toUpperCase() + ')...');
+                        sheetPending.appendChild(boxPending);
+                        renderSlot5Overlay(articleLang);
+                        return;
+                    }
+                }
+
+                if (!article) {
+                    article = samples[0];
+                    if (!article) return;
+                }
+
+                var activeLang = article.lang || articleLang || 'id';
+                var uiLabels = EDITORIAL_PREVIEW_LABELS[activeLang] || EDITORIAL_PREVIEW_LABELS.en;
                 els.previewDeviceUrlHint.textContent = article.liveUrl || '';
                 els.openLiveSampleLink.href = article.liveUrl || '/';
 
@@ -1841,7 +2069,7 @@
 
                 var kicker = document.createElement('p');
                 kicker.className = 'text-[11px] uppercase tracking-wider font-semibold text-blue-600';
-                kicker.textContent = article.sectionLabel;
+                kicker.textContent = article.sectionLabel + ' · ' + activeLang.toUpperCase();
 
                 var h1 = document.createElement('h1');
                 h1.className = 'text-xl sm:text-3xl font-bold tracking-tight text-slate-900 leading-tight [text-wrap:balance]';
@@ -1853,7 +2081,7 @@
 
                 var metaLine = document.createElement('div');
                 metaLine.className = 'flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 pt-1';
-                metaLine.textContent = article.author + ' · Diperbarui ' + article.dateModified + ' · ' + article.readingTimeMinutes + ' menit baca'
+                metaLine.textContent = article.author + ' · ' + uiLabels.updated + ' ' + article.dateModified + ' · ' + article.readingTimeMinutes + ' ' + uiLabels.readMin
                     + (article.datasetMeta ? ' · ' + article.datasetMeta : '');
 
                 header.appendChild(kicker);
@@ -1862,12 +2090,19 @@
                 header.appendChild(metaLine);
                 sheet.appendChild(header);
 
+                if (article.interactiveWidgetNotice) {
+                    var iwEl = document.createElement('aside');
+                    iwEl.className = 'article-callout p-4 rounded-xl bg-slate-100 border border-slate-200 text-xs sm:text-sm text-slate-700';
+                    appendInlineMarkdownSafe(iwEl, article.interactiveWidgetNotice);
+                    sheet.appendChild(wrapPreviewFontPart('callout', iwEl, 'interactive-widget'));
+                }
+
                 if (Array.isArray(article.keyTakeaways) && article.keyTakeaways.length > 0) {
                     var ktBox = document.createElement('section');
                     ktBox.className = 'p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5';
                     var ktTitle = document.createElement('h2');
                     ktTitle.className = 'text-sm sm:text-base font-bold text-slate-900';
-                    ktTitle.textContent = 'Ringkasan Utama';
+                    ktTitle.textContent = uiLabels.keyTakeaways;
                     var ktList = document.createElement('ul');
                     ktList.className = 'article-takeaways list-disc pl-5 space-y-1.5 text-slate-700';
                     article.keyTakeaways.forEach(function (item) {
@@ -1880,7 +2115,7 @@
                     sheet.appendChild(wrapPreviewFontPart('takeaways', ktBox, 'takeaways'));
                 }
 
-                var slot1Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot1'; }));
+                var slot1Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot1'; }), activeLang);
                 if (slot1Node) sheet.appendChild(slot1Node);
 
                 if (Array.isArray(article.sections) && article.sections.length >= 2) {
@@ -1888,13 +2123,14 @@
                     tocBox.className = 'p-4 rounded-xl border border-slate-200 bg-white';
                     var tocLbl = document.createElement('p');
                     tocLbl.className = 'text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2';
-                    tocLbl.textContent = 'Daftar Isi';
+                    tocLbl.textContent = uiLabels.toc;
                     var tocOl = document.createElement('ol');
                     tocOl.className = 'article-toc-list list-decimal pl-5 space-y-1 text-sm text-blue-600';
-                    article.sections.forEach(function (sec) {
+                    article.sections.forEach(function (sec, sIdx) {
+                        if (!sec || !sec.heading) return;
                         var li = document.createElement('li');
                         var a = document.createElement('a');
-                        a.href = '#' + sec.anchor;
+                        a.href = '#' + (sec.anchor || ('section-' + (sIdx + 1)));
                         a.className = 'hover:underline';
                         a.textContent = sec.heading;
                         li.appendChild(a);
@@ -1915,7 +2151,7 @@
                 sections.forEach(function (sec, idx) {
                     var secKeyPrefix = 'sec:' + (sec.anchor || ('section-' + (idx + 1)));
                     var secEl = document.createElement('section');
-                    secEl.id = sec.anchor;
+                    secEl.id = sec.anchor || ('section-' + (idx + 1));
                     secEl.className = 'space-y-4';
 
                     if (sec.heading) {
@@ -1936,24 +2172,43 @@
                             });
                         }
                         if (hasBullets) {
-                            var ul = document.createElement('ul');
-                            ul.className = 'article-bullets list-disc pl-5 space-y-2 text-slate-700';
-                            sec.bullets.forEach(function (b) {
-                                var li = document.createElement('li');
-                                if (b && typeof b === 'object' && b.label) {
-                                    var strong = document.createElement('strong');
-                                    strong.className = 'text-slate-900';
-                                    strong.textContent = b.label + ': ';
-                                    li.appendChild(strong);
-                                    appendInlineMarkdownSafe(li, b.text || '');
-                                } else {
-                                    appendInlineMarkdownSafe(li, b);
-                                }
-                                ul.appendChild(li);
-                            });
-                            proseBody.appendChild(ul);
+                            proseBody.appendChild(renderBulletsListSafe(sec.bullets, 'space-y-2'));
                         }
                         secEl.appendChild(wrapPreviewFontPart('prose', proseBody, secKeyPrefix + ':prose:1'));
+                    }
+
+                    if (sec.callout && sec.callout.body) {
+                        var isWarning = sec.callout.tone === 'warning';
+                        var calloutEl = document.createElement('aside');
+                        calloutEl.className = 'article-callout p-4 rounded-xl border space-y-1.5 '
+                            + (isWarning
+                                ? 'border-amber-200 bg-amber-50/80 text-amber-950'
+                                : 'border-blue-200 bg-blue-50/70 text-slate-800');
+                        if (sec.callout.title) {
+                            var cTitle = document.createElement('p');
+                            cTitle.className = 'font-semibold text-slate-900';
+                            appendInlineMarkdownSafe(cTitle, sec.callout.title);
+                            calloutEl.appendChild(cTitle);
+                        }
+                        appendBlocksSafe(calloutEl, sec.callout.body);
+                        secEl.appendChild(wrapPreviewFontPart('callout', calloutEl, secKeyPrefix + ':callout'));
+                    }
+
+                    if (sec.codeBlock && sec.codeBlock.code) {
+                        var codeWrap = document.createElement('div');
+                        if (sec.codeBlock.caption) {
+                            var codeCap = document.createElement('p');
+                            codeCap.className = 'text-xs font-medium text-slate-500 mb-1.5';
+                            codeCap.textContent = sec.codeBlock.caption;
+                            codeWrap.appendChild(codeCap);
+                        }
+                        var pre = document.createElement('pre');
+                        pre.className = 'p-4 rounded-xl bg-slate-900 text-slate-100 font-mono text-xs overflow-x-auto border border-slate-800';
+                        var codeNode = document.createElement('code');
+                        codeNode.textContent = sec.codeBlock.code;
+                        pre.appendChild(codeNode);
+                        codeWrap.appendChild(pre);
+                        secEl.appendChild(wrapPreviewFontPart('code', codeWrap, secKeyPrefix + ':code'));
                     }
 
                     if (sec.table && Array.isArray(sec.table.headers) && Array.isArray(sec.table.rows)) {
@@ -1964,7 +2219,7 @@
                         if (sec.table.caption) {
                             var cap = document.createElement('caption');
                             cap.className = 'text-left font-semibold text-slate-600 px-3.5 pt-3 pb-2';
-                            cap.textContent = sec.table.caption;
+                            appendInlineMarkdownSafe(cap, sec.table.caption);
                             table.appendChild(cap);
                         }
                         var thead = document.createElement('thead');
@@ -1972,7 +2227,7 @@
                         sec.table.headers.forEach(function (hText) {
                             var th = document.createElement('th');
                             th.className = 'px-3.5 py-2.5 text-left font-semibold uppercase tracking-wider text-slate-700 bg-slate-100 border-b border-slate-200 whitespace-nowrap';
-                            th.textContent = hText;
+                            appendInlineMarkdownSafe(th, hText);
                             headTr.appendChild(th);
                         });
                         thead.appendChild(headTr);
@@ -1982,10 +2237,10 @@
                         sec.table.rows.forEach(function (r) {
                             var tr = document.createElement('tr');
                             tr.className = 'hover:bg-slate-50';
-                            r.forEach(function (cell) {
+                            (Array.isArray(r) ? r : []).forEach(function (cell) {
                                 var td = document.createElement('td');
                                 td.className = 'px-3.5 py-2.5 text-slate-700 border-b border-slate-200 tabular-nums';
-                                td.textContent = cell;
+                                appendInlineMarkdownSafe(td, cell);
                                 tr.appendChild(td);
                             });
                             tbody.appendChild(tr);
@@ -1995,34 +2250,60 @@
                         secEl.appendChild(wrapPreviewFontPart('table', tableWrap, secKeyPrefix + ':table'));
                     }
 
-                    if (sec.callout && sec.callout.body) {
-                        var calloutEl = document.createElement('aside');
-                        calloutEl.className = 'article-callout p-4 rounded-xl border border-blue-200 bg-blue-50/70 text-slate-800 space-y-1.5';
-                        if (sec.callout.title) {
-                            var cTitle = document.createElement('p');
-                            cTitle.className = 'font-semibold text-slate-900';
-                            cTitle.textContent = sec.callout.title;
-                            calloutEl.appendChild(cTitle);
-                        }
-                        appendBlocksSafe(calloutEl, sec.callout.body);
-                        secEl.appendChild(wrapPreviewFontPart('callout', calloutEl, secKeyPrefix + ':callout'));
+                    if (Array.isArray(sec.paragraphsAfterTable) && sec.paragraphsAfterTable.length > 0) {
+                        var afterTableBody = document.createElement('div');
+                        afterTableBody.className = 'space-y-4';
+                        sec.paragraphsAfterTable.forEach(function (pText) {
+                            appendBlocksSafe(afterTableBody, pText);
+                        });
+                        secEl.appendChild(wrapPreviewFontPart('prose', afterTableBody, secKeyPrefix + ':aftertable'));
+                    }
+
+                    if (Array.isArray(sec.subsections) && sec.subsections.length > 0) {
+                        sec.subsections.forEach(function (sub, subIdx) {
+                            if (!sub) return;
+                            var subWrap = document.createElement('div');
+                            subWrap.className = 'space-y-2.5 pt-1';
+                            if (sub.heading) {
+                                var h3 = document.createElement('h3');
+                                h3.className = 'text-base sm:text-lg font-semibold text-slate-900';
+                                h3.textContent = sub.heading;
+                                subWrap.appendChild(h3);
+                            }
+                            var subHasParas = Array.isArray(sub.paragraphs) && sub.paragraphs.length > 0;
+                            var subHasBullets = Array.isArray(sub.bullets) && sub.bullets.length > 0;
+                            if (subHasParas || subHasBullets) {
+                                var subBody = document.createElement('div');
+                                subBody.className = 'space-y-4';
+                                if (subHasParas) {
+                                    sub.paragraphs.forEach(function (pText) {
+                                        appendBlocksSafe(subBody, pText);
+                                    });
+                                }
+                                if (subHasBullets) {
+                                    subBody.appendChild(renderBulletsListSafe(sub.bullets, 'space-y-1.5'));
+                                }
+                                subWrap.appendChild(wrapPreviewFontPart('prose', subBody, secKeyPrefix + ':sub:' + (subIdx + 1)));
+                            }
+                            secEl.appendChild(subWrap);
+                        });
                     }
 
                     proseWrap.appendChild(secEl);
 
                     if (idx === slot2Idx) {
-                        var slot2Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot2'; }));
+                        var slot2Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot2'; }), activeLang);
                         if (slot2Node) proseWrap.appendChild(slot2Node);
                     }
                     if (idx === slot3Idx) {
-                        var slot3Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot3'; }));
+                        var slot3Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot3'; }), activeLang);
                         if (slot3Node) proseWrap.appendChild(slot3Node);
                     }
                 });
 
                 sheet.appendChild(proseWrap);
 
-                var slot4Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot4'; }));
+                var slot4Node = buildPreviewAdNode(state.slots.find(function (s) { return s.id === 'slot4'; }), activeLang);
                 if (slot4Node) sheet.appendChild(slot4Node);
 
                 if (article.methodologyNote) {
@@ -2030,7 +2311,7 @@
                     methSec.className = 'article-methodology p-5 rounded-xl bg-slate-50 border border-slate-200 space-y-2';
                     var mTitle = document.createElement('h2');
                     mTitle.className = 'text-sm sm:text-base font-bold text-slate-900';
-                    mTitle.textContent = 'Catatan Metodologi & Transparansi';
+                    mTitle.textContent = uiLabels.methodology;
                     methSec.appendChild(mTitle);
                     appendBlocksSafe(methSec, article.methodologyNote);
                     sheet.appendChild(wrapPreviewFontPart('methodology', methSec, 'methodology'));
@@ -2045,7 +2326,7 @@
                     faqHeadRow.className = 'flex items-center justify-between gap-3';
                     var fTitle = document.createElement('h2');
                     fTitle.className = 'text-lg sm:text-xl font-bold text-slate-900';
-                    fTitle.textContent = 'FAQ Artikel';
+                    fTitle.textContent = uiLabels.faq;
                     faqHeadRow.appendChild(fTitle);
                     faqHeadRow.appendChild(createPreviewFontControlGroup());
                     faqSec.appendChild(faqHeadRow);
@@ -2075,25 +2356,44 @@
                 relHeadRow.className = 'dn-font-controls-bar relative z-20 flex items-center justify-between gap-3';
                 var relTitle = document.createElement('h2');
                 relTitle.className = 'text-base sm:text-lg font-bold text-slate-900';
-                relTitle.textContent = 'Artikel & Riset Terkait';
+                relTitle.textContent = uiLabels.related;
                 relHeadRow.appendChild(relTitle);
                 relHeadRow.appendChild(createPreviewFontControlGroup());
                 relSec.appendChild(relHeadRow);
-                var relCard = document.createElement('div');
-                relCard.className = 'p-4 rounded-xl border border-slate-200 bg-slate-50/70';
-                var relCardTitle = document.createElement('p');
-                relCardTitle.className = 'article-related-card-title font-semibold text-sm text-slate-900';
-                relCardTitle.textContent = 'Validasi Standar DNS RFC 1035 untuk Domain Toko';
-                var relCardDesc = document.createElement('p');
-                relCardDesc.className = 'article-related-card-desc text-xs text-slate-600 mt-1';
-                relCardDesc.textContent = 'Pelajari cara kerja validasi karakter a-z0-9-, batas 63 karakter, dan struktur domain bersih.';
-                relCard.appendChild(relCardTitle);
-                relCard.appendChild(relCardDesc);
-                relSec.appendChild(relCard);
+
+                var relCardsList = Array.isArray(article.relatedCards) && article.relatedCards.length > 0
+                    ? article.relatedCards
+                    : [{
+                        sectionLabel: article.sectionLabel,
+                        title: 'Validasi Standar DNS RFC 1035 untuk Domain Toko',
+                        desc: 'Pelajari cara kerja validasi karakter a-z0-9-, batas 63 karakter, dan struktur domain bersih.'
+                    }];
+                var relGrid = document.createElement('div');
+                relGrid.className = relCardsList.length > 1 ? 'grid grid-cols-1 sm:grid-cols-2 gap-3' : 'space-y-2';
+                relCardsList.forEach(function (rc) {
+                    var relCard = document.createElement('div');
+                    relCard.className = 'p-4 rounded-xl border border-slate-200 bg-slate-50/70';
+                    if (rc.sectionLabel) {
+                        var rcSec = document.createElement('p');
+                        rcSec.className = 'text-[10px] uppercase tracking-wider font-semibold text-blue-600 mb-1';
+                        rcSec.textContent = rc.sectionLabel;
+                        relCard.appendChild(rcSec);
+                    }
+                    var relCardTitle = document.createElement('p');
+                    relCardTitle.className = 'article-related-card-title font-semibold text-sm text-slate-900';
+                    relCardTitle.textContent = rc.title;
+                    var relCardDesc = document.createElement('p');
+                    relCardDesc.className = 'article-related-card-desc text-xs text-slate-600 mt-1 line-clamp-2';
+                    relCardDesc.textContent = rc.desc;
+                    relCard.appendChild(relCardTitle);
+                    relCard.appendChild(relCardDesc);
+                    relGrid.appendChild(relCard);
+                });
+                relSec.appendChild(relGrid);
                 sheet.appendChild(relSec);
 
                 updatePreviewFontScale(previewFontScale, false);
-                renderSlot5Overlay();
+                renderSlot5Overlay(activeLang);
             }
 
             function renderActivePagePreview() {
@@ -2125,7 +2425,7 @@
                     googleAdSense: {
                         publisherId: cleanClient,
                         directSellerId: 'f08c47fec0942fa0',
-                        enableAutoAdsScript: Boolean(cleanClient),
+                        enableAutoAdsScript: false,
                         generateAdsTxt: true,
                         slots: state.slots.map(function (s) {
                             var ins = slotsApi.buildSafeInsAttributes(s, cleanClient);
@@ -2187,15 +2487,66 @@
 
             var studioInitialized = false;
 
+            function populateSampleArticleDropdownFromSamples() {
+                els.sampleArticleSelect.textContent = '';
+                samples.forEach(function (s) {
+                    var opt = document.createElement('option');
+                    opt.value = s.id;
+                    opt.textContent = s.h1.slice(0, 62) + (s.h1.length > 62 ? '...' : '');
+                    els.sampleArticleSelect.appendChild(opt);
+                });
+                if (state.selectedSampleId) {
+                    els.sampleArticleSelect.value = state.selectedSampleId;
+                }
+            }
+
+            function populateSampleArticleDropdownFromManifest(manifest) {
+                var list = (manifest && Array.isArray(manifest.articles)) ? manifest.articles : [];
+                var publishedList = list.filter(function (a) {
+                    return a && getPublishedLangsForArticle(a).length > 0;
+                });
+                var sourceList = publishedList.length > 0 ? publishedList : list;
+                if (sourceList.length === 0) return;
+
+                els.sampleArticleSelect.textContent = '';
+                sourceList.forEach(function (art) {
+                    var opt = document.createElement('option');
+                    opt.value = art.id;
+                    var prefLang = resolvePublishedLangForArticle(art, state.previewLang);
+                    var meta = (art.locales && (art.locales[prefLang] || art.locales.id || art.locales.en)) || {};
+                    var titleText = meta.h1 || meta.title || art.id;
+                    var langCount = getPublishedLangsForArticle(art).length;
+                    var suffix = langCount > 0 ? (' [' + langCount + ' Bhs]') : ' [Draft]';
+                    opt.textContent = titleText.slice(0, 56) + (titleText.length > 56 ? '...' : '') + suffix;
+                    els.sampleArticleSelect.appendChild(opt);
+                });
+
+                var hasCurrent = sourceList.some(function (a) { return a.id === state.selectedSampleId; });
+                if (!state.userPickedSample || !hasCurrent) {
+                    state.selectedSampleId = sourceList[0].id;
+                }
+                els.sampleArticleSelect.value = state.selectedSampleId;
+                syncPreviewLangOptionsForActiveTab();
+            }
+
+            async function loadLiveManifestAndArticles() {
+                try {
+                    var res = await authApiFetch('/api/articles');
+                    if (res && res.ok && res.manifest && Array.isArray(res.manifest.articles)) {
+                        state.liveManifest = res.manifest;
+                        state.liveHubs = res.hubs || null;
+                        populateSampleArticleDropdownFromManifest(res.manifest);
+                        renderActivePagePreview();
+                    }
+                } catch (_e) {
+                    // Graceful fallback: keep built-in samples if /api/articles is unavailable (e.g., static deploy without GitHub env)
+                }
+            }
+
             function initializeStudioWorkspace() {
                 if (!studioInitialized) {
                     studioInitialized = true;
-                    samples.forEach(function (s) {
-                        var opt = document.createElement('option');
-                        opt.value = s.id;
-                        opt.textContent = s.h1.slice(0, 56) + (s.h1.length > 56 ? '...' : '');
-                        els.sampleArticleSelect.appendChild(opt);
-                    });
+                    populateSampleArticleDropdownFromSamples();
 
                     loadSavedConfig();
                     els.globalPublisherIdInput.value = state.globalPublisherId;
@@ -2226,11 +2577,18 @@
 
                     els.previewLangSelect.addEventListener('change', function () {
                         state.previewLang = els.previewLangSelect.value || 'id';
+                        state.articleLoadError = '';
+                        if (state.activePageGroup === 'article' && state.liveManifest) {
+                            populateSampleArticleDropdownFromManifest(state.liveManifest);
+                        }
                         renderActivePagePreview();
                     });
 
                     els.sampleArticleSelect.addEventListener('change', function () {
+                        state.userPickedSample = true;
                         state.selectedSampleId = els.sampleArticleSelect.value;
+                        state.articleLoadError = '';
+                        syncPreviewLangOptionsForActiveTab();
                         renderActivePagePreview();
                     });
                     els.globalPublisherIdInput.addEventListener('input', function () {
@@ -2250,7 +2608,7 @@
                     });
                     els.restoreSlot5Btn.addEventListener('click', function () {
                         state.slot5DismissedInPreview = false;
-                        renderSlot5Overlay();
+                        renderSlot5Overlay(state.previewLang);
                     });
                     els.saveConfigBtn.addEventListener('click', saveConfigToLocalStorage);
                     els.exportCodeBtn.addEventListener('click', openExportModal);
@@ -2324,6 +2682,9 @@
                 els.saveConfigBtn.classList.remove('hidden');
                 els.logoutBtn.classList.remove('hidden');
                 initializeStudioWorkspace();
+                if (!state.liveManifest) {
+                    loadLiveManifestAndArticles();
+                }
             }
 
             async function checkStudioAuth() {
