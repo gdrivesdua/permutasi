@@ -1385,7 +1385,8 @@
                                     subsections: Array.isArray(s.subsections)
                                         ? s.subsections.map((sub) => ({
                                             heading: sub.heading || '',
-                                            paragraphsText: Array.isArray(sub.paragraphs) ? sub.paragraphs.join('\n\n') : ''
+                                            paragraphsText: Array.isArray(sub.paragraphs) ? sub.paragraphs.join('\n\n') : '',
+                                            bullets: Array.isArray(sub.bullets) ? sub.bullets : []
                                         }))
                                         : [],
                                     _open: sIdx === 0
@@ -2096,10 +2097,16 @@
                         out.codeBlock = { caption: (s.codeCaption || '').trim(), code: s.codeText.trimEnd() };
                     }
                     if (Array.isArray(s.subsections) && s.subsections.length > 0) {
-                        out.subsections = s.subsections.map((sub) => ({
-                            heading: (sub.heading || '').trim(),
-                            paragraphs: String(sub.paragraphsText || '').split(/\n\s*\n+/).map((p) => p.trim()).filter(Boolean)
-                        })).filter((sub) => sub.heading || sub.paragraphs.length > 0);
+                        out.subsections = s.subsections.map((sub) => {
+                            const subOut = {
+                                heading: (sub.heading || '').trim(),
+                                paragraphs: String(sub.paragraphsText || '').split(/\n\s*\n+/).map((p) => p.trim()).filter(Boolean)
+                            };
+                            if (Array.isArray(sub.bullets) && sub.bullets.length > 0) {
+                                subOut.bullets = sub.bullets;
+                            }
+                            return subOut;
+                        }).filter((sub) => sub.heading || sub.paragraphs.length > 0 || (sub.bullets && sub.bullets.length > 0));
                     }
                     return out;
                 });
@@ -2177,6 +2184,10 @@
                     }
                     for (const sub of s.subsections || []) {
                         parts.push(sub.heading, ...(sub.paragraphs || []).map(stripMd));
+                        for (const sb of sub.bullets || []) {
+                            if (sb && typeof sb === 'object') parts.push(stripMd(sb.label), stripMd(sb.text));
+                            else parts.push(stripMd(sb));
+                        }
                     }
                 }
                 for (const f of payload.content.faqs || []) {
@@ -2613,6 +2624,27 @@
                             }
                             for (const sp of sub.paragraphs || []) {
                                 appendMarkdownBlocksDom(subEl, sp);
+                            }
+                            if (Array.isArray(sub.bullets) && sub.bullets.length > 0) {
+                                const sul = document.createElement('ul');
+                                sul.className = 'list-disc pl-5 space-y-1.5';
+                                for (const b of sub.bullets) {
+                                    const li = document.createElement('li');
+                                    if (b && typeof b === 'object' && b.label) {
+                                        const st = document.createElement('strong');
+                                        st.className = 'text-slate-900 dark:text-white';
+                                        appendInlineMarkdownDom(st, b.label);
+                                        st.appendChild(document.createTextNode(': '));
+                                        li.appendChild(st);
+                                        appendInlineMarkdownDom(li, b.text || '');
+                                    } else if (b && typeof b === 'object') {
+                                        appendInlineMarkdownDom(li, String(b.text || ''));
+                                    } else {
+                                        appendInlineMarkdownDom(li, String(b || ''));
+                                    }
+                                    sul.appendChild(li);
+                                }
+                                subEl.appendChild(sul);
                             }
                             secEl.appendChild(subEl);
                         }

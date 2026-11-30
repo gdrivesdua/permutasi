@@ -1,0 +1,249 @@
+{
+  "id": "free-domain-name-guide",
+  "lang": "es",
+  "readingTimeMinutes": 11,
+  "breadcrumbLabel": "Dominios Gratis y Alternativas",
+  "keyTakeaways": [
+    "Todavía existen opciones legítimas sin costo inicial: GitHub Student Developer Pack para estudiantes, promociones de primer año al contratar hosting anual y subdominios $0 para siempre en GitHub Pages, Cloudflare Pages y Blogger.",
+    "Freenom (.tk, .ml, .ga, .cf, .gq) cerró nuevos registros gratuitos en marzo de 2023 y salió del negocio de dominios en 2024; desconfía de tutoriales desactualizados o sitios externos que prometan registros Freenom nuevos.",
+    "Casi toda oferta de '.com gratis' en registradores cubre solo el primer año junto a un plan anual de alojamiento; el costo real aparece en la renovación del año dos y en sus reglas de transferencia.",
+    "Para negocios, tiendas o marcas a largo plazo, conviene asegurar un dominio propio asequible (.com, .es, .mx o .io) creado con fórmulas de nombres en domainname.web.id para evitar ataduras a plataformas."
+  ],
+  "sections": [
+    {
+      "anchor": "vale-la-pena-un-dominio-gratis",
+      "heading": "1. Introducción: ¿Todavía se puede conseguir un dominio gratis y merece la pena?",
+      "paragraphs": [
+        "Lanzar tu primer proyecto en internet no tiene por qué exigir una inversión alta desde el primer día. Si eres estudiante preparando tu portafolio, desarrollador probando despliegues estáticos o emprendedor validando una idea antes de invertir en campañas, buscar un **dominio gratis** es una decisión razonable.",
+        "Antes de registrarte en cualquier promoción, conviene distinguir tres figuras muy diferentes que suelen agruparse bajo la misma etiqueta comercial. Primero, los **programas educativos** que otorgan un año gratuito de un dominio real mientras mantienes tu condición de estudiante verificado. Segundo, los **paquetes con hosting**, donde el registrador absorbe el primer año si pagas 12 meses de alojamiento web. Tercero, los **subdominios de plataforma**, realmente gratuitos de por vida, pero ligados a la marca del proveedor.",
+        "Esta diferencia define lo que realmente controlas. Un dominio propio como `cafebrisa.com` o `tallerpulso.es` vive en tu cuenta de registrador, apunta por DNS a cualquier servidor y habilita correo corporativo `hola@cafebrisa.com`. En cambio, un subdominio como `bitacoraviva.blogspot.com` o `rutacodigo.github.io` permanece sujeto a las reglas y el nombre de la plataforma anfitriona.",
+        "**En resumen:** Sí, las vías gratuitas son excelentes para aprender, prototipar y documentar proyectos sin presupuesto. En cuanto planees cobrar, posicionar en buscadores a largo plazo o construir marca propia, invertir en un dominio limpio y [conforme a RFC 1035](/es/guides/rfc-1035-domain-compliance/) bajo tu control directo se amortiza muy rápido."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Dominio raíz propio vs. subdominio gratuito de plataforma",
+        "body": "Si algún día migras tu web desde un alojamiento estático hacia un VPS o tienda administrada, un dominio propio (`cafebrisa.com`) solo requiere cambiar registros DNS sin romper tus enlaces. Un subdominio (`bitacoraviva.blogspot.com`) no puede transferirse fuera del servicio original."
+      }
+    },
+    {
+      "anchor": "donde-conseguir-dominio-gratis",
+      "heading": "2. Dónde conseguir un dominio gratis (opciones reales y activas)",
+      "paragraphs": [
+        "El panorama de los dominios gratuitos cambió por completo tras el colapso de las antiguas extensiones gratuitas que sufrían abuso masivo de spam. Este es el mapa honesto de las alternativas que funcionan a noviembre de 2026 y sus condiciones reales."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Estado actual de Freenom (.tk, .ml, .ga, .cf, .gq)",
+          "paragraphs": [
+            "Durante años, **Freenom** encabezó todas las listas de dominios gratis porque permitía registrar extensiones `.tk`, `.ml`, `.ga`, `.cf` y `.gq` sin pago inicial. Estudiantes y aficionados lo usaban constantemente para prácticas rápidas de DNS.",
+            "Esa etapa terminó definitivamente. Freenom suspendió los nuevos registros gratuitos en **marzo de 2023** y abandonó el negocio de registro de dominios en **2024** tras conflictos legales y operativos. Hoy esas extensiones ya no están disponibles mediante un registro gratuito abierto.",
+            "Desconfía de cualquier guía antigua o página de terceros que prometa activar dominios nuevos de Freenom sin costo. Para proyectos actuales, **Freenom dejó de ser una opción viable o segura**."
+          ]
+        },
+        {
+          "heading": "2.2 GitHub Student Developer Pack / GitHub Education",
+          "paragraphs": [
+            "Si cursas estudios de secundaria, bachillerato, formación técnica o universidad, el **GitHub Student Developer Pack** dentro de GitHub Education sigue siendo la vía más limpia para conseguir un dominio de primer nivel gratuito sin contratar hosting de pago.",
+            "Mediante registradores asociados oficiales, los estudiantes verificados han accedido históricamente a un primer año sin costo en extensiones orientadas a creadores y tecnología: `.me` (vía Namecheap), opciones como `.live`, `.studio`, `.software`, `.app` o `.dev` (vía Name.com) y un dominio `.tech` por 12 meses. El catálogo de socios puede rotar cada ciclo académico, así que revisa la lista vigente en tu panel estudiantil.",
+            "Para solicitarlo: inicia sesión en GitHub, envía tu verificación académica en GitHub Education (correo institucional o comprobante vigente de matrícula), espera la aprobación y canjea el cupón en el registrador socio. Ten en cuenta que la tarifa estándar de renovación aplica a partir del segundo año."
+          ]
+        },
+        {
+          "heading": "2.3 Registradores con dominio 'gratis' incluido en hosting anual",
+          "paragraphs": [
+            "Grandes proveedores como **GoDaddy** (en planes anuales seleccionados para `.com`, `.net`, `.org`, `.xyz` o `.club`) y **Hostinger** (en planes anuales compartidos o WordPress) publicitan con frecuencia un dominio gratis durante el primer año.",
+            "En términos estrictos, se trata de un **descuento empaquetado**: el costo mayorista del dominio queda cubierto dentro de la anualidad del alojamiento. Si ya necesitas hosting durante un año completo, aprovechar ese `.com` o `.mx` incluido ahorra dinero real. Si solo quieres reservar el nombre o publicar gratis en redes estáticas, contratar un plan anual únicamente por el dominio suele resultar más caro.",
+            "Antes de pagar, revisa cuatro puntos: confirma que la gratuidad dura solo 12 meses, consulta la tarifa exacta de renovación del año 2 más tasas ICANN, verifica posibles requisitos de residencia en dominios territoriales y asegúrate de poder transferir el dominio libremente tras el bloqueo inicial."
+          ]
+        },
+        {
+          "heading": "2.4 Subdominios $0 para siempre (GitHub Pages, Cloudflare Pages, Blogger, Vercel)",
+          "paragraphs": [
+            "Si necesitas una solución **permanente sin tarjeta bancaria, sin carné estudiantil y sin renovaciones futuras**, usar un subdominio en una plataforma consolidada es la vía más estable y honesta.",
+            "Entre las mejores opciones destacan **GitHub Pages** (`rutacodigo.github.io`) y **Cloudflare Pages** (`rutacodigo.pages.dev`) para portafolios y documentación, **Netlify** (`trazonorte.netlify.app`) y **Vercel** (`trazonorte.vercel.app`) para aplicaciones web, además de **Blogger** (`bitacoraviva.blogspot.com`) o **WordPress.com** (`bitacoraviva.wordpress.com`) para blogs sencillos.",
+            "Incluyen certificado HTTPS automático y alta disponibilidad sin mantenimiento de servidor. A cambio, compartes tu dirección con la marca del proveedor y no dispones de correo corporativo nativo bajo tu propio dominio."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "ventajas-desventajas-riesgos",
+      "heading": "3. Ventajas, desventajas y riesgos ocultos de los dominios gratuitos",
+      "paragraphs": [
+        "Las direcciones sin costo eliminan la barrera inicial para publicar, pero introducen límites operativos que se notan rápido cuando un proyecto empieza a recibir tráfico recurrente. Evaluar ambas caras evita migrar a toda prisa meses después."
+      ],
+      "bullets": [
+        {
+          "label": "Ventaja 1 — Cero riesgo financiero al aprender",
+          "text": "Practica registros DNS, certificados SSL y despliegues estáticos sin comprometer pagos anuales."
+        },
+        {
+          "label": "Ventaja 2 — Alojamiento y HTTPS integrados",
+          "text": "Los subdominios modernos publican tu sitio en minutos sin configurar servidores aparte."
+        },
+        {
+          "label": "Ventaja 3 — Velocidad para demos y prototipos",
+          "text": "Resultan ideales para hackatones, entregas universitarias y documentación abierta."
+        },
+        {
+          "label": "Riesgo 1 — Falta de propiedad real",
+          "text": "Cambios de políticas, suspensiones de cuenta o cierres del servicio pueden dejar tu subdominio inaccesible."
+        },
+        {
+          "label": "Riesgo 2 — Menor confianza comercial y sin correo propio",
+          "text": "Un cliente confía mucho más en `cafebrisa.com` que en `bitacoraviva.blogspot.com`, y un subdominio no permite usar `contacto@cafebrisa.com`."
+        },
+        {
+          "label": "Riesgo 3 — Renovaciones caras y mala reputación",
+          "text": "Las promociones del primer año suelen renovar por encima del promedio en el año dos, mientras las viejas extensiones gratis arrastran bloqueos antispam."
+        }
+      ],
+      "table": {
+        "caption": "Comparativa de rutas gratuitas frente a dominios propios económicos",
+        "headers": ["Opción", "Costo Año 1", "Costo Año 2+", "Control y Portabilidad", "Uso Ideal"],
+        "rows": [
+          ["GitHub Student Pack (.me / .dev / .tech)", "$0 (verificación estudiantil)", "Renovación estándar del registrador", "Control total de DNS y transferencia", "Estudiantes, desarrolladores y portafolios"],
+          ["Paquete anual con hosting (.com / .es / .mx)", "$0 dominio (con hosting pago)", "Renovación completa + hosting", "Control DNS tras ventana inicial", "Quien ya contrata 12 meses de servidor"],
+          ["Subdominio de plataforma (Pages / Blogspot)", "$0 para siempre", "$0 para siempre", "Atado a la plataforma; sin transferencia", "Aprendizaje, demos, blogs personales y docs"],
+          ["Dominio propio económico (.com / .es / .mx / .io)", "Registro estándar accesible", "Renovación anual predecible", "100% propiedad, DNS, correo y autoridad SEO", "Negocios, tiendas, creadores y marcas serias"]
+        ]
+      }
+    },
+    {
+      "anchor": "cuando-dar-el-salto-a-dominio-propio",
+      "heading": "4. ¿Cuándo conviene pasar a un dominio de pago propio?",
+      "paragraphs": [
+        "Empezar con un subdominio gratuito es totalmente válido durante la fase de pruebas. Sin embargo, retrasar el cambio cuando el proyecto crece multiplica el trabajo de redirecciones, actualización de perfiles y pérdida de enlaces.",
+        "Conviene registrar tu propio dominio en cuanto cumplas cualquiera de estas cinco señales:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Aceptas pagos o captas clientes",
+          "text": "Al vender productos, consultoría o SaaS, una dirección limpia como `tiendanubeazul.mx` o `hojasur.ar` transmite seriedad inmediata."
+        },
+        {
+          "label": "2. Necesitas correo corporativo profesional",
+          "text": "Enviar presupuestos desde `equipo@tallerpulso.es` evita filtros de spam y separa tu marca del correo personal."
+        },
+        {
+          "label": "3. Inviertes en SEO orgánico sostenible",
+          "text": "Cada artículo y enlace entrante acumulado en un dominio propio te acompaña si cambias de servidor. Repasa las bases en [¿Qué es un nombre de dominio?](/es/guides/what-is-a-domain-name/)."
+        },
+        {
+          "label": "4. Buscas un nombre corto fácil de dictar",
+          "text": "Eliminar sufijos largos como `.github.io` o `.wordpress.com` facilita que el usuario escriba tu web bien a la primera."
+        },
+        {
+          "label": "5. Exiges control total de DNS e integraciones",
+          "text": "Configurar registros SPF/DKIM, CDN personalizados y subdominios propios requiere autoridad DNS sobre el dominio raíz."
+        }
+      ]
+    },
+    {
+      "anchor": "alternativas-economicas-y-formulas-de-nombres",
+      "heading": "5. Alternativas económicas y cómo hallar nombres disponibles",
+      "paragraphs": [
+        "Salir de las opciones gratuitas no obliga a pagar miles por dominios premium. Un `.com` estándar sigue siendo accesible en registradores transparentes, al igual que extensiones locales como `.es`, `.mx` o `.ar`, o alternativas tecnológicas como `.io`, `.co` y `.dev`.",
+        "Muchos principiantes terminan buscando extensiones dudosas solo porque su primera palabra en `.com` ya está ocupada. En lugar de añadir guiones forzados o números, combina tus palabras clave con patrones lingüísticos en el **[Generador de Nombres de Dominio (domainname.web.id/es/)](https://domainname.web.id/es/)** para descubrir nombres cortos conformes a RFC 1035 que sí estén libres:"
+      ],
+      "bullets": [
+        {
+          "label": "Estilos Pronunciables",
+          "text": "Crea marcas fluidas mediante [Terminación Suave](/es/guide/any-cv/), [Corto y Pegadizo](/es/guide/cv-cv/) y [Puente Vocálico](/es/guide/swap-vowel/), logrando ideas sonoras como `brisara` o `pulsonia`."
+        },
+        {
+          "label": "Estrategias de Disponibilidad .COM",
+          "text": "Supera la saturación del `.com` con [Prefijo de Acción](/es/guide/action-prefix/) (`creabrisas.com`), [Sufijo de Nicho](/es/guide/niche-suffix/) (`brisalab.co`), [Par Modificador](/es/guide/modifier-pair/) (`cafebrisa.com`) y [Eliminación de Vocales](/es/guide/vowel-drop/)."
+        },
+        {
+          "label": "Estrategias de Marca y Acuñación",
+          "text": "Diseña identidades digitales modernas usando [Sufijos Compuestos](/es/guide/compound-suffix/) (`impulsolab.io`), [Raíces Latinas y Griegas](/es/guide/latin-greek-roots/) y [Metáfora de Marca](/es/guide/brand-metaphor/)."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Prueba combinaciones económicas en segundos",
+        "body": "Lanza búsquedas listas en nuestro generador con parámetros como [domainname.web.id/es/?kw=cafe&kw2=brisa](https://domainname.web.id/es/?kw=cafe&kw2=brisa), [domainname.web.id/es/?kw=taller&kw2=digital](https://domainname.web.id/es/?kw=taller&kw2=digital) o [domainname.web.id/es/?kw=ruta&kw2=estudio](https://domainname.web.id/es/?kw=ruta&kw2=estudio) para revisar opciones breves con validación RDAP/DNS en vivo."
+      }
+    },
+    {
+      "anchor": "checklist-antes-de-registrar",
+      "heading": "6. Lista de verificación antes de reclamar una promo o dominio económico",
+      "paragraphs": [
+        "Tanto si canjeas un cupón estudiantil como si aprovechas una oferta anual o compras un `.com` independiente, comprueba estos cinco puntos antes de confirmar el registro:"
+      ],
+      "bullets": [
+        {
+          "label": "1. Revisa el precio de renovación del año 2",
+          "text": "No te fíes solo del cartel de '$0' o '$1' el primer año; verifica la tarifa normal anual y tasas ICANN."
+        },
+        {
+          "label": "2. Confirma titularidad y libertad de transferencia",
+          "text": "Registra el dominio con tu propio correo y confirma que podrás transferirlo tras el bloqueo estándar de 60 días."
+        },
+        {
+          "label": "3. Exige privacidad WHOIS/RDAP incluida",
+          "text": "Los registradores transparentes ocultan tus datos personales sin sobrecosto anual salvo exigencia legal de ciertos ccTLD."
+        },
+        {
+          "label": "4. Verifica historial previo y marcas registradas",
+          "text": "Comprueba que el nombre no arrastre penalizaciones pasadas ni conflictos marcarios siguiendo nuestra guía sobre [cómo elegir un nombre de dominio](/es/guides/como-elegir-nombre-de-dominio/)."
+        },
+        {
+          "label": "5. Valida la sintaxis RFC 1035 y la legibilidad",
+          "text": "Evita guiones o dígitos innecesarios depurando tus candidatos directamente en [domainname.web.id/es/](https://domainname.web.id/es/?kw=marca&kw2=web)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Cuidado con el 'dominio gratis' cautivo",
+        "body": "Evita plataformas poco conocidas que prometen un 'dominio gratis' pero mantienen la titularidad legal a su nombre, bloquean registros DNS personalizados o cobran tarifas abusivas para liberarlo."
+      }
+    },
+    {
+      "anchor": "conclusion-matriz-decision",
+      "heading": "7. Conclusión y matriz práctica de decisión",
+      "paragraphs": [
+        "Conseguir un dominio gratis legítimo sigue siendo posible si ajustas expectativas al escenario actual. **Freenom dejó de operar registros gratuitos**, quedando el **GitHub Student Developer Pack** (para estudiantes), los **subdominios $0 de plataforma** (para aprender, documentar y prototipar) y los **paquetes anuales con hosting** (solo cuando realmente necesitas el servidor) como las tres rutas reales.",
+        "Cuando tu proyecto pase de experimento a audiencia estable o negocio, asegurar un dominio propio de bajo costo protege todo tu contenido, enlaces y reputación digital."
+      ],
+      "table": {
+        "caption": "Matriz rápida de recomendación según tu objetivo",
+        "headers": ["Objetivo del Proyecto", "Ruta Recomendada", "Por Qué Conviene"],
+        "rows": [
+          ["Aprender web y blog personal", "Subdominio Blogger o WordPress.com", "$0 para siempre, sin tarjeta y HTTPS automático"],
+          ["Portafolio técnico y documentación", "GitHub Pages / Cloudflare Pages / Vercel", "CDN global veloz, despliegue por Git y $0 fijo"],
+          ["Proyecto universitario verificado", "GitHub Student Pack (.me / .dev / .tech)", "TLD real gratis el primer año para practicar DNS"],
+          ["Tienda, SaaS o empresa", "Dominio propio .com / .es / .mx / .io", "Máxima credibilidad, correo propio y SEO portátil"],
+          ["Presupuesto ajustado con DNS libre", "Registro transparente .com / .me / .co", "Renovación clara y control total del registrador"]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Empieza gratis mientras validas tu proyecto y registra un nombre claro y memorable en **[domainname.web.id/es/](https://domainname.web.id/es/)** en cuanto estés listo para crecer."
+      ]
+    }
+  ],
+  "methodologyNote": "Las extensiones asociadas al paquete estudiantil, las promociones de dominio con hosting anual y el cese operativo de Freenom (suspensión en 2023 y salida del mercado de dominios en 2024) reflejan condiciones verificadas a noviembre de 2026 y pueden variar según cada proveedor. Las comprobaciones en vivo de domainname.web.id combinan validación sintáctica RFC 1035 con consultas RDAP y DNS/NS; no sustituyen búsquedas de marcas ni cotizaciones finales en tu registrador.",
+  "faqs": [
+    {
+      "q": "¿Freenom sigue ofreciendo dominios .tk, .ml, .ga, .cf o .gq gratis?",
+      "a": "No. Freenom detuvo los registros gratuitos en marzo de 2023 y salió del negocio de dominios en 2024. Hoy conviene optar por subdominios estables como GitHub Pages o Cloudflare Pages, o bien el GitHub Student Developer Pack si eres estudiante."
+    },
+    {
+      "q": "¿Cómo puedo conseguir un dominio .com gratis de forma legítima?",
+      "a": "Un dominio .com independiente nunca es gratuito para siempre porque el registro central cobra tarifa mayorista. Solo puedes obtener el primer año sin cargo adicional al contratar un plan anual de hosting en registradores participantes."
+    },
+    {
+      "q": "¿Qué diferencia hay entre un dominio gratis el primer año y un subdominio gratis?",
+      "a": "Un dominio gratis por 1 año te da control completo sobre una dirección raíz como cafebrisa.com durante 12 meses, tras los cuales pagas renovación anual. Un subdominio como rutacodigo.github.io es $0 para siempre, pero depende del dominio de la plataforma."
+    },
+    {
+      "q": "¿Los subdominios gratis perjudican el SEO o la monetización?",
+      "a": "Google indexa contenido útil en plataformas conocidas como Blogger o GitHub Pages, pero construir autoridad de marca, confianza de compra y migraciones limpias resulta mucho más sólido con un dominio raíz propio."
+    },
+    {
+      "q": "¿Cuál es la mejor alternativa económica si un dominio gratis no me alcanza?",
+      "a": "Busca un registrador con precios claros de renovación en .com, .es, .mx, .ar o .me, y usa domainname.web.id/es/ para generar nombres cortos, pronunciables y disponibles con chequeo RDAP/DNS en tiempo real."
+    }
+  ]
+}

@@ -110,15 +110,15 @@
                             </tr>
                             <tr>
                                 <td class="px-4 py-2.5 font-mono font-semibold">slot2</td>
-                                <td class="px-4 py-2.5"><strong>Setelah Bagian 2 / Tabel Ringkasan Metrik</strong> — In-article Ad. Desktop Fluid maks. <code class="font-mono text-xs">728px</code>; Mobile <code class="font-mono text-xs">300×250</code> / <code class="font-mono text-xs">336×280</code>.</td>
+                                <td class="px-4 py-2.5"><strong>Setelah Bagian H2 ke-2 (<code class="font-mono text-xs">sections[1]</code>)</strong> — In-article Ad. Desktop Fluid maks. <code class="font-mono text-xs">728px</code>; Mobile <code class="font-mono text-xs">300×250</code> / <code class="font-mono text-xs">336×280</code>.</td>
                             </tr>
                             <tr>
                                 <td class="px-4 py-2.5 font-mono font-semibold">slot3</td>
-                                <td class="px-4 py-2.5"><strong>Di antara Tabel Kurasi Domain</strong> — Rata Tengah. Desktop <code class="font-mono text-xs">336×280</code> / <code class="font-mono text-xs">728×90</code>; Mobile <code class="font-mono text-xs">300×250</code>.</td>
+                                <td class="px-4 py-2.5"><strong>Setelah Bagian H2 ke-3 (<code class="font-mono text-xs">sections[2]</code>, jika artikel memiliki &ge; 4 bagian)</strong> — Rata Tengah. Desktop <code class="font-mono text-xs">336×280</code> / <code class="font-mono text-xs">728×90</code>; Mobile <code class="font-mono text-xs">300×250</code>.</td>
                             </tr>
                             <tr>
                                 <td class="px-4 py-2.5 font-mono font-semibold">slot4</td>
-                                <td class="px-4 py-2.5"><strong>Setelah Checklist 4 Langkah / Sebelum FAQ</strong> — Multiplex atau Persegi Panjang Besar. Desktop <code class="font-mono text-xs">2×3</code> / <code class="font-mono text-xs">1×3</code> / <code class="font-mono text-xs">336×280</code>; Mobile Multiplex vertikal / <code class="font-mono text-xs">300×250</code>.</td>
+                                <td class="px-4 py-2.5"><strong>Setelah Seluruh Bagian Isi (Sebelum Catatan Metodologi &amp; FAQ)</strong> — Multiplex atau Persegi Panjang Besar. Desktop <code class="font-mono text-xs">2×3</code> / <code class="font-mono text-xs">1×3</code> / <code class="font-mono text-xs">336×280</code>; Mobile Multiplex vertikal / <code class="font-mono text-xs">300×250</code>.</td>
                             </tr>
                             <tr>
                                 <td class="px-4 py-2.5 font-mono font-semibold">slot5</td>
@@ -223,6 +223,7 @@
                 <h2 class="text-xl font-bold text-slate-900 dark:text-white">7. Checklist &amp; Catatan Penting Admin</h2>
                 <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
                     <li>Pastikan ID penerbit (<code class="font-mono text-xs">ca-pub-...</code>) dan nomor <code class="font-mono text-xs">data-ad-slot</code> sudah aktif serta disetujui di akun Google AdSense sebelum di-commit ke <code class="font-mono text-xs">site.config.json</code>.</li>
+                    <li>Setiap artikel pillar baru disusun dengan struktur teratur (&ge; 6 bagian H2 bernarasi padat, <em>Key Takeaways</em>, <em>Methodology Note</em>, &ge; 2 FAQ) dan <strong>tanpa menyisipkan kode HTML <code class="font-mono text-xs">&lt;ins&gt;</code> atau skrip AdSense manual di dalam JSON artikel</strong>, karena ke-5 titik slot (<code class="font-mono text-xs">slot1</code>–<code class="font-mono text-xs">slot5</code>) dirender terpusat oleh <code class="font-mono text-xs">scripts/site-builder.mjs</code> sesuai konfigurasi AdSense Studio.</li>
                     <li>Untuk menonaktifkan sementara satu slot tanpa menghapus kodenya, cukup matikan centang <strong>Aktif</strong> pada slot tersebut lalu ekspor ulang konfigurasi ke <code class="font-mono text-xs">site.config.json</code>.</li>
                     <li>Jika ingin mengulang pengaturan awal di browser, gunakan tombol <strong>Reset Default</strong> di panel kiri studio.</li>
                     <li>Halaman dokumentasi ini (<code class="font-mono text-xs">/public/doku.adsense.html</code>) serta seluruh halaman admin (<code class="font-mono text-xs">/admin-articles/</code>, <code class="font-mono text-xs">/adsense-studio/</code>, <code class="font-mono text-xs">/admin-lexicon</code>, <code class="font-mono text-xs">/admin-data/</code>) dilindungi <code class="font-mono text-xs">noindex, nofollow</code> agar tidak terindeks mesin pencari.</li>

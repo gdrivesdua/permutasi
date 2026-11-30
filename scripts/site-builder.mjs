@@ -2177,6 +2177,19 @@ function renderSplitMarkdownWithPartControls(rawTextList, nextPartIdx, trailingH
   return out;
 }
 
+function renderBulletItemsHtml(bullets) {
+  if (!Array.isArray(bullets) || bullets.length === 0) return '';
+  return bullets.map((b) => {
+    if (b && typeof b === 'object') {
+      if (b.label) {
+        return `<li><strong class="text-slate-900 dark:text-white">${articleMarkdown.renderInlineMarkdownHtml(b.label)}:</strong> ${articleMarkdown.renderInlineMarkdownHtml(b.text || '')}</li>`;
+      }
+      return `<li>${articleMarkdown.renderInlineMarkdownHtml(b.text || '')}</li>`;
+    }
+    return `<li>${articleMarkdown.renderInlineMarkdownHtml(b)}</li>`;
+  }).join('');
+}
+
 function renderArticleSectionsHtml(sections, inlineAds = {}, partCounter = { n: 0 }) {
   if (!Array.isArray(sections)) return '';
   const nextPartIdx = () => ++partCounter.n;
@@ -2194,13 +2207,7 @@ function renderArticleSectionsHtml(sections, inlineAds = {}, partCounter = { n: 
 
     let bulletsHtml = '';
     if (Array.isArray(sec?.bullets) && sec.bullets.length > 0) {
-      const items = sec.bullets.map((b) => {
-        if (b && typeof b === 'object' && b.label) {
-          return `<li><strong class="text-slate-900 dark:text-white">${articleMarkdown.renderInlineMarkdownHtml(b.label)}:</strong> ${articleMarkdown.renderInlineMarkdownHtml(b.text || '')}</li>`;
-        }
-        return `<li>${articleMarkdown.renderInlineMarkdownHtml(b)}</li>`;
-      }).join('');
-      bulletsHtml = `<ul class="article-bullets list-disc pl-5 space-y-2">${items}</ul>`;
+      bulletsHtml = `<ul class="article-bullets list-disc pl-5 space-y-2">${renderBulletItemsHtml(sec.bullets)}</ul>`;
     }
 
     const paraList = Array.isArray(sec?.paragraphs) ? sec.paragraphs : [];
@@ -2240,6 +2247,12 @@ function renderArticleSectionsHtml(sections, inlineAds = {}, partCounter = { n: 
       }).join('');
       parts.push(wrapFontPartHtml('table', nextPartIdx(), `<div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800"><table class="article-table min-w-full border-collapse">${captionHtml}<thead><tr>${thHtml}</tr></thead><tbody>${trHtml}</tbody></table></div>`, `${secKeyPrefix}:table`));
     }
+    if (Array.isArray(sec?.paragraphsAfterTable) && sec.paragraphsAfterTable.length > 0) {
+      const afterTableParts = renderSplitMarkdownWithPartControls(sec.paragraphsAfterTable, nextPartIdx, '', `${secKeyPrefix}:aftertable`);
+      for (const chunk of afterTableParts) {
+        parts.push(chunk);
+      }
+    }
     if (Array.isArray(sec?.subsections)) {
       sec.subsections.forEach((sub, subIdx) => {
         parts.push('<div class="space-y-2.5 pt-1">');
@@ -2248,8 +2261,7 @@ function renderArticleSectionsHtml(sections, inlineAds = {}, partCounter = { n: 
         }
         let subBulletsHtml = '';
         if (Array.isArray(sub?.bullets) && sub.bullets.length > 0) {
-          const sItems = sub.bullets.map((b) => `<li>${articleMarkdown.renderInlineMarkdownHtml(b)}</li>`).join('');
-          subBulletsHtml = `<ul class="article-bullets list-disc pl-5 space-y-1.5">${sItems}</ul>`;
+          subBulletsHtml = `<ul class="article-bullets list-disc pl-5 space-y-1.5">${renderBulletItemsHtml(sub.bullets)}</ul>`;
         }
         const subParas = Array.isArray(sub?.paragraphs) ? sub.paragraphs : [];
         const renderedSubParts = renderSplitMarkdownWithPartControls(subParas, nextPartIdx, subBulletsHtml, `${secKeyPrefix}:sub:${subIdx + 1}`);

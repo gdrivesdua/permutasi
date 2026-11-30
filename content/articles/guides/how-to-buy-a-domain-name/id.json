@@ -1,0 +1,317 @@
+{
+  "id": "how-to-buy-a-domain-name",
+  "lang": "id",
+  "readingTimeMinutes": 13,
+  "breadcrumbLabel": "Cara Beli Domain Name",
+  "keyTakeaways": [
+    "Membeli nama domain cukup dimulai dari 1 tahun di registrar tepercaya; pastikan Anda tahu bahwa domain hanyalah alamat (masih butuh hosting atau platform builder agar website tampil online).",
+    "Sebelum checkout, pastikan nama domain ringkas, patuh sintaks RFC 1035, bebas konflik merek di PDKI, dan sudah dicek ketersediaannya lewat generator domainname.web.id.",
+    "Waspadai renewal trap: harga promo tahun pertama (misalnya Rp50.000) sering melonjak menjadi Rp180.000–Rp219.000 pada perpanjangan tahun kedua dan seterusnya.",
+    "Segera setelah pembayaran selesai, lakukan verifikasi email ICANN agar domain tidak ditangguhkan, atur nameserver atau DNS record, dan pastikan privasi WHOIS/RDAP aktif."
+  ],
+  "sections": [
+    {
+      "anchor": "pendahuluan-beli-domain",
+      "heading": "1. Pendahuluan: Memahami Dasar Sebelum Membeli Domain Name",
+      "paragraphs": [
+        "Ingin membangun website sendiri, tetapi masih ragu bagaimana cara beli domain name dari awal sampai aktif? Proses pembelian domain sebenarnya sangat praktis bahkan bagi pemula yang belum pernah menyentuh kode atau server sekalipun.",
+        "Domain berfungsi sebagai alamat unik yang diketik pengunjung di browser untuk membuka situs Anda—misalnya `teknonusa.com` atau `tokoamanah.id`. Memiliki alamat sendiri jauh lebih kredibel dibanding menumpang pada alamat gratisan karena brand terlihat profesional, mudah diingat, dan mendukung email bisnis.",
+        "Satu hal mendasar yang wajib dipahami sejak awal: **membeli domain tidak otomatis membuat website langsung online**. Domain ibarat papan alamat rumah, sedangkan isi halaman, gambar, dan file situs berada di **web hosting** atau platform *website builder*. Anda bisa membeli domain terlebih dahulu lalu menghubungkannya ke hosting pilihan kapan saja—bahkan dari penyedia yang berbeda.",
+        "Dalam panduan langkah demi langkah ini, kita akan membahas persiapan sebelum membeli, cara memilih registrar lokal maupun internasional, alur checkout aman tanpa jebakan *add-on*, konfigurasi wajib pasca-pembelian (*verifikasi email*, *nameserver*, dan *domain privacy*), hingga cara menghindari *renewal trap*."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domain dan Hosting Tidak Harus Dibeli di Tempat yang Sama",
+        "body": "Anda bebas mendaftarkan domain di satu registrar (misalnya spesialis domain dengan biaya perpanjangan rendah) lalu mengarahkan DNS-nya ke layanan hosting, cloud VPS, atau static host terpisah melalui pengaturan nameserver atau A/CNAME record."
+      }
+    },
+    {
+      "anchor": "persiapan-sebelum-membeli",
+      "heading": "2. Persiapan Penting Sebelum Membeli Domain",
+      "paragraphs": [
+        "Meluangkan waktu 15 menit untuk persiapan sebelum membuka situs registrar akan menghemat banyak biaya dan mencegah penyesalan akibat salah ketik nama atau ekstensi."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Tentukan & Riset Nama Domain yang Tersedia",
+          "paragraphs": [
+            "Gunakan nama brand atau perusahaan untuk situs bisnis, dan nama yang ringkas serta relevan untuk blog atau proyek pribadi. Pastikan kandidat nama memenuhi aturan teknis [kepatuhan RFC 1035](/id/guides/rfc-1035-domain-compliance/) (hanya huruf `a-z`, angka `0-9`, tanda hubung internal tanpa diawali/diakhiri `-`), mudah dieja saat didengar lewat suara, dan bebas sengketa merek.",
+            "Bila ide pertama seperti `niagabersama.com` ternyata sudah dimiliki orang lain, jangan langsung memaksakan tanda hubung atau angka acak. Anda bisa meracik variasi cerdas di **[Generator Nama Domain (domainname.web.id/id/)](https://domainname.web.id/id/)** menggunakan tiga kelompok strategi penamaan terukur:"
+          ],
+          "bullets": [
+            {
+              "label": "Pronounceable Styles",
+              "text": "Rangkai bunyi yang mengalir via [Smooth Ending](/id/guide/any-cv/), [Short & Catchy](/id/guide/cv-cv/), dan [Vowel Bridge](/id/guide/swap-vowel/) untuk menciptakan nama unik yang tetap nyaman dilafalkan."
+            },
+            {
+              "label": ".COM Availability Strategies",
+              "text": "Siasati kata `.com` yang penuh lewat [Action Prefix](/id/guide/action-prefix/), [Niche Suffix](/id/guide/niche-suffix/), [Modifier Pair](/id/guide/modifier-pair/), [Double-Letter Twist](/id/guide/double-twist/), [Portmanteau/Blend](/id/guide/portmanteau-blend/), dan [Vowel Drop](/id/guide/vowel-drop/)."
+            },
+            {
+              "label": "Brand & Coinage Strategies",
+              "text": "Bangun identitas merek modern menggunakan [Compound Suffixes](/id/guide/compound-suffix/), [Latin/Greek Roots](/id/guide/latin-greek-roots/), [Alliteration](/id/guide/alliteration-match/), dan [Brand Metaphor](/id/guide/brand-metaphor/)."
+            }
+          ]
+        },
+        {
+          "heading": "2.2 Tentukan Ekstensi Domain (.com vs .id)",
+          "paragraphs": [
+            "Ekstensi atau *Top-Level Domain (TLD)* adalah akhiran di belakang titik nama domain. Untuk pemula, `.com` menjadi opsi universal yang paling dikenal secara global, sedangkan `.id`, `.co.id`, `.my.id`, dan `.web.id` memberi sinyal kuat untuk pasar Indonesia."
+          ]
+        },
+        {
+          "heading": "2.3 Siapkan Email Aktif & Metode Pembayaran",
+          "paragraphs": [
+            "Registrar mewajibkan alamat email aktif yang selalu Anda akses untuk membuat akun, mengirim faktur, melakukan verifikasi kepemilikan ICANN, dan mengirim pengingat perpanjangan. Jangan pernah memakai email sementara. Untuk pembayaran, siapkan transfer bank, *virtual account*, QRIS/dompet digital (di registrar lokal), atau kartu debit/kredit."
+          ]
+        },
+        {
+          "heading": "2.4 Hitung Anggaran Jangka Panjang",
+          "paragraphs": [
+            "Jangan menilai murahnya domain dari promo tahun pertama saja. Contohnya, domain `.com` yang dipromosikan **Rp50.000** pada tahun ke-1 bisa memiliki tarif perpanjangan **Rp180.000** per tahun di tahun ke-2 dan seterusnya. Susun anggaran minimal untuk kepemilikan 2–3 tahun agar tidak terkejut saat tagihan renewal datang."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Panduan Cepat Memilih Ekstensi Domain Populer di Indonesia",
+        "headers": ["Ekstensi", "Cocok Untuk", "Catatan Persyaratan"],
+        "rows": [
+          [".com", "Bisnis umum, brand komersial, startup global", "Terbuka umum tanpa dokumen khusus"],
+          [".net / .org", "Platform jaringan/teknologi (.net) & komunitas (.org)", "Terbuka umum; alternatif kuat jika .com penuh"],
+          [".id", "Brand & website dengan identitas utama Indonesia", "Terbuka untuk WNI/badan usaha; verifikasi KTP pada sebagian registrar"],
+          [".co.id", "Perusahaan resmi berbadan hukum di Indonesia", "Wajib dokumen legalitas usaha (SIUP/NIB/Akta/NPWP Perusahaan)"],
+          [".my.id / .web.id", "Portofolio pribadi, blog pemula, proyek hemat", "Tarif registrasi & perpanjangan relatif ekonomis"]
+        ]
+      }
+    },
+    {
+      "anchor": "memilih-registrar-terbaik",
+      "heading": "3. Memilih Registrar Domain Terbaik (Lokal vs Internasional)",
+      "paragraphs": [
+        "Registrar adalah penyedia resmi tempat Anda mendaftarkan domain, mengatur DNS, dan memperpanjang masa aktif. Anda dapat memilih registrar internasional jika nyaman bertransaksi dalam USD, atau registrar lokal Indonesia untuk pembayaran rupiah, QRIS, dan dukungan bahasa Indonesia:"
+      ],
+      "bullets": [
+        {
+          "label": "Namecheap (Internasional)",
+          "text": "Populer di kalangan kreator dan developer karena dasbor DNS yang rapi, ragam TLD lengkap, serta privasi WHOIS gratis pada ekstensi yang mendukung. Tetap bandingkan harga renewal setelah promo tahun pertama."
+        },
+        {
+          "label": "GoDaddy (Internasional)",
+          "text": "Menyediakan pilihan TLD sangat luas dan promo tahun pertama bagi pelanggan baru, namun sering menawarkan banyak add-on di halaman checkout dan tarif renewal yang lebih tinggi."
+        },
+        {
+          "label": "Cloudflare Registrar (At-Cost / Wholesale)",
+          "text": "Menjual dan memperpanjang domain sesuai harga grosir registry + biaya ICANN tanpa markup komisi. Kekurangannya, domain wajib memakai nameserver Cloudflare sehingga kurang pas bila Anda ingin memakai NS hosting lain."
+        },
+        {
+          "label": "Registrar Lokal Indonesia (Rumahweb, Niagahoster, IDCloudHost, Dewaweb)",
+          "text": "Memudahkan pembelian ekstensi `.id`, `.co.id`, `.my.id`, dan `.web.id` menggunakan transfer bank lokal, VA, atau dompet digital, sekaligus mempermudah unggah dokumen verifikasi `.co.id`."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "6 Kriteria Wajib Saat Membandingkan Registrar",
+        "body": "Jangan hanya terpaku pada harga promo. Periksa juga: (1) harga perpanjangan tahun kedua, (2) kemudahan panel manajemen DNS, (3) ketersediaan privasi WHOIS/RDAP gratis, (4) kebijakan transfer keluar tanpa biaya tambahan tersembunyi, (5) dukungan keamanan akun **2FA (Two-Factor Authentication)**, dan (6) respons layanan pelanggan."
+      }
+    },
+    {
+      "anchor": "langkah-membeli-domain",
+      "heading": "4. Langkah demi Langkah Membeli Domain Sampai Checkout",
+      "paragraphs": [
+        "Walaupun tampilan tiap registrar berbeda, alur pembelian domain dari pencarian hingga pembayaran mengikuti empat tahap standar yang sama."
+      ],
+      "subsections": [
+        {
+          "heading": "4.1 Cari dan Cek Ketersediaan Domain",
+          "paragraphs": [
+            "Sebelum langsung membuka keranjang belanja registrar, uji beberapa kombinasi kata terlebih dahulu melalui fitur cek ketersediaan real-time di **[domainname.web.id/id/](https://domainname.web.id/id/?kw=toko&kw2=amanah)** atau langsung ketik domain incaran seperti `tokoamanah.com` pada kotak pencarian registrar. Umumnya muncul tiga status:"
+          ],
+          "bullets": [
+            {
+              "label": "Available (Tersedia)",
+              "text": "Domain bebas didaftarkan dengan harga registrasi normal."
+            },
+            {
+              "label": "Taken (Sudah Dimiliki)",
+              "text": "Sudah terdaftar oleh pihak lain; gunakan variasi kata, strategi imbuhan, atau ekstensi lain seperti `.id` maupun `.co`."
+            },
+            {
+              "label": "Premium Domain",
+              "text": "Dijual di pasar sekunder dengan harga khusus ratusan hingga puluhan juta rupiah—umumnya tidak diperlukan bagi pemula."
+            }
+          ]
+        },
+        {
+          "heading": "4.2 Pilih Masa Aktif Registrasi (1 Tahun atau Multi-Tahun)",
+          "paragraphs": [
+            "Untuk pemula dan proyek validasi awal, mendaftarkan domain selama **1 tahun** sudah sangat memadai. Jika Anda sudah yakin memakai nama brand tersebut untuk jangka panjang dan ingin meminimalkan risiko lupa bayar tahunan, Anda boleh memilih durasi 2–5 tahun sekaligus. Namun ingat, masa aktif 5 tahun tetap harus diperpanjang ketika jatuh tempo."
+          ]
+        },
+        {
+          "heading": "4.3 Evaluasi Add-On di Keranjang (Privacy, Email, Hosting, SSL)",
+          "paragraphs": [
+            "Di tengah proses checkout, registrar hampir selalu menawari layanan tambahan otomatis atau berbayar. Selektiflah agar tagihan tidak membengkak:"
+          ],
+          "bullets": [
+            {
+              "label": "Domain Privacy / WHOIS Protection",
+              "text": "Menyembunyikan data kontak pribadi di database RDAP/WHOIS publik. Banyak registrar modern sudah memberikannya gratis untuk gTLD; hindari membayar add-on mahal bila kompetitor menggratiskannya."
+            },
+            {
+              "label": "Email Profesional",
+              "text": "Alamat seperti `halo@teknonusa.com` bisa disiapkan nanti menggunakan layanan terpisah atau paket email dari hosting Anda—tidak wajib dibeli saat registrasi."
+            },
+            {
+              "label": "Web Hosting & Sertifikat SSL",
+              "text": "Tidak harus dibeli bersamaan jika Anda berencana memakai hosting terpisah atau platform gratis seperti Cloudflare Pages/GitHub Pages yang sudah menyertakan **SSL gratis (Let's Encrypt)**."
+            }
+          ]
+        },
+        {
+          "heading": "4.4 Proses Checkout, Cek Ejaan, dan Pembayaran",
+          "paragraphs": [
+            "Periksa kembali ejaan huruf per huruf sebelum menekan tombol bayar. Kesalahan satu huruf seperti membeli `kiossejahtra.com` alih-alih `kiossejahtera.com` umumnya tidak bisa dibatalkan atau di-refund setelah domain terdaftar di registry pusat. Lengkapi data pendaftar sesuai identitas asli, terapkan kupon bila ada, lalu selesaikan pembayaran."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Panduan Durasi Registrasi Domain Berdasarkan Tahap Proyek",
+        "headers": ["Durasi Registrasi", "Paling Cocok Untuk", "Catatan Praktis"],
+        "rows": [
+          ["1 Tahun", "Pemula, proyek eksperimen, MVP startup", "Risiko modal awal paling rendah"],
+          ["2 Tahun", "Blog atau toko online yang mulai rutin dikunjungi", "Mengurangi frekuensi perpanjangan tahunan"],
+          ["3–5 Tahun", "Brand mapan atau situs bisnis jangka panjang", "Tetap wajib diperpanjang sebelum masa aktif habis"]
+        ]
+      }
+    },
+    {
+      "anchor": "langkah-setelah-domain-dibeli",
+      "heading": "5. Setelah Domain Dibeli: 4 Konfigurasi Wajib Agar Siap Dipakai",
+      "paragraphs": [
+        "Transaksi lunas bukanlah garis akhir. Segera kerjakan empat langkah berikut di dasbor registrar agar domain benar-benar aman dan terhubung ke situs Anda."
+      ],
+      "subsections": [
+        {
+          "heading": "5.1 Verifikasi Email Pemilik Domain (Aturan ICANN)",
+          "paragraphs": [
+            "Segera cek kotak masuk dan folder spam dari registrar setelah pembayaran berhasil. Untuk domain gTLD di bawah aturan ICANN (`.com`, `.net`, `.org`), kegagalan mengklik tautan verifikasi email pendaftar dalam batas waktu sekitar 15 hari dapat membuat domain berstatus **suspended (ditangguhkan sementara)** hingga verifikasi selesai."
+          ]
+        },
+        {
+          "heading": "5.2 Atur Nameserver atau DNS Record",
+          "paragraphs": [
+            "Nameserver adalah penunjuk jalan yang memberi tahu internet di server mana catatan DNS domain Anda dikelola. Masuk ke menu **Domain Management → Nameservers → Custom Nameservers**, lalu masukkan minimal dua alamat nameserver dari penyedia hosting Anda (atau pertahankan nameserver bawaan jika Anda hanya memakai **A Record** dan **CNAME** menuju platform *static hosting*). Setelah disimpan, tunggu propagasi DNS yang biasanya berlangsung beberapa menit hingga maksimal 24–48 jam."
+          ]
+        },
+        {
+          "heading": "5.3 Pastikan Status Domain Privacy & Kunci Transfer Aktif",
+          "paragraphs": [
+            "Periksa panel pengaturan privasi WHOIS/RDAP dan pastikan status *Registrar Lock* (`clientTransferProhibited`) aktif secara default agar domain tidak mudah dibajak atau dipindahkan tanpa otorisasi EPP code dari Anda. Jika registrar mendukung 2FA berbasis aplikasi autentikator, aktifkan seketika."
+          ]
+        },
+        {
+          "heading": "5.4 Hubungkan Domain ke Website & Aktifkan HTTPS",
+          "paragraphs": [
+            "Tambahkan nama domain Anda di panel hosting (cPanel/DirectAdmin) atau menu *Custom Domain* pada platform seperti WordPress, Blogger, atau Cloudflare Pages, lalu terbitkan sertifikat SSL gratis agar situs tampil aman dengan gembok `https://`. Pelajari juga dasar teknis cara kerja alamat web ini di [Apa Itu Domain Name?](/id/guides/apa-itu-domain-name/)."
+          ]
+        }
+      ],
+      "codeBlock": {
+        "caption": "Contoh Format Nameserver dari Penyedia Hosting (Ganti sesuai data provider Anda)",
+        "code": "ns1.namahosting-contoh.example\nns2.namahosting-contoh.example"
+      }
+    },
+    {
+      "anchor": "biaya-tersembunyi-dan-renewal-trap",
+      "heading": "6. Biaya Domain yang Wajib Diperhatikan (Hindari Renewal Trap)",
+      "paragraphs": [
+        "Salah satu kekecewaan terbesar pembeli pemula terjadi di tahun kedua saat melihat tagihan perpanjangan yang jauh lebih mahal daripada harga diskon tahun pertama—fenomena yang dikenal sebagai **renewal trap**."
+      ],
+      "subsections": [
+        {
+          "heading": "6.1 Simulasi Harga Registrasi vs Harga Perpanjangan (3 Tahun)",
+          "paragraphs": [
+            "Perhatikan tabel simulasi berikut: meskipun harga promo tahun pertama terlihat sangat murah (**Rp50.000**), biaya total 3 tahun tetap ditentukan oleh harga normal tahun ke-2 dan ke-3 (**Rp180.000/tahun**), sehingga total kepemilikan 3 tahun mencapai **Rp410.000**. Tarif juga dapat berubah mengikuti penyesuaian registry, seperti contoh penyesuaian harga `.com` di pasar Indonesia menjadi kisaran **Rp219.000/tahun** per Oktober 2026."
+          ]
+        },
+        {
+          "heading": "6.2 Biaya Siklus Hidup Lain (Transfer, Restore, & Redemption)",
+          "paragraphs": [
+            "Selain biaya tahunan, perhatikan potensi biaya saat pindah registrar (*transfer*, biasanya sudah sekaligus menambah masa aktif 1 tahun) serta biaya pemulihan (*restore/redemption*) yang jauh lebih mahal apabila domain terlanjur melewati masa tenggang (*grace period*)."
+          ]
+        },
+        {
+          "heading": "6.3 Mengelola Auto-Renewal & Risiko Kedaluwarsa",
+          "paragraphs": [
+            "Fitur **Auto-Renewal** membantu mencegah situs mati mendadak akibat lupa bayar, asalkan kartu/saldo pembayaran masih aktif dan Anda sudah mengecek tarif terbaru. Jika memilih perpanjangan manual, pasang pengingat kalender 30 hari sebelum tanggal kedaluwarsa karena membiarkan domain masuk fase *redemption* berisiko menyebabkan biaya tebus tinggi atau domain direbut pihak lain setelah dilepas."
+          ]
+        }
+      ],
+      "table": {
+        "caption": "Simulasi Biaya Kepemilikan Domain 3 Tahun & Jenis Biaya Siklus Hidup",
+        "headers": ["Komponen Biaya", "Contoh Nominal / Keterangan", "Cara Menghemat / Mengantisipasi"],
+        "rows": [
+          ["Registrasi Tahun 1 (Promo)", "Rp50.000", "Selalu cek harga normal tanpa promo sebelum checkout"],
+          ["Renewal Tahun 2 & 3", "Rp180.000 × 2 = Rp360.000", "Total 3 tahun menjadi Rp410.000; bandingkan tarif renewal antar registrar"],
+          ["Transfer Domain", "Setara 1 tahun registrasi (+1 tahun aktif)", "Lakukan minimal 30 hari sebelum expired & siapkan EPP code"],
+          ["Restore / Redemption", "Bisa 3×–10× lipat harga renewal", "Jangan biarkan domain lewat grace period; pasang pengingat kalender"],
+          ["WHOIS/RDAP Privacy", "Rp0 (Gratis di banyak registrar)", "Pilih registrar yang menyertakan privasi standar tanpa biaya tambahan"]
+        ]
+      },
+      "callout": {
+        "tone": "warning",
+        "title": "6 Tips Anti Renewal Trap untuk Pemula",
+        "body": "1) Bandingkan harga renewal, bukan harga promo saja; 2) Cek total tagihan termasuk PPN/ICANN fee di halaman akhir; 3) Lepas centang add-on yang tidak perlu; 4) Catat tanggal kedaluwarsa di kalender; 5) Gunakan email aktif untuk notifikasi tagihan; 6) Jika ingin uji coba gratis lebih dulu sebelum membeli, baca panduan [Domain Gratis & Alternatif Hemat](/id/guides/free-domain-name-guide/)."
+      }
+    },
+    {
+      "anchor": "kesimpulan-checklist-beli-domain",
+      "heading": "7. Kesimpulan & Checklist Akhir Pembelian Domain",
+      "paragraphs": [
+        "Membeli domain name adalah investasi kecil yang menjadi fondasi seluruh aset digital Anda. Cukup ikuti urutan yang benar: riset nama singkat yang lolos *Radio Test* dan patuh RFC 1035, pilih ekstensi `.com` atau `.id` sesuai target audiens, pilih registrar dengan harga perpanjangan transparan, lalu lengkapi verifikasi email dan konfigurasi DNS setelah pembayaran.",
+        "Sebelum menentukan pilihan final di registrar, pastikan Anda juga membaca panduan strategis kami di [Cara Memilih Nama Domain yang Bagus](/id/guides/how-to-choose-a-domain-name/) agar nama yang dibeli mampu bertahan mengiringi pertumbuhan bisnis selama bertahun-tahun."
+      ],
+      "bullets": [
+        {
+          "label": "1. Nama sudah lolos cek ketersediaan & ejaan",
+          "text": "Pastikan bebas typo dan tersedia langsung via **[domainname.web.id/id/](https://domainname.web.id/id/)** sebelum masuk checkout."
+        },
+        {
+          "label": "2. Harga renewal tahun ke-2 sudah diverifikasi",
+          "text": "Jangan terjebak diskon tahun pertama tanpa melihat tarif perpanjangan normal dan biaya privasi."
+        },
+        {
+          "label": "3. Akun registrar memakai email pribadi + 2FA",
+          "text": "Hindari mendaftarkan domain bisnis menggunakan email pihak ketiga atau freelancer agar kepemilikan penuh tetap di tangan Anda."
+        },
+        {
+          "label": "4. Verifikasi ICANN & pengaturan DNS tuntas",
+          "text": "Klik tautan verifikasi email seketika dan arahkan nameserver/DNS record ke server atau platform tujuan."
+        }
+      ]
+    }
+  ],
+  "methodologyNote": "Alur pendaftaran domain, aturan verifikasi kontak gTLD ICANN, contoh penyesuaian tarif `.com` per Oktober–November 2026, serta kebijakan nameserver Cloudflare Registrar mencerminkan kondisi yang diverifikasi hingga November 2026 dan dapat berubah sesuai kebijakan masing-masing registry/registrar. Pengecekan ketersediaan di domainname.web.id memakai validasi sintaks RFC 1035 dan kueri RDAP/DNS langsung; selalu konfirmasi total harga checkout, pajak, serta kelayakan dokumen ccTLD (seperti `.co.id`) langsung pada registrar pilihan Anda.",
+  "faqs": [
+    {
+      "q": "Apakah membeli domain berarti website langsung online?",
+      "a": "Belum. Domain hanyalah alamat website. Anda tetap perlu menghubungkan domain tersebut ke web hosting, VPS, atau platform static hosting/website builder agar file dan halaman situs bisa diakses pengunjung."
+    },
+    {
+      "q": "Berapa biaya beli domain untuk pemula?",
+      "a": "Umumnya berkisar antara Rp15.000–Rp70.000 untuk ekstensi ekonomis seperti .my.id/.web.id, dan sekitar Rp150.000–Rp250.000 per tahun untuk tarif normal .com atau .id (harga promo tahun pertama bisa lebih rendah, namun cek tarif renewal tahun kedua)."
+    },
+    {
+      "q": "Apakah domain dan hosting harus dibeli di perusahaan yang sama?",
+      "a": "Tidak harus. Anda bisa membeli domain di registrar A lalu mengarahkan nameserver atau DNS record (A/CNAME) ke hosting di penyedia B maupun platform gratis seperti Cloudflare Pages dan GitHub Pages."
+    },
+    {
+      "q": "Apa yang terjadi jika lupa verifikasi email setelah beli domain?",
+      "a": "Untuk ekstensi generik di bawah kebijakan ICANN seperti .com, .net, atau .org, registrar berhak menangguhkan (suspend) domain jika tautan verifikasi email tidak diklik dalam batas waktu sekitar 15 hari hingga verifikasi diselesaikan."
+    },
+    {
+      "q": "Bagaimana jika nama domain yang saya incar sudah diambil orang lain?",
+      "a": "Jangan langsung memakai banyak angka atau tanda hubung. Gunakan Generator Nama Domain di domainname.web.id/id/ dengan pola Action Prefix, Niche Suffix, atau Smooth Ending untuk menemukan variasi pendek yang masih tersedia."
+    }
+  ]
+}

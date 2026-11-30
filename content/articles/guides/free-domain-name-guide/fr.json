@@ -1,0 +1,249 @@
+{
+  "id": "free-domain-name-guide",
+  "lang": "fr",
+  "readingTimeMinutes": 11,
+  "breadcrumbLabel": "Nom de Domaine Gratuit & Alternatives",
+  "keyTakeaways": [
+    "Des solutions gratuites légitimes existent encore via le GitHub Student Developer Pack pour les étudiants, les offres 1re année incluse avec un hébergement annuel et les sous-domaines à 0 € à vie sur GitHub Pages, Cloudflare Pages et Blogger.",
+    "Freenom (.tk, .ml, .ga, .cf, .gq) a suspendu les nouveaux enregistrements gratuits en mars 2023 et quitté ce marché en 2024 : méfiez-vous des sites tiers promettant encore des domaines Freenom gratuits.",
+    "Presque toute promesse de 'nom de domaine .com gratuit' chez un bureau d'enregistrement ne couvre que la première année avec un hébergement payant ; le tarif de renouvellement de l'an 2 détermine le coût réel.",
+    "Pour une boutique, une société ou un média durable, enregistrer un domaine propre abordable (.com, .fr, .be ou .io) trouvé grâce aux formules de domainname.web.id évite toute dépendance envers un hébergeur."
+  ],
+  "sections": [
+    {
+      "anchor": "domaine-gratuit-vaut-il-le-coup",
+      "heading": "1. Introduction : Peut-on encore obtenir un nom de domaine gratuit (et est-ce pertinent) ?",
+      "paragraphs": [
+        "Mettre votre premier site en ligne n'exige pas un gros budget de départ. Que vous soyez étudiant préparant un portfolio, développeur testant un déploiement statique ou porteur de projet validant une idée avant d'investir en publicité, chercher un **nom de domaine gratuit** reste un réflexe logique.",
+        "Avant de souscrire à une offre, il faut toutefois distinguer trois réalités très différentes regroupées sous le même slogan marketing. D'abord, les **programmes étudiants**, qui offrent un an d'extension réelle sur justificatif académique. Ensuite, les **packs avec hébergement**, où la 1re année du domaine est absorbée par votre abonnement annuel d'hébergement. Enfin, les **sous-domaines gratuits de plateforme**, vraiment à 0 € à vie, mais rattachés au nom du fournisseur.",
+        "Cette nuance change directement ce que vous maîtrisez. Une adresse autonome comme `atelierval.com` ou `maisonclair.fr` réside dans votre compte registrar, se configure librement en DNS et autorise une messagerie `bonjour@atelierval.com`. À l'inverse, un sous-domaine tel que `carnetlune.blogspot.com` ou `forgeweb.github.io` reste lié aux conditions d'utilisation de l'hébergeur.",
+        "**En bref :** Oui, les options gratuites sont idéales pour apprendre, prototyper et publier de la documentation sans frais. Dès que vous encaissez des ventes, travaillez votre référencement naturel ou bâtissez une marque durable, posséder un domaine clair et [conforme à la norme RFC 1035](/fr/guides/rfc-1035-domain-compliance/) devient vite rentable."
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Domaine racine propriétaire vs sous-domaine hébergé",
+        "body": "Si vous migrez un jour votre site statique vers un VPS ou une boutique dédiée, un domaine propre (`atelierval.com`) ne demande qu'une mise à jour DNS sans casser un seul lien. Un sous-domaine (`carnetlune.blogspot.com`) ne peut pas être transféré ailleurs."
+      }
+    },
+    {
+      "anchor": "ou-obtenir-domaine-gratuit",
+      "heading": "2. Où obtenir un nom de domaine gratuit (options réellement actives)",
+      "paragraphs": [
+        "L'écosystème des domaines gratuits a profondément changé après l'effondrement des anciennes extensions gratuites minées par le spam. Voici l'état des lieux fiable en novembre 2026 et ce que demande chaque piste."
+      ],
+      "subsections": [
+        {
+          "heading": "2.1 Le point sur Freenom (.tk, .ml, .ga, .cf, .gq)",
+          "paragraphs": [
+            "Pendant longtemps, **Freenom** figurait en tête de tous les guides grâce aux enregistrements `.tk`, `.ml`, `.ga`, `.cf` et `.gq` sans frais initiaux. Étudiants et passionnés s'en servaient massivement pour tester des configurations DNS.",
+            "Cette époque est révolue. Freenom a interrompu les nouvelles inscriptions gratuites en **mars 2023** puis a cessé son activité de bureau d'enregistrement en **2024** à la suite de litiges juridiques et opérationnels. Ces extensions ne sont plus accessibles gratuitement en libre-service.",
+            "Considérez avec prudence tout ancien tutoriel ou site intermédiaire affirmant délivrer de nouveaux domaines Freenom gratuits. Pour lancer un site aujourd'hui, **Freenom n'est plus une piste exploitable ni recommandée**."
+          ]
+        },
+        {
+          "heading": "2.2 GitHub Student Developer Pack / GitHub Education",
+          "paragraphs": [
+            "Si vous êtes scolarisé au lycée, en école supérieure ou à l'université, le **GitHub Student Developer Pack** via GitHub Education demeure le moyen le plus propre d'obtenir un véritable domaine de premier niveau gratuitement, sans payer d'hébergement.",
+            "Grâce à des registrars partenaires officiels, les étudiants vérifiés ont historiquement bénéficié d'une 1re année gratuite sur des extensions prisées des créateurs et développeurs : `.me` (via Namecheap), des choix comme `.live`, `.studio`, `.software`, `.app` ou `.dev` (via Name.com), ainsi qu'un domaine `.tech` offert 12 mois. Les partenaires pouvant évoluer chaque année, vérifiez les offres actives dans votre espace étudiant.",
+            "Procédure : connectez-vous à GitHub, validez votre statut sur GitHub Education (e-mail académique ou certificat de scolarité), attendez l'accord puis appliquez le code partenaire à la commande. Le tarif normal de renouvellement s'applique dès la 2e année."
+          ]
+        },
+        {
+          "heading": "2.3 Registrars incluant un domaine 'gratuit' avec l'hébergement annuel",
+          "paragraphs": [
+            "De grands acteurs comme **GoDaddy** (sur certains abonnements annuels couvrant `.com`, `.net`, `.org`, `.xyz` ou `.club`) et **Hostinger** (sur les formules annuelles mutualisées ou WordPress) mettent régulièrement en avant un domaine offert la première année.",
+            "Techniquement, il s'agit d'une **remise couplée** : le prix de gros du domaine pour 12 mois est intégré dans votre forfait d'hébergement annuel. Si vous avez déjà besoin d'un hébergement complet sur un an, ce `.com` ou `.fr` inclus représente une vraie économie. Si vous voulez seulement réserver un nom ou héberger gratuitement en statique, souscrire un pack uniquement pour le domaine coûte souvent plus cher.",
+            "Avant de valider le panier, contrôlez quatre éléments : vérifiez que la gratuité se limite à l'an 1, consultez le prix exact du renouvellement en an 2 plus frais ICANN, contrôlez d'éventuelles conditions de résidence sur certains ccTLD et vérifiez la transférabilité sortante."
+          ]
+        },
+        {
+          "heading": "2.4 Sous-domaines gratuits à vie (GitHub Pages, Cloudflare Pages, Blogger, Vercel)",
+          "paragraphs": [
+            "Si vous recherchez une adresse **gratuite pour toujours, sans carte bancaire, sans carte étudiante et sans facture de renouvellement**, un sous-domaine sur une plateforme reconnue reste le choix le plus fiable.",
+            "Les meilleures solutions incluent **GitHub Pages** (`forgeweb.github.io`) et **Cloudflare Pages** (`forgeweb.pages.dev`) pour les portfolios et documentations, **Netlify** (`traceclaire.netlify.app`) et **Vercel** (`traceclaire.vercel.app`) pour les applications web, ainsi que **Blogger** (`carnetlune.blogspot.com`) ou **WordPress.com** (`carnetlune.wordpress.com`) pour un blog simple.",
+            "Vous profitez d'un certificat HTTPS automatique et d'une infrastructure solide. En contrepartie, votre URL affiche le nom du service et ne prend pas en charge d'adresse e-mail personnalisée sous votre marque."
+          ]
+        }
+      ]
+    },
+    {
+      "anchor": "avantages-inconvenients-risques",
+      "heading": "3. Avantages, limites et risques cachés des domaines gratuits",
+      "paragraphs": [
+        "Une adresse à zéro euro supprime la barrière financière du démarrage, mais impose des contraintes visibles dès que votre audience décolle. Peser le pour et le contre dès le départ vous évite une migration précipitée."
+      ],
+      "bullets": [
+        {
+          "label": "Atout 1 — Zéro risque budgétaire pour apprendre",
+          "text": "Testez la gestion DNS, le chiffrement SSL et les déploiements statiques sans engager de frais annuels."
+        },
+        {
+          "label": "Atout 2 — Hébergement et HTTPS prêts à l'emploi",
+          "text": "Les plateformes à sous-domaines mettent votre site en ligne en quelques minutes sans serveur dédié."
+        },
+        {
+          "label": "Atout 3 — Idéal pour démos et hackathons",
+          "text": "Parfait pour un prototype rapide, un devoir universitaire ou une documentation open source."
+        },
+        {
+          "label": "Risque 1 — Absence de propriété juridique",
+          "text": "Un changement de conditions, une suspension de compte ou la fermeture du service peut couper votre sous-domaine."
+        },
+        {
+          "label": "Risque 2 — Crédibilité moindre et pas d'e-mail pro",
+          "text": "Un visiteur fait bien plus confiance à `atelierval.com` qu'à `carnetlune.blogspot.com`, et un sous-domaine interdit `contact@atelierval.com`."
+        },
+        {
+          "label": "Risque 3 — Hausse au renouvellement et réputation antispam",
+          "text": "Les promos d'an 1 renouvellent souvent au-dessus du tarif courant l'an 2, tandis que les ex-extensions gratuites souffrent de blocages antispam."
+        }
+      ],
+      "table": {
+        "caption": "Comparatif entre solutions gratuites et domaines propres accessibles",
+        "headers": ["Option", "Coût Année 1", "Coût Année 2+", "Contrôle & Portabilité", "Usage Recommandé"],
+        "rows": [
+          ["GitHub Student Pack (.me / .dev / .tech)", "0 € (statut étudiant)", "Renouvellement standard registrar", "Contrôle DNS complet et transfert", "Étudiants, jeunes devs et portfolios"],
+          ["Pack hébergement annuel (.com / .fr)", "0 € domaine (avec hébergement)", "Renouvellement plein + hébergement", "Contrôle DNS après blocage initial", "Projets achetant déjà 12 mois d'hébergement"],
+          ["Sous-domaine plateforme (Pages / Blogspot)", "0 € à vie", "0 € à vie", "Lié à la plateforme ; non transférable", "Apprentissage, démos, blogs perso et docs"],
+          ["Domaine propre abordable (.com / .fr / .be / .io)", "Tarif annuel transparent", "Renouvellement annuel prévisible", "100 % propriété, DNS, e-mail et capital SEO", "Entreprises, e-commerce, créateurs et marques"]
+        ]
+      }
+    },
+    {
+      "anchor": "quand-passer-au-domaine-payant",
+      "heading": "4. À quel moment passer à votre propre nom de domaine payant ?",
+      "paragraphs": [
+        "Débuter sur un sous-domaine gratuit est parfaitement sain en phase d'expérimentation. Trop attendre après les premiers résultats alourdit toutefois la migration : liens cassés, profils sociaux à corriger et perte de repères pour vos visiteurs.",
+        "Passez à un domaine autonome dès que l'un de ces cinq critères se présente :"
+      ],
+      "bullets": [
+        {
+          "label": "1. Vous encaissez des ventes ou des demandes clients",
+          "text": "Pour vendre en ligne, facturer du conseil ou lancer un SaaS, une adresse nette comme `epiceriedouce.fr` ou `elanlab.be` inspire immédiatement confiance."
+        },
+        {
+          "label": "2. Vous avez besoin d'un e-mail professionnel",
+          "text": "Écrire depuis `bonjour@maisonclair.fr` évite les dossiers spam et sépare votre marque de votre boîte personnelle."
+        },
+        {
+          "label": "3. Vous investissez dans le SEO durable",
+          "text": "Chaque article et chaque backlink acquis sur votre domaine reste portable d'un hébergeur à l'autre. Revoyez les bases dans [Qu'est-ce qu'un nom de domaine ?](/fr/guides/what-is-a-domain-name/)."
+        },
+        {
+          "label": "4. Vous voulez un nom court facile à dicter",
+          "text": "Supprimer un suffixe `.github.io` ou `.wordpress.com` permet au bouche-à-oreille et aux auditeurs de saisir votre URL sans erreur."
+        },
+        {
+          "label": "5. Vous exigez une gestion DNS et SPF/DKIM complète",
+          "text": "L'authentification e-mail, les CDN personnalisés et vos propres sous-domaines requièrent la maîtrise totale de la zone DNS racine."
+        }
+      ]
+    },
+    {
+      "anchor": "alternatives-abordables-et-methodes-de-nommage",
+      "heading": "5. Alternatives abordables et méthodes pour trouver un nom libre",
+      "paragraphs": [
+        "Quitter le gratuit n'oblige pas à acheter des domaines hors de prix sur le marché secondaire. Un `.com` classique reste abordable chez un registrar transparent, tout comme les extensions locales `.fr` ou `.be`, ou encore `.io`, `.co` et `.dev`.",
+        "La plupart des débutants ne cherchent des extensions douteuses que parce que leur premier mot-clé en `.com` est déjà pris. Au lieu d'ajouter des tirets ou des chiffres encombrants, associez vos mots-clés aux modèles linguistiques de notre **[Générateur de Noms de Domaine (domainname.web.id/fr/)](https://domainname.web.id/fr/)** pour trouver des noms courts conformes RFC 1035 encore libres :"
+      ],
+      "bullets": [
+        {
+          "label": "Styles Prononçables",
+          "text": "Créez des marques fluides via [Terminaison Douce](/fr/guide/any-cv/), [Court et Accrocheur](/fr/guide/cv-cv/) et [Pont Vocalique](/fr/guide/swap-vowel/), comme `lunera` ou `plumeo`."
+        },
+        {
+          "label": "Stratégies de Disponibilité .COM",
+          "text": "Contournez les mots saturés en `.com` grâce à [Préfixe d'Action](/fr/guide/action-prefix/) (`lanceval.com`), [Suffixe de Niche](/fr/guide/niche-suffix/) (`clairhub.co`), [Paire Modificatrice](/fr/guide/modifier-pair/) (`atelierval.com`) et [Suppression de Voyelles](/fr/guide/vowel-drop/)."
+        },
+        {
+          "label": "Stratégies de Marque et Création",
+          "text": "Forgez une identité moderne avec [Suffixes Composés](/fr/guide/compound-suffix/) (`forgeweb.io`), [Racines Latines et Grecques](/fr/guide/latin-greek-roots/) et [Métaphore de Marque](/fr/guide/brand-metaphor/)."
+        }
+      ],
+      "callout": {
+        "tone": "info",
+        "title": "Testez des idées disponibles en quelques secondes",
+        "body": "Lancez des recherches prêtes à l'emploi sur notre outil avec [domainname.web.id/fr/?kw=atelier&kw2=clair](https://domainname.web.id/fr/?kw=atelier&kw2=clair), [domainname.web.id/fr/?kw=maison&kw2=studio](https://domainname.web.id/fr/?kw=maison&kw2=studio) ou [domainname.web.id/fr/?kw=plume&kw2=web](https://domainname.web.id/fr/?kw=plume&kw2=web) pour filtrer les options courtes avec contrôle RDAP/DNS en direct."
+      }
+    },
+    {
+      "anchor": "checklist-avant-enregistrement",
+      "heading": "6. Checklist avant de valider une promo ou un domaine économique",
+      "paragraphs": [
+        "Avant de finaliser l'activation d'un coupon étudiant, d'un pack hébergement ou d'un `.com` acheté séparément, vérifiez ces cinq points :"
+      ],
+      "bullets": [
+        {
+          "label": "1. Vérifiez le tarif de renouvellement dès l'an 2",
+          "text": "Ne vous arrêtez pas au bandeau '0 €' ou '0,99 €' de la première année ; consultez le prix annuel standard et les frais ICANN."
+        },
+        {
+          "label": "2. Confirmez la titularité et la liberté de transfert",
+          "text": "Enregistrez sous votre propre adresse e-mail et assurez-vous que le transfert sortant reste libre après le délai légal de 60 jours."
+        },
+        {
+          "label": "3. Exigez la confidentialité WHOIS/RDAP incluse",
+          "text": "La majorité des registrars fiables masquent gratuitement vos coordonnées personnelles, sauf règle contraire d'un registre national."
+        },
+        {
+          "label": "4. Contrôlez l'historique et les marques déposées",
+          "text": "Vérifiez l'absence d'antécédents problématiques et consultez les registres de marques selon notre guide pour [choisir un nom de domaine](/fr/guides/choisir-un-nom-de-domaine/)."
+        },
+        {
+          "label": "5. Validez la syntaxe RFC 1035 et la lisibilité",
+          "text": "Évitez les tirets ou chiffres superflus en filtrant vos candidats sur [domainname.web.id/fr/](https://domainname.web.id/fr/?kw=marque&kw2=france)."
+        }
+      ],
+      "callout": {
+        "tone": "warning",
+        "title": "Méfiez-vous du 'domaine gratuit' verrouillé",
+        "body": "Évitez les éditeurs peu transparents qui promettent un 'domaine offert' tout en restant titulaires légaux du nom, en bloquant le DNS personnalisé ou en facturant des frais élevés pour récupérer votre adresse."
+      }
+    },
+    {
+      "anchor": "conclusion-matrice-decision",
+      "heading": "7. Conclusion et matrice de décision pratique",
+      "paragraphs": [
+        "Trouver un nom de domaine gratuit sérieux reste tout à fait possible en connaissant les règles actuelles. Puisque **Freenom n'accepte plus d'inscriptions gratuites**, trois pistes fiables subsistent : le **GitHub Student Developer Pack** (étudiants), les **sous-domaines gratuits à vie** (apprentissage, docs et portfolios statiques) et les **packs annuels d'hébergement** (si vous avez déjà besoin d'un serveur).",
+        "Dès que votre site passe du stade d'essai à une activité commerciale ou éditoriale durable, sécuriser votre propre domaine abordable protège l'ensemble de votre travail."
+      ],
+      "table": {
+        "caption": "Matrice de recommandation rapide selon votre objectif",
+        "headers": ["Objectif du Projet", "Solution Conseillée", "Pourquoi C'est Adapté"],
+        "rows": [
+          ["Découvrir le web et bloguer sans frais", "Sous-domaine Blogger ou WordPress.com", "0 € à vie, sans carte bancaire et HTTPS intégré"],
+          ["Portfolio développeur et documentation", "GitHub Pages / Cloudflare Pages / Vercel", "CDN rapide, déploiement Git et 0 € permanent"],
+          ["Projet étudiant vérifié", "GitHub Student Pack (.me / .dev / .tech)", "Vrai TLD offert 1 an pour pratiquer le DNS"],
+          ["Boutique, SaaS ou marque durable", "Domaine propre .com / .fr / .be / .io", "Confiance maximale, e-mail pro et SEO portable"],
+          ["Petit budget avec DNS complet", "Enregistrement clair .com / .me / .co", "Renouvellement prévisible et gestion libre"]
+        ]
+      },
+      "paragraphsAfterTable": [
+        "Démarrez gratuitement pendant la phase de test, puis réservez un nom court et mémorable sur **[domainname.web.id/fr/](https://domainname.web.id/fr/)** dès que votre projet prend de l'ampleur."
+      ]
+    }
+  ],
+  "methodologyNote": "Les extensions partenaires du programme étudiant, les offres couplées domaine + hébergement et la fermeture de Freenom (arrêt des inscriptions gratuites en 2023 puis retrait en 2024) reflètent la situation vérifiée en novembre 2026 et restent susceptibles d'évoluer selon les fournisseurs. Les vérifications en direct sur domainname.web.id combinent validation syntaxique RFC 1035 et requêtes RDAP puis DNS/NS ; elles ne remplacent ni une recherche d'antériorité de marque ni le devis final chez votre registrar.",
+  "faqs": [
+    {
+      "q": "Freenom propose-t-il encore des domaines .tk, .ml, .ga, .cf ou .gq gratuits ?",
+      "a": "Non. Freenom a cessé les nouveaux enregistrements gratuits en mars 2023 et quitté l'activité de bureau d'enregistrement en 2024. Utilisez plutôt des sous-domaines pérennes comme GitHub Pages ou Cloudflare Pages, ou le GitHub Student Developer Pack si vous êtes étudiant."
+    },
+    {
+      "q": "Comment obtenir un nom de domaine .com gratuit légalement ?",
+      "a": "Un .com seul n'est jamais gratuit à vie car le registre facture des frais de gros. Vous pouvez toutefois obtenir la première année incluse en souscrivant un hébergement annuel chez certains registrars, avant de payer le renouvellement standard dès l'an 2."
+    },
+    {
+      "q": "Quelle différence entre un domaine offert la 1re année et un sous-domaine gratuit ?",
+      "a": "Un domaine offert 1 an vous donne la maîtrise complète d'une adresse racine comme atelierval.com pendant 12 mois avec votre hébergement, puis se renouvelle au tarif normal. Un sous-domaine comme forgeweb.github.io reste à 0 € à vie, mais dépend du domaine de la plateforme."
+    },
+    {
+      "q": "Les sous-domaines gratuits nuisent-ils au SEO ou à la monétisation ?",
+      "a": "Google indexe sans problème les contenus utiles sur des plateformes reconnues comme Blogger ou GitHub Pages. Néanmoins, bâtir une autorité de marque, rassurer des clients et monétiser durablement reste nettement plus simple sur un domaine propre."
+    },
+    {
+      "q": "Quelle alternative peu coûteuse choisir si un domaine gratuit ne suffit plus ?",
+      "a": "Optez pour un registrar transparent à tarif modéré sur .com, .fr, .be ou .me, puis utilisez domainname.web.id/fr/ afin de générer des noms courts, faciles à prononcer et disponibles en temps réel via RDAP et DNS."
+    }
+  ]
+}

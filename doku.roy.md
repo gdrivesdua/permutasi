@@ -30,228 +30,35 @@ Terkait external links, jangan memberi eksternal links kecuali sangat sangat dip
 
 ### 3. Cara Cek Ketersediaan Domain + Whois Lookup
 
-**Cara Cek Domain Tersedia atau Tidak + Whois Lookup (Gratis & Akurat)**
+**Judul:**  
+Cara Cek Domain Tersedia atau Tidak + Whois Lookup (Gratis & Akurat)
 
 **Meta Description:**  
 Cara cepat cek apakah domain masih tersedia, cara melihat siapa pemiliknya (Whois), dan tools terbaik untuk domain check.
 
-**Slug yang disarankan:** `/cara-cek-domain-tersedia-whois`
-
----
-
-Sebelum membeli domain, langkah paling penting adalah memastikan apakah nama yang Anda inginkan masih tersedia. Banyak orang langsung checkout tanpa mengecek dengan teliti, lalu kecewa karena domain ternyata sudah diambil atau memiliki riwayat yang kurang baik.
-
-Selain mengecek ketersediaan, Anda juga perlu tahu cara melihat informasi pemilik domain melalui **Whois Lookup**. Informasi ini berguna untuk mengetahui siapa yang memiliki domain tersebut, kapan didaftarkan, dan apakah domain sedang dilindungi privasi.
-
-Artikel ini akan memandu Anda secara lengkap dan praktis: cara cek domain tersedia, cara melakukan Whois Lookup, membaca hasilnya, hingga tips jika nama yang diinginkan sudah diambil orang lain.
-
-### Cara Cek Domain Tersedia (Langkah demi Langkah)
-
-Ada beberapa cara mudah untuk mengecek ketersediaan domain. Berikut metode yang paling direkomendasikan.
-
-#### 1. Cek di Website Kami (Paling Praktis)
-
-Cara tercepat dan paling sederhana adalah menggunakan fitur pencarian di website kami.
-
-Kunjungi: **[https://domainname.web.id](https://domainname.web.id)**
-
-Anda bisa langsung mengetik nama domain yang diinginkan. Untuk hasil yang lebih spesifik, gunakan parameter pencarian, contoh:
-
-- [https://domainname.web.id/?kw=nama](https://domainname.web.id/?kw=nama)
-- [https://domainname.web.id/?kw=bisnis&kw2=anda](https://domainname.web.id/?kw=bisnis&kw2=anda)
-- [https://domainname.web.id/?kw=toko&kw2=online&kw3=id](https://domainname.web.id/?kw=toko&kw2=online&kw3=id)
-
-Sistem akan menampilkan apakah domain masih tersedia, beserta alternatif ekstensi lain yang bisa dipilih (.com, .id, .co, dll).
-
-Keunggulan metode ini:
-- Cepat dan langsung terintegrasi
-- Menampilkan berbagai pilihan TLD sekaligus
-- Bisa langsung dilanjutkan ke proses pembelian jika tersedia
-
-#### 2. Via GoDaddy / Namecheap / Cloudflare
-
-Anda juga bisa mengecek melalui website registrar besar:
-
-- **GoDaddy** → Ketik nama domain di kotak pencarian utama
-- **Namecheap** → Sangat cepat dan menampilkan banyak alternatif
-- **Cloudflare Registrar** → Cocok jika Anda ingin harga at-cost (tanpa markup)
-
-Meskipun bisa digunakan, hasil pencarian di registrar lain biasanya mengarahkan Anda untuk membeli di platform mereka. Jika Anda ingin proses yang lebih sederhana dan terpusat, lebih baik mulai dari [domainname.web.id](https://domainname.web.id).
-
-#### 3. Via Google Search atau Instant Domain Search
-
-Beberapa orang menggunakan cara ini:
-
-- Ketik langsung di Google: `"namadomain.com"` atau `site:namadomain.com`
-- Menggunakan tools seperti Instant Domain Search atau Lean Domain Search
-
-Cara ini bisa memberi gambaran awal, tetapi kurang akurat untuk status registrasi real-time. Tools registrar atau website khusus domain tetap lebih terpercaya.
-
-### Apa Itu Whois Lookup?
-
-**Whois** adalah sistem yang menyimpan informasi publik tentang kepemilikan domain name. Ketika sebuah domain didaftarkan, data pemilik (registrant), tanggal pendaftaran, tanggal kedaluwarsa, dan nameserver biasanya tercatat di database Whois.
-
-Whois Lookup adalah proses untuk melihat data tersebut.
-
-Manfaat melakukan Whois Lookup:
-- Mengetahui apakah domain benar-benar sudah terdaftar
-- Melihat tanggal registrasi dan masa aktif domain
-- Mengetahui registrar yang digunakan
-- Mengecek apakah domain dilindungi Domain Privacy
-- Membantu keputusan saat ingin membeli domain bekas (aged domain)
-
-### Cara Melakukan Whois Lookup
-
-#### Tools Gratis Terbaik untuk Whois Lookup
-
-Berikut beberapa tools yang bisa Anda gunakan secara gratis:
-
-1. **Whois di domainname.web.id** (rekomendasi utama)  
-   Setelah mencari domain, biasanya tersedia opsi untuk melihat informasi Whois.
-
-2. **who.is**  
-   Sederhana dan cepat.
-
-3. **whois.icann.org**  
-   Sumber resmi dari ICANN.
-
-4. **Namecheap Whois** atau **GoDaddy Whois**  
-   Tersedia di masing-masing registrar.
-
-5. **Command Line** (untuk yang lebih teknis)  
-   Di terminal/Linux/Mac Anda bisa mengetik: `whois namadomain.com`
-
-#### Informasi yang Bisa Didapat dari Whois
-
-Hasil Whois biasanya menampilkan data berikut:
-
-- **Domain Name** — Nama domain yang dicek
-- **Registrar** — Perusahaan tempat domain didaftarkan (contoh: GoDaddy, Namecheap, Cloudflare)
-- **Creation Date** — Tanggal domain pertama kali didaftarkan
-- **Expiration Date** — Tanggal kedaluwarsa
-- **Updated Date** — Terakhir kali data diperbarui
-- **Name Servers** — Server DNS yang digunakan
-- **Registrant Contact** — Data pemilik (nama, email, alamat) — sering disembunyikan jika memakai Privacy
-- **Status** — Status domain (clientTransferProhibited, ok, dll)
-- **DNSSEC** — Apakah sudah diaktifkan
-
-### Cara Membaca Hasil Whois
-
-Berikut cara memahami hasil Whois secara praktis:
-
-- **Jika muncul data pemilik lengkap**  
-  Domain tidak menggunakan privasi. Anda bisa melihat nama, email, atau organisasi pemilik.
-
-- **Jika tertulis “Privacy Protected” / “Redacted for Privacy” / “WhoisGuard”**  
-  Pemilik mengaktifkan Domain Privacy. Data pribadi disembunyikan dan diganti oleh data proxy registrar.
-
-- **Creation Date lama (misalnya 5–10 tahun ke atas)**  
-  Domain termasuk aged domain. Bisa bernilai lebih tinggi, tetapi perlu dicek riwayatnya.
-
-- **Expiration Date sudah lewat atau mendekati**  
-  Domain berisiko expired. Kadang bisa menjadi kesempatan, tetapi juga berisiko tinggi.
-
-- **Status “clientTransferProhibited”**  
-  Domain dikunci sehingga tidak bisa ditransfer sementara waktu. Ini umum dan normal untuk keamanan.
-
-### Domain Privacy / Whois Guard
-
-**Domain Privacy** (disebut juga WhoisGuard, Domain Privacy Protection, atau Redacted Whois) adalah fitur yang menyembunyikan data pribadi pemilik domain dari publik.
-
-Keuntungan mengaktifkan Domain Privacy:
-- Melindungi dari spam email dan telepon
-- Mengurangi risiko doxxing atau pelecehan
-- Menjaga data pribadi tetap aman
-
-Di tahun 2026, sebagian besar registrar sudah menawarkan Domain Privacy secara gratis atau dengan biaya sangat rendah. Sangat disarankan untuk selalu mengaktifkannya, kecuali ada kebutuhan khusus untuk menampilkan data publik.
-
-### Tips Saat Domain Sudah Diambil Orang Lain
-
-Jika nama domain yang Anda inginkan sudah terdaftar, jangan langsung menyerah. Ada beberapa opsi yang bisa dicoba:
-
-1. **Cek apakah domain dijual**  
-   Gunakan platform seperti Dan.com, Sedo, atau Afternic. Kadang pemilik memasang harga jual.
-
-2. **Hubungi pemilik melalui Whois**  
-   Jika data email masih terlihat (tidak privacy), Anda bisa mencoba menghubungi untuk menawar.
-
-3. **Pilih alternatif nama**  
-   - Tambahkan kata lain (contoh: getnamadomain.com, namadomainid.com)
-   - Gunakan ekstensi lain (.id, .co, .io, .app)
-   - Coba variasi ejaan yang masih brandable
-
-4. **Pantau masa expired-nya**  
-   Domain yang tidak diperpanjang akan masuk fase redemption lalu dilepas. Namun proses ini berisiko dan tidak selalu berhasil.
-
-5. **Gunakan Backorder Service**  
-   Beberapa registrar menyediakan layanan backorder untuk mencoba mendapatkan domain saat expired.
-
-Untuk mencari alternatif dengan cepat, manfaatkan fitur pencarian di [domainname.web.id](https://domainname.web.id). Contoh:
-
-[https://domainname.web.id/?kw=nama&kw2=alternatif&kw3=bisnis](https://domainname.web.id/?kw=nama&kw2=alternatif&kw3=bisnis)
-
-### Kesimpulan
-
-Mengecek ketersediaan domain dan melakukan Whois Lookup adalah langkah wajib sebelum membeli. Dengan melakukan kedua hal ini, Anda bisa menghindari pembelian domain yang bermasalah dan mendapatkan informasi penting tentang riwayat serta status domain.
-
-Ringkasan langkah praktis:
-1. Cek ketersediaan domain terlebih dahulu di [domainname.web.id](https://domainname.web.id)
-2. Lakukan Whois Lookup untuk melihat detail kepemilikan dan tanggal penting
-3. Perhatikan apakah Domain Privacy aktif
-4. Jika domain sudah diambil, evaluasi alternatif atau peluang pembelian dari pemilik
-
-Jangan sampai salah pilih domain hanya karena terburu-buru.
-
-Siap mengecek nama domain yang Anda inginkan?  
-Langsung kunjungi **[https://domainname.web.id](https://domainname.web.id)** dan ketik nama yang Anda incar.
-
-Atau gunakan pencarian langsung dengan beberapa kata kunci:  
-[https://domainname.web.id/?kw=cek&kw2=domain&kw3=tersedia](https://domainname.web.id/?kw=cek&kw2=domain&kw3=tersedia)
-
-Setelah menemukan domain yang tersedia, langkah selanjutnya adalah membelinya dengan aman. Baca juga panduan: **Cara Beli Domain Name: Panduan Step-by-Step untuk Pemula**.
-
----
-
-**Catatan SEO On-Page:**
-- Keyword utama “cara cek domain” dan “whois lookup” muncul di judul, H1, dan bagian penting artikel
-- Struktur H1–H2–H3 sesuai outline
-- Panjang artikel ± 1.780 kata
-- Multiple internal link ke https://domainname.web.id dengan format parameter `?kw=`
-- Bahasa jelas dan sesuai target pemula
-- Terdapat penjelasan praktis + tips actionable
-- CTA kuat di bagian akhir
-
-Artikel ini siap dipublish.
-
----
-
-### 4. Domain Gratis: Tempat & Cara Dapat Free Domain Name
-
-**Judul:**  
-Domain Gratis: Tempat Dapat Free Domain Name + Kelebihan & Kekurangannya
-
-**Meta Description:**  
-Ingin domain gratis? Ini daftar tempat terbaik dapat free domain name, cara mendapatkannya, dan risiko yang harus kamu tahu.
-
 **Outline:**
 
-H1: Domain Gratis: Cara Dapat Free Domain Name
+H1: Cara Cek Ketersediaan Domain & Whois Lookup
 
-- Pendahuluan (apakah domain gratis worth it?)
-- H2: Tempat Dapat Domain Gratis
-  - H3: Freenom (status terkini)
-  - H3: GitHub Student Pack / Education
-  - H3: Registrar yang kasih free domain (dengan syarat)
-  - H3: Subdomain gratis (blogger, github.io, dll)
-- H2: Kelebihan Domain Gratis
-- H2: Kekurangan & Risiko Domain Gratis
-- H2: Kapan Harus Pakai Domain Berbayar?
-- H2: Alternatif Domain Murah
-- H2: Kesimpulan + Rekomendasi
+- Pendahuluan
+- H2: Cara Cek Domain Tersedia (Langkah demi Langkah)
+  - H3: di website kita sendiri (https://domainname.web.id)
 
-**Target kata:** 1.900–2.300
+  - H3: Via GoDaddy / Namecheap / Cloudflare
+  - H3: Via Google Search / Instant Domain Search
+- H2: Apa Itu Whois Lookup?
+- H2: Cara Melakukan Whois Lookup
+  - H3: Tools gratis terbaik
+  - H3: Informasi yang bisa didapat dari Whois
+- H2: Cara Membaca Hasil Whois
+- H2: Domain Privacy / Whois Guard
+- H2: Tips Saat Domain Sudah Diambil Orang Lain
+- H2: Kesimpulan
+
+**Target kata:** 1.600–1.900
 
 ---
+
 
 ### 5. Cara Beli Domain: Panduan Lengkap dari Awal sampai Aktif
 

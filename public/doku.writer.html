@@ -135,11 +135,11 @@
                             <li><strong>Tabel Pipe Markdown</strong>: <code class="font-mono text-xs">| Kolom A | Kolom B |</code> diikuti baris pemisah <code class="font-mono text-xs">| --- | --- |</code> dan baris data. Penulis dapat mengunduh tabel siap pakai langsung dari tombol <strong>To MD Table</strong> di halaman <a href="/admin-data/" class="text-blue-600 dark:text-blue-400 hover:underline font-medium">Database D1</a> lalu menempelkannya ke tombol <strong>+Tabel Dalam Paragraf (MD)</strong>.</li>
                         </ul>
                     </li>
-                    <li><strong>Blok Opsional di Dalam Bagian</strong>: Setiap bagian H2 memiliki panel lipat <em>Blok Opsional</em> untuk menambahkan:
+                    <li><strong>Blok Opsional di Dalam Bagian &amp; Sub-Bagian (H3)</strong>: Setiap bagian H2 memiliki panel lipat <em>Blok Opsional</em> (dan dukungan blok <code class="font-mono text-xs">subsections[]</code> / <code class="font-mono text-xs">paragraphsAfterTable</code> di berkas JSON) untuk menambahkan:
                         <ul class="list-circle pl-5 mt-1.5 space-y-1 text-sm">
-                            <li><em>Daftar Poin (Bullets)</em>: 1 poin per baris. Pakai tanda titik dua (<code class="font-mono text-xs">Label: Penjelasan</code>) agar bagian sebelum titik dua otomatis tercetak tebal; teks juga mendukung Markdown inline.</li>
+                            <li><em>Daftar Poin (Bullets)</em>: 1 poin per baris. Pakai tanda titik dua (<code class="font-mono text-xs">Label: Penjelasan</code>) agar bagian sebelum titik dua otomatis tercetak tebal—didukung penuh baik pada bagian utama H2 maupun sub-bagian H3 (<code class="font-mono text-xs">subsections[].bullets</code>); teks juga mendukung Markdown inline.</li>
                             <li><em>Callout</em>: Kotak info biru atau kotak peringatan kuning (mendukung Markdown).</li>
-                            <li><em>Tabel Data</em>: Pisahkan tiap kolom dengan simbol garis vertikal <code class="font-mono text-xs">|</code> (contoh: <code class="font-mono text-xs">.com | 1.250 | 84.2</code>), 1 baris data per baris teks.</li>
+                            <li><em>Tabel Data</em>: Pisahkan tiap kolom dengan simbol garis vertikal <code class="font-mono text-xs">|</code> (contoh: <code class="font-mono text-xs">.com | 1.250 | 84.2</code>), 1 baris data per baris teks, dan dapat diikuti paragraf lanjutan (<code class="font-mono text-xs">paragraphsAfterTable</code>).</li>
                         </ul>
                     </li>
                     <li><strong>FAQ Artikel</strong>: Tambahkan tanya-jawab relevan di bagian bawah (jawaban mendukung Markdown, dan teks untuk Google Schema otomatis dibersihkan ke teks rapi). Jika terisi <strong>minimal 2 FAQ</strong>, sistem otomatis menghasilkan markup <em>Schema.org FAQPage</em> untuk Google.</li>
@@ -178,7 +178,9 @@
             <section id="checklist" class="space-y-3 scroll-mt-20">
                 <h2 class="text-xl font-bold text-slate-900 dark:text-white">6. Aturan Kualitas Sebelum Klik Publish</h2>
                 <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
-                    <li>Periksa panel <strong>Checklist Kualitas</strong> di sidebar kanan bawah (pastikan judul, meta description, minimal 2 bagian H2, minimal 2 FAQ, dan kedalaman kata minimal 800+ kata terpenuhi).</li>
+                    <li>Periksa panel <strong>Checklist Kualitas</strong> di sidebar kanan bawah (pastikan judul maks. 60 karakter, meta description 115–155 karakter, minimal 2 bagian H2 atau &ge; 6 bagian untuk artikel pillar, minimal 2 FAQ, dan kedalaman kata minimal 800+ kata terpenuhi).</li>
+                    <li>Saat menerbitkan artikel multibahasa, pastikan contoh nama domain (SLD) dan ccTLD regional unik sesuai budaya audiens bahasa tersebut (tidak menduplikasi contoh domain antarbahasa) serta gunakan slug Inggris ringkas untuk edisi Indonesia (<code class="font-mono text-xs">id</code>).</li>
+                    <li>Utamakan tautan internal ke generator <code class="font-mono text-xs">domainname.web.id</code>, halaman <code class="font-mono text-xs">/guide/&lt;preset&gt;/</code>, dan panduan lain tanpa menaruh tautan eksternal keluar situs kecuali sangat diperlukan.</li>
                     <li>Jika mengutip statistik ketersediaan domain dari database, isi kolom <em>Snapshot Dataset D1</em> (jumlah sampel &amp; rentang tanggal) serta <em>Catatan Metodologi</em>.</li>
                     <li>Hindari mengklaim bahwa suatu nama domain "dijamin ranking #1 di Google" atau "pasti tersedia selamanya" tanpa mengingatkan pembaca untuk memeriksa merek dagang dan cek RDAP/registrar terbaru.</li>
                     <li>Centang 2–4 <strong>Artikel Terkait (Related IDs)</strong> di sidebar kanan agar pembaca diarahkan ke panduan relevan lainnya.</li>
@@ -227,6 +229,13 @@
                         <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
                             <li>Seluruh input dan textarea pada <strong>Panel Edit Artikel</strong> (<code class="font-mono text-xs">/admin-articles/</code>, termasuk panel statis, blok dinamis <em>Key Takeaways</em>/<em>Bagian H2</em>/<em>FAQ</em>, tanggal/penulis/snapshot di sidebar, serta modal <em>Tambah Tabel</em> &amp; <em>Tambah Gambar</em>) kini memiliki tombol <code class="font-mono text-xs">×</code> merah di sisi kanan dalam kolom saat terisi.</li>
                             <li>Perilaku yang sama diterapkan pada seluruh input pencarian/filter (7 filter + pencarian umum) serta modal <em>Edit Baris</em> di halaman <strong>Database D1</strong> (<code class="font-mono text-xs">/admin-data/</code>): sekali klik akan mengosongkan kolom, mengembalikan fokus, dan langsung memperbarui filter, pratinjau, maupun hitungan karakter/kata.</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/50 space-y-1.5">
+                        <p class="font-bold text-slate-900 dark:text-white">Pembaruan 6 — Dukungan Poin Berlabel Sub-Bagian (<code class="font-mono text-xs">subsections[].bullets</code>) &amp; Paragraf Pasca-Tabel</p>
+                        <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+                            <li>Editor, pratinjau, penghitung kata, dan builder statis kini menjaga utuh format poin berlabel <code class="font-mono text-xs">{ label, text }</code> di dalam sub-bagian H3 (<code class="font-mono text-xs">subsections[].bullets</code>) sehingga tampil rapi sebagai <strong>Label:</strong> Penjelasan (mencegah bug <code class="font-mono text-xs">[object Object]</code>).</li>
+                            <li>Ditambahkan dukungan penuh blok <code class="font-mono text-xs">paragraphsAfterTable</code> di bagian penutup tabel H2 agar narasi kesimpulan setelah tabel tetap terbawa saat render statis maupun penyimpanan melalui <code class="font-mono text-xs">/admin-articles/</code>.</li>
                         </ul>
                     </div>
                 </div>
