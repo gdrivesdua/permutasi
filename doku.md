@@ -11,7 +11,7 @@ Berdasarkan audit langsung terhadap seluruh file sumber (`package.json`, `site.c
 | Komponen | Status | Keterangan & Hasil Audit |
 | --- | --- | --- |
 | **Keamanan GitHub (`.gitignore`)** | Siap | `node_modules/`, `dist/`, `.env`, `.env.local`, `.env.*.local`, `*.log`, `.DS_Store`, `.admin-auth.json`, dan `.local-d1.sqlite*` sudah dikecualikan agar tidak ikut ter-commit. |
-| **Kebersihan Kode Sumber** | Siap | `site.config.json` bebas dari token/ID sensitif (`measurementId`, `verificationToken`, `publisherId` kosong). Tidak ada `localhost` atau *hardcoded secret* di HTML/JS. Password admin dan token GitHub dibaca eksklusif dari environment/secret sisi server. |
+| **Kebersihan Kode Sumber** | Siap | `site.config.json` bebas dari token/ID sensitif (`verificationToken`, `publisherId` kosong; `googleAnalytics.measurementId` memakai ID publik GA4 `G-N9W2F7PMYN` yang tetap bisa di-override env `GA_MEASUREMENT_ID`). Tidak ada `localhost` atau *hardcoded secret* di HTML/JS. Password admin dan token GitHub dibaca eksklusif dari environment/secret sisi server. |
 | **Build Statis (`npm run build`)** | Siap | Menjalankan `node scripts/build-static.mjs` tanpa bergantung pada `express` atau library native eksternal; menghasilkan **48 file HTML halaman inti** (`index.html`, `about.html`, `privacy-policy.html`, `terms.html`, `disclaimer.html`, `contact.html` × 8 bahasa), **16 file HTML edukasi hub** (`/guide/index.html` & `faq.html` × 8 bahasa), **192 halaman playbook preset** (`24` preset × `8` bahasa di `dist/guide/<preset>/index.html` dan `dist/<lang>/guide/<preset>/index.html`), **24 hub artikel** (`guides`, `research`, `tools` × 8 bahasa), seluruh artikel `published: true` di `content/articles/manifest.json`, `robots.txt`, `sitemap.xml`, `_redirects`, `_headers`, `assets/`, `ads.txt` (jika `ADSENSE_CLIENT_ID` terisi), 4 UI studio (`dist/admin-articles/`, `dist/adsense-studio/`, `dist/admin-lexicon/`, `dist/admin-data/` berlabel `noindex, nofollow`), serta salinan dokumen di `dist/public/`. |
 | **Validasi Sintaks (`npm run lint`)** | Siap | Memverifikasi **26 file JS/MJS** menggunakan `node --check`: `server.js`, `scripts/*`, `assets/*` (`trust-i18n.js`, `article-markdown.js`, `adsense-slots.js`, `article-reader.js`, `adsense-studio-sample.js`), `lib/*` (`domain-tagger.js`, `lexicon-store.js`, `admin-auth.js`, `lexicon/bundle.js`, `article-schema.js`, `github-articles.js`, `worker-article-auth.js`, `d1-admin-domains.js`, `local-d1-adapter.js`), serta `functions/api/*` (`log-available-domain.js`, `articles/{auth,index,save,delete}.js`, `admin-data/{index,update,delete,export}.js`). |
 | **Cache Ketersediaan (`localStorage` / `sessionStorage`)** | Siap | Hasil cek RDAP/DNS disimpan di cache memori + `localStorage` dengan fallback `sessionStorage` (`domainAvailabilityCacheV1`), kunci lowercase ternormalisasi, TTL (default 6 jam untuk `available`/`taken`, 5 menit untuk `check`), pruning otomatis, fallback aman `try...catch`, serta tombol re-check per baris yang mem-bypass cache. |
@@ -96,7 +96,7 @@ Sebelum (atau tepat setelah) klik **Save and Deploy**, masuk ke project Cloudfla
 | `NODE_VERSION` | Text (Plaintext) | `22` (memastikan Node.js 22+ untuk ESM, `fs.cpSync`, dan dukungan `node:sqlite` lokal; proyek memakai `npm`) |
 | `SITE_URL` | Text (Plaintext) | `https://domainname.web.id` |
 | `CONTACT_EMAIL` | Secret / Text | `admin@domainname.web.id` |
-| `GA_MEASUREMENT_ID` | **Secret** | `G-XXXXXXXXXX` (ID Google Analytics 4 Anda) |
+| `GA_MEASUREMENT_ID` | **Secret** / Text | `G-XXXXXXXXXX` atau `GTM-XXXXXXXX` (ID GA4 / Google Tag; opsional bila sudah diisi di `site.config.json`) |
 | `GSC_VERIFICATION` | **Secret** | Token dari tag `<meta name="google-site-verification" content="TOKEN">` |
 | `ADSENSE_CLIENT_ID` | **Secret** | `ca-pub-XXXXXXXXXXXXXXXX` (otomatis mengisi meta tag & membuat `dist/ads.txt`) |
 | `ADSENSE_DIRECT_SELLER_ID` | Text / Secret | `f08c47fec0942fa0` (ID Google di `ads.txt`, biarkan default jika tidak berubah) |
@@ -767,4 +767,61 @@ Bagian ini mencatat pembaruan infrastruktur, monetisasi AdSense multi-halaman, a
     - **`To JSON`** (menyertakan `columns` terpilih & `rows` terproyeksi), dan
     - **`To MD Table`** (`format=md` / `markdown`) yang menghasilkan tabel GFM (`d1-available-domains-YYYY-MM-DD.md`) dengan **heading kolom (`EXPORT_COLUMN_META.label`) dan perataan (`:---`, `:---:`, `---:`) otomatis menyesuaikan kolom yang di-export**.
 
+---
 
+### J. Panduan Memasang Kode Google Analytics (GA4) & Google Tag (`GTM-`)
+
+Proyek ini **tidak memerlukan penyuntingan file HTML satu per satu** untuk memasang Google Analytics maupun Google Tag. Seluruh halaman publik sudah memiliki marker `<!-- SITE_CONFIG:HEAD_START -->` ... `<!-- SITE_CONFIG:HEAD_END -->` yang dibaca secara terpusat oleh `loadSiteConfig()`, `buildHeadTags()`, dan `renderStaticHtml()` di `scripts/site-builder.mjs` (baik saat build statis `npm run build` maupun saat preview `server.js`).
+
+#### 1. Ambil Measurement ID / Tag ID dari Google Analytics 4 atau Tag Manager
+1. Buka dashboard [analytics.google.com](https://analytics.google.com) -> **Admin** (ikon roda gigi di kiri bawah) -> **Data collection and modification -> Data streams** (atau dari **Google Tag Manager**).
+2. Pilih stream **Web** untuk domain `https://domainname.web.id` (atau buat baru bila belum ada).
+3. Salin **Measurement ID / Tag ID** (berawalan **`G-`** atau **`GTM-`**, misalnya **`G-N9W2F7PMYN`** yang saat ini aktif di `site.config.json`).
+   - **Penting (`normalizeGaMeasurementId`)**: Masukkan **hanya ID-nya saja** (format yang diterima sistem: `G-...`, `GT-...`, `AW-...`, `DC-...`, atau `GTM-...`). **Jangan** menempelkan tag `<script>...</script>` mentah ke konfigurasi atau variabel env, karena parser validasi otomatis mengabaikan input yang tidak cocok pola `/^(G|GT|AW|DC|GTM)-[A-Z0-9-]+$/i`.
+   - **Perilaku Render Otomatis**:
+     - Jika ID berawalan **`G-` / `GT-` / `AW-` / `DC-`** (direkomendasikan untuk GA4 langsung, seperti `G-N9W2F7PMYN`), builder merender `https://www.googletagmanager.com/gtag/js?id=...` beserta `gtag('config', '...')` agar data kunjungan langsung masuk ke stream GA4 tanpa perlu konfigurasi GTM terpisah.
+     - Jika ID berawalan **`GTM-`**, builder merender `https://www.googletagmanager.com/gtm.js?id=GTM-...` beserta `window.dataLayer` & `gtag('js', new Date())` (pastikan tag GA4 sudah dipublikasikan di container Tag Manager tersebut agar data tercatat di GA4).
+
+#### 2. Pilih Salah Satu Metode Pemasangan
+Urutan prioritas di `scripts/site-builder.mjs` adalah **`process.env.GA_MEASUREMENT_ID` menimpa `site.config.json`**:
+
+- **Metode A — Cloudflare Pages Environment Variables *(Direkomendasikan untuk Override Produksi)***:
+  1. Buka Cloudflare Dashboard -> **Workers & Pages** -> pilih project `domainname-web-id` -> **Settings -> Environment variables**.
+  2. Tambahkan variabel `GA_MEASUREMENT_ID` bernilai `G-N9W2F7PMYN` (atau ID `G-`/`GTM-` lain, pilih tipe **Secret** atau **Text** pada **Production**, dan **Preview** bila perlu).
+  3. Buka tab **Deployments -> titik tiga pada deployment terbaru -> Retry deployment** agar `npm run build` berjalan ulang dan menyuntikkan skrip tag terbaru ke seluruh HTML statis di `dist/`.
+
+- **Metode B — Mengisi `site.config.json` *(Aktif Secara Default: `G-N9W2F7PMYN`)***:
+  Ubah bagian `"googleAnalytics"` di `site.config.json`:
+  ```json
+  "googleAnalytics": {
+    "measurementId": "G-N9W2F7PMYN"
+  }
+  ```
+  Lalu jalankan `npm run build` (serta commit & push ke GitHub agar Cloudflare Pages men-deploy versi terbaru ke domain produksi). Catatan: jika `GA_MEASUREMENT_ID` juga terpasang di Cloudflare Environment Variables, nilai env akan lebih diprioritaskan.
+
+- **Metode C — Uji Coba Lokal Sementara *(Tanpa Mengubah `site.config.json`)***:
+  Tambahkan `GA_MEASUREMENT_ID=G-N9W2F7PMYN` di file `.env` lokal (sudah masuk `.gitignore`) atau jalankan langsung via terminal:
+  ```bash
+  GA_MEASUREMENT_ID=G-N9W2F7PMYN npm run build
+  ```
+
+#### 3. Cakupan Halaman & Kode yang Dihasilkan Otomatis
+Saat `measurementId` valid terisi, `buildHeadTags()` otomatis menyuntikkan blok tag ke dalam `<head>`:
+```html
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-N9W2F7PMYN"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config',"G-N9W2F7PMYN");</script>
+```
+- **Halaman yang otomatis terpasang**: Seluruh 48 halaman inti (`index.html` & *trust pages* `about`, `privacy-policy`, `terms`, `disclaimer`, `contact` × 8 bahasa), `/guide/` + 192 halaman playbook preset `/guide/<preset>/` (8 bahasa), `/faq.html` (8 bahasa), 24 halaman hub (`/guides/`, `/research/`, `/tools/` × 8 bahasa), dan seluruh artikel terbit di `dist/`.
+- **Halaman yang sengaja dikecualikan**: 4 studio admin (`/admin-articles/`, `/adsense-studio/`, `/admin-lexicon`, `/admin-data/`) serta dokumentasi internal (`/public/doku.*`) **tidak** disuntikkan tag analitik agar aktivitas admin tidak mengotori laporan trafik pengunjung.
+
+#### 4. Checklist Verifikasi Pasca-Pasang
+1. **Cek HTML Output (`curl` atau View Source `Ctrl+U`)**:
+   ```bash
+   curl -s https://domainname.web.id/ | grep -nE "googletagmanager\.com/(gtag|gtm)\.js"
+   ```
+   Pastikan baris `<script async src="https://www.googletagmanager.com/gtag/js?id=G-N9W2F7PMYN"></script>` muncul di `/` maupun di `/id/guides/.../` (jika belum muncul di domain live, pastikan perubahan sudah di-push dan di-build ulang di Cloudflare Pages).
+2. **Cek Trafik Masuk di GA4 Realtime / Tag Assistant**:
+   Buka halaman situs di tab browser tanpa pemblokir iklan (*ad-blocker*), lalu pantau **Tag Assistant** atau menu **Reports -> Realtime** di Google Analytics 4 untuk memastikan tag aktif dan kunjungan tercatat.
+3. **Pastikan Area Admin Tetap Bersih**:
+   Buka `/admin-articles/` atau `/adsense-studio/` dan pastikan tidak ada request ke `googletagmanager.com` maupun `google-analytics.com`.
