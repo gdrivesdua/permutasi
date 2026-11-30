@@ -7,6 +7,99 @@
   ],
   "articles": [
     {
+      "id": "domain-authority-guide",
+      "section": "guides",
+      "defaultSlug": "domain-authority-guide",
+      "slugByLang": {
+        "es": "guia-domain-authority-seo",
+        "pt": "guia-domain-authority-seo",
+        "fr": "guide-domain-authority-seo",
+        "de": "domain-authority-erklaert"
+      },
+      "articleType": "Article",
+      "isPillar": true,
+      "changefreq": "monthly",
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "author": {
+        "name": "Domain Name Editorial",
+        "role": "Domain Naming & On-Page SEO Research",
+        "url": "/about.html"
+      },
+      "relatedIds": [
+        "how-to-choose-a-domain-name",
+        "how-to-buy-a-domain-name",
+        "what-is-a-domain-name",
+        "rfc-1035-domain-compliance"
+      ],
+      "locales": {
+        "id": {
+          "published": true,
+          "title": "Domain Authority: Cara Cek dan Meningkatkan DA Website",
+          "metaDesc": "Pelajari apa itu Domain Authority (DA), cara cek gratis, beda DA vs PA vs DR, faktor penentu, dan strategi aman meningkatkan otoritas domain.",
+          "keywords": "domain authority, apa itu domain authority, cara cek domain authority, cara meningkatkan da, skor da website, domain rating vs domain authority",
+          "h1": "Domain Authority: Apa Itu, Cara Cek & Meningkatkannya untuk SEO (2027)",
+          "excerpt": "Panduan lengkap memahami Domain Authority (DA) dari Moz: makna skala 1–100, beda DA vs PA vs Domain Rating (DR), cara mengecek skor gratis, faktor penentu, dan empat strategi aman membangun otoritas website."
+        },
+        "en": {
+          "published": true,
+          "title": "Domain Authority: What It Is, How to Check & Improve It",
+          "metaDesc": "Learn what Domain Authority (DA) is, how to check your score, DA vs DR vs PA differences, and ethical ways to build real domain authority for SEO.",
+          "keywords": "domain authority, what is domain authority, check domain authority, improve domain authority, moz da vs ahrefs dr, page authority",
+          "h1": "Domain Authority: What It Is, How to Check & Build It Ethically (2027)",
+          "excerpt": "A practical guide to Moz Domain Authority (1–100): why DA is a benchmark rather than a Google ranking factor, how DA compares to PA and DR, free checking tools, and four ethical link and content strategies."
+        },
+        "es": {
+          "published": true,
+          "title": "Domain Authority: Qué Es, Cómo Medirlo y Mejorarlo",
+          "metaDesc": "Descubre qué es el Domain Authority (DA), cómo consultarlo, su diferencia con DR y PA, y estrategias seguras para fortalecer la autoridad web.",
+          "keywords": "domain authority, qué es domain authority, comprobar domain authority, mejorar da, da vs dr, autoridad de dominio seo",
+          "h1": "Domain Authority: Qué Es, Cómo Consultarlo y Cómo Mejorarlo en SEO (2027)",
+          "excerpt": "Guía completa sobre la Autoridad de Dominio de Moz (escala 1–100): diferencias frente a Page Authority y Domain Rating, herramientas de análisis y estrategias editoriales seguras."
+        },
+        "pt": {
+          "published": true,
+          "title": "Domain Authority: O Que É, Como Medir e Melhorar o DA",
+          "metaDesc": "Entenda o que é Domain Authority (DA), como consultar sua pontuação, diferenças para DR e PA e táticas seguras para aumentar a autoridade SEO.",
+          "keywords": "domain authority, o que é domain authority, consultar da, aumentar domain authority, da vs dr, autoridade de domínio",
+          "h1": "Domain Authority: O Que É, Como Medir e Aumentar no SEO (2027)",
+          "excerpt": "Guia prático sobre Domain Authority da Moz (escala 1–100): por que o DA serve como comparativo e não fator oficial do Google, diferenças para PA/DR e quatro pilares seguros de crescimento."
+        },
+        "fr": {
+          "published": true,
+          "title": "Domain Authority : Définition, Outils et Stratégie SEO",
+          "metaDesc": "Découvrez ce qu'est le Domain Authority (DA), comment le vérifier, les écarts avec DR et PA, et les leviers fiables pour bâtir votre autorité.",
+          "keywords": "domain authority, définition domain authority, vérifier da, augmenter autorité domaine, da vs dr, seo moz",
+          "h1": "Domain Authority : Définition, Vérification et Stratégies SEO (2027)",
+          "excerpt": "Tout savoir sur le Domain Authority de Moz (échelle 1–100) : écarts avec Page Authority et Domain Rating, outils d'audit et méthodes éditoriales durables pour développer votre autorité."
+        },
+        "de": {
+          "published": true,
+          "title": "Domain Authority: Bedeutung, Check & Tipps zur Steigerung",
+          "metaDesc": "Erfahren Sie, was Domain Authority (DA) bedeutet, wie Sie den Wert prüfen, worin Unterschiede zu DR/PA liegen und wie Sie Autorität aufbauen.",
+          "keywords": "domain authority, was ist domain authority, domain authority prüfen, da steigern, moz da vs ahrefs dr, seo autorität",
+          "h1": "Domain Authority: Bedeutung, Check & Nachhaltiger Aufbau für SEO (2027)",
+          "excerpt": "Praxisnahe Erklärung zur Moz Domain Authority (Skala 1–100): Warum DA kein Google-Rankingfaktor ist, wie sich DA von PA und DR unterscheidet und wie seriöser Autoritätsaufbau gelingt."
+        },
+        "ru": {
+          "published": true,
+          "title": "Domain Authority (DA): что это, как проверить и повысить",
+          "metaDesc": "Узнайте, что такое Domain Authority (DA), как проверить показатель, чем он отличается от DR и PA, и как безопасно развивать авторитет домена.",
+          "keywords": "domain authority, что такое domain authority, как проверить da, как повысить da, da и dr разница, авторитетность домена",
+          "h1": "Domain Authority (DA): что это такое, как проверить и безопасно повысить (2027)",
+          "excerpt": "Подробное руководство по метрике Domain Authority от Moz (шкала 1–100): отличия от PA и Domain Rating, инструменты проверки, факторы влияния и четыре белых способа укрепления авторитета."
+        },
+        "ja": {
+          "published": true,
+          "title": "ドメインオーソリティ（DA）とは？調べ方とSEOでの高め方",
+          "metaDesc": "ドメインオーソリティ（DA）の意味、無料チェックツール、DR・PAとの違い、質の高い被リンクや内部リンクでサイト権威性を高める実践手順を解説。",
+          "keywords": "ドメインオーソリティ, domain authority, DA 調べ方, DA 上げる, ドメインレーティング 違い, SEO 権威性",
+          "h1": "ドメインオーソリティ（DA）とは？仕組み・無料チェック法と安全な高め方（2027年版）",
+          "excerpt": "Moz社のドメインオーソリティ（1〜100）の基礎からGoogle順位との関係、PA・DRとの違い、無料チェックツールの見方、被リンク・内部リンク・技術基盤による育成手順まで網羅します。"
+        }
+      }
+    },
+    {
       "id": "how-to-buy-a-domain-name",
       "section": "guides",
       "defaultSlug": "how-to-buy-a-domain-name",
