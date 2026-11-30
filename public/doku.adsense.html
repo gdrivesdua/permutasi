@@ -176,11 +176,11 @@
             <section id="override-bahasa" class="space-y-3 scroll-mt-20">
                 <h2 class="text-xl font-bold text-slate-900 dark:text-white">4. Mengatur Unit Khusus Bahasa Tertentu (Opsional)</h2>
                 <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-                    Untuk halaman multibahasa (<strong>Front Page</strong>, <strong>Guide</strong>, dan <strong>FAQ</strong>), di bagian atas form tiap slot terdapat pilihan <strong>Cakupan Bahasa Kode Iklan</strong>:
+                    Untuk seluruh grup halaman multibahasa (<strong>Artikel</strong>, <strong>Front Page</strong>, <strong>Guide</strong>, dan <strong>FAQ</strong>), di bagian atas form tiap slot terdapat pilihan <strong>Cakupan Bahasa Kode Iklan</strong>:
                 </p>
                 <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
                     <li><strong>Semua Bahasa (Default Global):</strong> Satu kode slot dipakai seragam untuk seluruh 8 edisi bahasa.</li>
-                    <li><strong>Khusus Bahasa Tertentu (EN / ID / ES / PT / FR / DE / RU / JA):</strong> Jika ingin memantau performa atau menonaktifkan slot hanya pada bahasa tertentu, pilih bahasanya di dropdown cakupan lalu tempel cuplikan khusus atau ubah status <em>Aktif</em>-nya. Untuk membatalkan dan kembali memakai pengaturan global, klik tombol <strong>Ikuti Default</strong>.</li>
+                    <li><strong>Khusus Bahasa Tertentu (EN / ID / ES / PT / FR / DE / RU / JA):</strong> Jika ingin memantau performa atau menonaktifkan slot hanya pada bahasa tertentu (misalnya khusus artikel atau Front Page edisi bahasa tertentu), pilih bahasanya di dropdown cakupan lalu tempel cuplikan khusus atau ubah status <em>Aktif</em>-nya. Untuk membatalkan dan kembali memakai pengaturan global, klik tombol <strong>Ikuti Default</strong>.</li>
                 </ul>
             </section>
 
@@ -190,9 +190,9 @@
                     Di kolom kanan studio, gunakan switcher <strong>Desktop (Kolom Konten)</strong> dan <strong>Mobile (390px)</strong> untuk memeriksa posisi iklan relatif terhadap teks, tabel, dan tombol navigasi:
                 </p>
                 <ul class="list-disc pl-5 space-y-1.5 text-sm sm:text-base text-slate-700 dark:text-slate-300">
-                    <li>Pada tab <strong>Artikel</strong>, Anda juga dapat memilih artikel sampel di dropdown <em>Artikel Pratinjau</em>, menguji tombol kontrol huruf terpadu pengunjung <code class="font-mono text-xs">A−</code> / <code class="font-mono text-xs">A+</code> (<code class="font-mono text-xs">85%–130%</code>) di kanvas, serta menyetel skala huruf bawaan per bagian melalui panel <em>Skala Font Bagian Artikel (Opsional)</em> di kolom kiri.</li>
+                    <li>Pada tab <strong>Artikel</strong>, dropdown <em>Artikel Pratinjau</em> otomatis memuat seluruh artikel terbit dari <code class="font-mono text-xs">/api/articles</code> (dengan fallback <code class="font-mono text-xs">assets/adsense-studio-sample.js</code> jika endpoint API tidak tersedia). Kanvas pratinjau merender penuh struktur terbaru termasuk sub-bagian H3 (<code class="font-mono text-xs">subsections[]</code> beserta poin berlabel <code class="font-mono text-xs">{ label, text }</code>), blok <code class="font-mono text-xs">paragraphsAfterTable</code>, <code class="font-mono text-xs">codeBlock</code>, callout peringatan, tabel Markdown, dan artikel terkait (<code class="font-mono text-xs">relatedIds</code>), sekaligus menguji tombol <code class="font-mono text-xs">A−</code> / <code class="font-mono text-xs">A+</code> (<code class="font-mono text-xs">85%–130%</code>) dan skala huruf per bagian.</li>
                     <li>Untuk <strong>Slot 5 (Anchor Ad)</strong>, klik tombol tutup <code class="font-mono text-xs">×</code> untuk memastikan interaksi tutup bekerja rapi, lalu klik <strong>Tampilkan Anchor Ad (Slot 5)</strong> bila ingin memunculkannya kembali di pratinjau.</li>
-                    <li>Pada tab <strong>Front Page</strong>, <strong>Guide</strong>, dan <strong>FAQ</strong>, gunakan dropdown <em>Bahasa Pratinjau (8 Edisi)</em> untuk memastikan judul dan override tiap bahasa tampil sesuai harapan.</li>
+                    <li>Pada seluruh tab (<strong>Artikel</strong>, <strong>Front Page</strong>, <strong>Guide</strong>, dan <strong>FAQ</strong>), gunakan dropdown <em>Bahasa Pratinjau (8 Edisi)</em> untuk memastikan judul, terjemahan, tautan <strong>Artikel Live</strong>, dan override tiap bahasa tampil sesuai harapan (pada tab Artikel, bahasa yang belum terbit otomatis ditandai nonaktif).</li>
                 </ul>
             </section>
 
@@ -212,7 +212,7 @@
                         <ol class="list-decimal pl-4 space-y-1.5 text-xs sm:text-sm text-blue-900 dark:text-blue-100">
                             <li>Klik tombol <strong>Salin Kode / JSON Konfigurasi</strong> di panel kiri.</li>
                             <li>Klik <strong>Salin JSON</strong> pada bagian <em>1. JSON Konfigurasi</em>.</li>
-                            <li>Tempel dan gantikan isi objek <code class="font-mono text-xs">"googleAdSense"</code> di berkas <code class="font-mono text-xs">site.config.json</code> pada repositori proyek (pastikan <code class="font-mono text-xs">"enableAutoAdsScript": false</code> bila tidak ingin memuat skrip Auto Ads di <code class="font-mono text-xs">&lt;head&gt;</code>; skrip <code class="font-mono text-xs">adsbygoogle.js</code> tetap dimuat otomatis hanya saat ada unit slot aktif).</li>
+                            <li>Tempel dan gantikan isi objek <code class="font-mono text-xs">"googleAdSense"</code> di berkas <code class="font-mono text-xs">site.config.json</code> pada repositori proyek (hasil ekspor Studio otomatis menyetel <code class="font-mono text-xs">"enableAutoAdsScript": false</code> agar selaras dengan kebijakan Non-Auto Ads; skrip <code class="font-mono text-xs">adsbygoogle.js</code> tetap dimuat otomatis hanya saat ada unit slot aktif).</li>
                             <li>Commit &amp; push ke GitHub. Build statis (<code class="font-mono text-xs">npm run build</code>) otomatis menanamkan unit <code class="font-mono text-xs">&lt;ins&gt;</code> yang valid langsung ke HTML statis serta menghasilkan berkas <code class="font-mono text-xs">/ads.txt</code>.</li>
                         </ol>
                     </div>
